@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>کتاب توحید — بخش ۵: خدا در خلق؛ بین خدای سبحان و وجه الله</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head><body><div class="wrap"><header class="hero" id="map"><span class="kicker">کتاب توحید · سید احمدالحسن</span><h1>کتاب توحید — بخش ۵: خدا در خلق؛ بین خدای سبحان و وجه الله</h1><p class="bookline">تدریس کتاب <b>«کتاب توحید»</b> (تفسیر سورهٔ توحید) نوشتهٔ <b>سید احمدالحسن</b>، کد کتاب ۱۱۷، چاپ دوم ۱۳۹۴</p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>اسم «الله» اسم جامع صفات کمال و حجاب حقیقت است، نه خود حقیقت؛ حضرت محمد (ص) برزخ بین حق و خلق و خدای در خلق است و اهل‌بیت او (ع) وجه الله و اسماء حسنی‌اند، و سخن خدا با بشر جز از پس حجاب و به وسیلهٔ ایشان نیست. <span class="pg">ص ۶۵–۷۳</span></b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>۱. اخلاص کامل در توحید، نفی اسماء و صفات است؛ غایت شناخت حقیقت، عجز از معرفت است <span class="pg">ص ۶۵–۶۶</span></p><p>۲. محمد (ص) در مراحل سرادق و عرش و کرسی برزخ بین حق و خلق است و در عرش عظیم، عبدالله در خلق <span class="pg">ص ۶۶</span></p><p>۳. بشر، علی است و حجاب، محمد؛ و بشر، ائمه‌اند و حجاب، علی؛ و بشر، انبیا هستند و حجاب، ائمه <span class="pg">ص ۷۱</span></p></div><div class="meta"><span class="chip">صفحات درس: <b>۶۵ تا ۷۴</b></span><span class="chip">تعداد بخش‌ها: <b>۵</b></span><span class="chip">کتاب: <b>کتاب توحید</b></span><span class="chip">نویسنده: <b>سید احمدالحسن</b></span></div></header><nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">۱) الله، حجاب حقیقت</a><a href="#t2">۲) مراتب تجلی و برزخ</a><a href="#t3">۳) خدای در خلق و اهل‌بیت</a><a href="#t4">۴) رسول، وجه مرسل</a><a href="#t5">۵) بین خدای سبحان و وجه الله</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش ۱</span><h2 class="sec-title">خدا در خلق: اسم الله، حجاب حقیقت</h2><span class="pages">ص ۶۵–۶۶</span></div><p class="lede">این اسم بر تجلی و ظهور حقیقت برای خلق اطلاق شده است و در واقع، حقیقت نیست بلکه حجاب حقیقت است</p>
+<p>هنگامی که خداوند موجودات را آفرید، با اسما و صفات با ایشان روبه‌رو شد؛ این همان شهر کمالات الهی یا ذات یا الله است. این اسم بر تجلی و ظهور حقیقت برای خلق اطلاق شده و در واقع حقیقت نیست، بلکه حجاب حقیقت است؛ حقیقت، اسم اعظم اعظم اعظم است و این اسم به اسم اعظم نزدیک است، مانند نزدیکی سیاهی چشم به سفیدی چشم، همان‌طور که روایتی از امام (ع) بر این مطلب دلالت دارد <span class="pg">ص ۶۵</span>. اسم «الله» اسم جامع تمام صفات کمال است و روی کردن به آن برابر آهنگ تمام صفات و اسماء کمال نمودن است؛ این روی آوردن در این مرتبه خالی از شرک نیست، زیرا اخلاص کامل در توحید برابر نفی اسماء و صفات است. امیرالمؤمنین (ع) فرمود سرآغاز دین شناخت او، کمال شناخت باور داشتن او، کمال باور شهادت به یگانگی او، کمال توحید اخلاص برای اوست <span class="pg">ص ۶۵</span>:</p>
+<blockquote>«کمال اخلاص، خدا را از صفات مخلوقات جدا کردن است؛ زیرا هر صفتی نشان می‌دهد که غیر از موصوف است»<span class="src">ص ۶۵</span></blockquote>
+<p>همین مضمون از امام کاظم (ع) و امام رضا (ع) نیز نقل شده است <span class="pg">ص ۶۵–۶۶</span>. این اسم جامع که به ذات اشاره دارد حجابی است که بنده باید با آراسته شدن به صفات کمال الهی آن را بردارد؛ آن هنگام پرده برداشته می‌شود و او حقیقت را می‌شناسد و درک می‌کند <span class="pg">ص ۶۶</span>:</p>
+<blockquote>«غایت شناخت و معرفت حقیقت، عجز از معرفت است»<span class="src">ص ۶۶</span></blockquote>
+<p>ضمیر غایب بیانگر حقیقت یا اسم اعظم اعظم اعظم، یعنی «هو»، است؛ «ها» بر اثبات وجود دلالت دارد و «واو» برای بیان غیبت اوست، چرا که حق تعالی شاهد غایب است <span class="pg">ص ۶۶</span>.</p></section>
+<section id="t2"><div class="sec-head"><span class="sec-num">بخش ۲</span><h2 class="sec-title">مراتب تجلی ده‌گانه و محمد (ص) برزخ بین حق و خلق</h2><span class="pages">ص ۶۶–۶۷</span></div><p class="lede">او در مراحل سه‌گانهٔ اول، برزخ بین حق و خلق است</p>
+<p>در مرتبه‌ای پایین‌تر از ذات الهی یا الله، یعنی در مراتب خلق و تنزل، مراتب تجلی یا مقامات ده مورد است: سرادق (سراپرده) عرش اعظم، عرش اعظم، کرسی، سپس عرش عظیم که در آن هفت مرتبه یا مقام است، همان آسمان‌های هفت‌گانه که از آسمان هفتم به آسمان اول یا دنیا نزول می‌کند. برترین خلق خدا، حضرت محمد (ص)، صفحهٔ وجود خویش را از سراپردهٔ عرش اعظم به آسمان دنیا امتداد می‌دهد. نخستین مرحلهٔ تجلی نقطهٔ آغازین (برزخ) یا سرادق عرش اعظم است، دوم ظرف نون یا عرش اعظم، سوم ظرف باء یا کرسی، و چهارم نقطهٔ دومین در خلق؛ تمام این مراحل چهارگانه همان محمد (ص) است که نقطهٔ نون و نون و باء و نقطهٔ باء می‌باشد، یا فیض و عنایت در حال نزول از حق به سوی خلق است <span class="pg">ص ۶۶</span>.</p>
+<p>محمد (ص) در مراحل سه‌گانهٔ اول (سرادق، عرش و کرسی) برزخ، یعنی حائل و فاصله، بین حق و خلق است و در نوسان است: ساعتی خاموش می‌شود و چیزی جز خدای یگانهٔ قهار بر جای نمی‌ماند و ساعتی دیگر به انانیت و هویت خویش بازمی‌گردد؛ اما در مرحلهٔ عرش عظیم در خلق مستقر و عبدالله است. نقطهٔ نخستین همان قرآن و همان حجابی است که بین محمد (ص) و خدا وجود دارد <span class="pg">ص ۶۶</span>:</p>
+<blockquote>«میان آن دو حجابی می‌درخشید و خاموش می‌شد (نوسان می‌کرد)»<span class="src">ص ۶۶</span></blockquote>
+<p>و به هنگام فتح، پیامبر گویی به ارادهٔ خدا از میان سوراخ سوزن به نور عظمت الهی نگریست؛ خدای متعال می‌فرماید:</p>
+<blockquote>«إِنَّا فَتَحْنَا لَكَ فَتْحًا مُبِينًا»<span class="src">ص ۶۷؛ فتح: ۱</span></blockquote>
+<p>رفع این حجاب به این صورت بود که محمد (ص) آن را دربرگرفت و قرآن و محمد (ص) یکی شدند؛ او بین فنا، که جز خدای واحد قهار چیزی باقی نمی‌ماند، و بازگشت انانیت و هویتش در نوسان بود. از همین رو وقتی ابراهیم (ع) و ملائکه او را دیدند گمان بردند خدای سبحان است، زیرا صورتی است که بازگوکنندهٔ ذات الهی است و لاهوت مطلق را برای خلق ظهور می‌بخشد تا بشناسند؛ در دعای سمات آمده است: «و به پرتو فروزانت در ساعیر و به ظهور پرفروغت در کوه فاران». و پیامبر اسلام (ص) فرمود: «خداوند آدم را به صورت خود آفرید» <span class="pg">ص ۶۷</span>.</p></section>
+<section id="t3"><div class="sec-head"><span class="sec-num">بخش ۳</span><h2 class="sec-title">محمد (ص) خدای در خلق و اهل‌بیت (ع) وجه الله</h2><span class="pages">ص ۶۷–۶۸</span></div><p class="lede">آن‌ها تبلور خدا در خلق هستند، ولی محدود و مقید به نیاز و فقر ایشان نسبت به خدای سبحان</p>
+<p>پس محمد (ص) خدای در خلق است و اهل‌بیت او (ع) در مرتبه‌ای پایین‌تر از جایگاه رسول اعظم قرار دارند و آن‌ها نیز وجه الله و اسماء الله الحسنی و تبلور خدا در خلق‌اند؛ هر کدام برای رفع حوایج و سدّ نقص و تحصیل کمال مورد توجه قرار می‌گیرند و به هر یک رجوع می‌شود. ایشان در جایگاهی عالی از کمالات الهی قرار دارند، ولی این جایگاه محدود و مقید به نیاز و فقر ایشان نسبت به خدای سبحان است؛ حال آن‌که الوهیت خدای سبحان الوهیت مطلق و کمال و غنای مطلق و بخشش و فیض بی‌حد و حصر است، مگر چیزی که مشیت او به آن تعلق گیرد <span class="pg">ص ۶۷</span>.</p>
+<p>قرآن مؤید این معناست: «در خور تعظیم است خداوند، آن بهترین آفرینندگان» (مؤمنون: ۱۴)؛ یعنی آفرینندگانی وجود دارند و خدای سبحان برترین و نیکوترین آن‌هاست و این‌ها محمد و آل محمد (ع) هستند. در دعا نیز «ای پروردگار پرورندگان و ای معبود معبودان» و «خدای بزرگ‌تر» آمده است؛ دعای «خدای بزرگ‌تر» از دعاهای سرّ با سند متصل و صحیح است <span class="pg">ص ۶۸</span>. خطاب قرار دادن خدای سبحان به «خدای بزرگ‌تر» دلیل است که خلق او نیز به صفت لاهوت متصف‌اند، زیرا «بزرگ‌تر» صفت تفضیلی است و بر وجود حداقل یک چیز خردتر اشاره می‌کند وگرنه اشاره به آن وجهی ندارد؛ افعال و صفات تفضیلی دال بر مشارکت و زیادت است <span class="pg">ص ۶۸</span>.</p></section>
+<section id="t4"><div class="sec-head"><span class="sec-num">بخش ۴</span><h2 class="sec-title">رسول، وجه مرسل است؛ شهر علم و درِ آن</h2><span class="pages">ص ۶۹–۷۱</span></div><p class="lede">ارسال از جانب رسول، ارسال از جانب مرسل است</p>
+<p>حضرت محمد (ص) بندهٔ خدا و رسول اوست؛ نه فقط در این عالم سفلی جسمانی، بلکه پیش از آن‌که خداوند سایر موجودات را بیافریند رسول خدا بوده است. رسول هنگامی معنا دارد که وجه مرسل (ارسال‌کننده) یا صورت مرسل باشد. امام باقر (ع) می‌فرماید: «ما آن مثانی هستیم که خدا به پیغمبرش عطا کرد و ما همان وجه و صورت خدا هستیم که بین دیدگان شما روی زمین در حرکت می‌باشیم و ما چشم خدا در میان خلقش هستیم و ما دست رحمت خداییم که برای بندگانش گشوده است» <span class="pg">ص ۶۹</span>. پاورقی کتاب حدیث «خداوند آدم را به صورت خود آفرید» را متواتر و نقل‌شده از شیعه و سنی می‌داند <span class="pg">ص ۶۹–۷۰</span>.</p>
+<p>رسول هنگامی معنی دارد که فرمان او فرمان مرسل باشد. امام مهدی (ع) فرموده است:</p>
+<blockquote>«دل‌های ما ظروف مشیت خدا است، اگر خدا بخواهد ما نیز می‌خواهیم»<span class="src">ص ۷۰</span></blockquote>
+<p>پس ارسال از جانب رسول، ارسال از جانب مرسل و مواجههٔ رسول همان مواجههٔ مرسل است. از اینجا آشکار می‌گردد که تمام انبیا و فرستاده‌شدگان از جانب خدای سبحان، فرستاده‌شده از سوی محمد (ص)، یعنی اسرائیل یا عبدالله و صورت خدا یا خدای در خلق، نیز می‌باشند. انبیا با خدای در خلق روبه‌رو شدند؛ آیهٔ شوری ۵۱ می‌گوید هیچ بشری را نرسد که خدا جز به وحی یا از آن سوی پرده با او سخن بگوید یا رسولی بفرستد. آموزگار آن‌ها خدای در خلق، محمد (ص)، است که نام‌ها را به آدم آموخت (بقره: ۳۱)؛ بلکه مواجههٔ آن‌ها جز از طریق دروازهٔ محمد (ص)، که علی (ع) است، صورت نگرفت <span class="pg">ص ۷۰</span>. پیامبر خدا (ص) فرمود:</p>
+<blockquote>«من شهر هستم و علی دروازه است»<span class="src">ص ۷۱</span></blockquote>
+<p>و نیز فرمود من شهر علم (حکمت) هستم و علی درِ آن است؛ هر کس خواهان حکمت است باید از درِ آن وارد شود <span class="pg">ص ۷۰–۷۱</span>.</p></section>
+<section id="t5"><div class="sec-head"><span class="sec-num">بخش ۵</span><h2 class="sec-title">بین خدای سبحان و وجه الله یا خدا در خلق</h2><span class="pages">ص ۷۱–۷۳</span></div><p class="lede">محمد همان برزخ بین حق و خلق است و علی همان انسان اول در میان خلایق</p>
+<p>حضرت محمد (ص) همان کسی است که خدا را شناخت و خدا را به خلق شناساند و این شناخت کامل نشد مگر به وسیلهٔ باب محمد که علی است؛ محمد برزخ بین حق و خلق و «بین انسانیت و فنا در ذات الهی در نوسان» است و علی انسان اول در میان خلایق است. در آیهٔ شوری ۵۱، بشر علی است و حجاب محمد؛ و نیز بشر ائمه‌اند و حجاب علی و سخن‌گو محمد یا الله در خلق است؛ و نیز بشر انبیا و فرستاده‌شدگان‌اند و حجاب ائمه‌اند و متکلم علی یا رحمان در خلق است <span class="pg">ص ۷۱</span>. علی (ع) فرموده است: «من از پیامبران به اوصیا و از اوصیا به پیامبران می‌رسانم و خداوند هیچ پیامبری را نفرستاد مگر این که من دین او را قضا کردم و موفقیت او را فراهم ساختم و خداوند مرا به علم و پیروزی برگزید و من دوازده بار نزدم پروردگارم رفتم، پس او خود را به من شناسانید و کلید‌های غیب را به من عطا نمود» <span class="pg">ص ۷۱</span>. لذا می‌توان گفت:</p>
+<blockquote>«کسی که با موسی (ع) سخن گفت، علی (ع) بود»<span class="src">ص ۷۱</span></blockquote>
+<p>و حتی آن‌که از آل محمد (ع) با موسی (ع) تکلم نمود مجری فرمان علی (ع) است و علی (ع) مجری فرمان محمد (ص) و محمد مجری فرمان خدای سبحان است. در روایتی از امیرالمؤمنین (ع) آمده است منتظر ظهور کسی باشید که با موسی (ع) از درخت در «طور» سخن گفت، که علنی و آشکار خواهد گردید و با چشم دیده می‌شود <span class="pg">ص ۷۱–۷۲</span>.</p>
+<h3>متوفی و متکلم در هر حال خداست</h3>
+<p>قرآن وفات دادن را گاه به فرشتهٔ مرگ (سجده: ۱۱)، گاه به فرشتگان (نحل: ۲۸ و ۳۲) و گاه به خداوند نسبت می‌دهد: «خدا شما را بیافرید، سپس می‌میراند» (نحل: ۷۰). همان‌طور که در تمام این احوال متوفی خداوند است، متکلم نیز در هر حالت خداست. در آیهٔ نمل ۸، چون موسی به آتش رسید ندا داده شد که برکت داده شد آن‌که درون آتش است و آن‌که در کنار آن است و منزه است خدای یکتا، پروردگار جهانیان. خدای سبحان خود را منزه شمرده است از این‌که با بشری جز از فراسوی پرده سخن بگوید <span class="pg">ص ۷۲</span>:</p>
+<blockquote>«وَمَا كَانَ لِبَشَرٍ أَنْ يُكَلِّمَهُ اللَّهُ إِلَّا وَحْيًا أَوْ مِنْ وَرَاءِ حِجَابٍ أَوْ يُرْسِلَ رَسُولًا فَيُوحِيَ بِإِذْنِهِ مَا يَشَاءُ إِنَّهُ عَلِيٌّ حَكِيمٌ»<span class="src">ص ۷۲؛ شوری: ۵۱</span></blockquote>
+<p>کلام خداوند سبحان مستقیم و بدون حجاب نوشته نمی‌شود مگر در صفحهٔ وجود حضرت محمد (ص)؛ علی (ع) انسان اول و بشر اول است و محمد (ص) حجاب بین حق و خلق است و با فنا شدنش در قرآن و نوسانش بین انسانیت و ذات الهی، چیزی جز خدای یگانهٔ قهار باقی نمی‌ماند؛ نمی‌گویم چیزی جز «الله الرحمان الرحیم» بر جای نمی‌ماند، زیرا محمد (ص) رحمت در خلق است و اگر در ذات الهی فانی شود چیزی جز نقمت و خشم بر جای نمی‌ماند، زیرا نظر خداوند سبحان به سوی محمد (ص) است: «تو در برابر دیدگان مایی» <span class="pg">ص ۷۳</span>.</p></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ol><li>اسم «الله» شهر کمالات الهی و اسم جامع صفات کمال است، ولی حقیقت نیست؛ حجاب حقیقت است و حقیقت اسم اعظم اعظم اعظم، یعنی «هو»، است <span class="pg">ص ۶۵–۶۶</span>.</li><li>اخلاص کامل در توحید نفی اسماء و صفات است و غایت شناخت حقیقت، عجز از معرفت است <span class="pg">ص ۶۵–۶۶</span>.</li><li>مراتب تجلی ده مورد است و محمد (ص) در سرادق و عرش و کرسی برزخ بین حق و خلق و در نوسان بین فنا و انانیت است و در عرش عظیم عبدالله در خلق <span class="pg">ص ۶۶</span>.</li><li>نقطهٔ نخستین قرآن و حجاب بین محمد (ص) و خداست؛ با فتح مبین، قرآن و محمد (ص) یکی شدند <span class="pg">ص ۶۶–۶۷</span>.</li><li>محمد (ص) خدای در خلق و اهل‌بیت (ع) وجه الله و اسماء حسنی‌اند، ولی جایگاهشان مقید به فقر و نیاز به خدای سبحان است؛ «بهترین آفرینندگان» و «خدای بزرگ‌تر» مؤید این معناست <span class="pg">ص ۶۷–۶۸</span>.</li><li>رسول وجه و صورت مرسل است؛ انبیا فرستادهٔ محمد (ص) نیز هستند و مواجههٔ آن‌ها از دروازهٔ او، علی (ع)، صورت گرفت <span class="pg">ص ۶۹–۷۱</span>.</li><li>در آیهٔ شوری ۵۱ بشر و حجاب و متکلم مراتبی دارد؛ کسی که با موسی (ع) سخن گفت علی (ع) بود و کلام خدا جز در صفحهٔ وجود محمد (ص) بدون حجاب نوشته نمی‌شود <span class="pg">ص ۷۱–۷۳</span>.</li></ol></div></section><section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p><div class="quiz" id="quizBox"><div class="q" data-right="0"><p class="qt">۱. اسم «الله» در این بخش چه نسبتی با حقیقت دارد؟</p><div class="opts"><button type="button" class="opt">حجاب حقیقت و اسم جامع صفات کمال است، نه خود حقیقت</button><button type="button" class="opt">خود حقیقت و اسم اعظم اعظم اعظم است</button><button type="button" class="opt">نامی بی‌ارتباط با صفات کمال است</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">۲. غایت شناخت و معرفت حقیقت چیست؟</p><div class="opts"><button type="button" class="opt">احاطهٔ کامل بر ذات الهی</button><button type="button" class="opt">عجز از معرفت</button><button type="button" class="opt">شناخت همهٔ نود و نه نام</button></div><p class="fb"></p></div><div class="q" data-right="2"><p class="qt">۳. محمد (ص) در مراحل سرادق و عرش و کرسی چه جایگاهی دارد؟</p><div class="opts"><button type="button" class="opt">فقط بنده‌ای در آسمان دنیا</button><button type="button" class="opt">فرشته‌ای از فرشتگان مقرب</button><button type="button" class="opt">برزخ بین حق و خلق، در نوسان بین فنا و انانیت</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">۴. «بهترین آفرینندگان» و «خدای بزرگ‌تر» در کتاب بر چه دلالت می‌کند؟</p><div class="opts"><button type="button" class="opt">بر این‌که خلق خدا، محمد و آل محمد (ع)، نیز به صفت لاهوت متصف‌اند</button><button type="button" class="opt">بر برابری ایشان با الوهیت مطلق</button><button type="button" class="opt">بر این‌که دعاها سند معتبر ندارند</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">۵. در شرح آیهٔ شوری ۵۱، کسی که با موسی (ع) سخن گفت چه کسی دانسته شد؟</p><div class="opts"><button type="button" class="opt">جبرئیل (ع)</button><button type="button" class="opt">علی (ع)، مجری فرمان محمد (ص)</button><button type="button" class="opt">هارون (ع)</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section><section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۶۵</span><b>شهر کمالات الهی</b><p>ذات یا الله؛ اسمی که بر تجلی و ظهور حقیقت برای خلق اطلاق شده است</p></div><div class="term"><span class="p">ص ۶۶</span><b>هو</b><p>حقیقت یا اسم اعظم اعظم اعظم؛ «ها» اثبات وجود و «واو» غیبت اوست</p></div><div class="term"><span class="p">ص ۶۶</span><b>سرادق عرش اعظم</b><p>نخستین مرحلهٔ تجلی؛ نقطهٔ آغازین یا برزخ</p></div><div class="term"><span class="p">ص ۶۶</span><b>برزخ بین حق و خلق</b><p>جایگاه محمد (ص) در سرادق و عرش و کرسی؛ حائل و فاصلهٔ حق و خلق</p></div><div class="term"><span class="p">ص ۶۷</span><b>خدا در خلق</b><p>حضرت محمد (ص)؛ صورت بازگوکنندهٔ ذات الهی و ظهور لاهوت مطلق برای خلق</p></div><div class="term"><span class="p">ص ۶۸</span><b>الإله الاکبر</b><p>خدای بزرگ‌تر؛ صفت تفضیلی که بر اتصاف خلق او به لاهوت دلالت می‌کند</p></div><div class="term"><span class="p">ص ۶۹</span><b>وجه مرسل</b><p>رسول هنگامی معنا دارد که وجه یا صورت ارسال‌کننده باشد</p></div><div class="term"><span class="p">ص ۷۱</span><b>باب محمد</b><p>علی (ع)؛ شناخت خدا و مواجههٔ انبیا جز از دروازهٔ او کامل نشد</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section><footer><p><b>منبع:</b> متن کامل کتاب «کتاب توحید» (تفسیر سورهٔ توحید) نوشتهٔ سید احمدالحسن، کد کتاب ۱۱۷، چاپ دوم ۱۳۹۴؛ نسخهٔ رسمی کتاب.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پاورقی‌های کتاب در متن گنجانده شده است.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script>
+<script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>

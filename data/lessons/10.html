@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>عقاید الاسلام — بخش روح: از تو دربارهٔ روح می‌پرسند</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:7px 0 5px;margin-top:10px}
+nav.toc .row{display:flex;gap:8px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;min-height:30px;padding:1px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.79rem;font-weight:700;flex:0 0 auto;white-space:nowrap}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:54px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <span class="kicker">کتاب «عقاید الاسلام» · سید احمد الحسن</span>
+  <h1>بخش روح: «از تو دربارهٔ روح می‌پرسند»</h1>
+  <p class="bookline">تدریس گام‌به‌گام بخش پایانی کتاب <b>«عقاید الاسلام»</b> با عنوان <b>«یسألونک عن الروح»</b>، اثر <b>سید احمد الحسن</b> — چاپ اول، ۱۴۳۷ هـ / ۲۰۱۶ م، از انتشارات رسمی انصار امام مهدی (ع)</p>
+
+  <div class="thesis">
+    <h2>حرف اصلی بخش در یک جمله</h2>
+    <p><b>روح، هر موجود زنده‌ای بیرون از این عالم جسمانی است؛ نخستین و بزرگ‌ترین روحِ آفریده، روح‌الله و عقل اول، محمد (ص) است — همان روحی که در آدم دمیده شد و فرشتگان برای او سجده کردند — و نفس انسان از طینتِ برافراشته و تجلی روح ایمان و روح‌القدس ساخته شده و با صعود در آسمان‌ها، از «سایهٔ روح» به روح حقیقی و از «سایهٔ عقل» به عقل حقیقی می‌رسد.</b></p>
+    <p>بخش روی <b>سه حرکت</b> ساخته شده است:</p>
+    <p>۱. <b>تعریف:</b> روح چیست و روحی که از پیامبر (ص) درباره‌اش پرسیدند کیست — روح اعظم، محمد (ص)، که پرسش‌کنندگان هر روز با جسم او روبه‌رو بودند و نمی‌دانستند.</p>
+    <p>۲. <b>آفرینش:</b> نفس انسانی چطور ساخته شد — طینت آدم به آسمان اول (عالم ذر) برافراشته شد، روح ایمان و سپس روح‌القدس در آن دمیده شد، و آدم در بهشت دنیویِ آسمان اول آفریده شد، نه روی زمین.</p>
+    <p>۳. <b>مراتب صعود:</b> نفس سه روح دارد (حیات، قوت، شهوت)؛ با ورود به آسمان دوم روح ایمان همراهش می‌شود و با رسیدن به آسمان هفتم — آسمان عقل — روح‌القدس؛ مؤمنانِ آسمان‌های ملکوتی «اصحاب یمین»‌اند و رسیده‌ها به آسمان هفتم «مقربان».</p>
+    <p>دقت: این بخش، <b>ضمیمه و پایان‌بندی کل کتاب</b> است و به همان پرسشی جواب می‌دهد که آیهٔ ۸۵ سورهٔ اسراء مطرح می‌کند. هر که این بخش را درست بفهمد، معنای «دمیده شدن روح» در داستان آدم (ع)، تفاوت نفس و روح و عقل، و راز برتری انبیا و اوصیا برایش روشن می‌شود.</p>
+  </div>
+
+  <div class="meta">
+    <span class="chip">جایگاه در کتاب: <b>بخش پایانی، پس از اصل سوم (رسالت)</b></span>
+    <span class="chip">چاپ: اول، <b>۱۴۳۷ هـ / ۲۰۱۶ م</b></span>
+    <span class="chip">منبع: متن رسمی کتاب در سایت <b>احمد الحسن</b></span>
+    <span class="chip">موضوع بخش: حقیقت روح و مراتب نفس انسان</span>
+  </div>
+</header>
+
+<nav class="toc" aria-label="فهرست درس">
+  <div class="row">
+    <a href="#map">نقشهٔ بخش</a>
+    <a href="#ruh">۱) روح چیست؟</a>
+    <a href="#nafs-creation">۲) آفرینش نفس انسانی</a>
+    <a href="#adam">۳) آدم در آسمان اول</a>
+    <a href="#three">۴) نفس، روح و عقل</a>
+    <a href="#arwah">۵) روح‌های نفس</a>
+    <a href="#iman">۶) روح ایمان و روح‌القدس</a>
+    <a href="#yamin">۷) اصحاب یمین و مقربان</a>
+    <a href="#summary">جمع‌بندی</a>
+    <a href="#quiz">آزمون کوتاه</a>
+    <a href="#glossary">واژه‌نامه</a>
+    <a href="#questions">پرسش‌های بحث</a>
+  </div>
+</nav>
+
+<section id="ruh">
+  <div class="sec-head"><span class="sec-num">بخش ۱</span><h2 class="sec-title">روح چیست؟ روح اعظم، محمد (ص) است</h2></div>
+  <p>بخش با همان آیه‌ای باز می‌شود که نامش را از آن گرفته است:</p>
+  <blockquote>﴿وَ یَسْأَلُونَکَ عَنِ الرُّوحِ قُلِ الرُّوحُ مِنْ أَمْرِ رَبِّی وَ مَا أُوتِیتُمْ مِنَ الْعِلْمِ إِلَّا قَلِیلًا﴾ — «از تو دربارهٔ روح می‌پرسند؛ بگو: روح از امر پروردگار من است و از دانش، جز اندکی به شما داده نشده است.»<span class="src">— سورهٔ اسراء، آیهٔ ۸۵</span></blockquote>
+  <p>تعریف کتاب روشن است: واژهٔ «روح» بر <b>هر موجود زنده‌ای بیرون از این عالم جسمانی</b> اطلاق می‌شود. پس نفس‌های انسان و جن «روح»‌اند و همهٔ فرشتگان نیز ارواح نامیده می‌شوند. و همان‌طور که باد در این عالم چیزها را به حرکت درمی‌آورد، ارواح نیز هرچه را در آن حلول کنند و با آن درآمیزند، به حرکت درمی‌آورند.</p>
+  <h3>نخستین آفریده: انسان اول، روح‌الله</h3>
+  <p>نخستین چیزی که خدا آفرید، <b>انسان اول</b> بود: ﴿الرَّحْمَنُ * عَلَّمَ الْقُرْآنَ * خَلَقَ الْإِنْسَانَ﴾ — «خدای رحمان، قرآن را آموخت، انسان را آفرید» — و سپس بقیهٔ خلق از او آفریده شدند. این انسان اول، <b>تجلی لاهوت در خلق</b>، <b>عقل اول</b> و <b>نخستین روح آفریده</b>، یعنی <b>روح‌الله</b> است:</p>
+  <blockquote>﴿وَ کَذَلِکَ أَوْحَیْنَا إِلَیْکَ رُوحًا مِنْ أَمْرِنَا مَا کُنْتَ تَدْرِی مَا الْکِتَابُ وَ لَا الْإِیمَانُ وَ لَکِنْ جَعَلْنَاهُ نُورًا نَهْدِی بِهِ مَنْ نَشَاءُ مِنْ عِبَادِنَا﴾ — «و این‌گونه روحی از امر خود را به تو وحی کردیم؛ تو نمی‌دانستی کتاب چیست و ایمان چیست، ولی آن را نوری قرار دادیم که هر که از بندگانمان را بخواهیم با آن هدایت می‌کنیم.»<span class="src">— سورهٔ شوری، آیهٔ ۵۲</span></blockquote>
+  <h3>سجدهٔ فرشتگان برای روح بود، نه برای گِل</h3>
+  <p>روح‌الله، یا همان روحی که فرشتگان با دمیده شدنش در طینت برافراشتهٔ آدم برایش سجده کردند، <b>روح اعظم، محمد (ص)</b> است: ﴿فَإِذَا سَوَّیْتُهُ وَ نَفَخْتُ فِیهِ مِنْ رُوحِی فَقَعُوا لَهُ سَاجِدِینَ﴾ — «چون او را راست کردم و از روحم در او دمیدم، برای او به سجده بیفتید». پس سجده در حقیقت برای روح اعظم بود؛ او <b>نخستین قبلهٔ شناخت خدا</b>ست. فرشتگان برای آدم سجده نکردند مگر بعد از آن‌که روح اول — محمد (ص) — در او دمیده شد.</p>
+  <p>و نکتهٔ تکان‌دهندهٔ بخش: روحی که از پیامبر (ص) درباره‌اش می‌پرسیدند، همان بود که در همین عالم، با جسم محمد (ص) روبه‌روی خودشان ایستاده بود و نمی‌دانستند. روایات هم تصریح می‌کنند که این روح، <b>مخلوق</b> است: امام صادق (ع) دربارهٔ روح در آدم و روح در عیسی فرمود: «این روحی آفریده‌شده است؛ و روحی که در عیسی است نیز آفریده‌شده است.» و در روایت جابر، محمد (ص) و عترتش نخستین آفریدگان بودند، پیکرهایی نورانی که با یک روح — <b>روح‌القدس</b> — تأیید می‌شدند و با آن خدا را عبادت می‌کردند.</p>
+</section>
+
+<section id="nafs-creation">
+  <div class="sec-head"><span class="sec-num">بخش ۲</span><h2 class="sec-title">آفرینش نفس انسانی: از طینت برافراشته تا امتحان ذر</h2></div>
+  <blockquote>﴿الَّذِی أَحْسَنَ کُلَّ شَیْءٍ خَلَقَهُ وَ بَدَأَ خَلْقَ الْإِنْسَانِ مِنْ طِینٍ﴾ — «آن‌که هر چه را آفرید نیکو آفرید و آفرینش انسان را از گِل آغاز کرد.»<span class="src">— سورهٔ سجده، آیهٔ ۷</span></blockquote>
+  <p>داستان ساخت نفس، پله‌پله این‌طور پیش می‌رود:</p>
+  <ol>
+    <li><b>طینت آدم از زمین به آسمان اول برافراشته شد</b> — همان آسمان نفس‌ها، یا <b>عالم ذر</b>.</li>
+    <li><b>روح ایمان در آن دمیده شد</b> و نخستین نفس انسانی پدید آمد.</li>
+    <li><b>روح‌القدس در او دمیده شد</b> و خدا فرشتگان را به سجده برای او فرمان داد: ﴿فَإِذَا سَوَّیْتُهُ وَ نَفَخْتُ فِیهِ مِنْ رُوحِی فَقَعُوا لَهُ سَاجِدِینَ﴾.</li>
+    <li><b>نفس حوا (ع) از نفس آدم جدا شد:</b> ﴿خَلَقَکُمْ مِنْ نَفْسٍ وَاحِدَةٍ وَ خَلَقَ مِنْهَا زَوْجَهَا﴾ — «شما را از یک نفس آفرید و همسرش را از همان آفرید» (نساء: ۱).</li>
+    <li><b>نفس‌های ذریه بیرون آمدند و امتحان شدند</b> — امتحان اول، پیش از امتحان این عالم جسمانی: ﴿أَلَسْتُ بِرَبِّکُمْ قَالُوا بَلَی﴾ — «آیا پروردگارتان نیستم؟ گفتند: چرا» (اعراف: ۱۷۲).</li>
+  </ol>
+  <p>پس هر نفسِ بنی‌آدم از دو چیز ساخته شده است: <b>طینت برافراشته</b> و <b>تجلی روح ایمان و روح‌القدس</b> — یا بگو: صورت و تصویری از آن دو روح. نتیجه‌اش بزرگ است: هر انسانی بر این سرشته شده که به بالاترین مرتبه‌ها برسد، با ملأ اعلی باشد و خدا را بشناسد؛ ابزار صعودش هم در خودش نهاده شده، همان صورتِ روح ایمان و روح‌القدس.</p>
+  <p>اما افسوس: بعضی از بنی‌آدم به‌جای بهره بردن از این تصویرِ منعکس در آینهٔ نفسشان، آن را می‌پوشانند و خود را آن‌قدر پایین می‌آورند که جز بهیمیت جسم — که در آن با چارپایان و میمون‌ها و خوک‌ها شریک‌اند — چیزی در آنان نمی‌ماند:</p>
+  <blockquote>﴿أَمْ تَحْسَبُ أَنَّ أَکْثَرَهُمْ یَسْمَعُونَ أَوْ یَعْقِلُونَ إِنْ هُمْ إِلَّا کَالْأَنْعَامِ بَلْ هُمْ أَضَلُّ سَبِیلًا﴾ — «آیا گمان می‌کنی بیشترشان می‌شنوند یا می‌اندیشند؟ آنان جز مانند چارپایان نیستند، بلکه گمراه‌ترند.»<span class="src">— سورهٔ فرقان، آیهٔ ۴۴</span></blockquote>
+</section>
+
+<section id="adam">
+  <div class="sec-head"><span class="sec-num">بخش ۳</span><h2 class="sec-title">آدم در آسمان اول آفریده شد، نه روی زمین</h2></div>
+  <p>پرسش کلیدی: روح چطور به جسم می‌رسد؟ پاسخ کتاب: <b>روح نمی‌تواند مستقیم جسم را لمس کند</b>، چون این دو از دو عالم متفاوت‌اند و میانشان عالم‌هاست. پس واسطه‌ای لازم بود که در همهٔ مراتب میان آسمان جسمانی و آسمان اول حضور داشته باشد — و آن واسطه، همان <b>طینت برافراشته</b> است: طینتی که از زمین بالا رفت، روح در آن دمیده شد و ابزار اتصال روح به جسم شد.</p>
+  <p>از سوی دیگر، آفرینش آدم از خاک و آب زمین آغاز شد تا نفسش قوت و شهوتِ زیستن روی زمین، زاد و ولد و فرمانروایی بر آن را داشته باشد. فرشتگان به فرمان خدا از خاک و آب زمین برداشتند و به آسمان اول بردند؛ جسم لطیف آدم در آسمان اول ریخته شد و در <b>بهشت دنیوی</b> نهاده شد — در پایان آسمان اول، یعنی درِ آسمان ملکوتی (آسمان دوم)، نخستین بهشت ملکوتی که فرشتگان از آن می‌گذرند. از همین‌رو فرشتگان از کنار پیکر آدمِ افتاده در بهشت می‌گذشتند و می‌گفتند: «برای کاری آفریده شده است.»</p>
+  <h3>لباس تقوا و هبوط</h3>
+  <p>آدم و حوا ابتدا در زمین نبودند و در آن بهشتِ آسمان اول می‌زیستند؛ بهشتی که در آن گرسنگی و برهنگی و تشنگی و سوزش آفتاب نیست: ﴿إِنَّ لَکَ أَلَّا تَجُوعَ فِیهَا وَ لَا تَعْرَی * وَ أَنَّکَ لَا تَظْمَأُ فِیهَا وَ لَا تَضْحَی﴾ (طه: ۱۱۸–۱۱۹). پوشش آنان در آنجا <b>لباس تقوا</b> بود — لباسی که نفس در نتیجهٔ اطاعت خدا می‌پوشد — و با نافرمانی از تنشان کنده شد و عورتشان آشکار گشت: ﴿یَنْزِعُ عَنْهُمَا لِبَاسَهُمَا لِیُرِیَهُمَا سَوْآتِهِمَا﴾ (اعراف: ۲۷). با استغفار، آن لباس بازگشت.</p>
+  <p>پس هبوط آدم و حوا، هبوط از <b>آسمان اول به زمین</b> بود، نه از بهشتی زمینی به زمین. و جمع‌بندی این قسمت جمله‌ای است که باید قاب گرفت: <b>ما آسمانی هستیم</b>؛ نفس‌های ما از روحِ دمیده‌شده در طینت برافراشته ساخته شده‌اند تا امتحانمان در این زمین ممکن شود و نفس‌ها بتوانند با جسم‌های زمینیِ عرصهٔ امتحانشان در این عالم جسمانی ارتباط بگیرند.</p>
+</section>
+
+<section id="three">
+  <div class="sec-head"><span class="sec-num">بخش ۴</span><h2 class="sec-title">نفس، روح و عقل: سه نام، سه مرتبه</h2></div>
+  <p class="lede">نفس از ترکیب طینت برافراشته و روح ساخته شده؛ پس با روح فرق دارد، اما در نام‌گذاری گاهی این دو جایشان عوض می‌شود.</p>
+  <div class="grid three">
+    <div class="card"><span class="tag">نام ۱</span><h4>نفس</h4><p>محرک جسم که از چشم‌ها پنهان است؛ از این جهت که به جسم متصل است «نفس» نامیده می‌شود — حتی اگر به بالاترین مرتبه‌ها رسیده و روح‌القدس داشته باشد.</p></div>
+    <div class="card"><span class="tag">نام ۲</span><h4>روح</h4><p>همان محرک، از این جهت که محرک جسم و تجلی ملکوت اعلی — یعنی روح حقیقی — است «روح» خوانده می‌شود؛ حتی اگر هنوز ارتقا نیافته باشد.</p></div>
+    <div class="card"><span class="tag">نام ۳</span><h4>عقل</h4><p>همان محرک، از این جهت که تجلی عقل — آسمان هفتم — است «عقل» نام می‌گیرد.</p></div>
+  </div>
+  <p>اما حقیقت هر نام، شرط دارد: برای این‌که انسانی <b>روح حقیقی</b> داشته باشد، باید دست‌کم در <b>آسمان دوم ملکوتی</b> — نخستین بهشت ملکوتی — بهره و وجودی داشته باشد؛ و برای این‌که <b>عقل حقیقی</b> داشته باشد، باید در <b>آسمان هفتم</b> بهره و وجودی داشته باشد. پایین‌تر از این‌ها، آنچه انسان دارد «سایهٔ روح» و «سایهٔ عقل» است، نه خودشان.</p>
+</section>
+
+<section id="arwah">
+  <div class="sec-head"><span class="sec-num">بخش ۵</span><h2 class="sec-title">نفس و سه روح آن: حیات، قوت، شهوت</h2></div>
+  <p>نفس انسانیِ فرودآمده، آینه‌ای است که روح ایمان و روح‌القدس در آن منعکس شده — همان حقیقتی که انسان باید به آن برسد — و این همان <b>فطرت انسانی</b> است که او را به صعود فرامی‌خواند. هر نفس سه روح دارد، و این سه روح در واقع خودِ نفس‌اند، از سه جهت و سه کار:</p>
+  <div class="grid three">
+    <div class="card"><span class="tag">روح ۱</span><h4>روح حیات</h4><p>انرژی و نیروی زندگی‌بخش نفس؛ در مثال کتاب، برقِ کارخانه است.</p></div>
+    <div class="card"><span class="tag">روح ۲</span><h4>روح قوت</h4><p>توان حرکت و عمل؛ موتورهای کارخانه که با همان انرژی کار می‌کنند.</p></div>
+    <div class="card"><span class="tag">روح ۳</span><h4>روح شهوت</h4><p>کشش و خواستن؛ دستگاه‌هایی که موتورها به حرکتشان می‌آورند.</p></div>
+  </div>
+  <p>اگر نفس را کارخانه‌ای تصور کنیم، هر سه روح چیزی در این کارخانه‌اند که همدیگر را کامل می‌کنند و با هر سه با هم، کارخانه محصول می‌دهد. این سه روح برای <b>همهٔ نفس‌ها</b> هست، مؤمن و غیرمؤمن؛ در عالم ذر هم آنان که «بلی» گفتند و آنان که نگفتند، هر سه را داشتند.</p>
+  <h3>پنج روح انبیا و اوصیا، چهار روح مؤمنان</h3>
+  <p>امام صادق (ع) در روایت جابر جعفی، خلق را سه دسته می‌کند و برای «سابقان» — رسولان و خاصان خدا — <b>پنج روح</b> برمی‌شمارد: روح‌القدس (که با آن چیزها را شناختند)، روح ایمان (که با آن از خدا ترسیدند)، روح قوت (که با آن بر اطاعت توانا شدند)، روح شهوت (که با آن اطاعت را خواستند و از نافرمانی بیزار شدند) و روح مَدْرَج (که با آن مردم رفت‌وآمد می‌کنند). در مؤمنان و اصحاب یمین، <b>روح ایمان</b> هست و سه روح دیگر، اما روح‌القدس نیست. و امام باقر (ع) فرمود از این پنج روح، این چهار روح دچار دو حدث می‌شوند مگر روح‌القدس که «نه سرگرم می‌شود و نه بازی می‌کند»؛ روح‌القدس نمی‌خوابد و غافل نمی‌شود و پس از قبض پیامبر (ص) به امام منتقل می‌شود.</p>
+  <div class="note"><b>نکتهٔ این بخش:</b> داشتن نفس، به‌خودی‌خود یعنی داشتن روح حقیقی نیست. روح حقیقی از آسمان دوم شروع می‌شود؛ نفس باید صعود کند تا روح حقیقی شود. وظیفهٔ انسان این است که نفسش را تا مقام روح حقیقی و عقل بالا ببرد؛ هر که به آسمان دوم نرسد، آنچه دارد فقط سایهٔ روح است.</div>
+</section>
+
+<section id="iman">
+  <div class="sec-head"><span class="sec-num">بخش ۶</span><h2 class="sec-title">روح ایمان و روح‌القدس: نقشهٔ آسمان‌ها</h2></div>
+  <p class="lede">روح ایمان و روح‌القدس به «ایمان و صعود» گره خورده‌اند، نه به اصل آفرینش نفس. در عالم ذر، آنان که با ایمان قلبیِ حقیقی «بلی» گفتند، به اندازهٔ مقام و سرعت پاسخشان درجه‌بندی می‌شوند: بعضی فقط روح ایمان دارند و بعضی روح‌القدس هم دارند؛ و روح‌القدسِ همراه عیسی (ع) با روح‌القدسِ همراه یونس (ع) یکی نیست. محمد و آل محمد (ع) به <b>روح‌القدس اعظم</b> اختصاص دارند، و او هم به اندازهٔ مقام هر یک از ایشان مرتبه دارد.</p>
+  <table>
+    <thead><tr><th>مرتبه</th><th>آنچه به نفس می‌رسد</th></tr></thead>
+    <tbody>
+      <tr><td>آسمان جسمانی و آسمان اول</td><td>نفس با سه روح حیات، قوت و شهوت؛ پایین‌ترین مرتبه فقط ظاهر زندگی دنیا را درک می‌کند: ﴿یَعْلَمُونَ ظَاهِرًا مِنَ الْحَیَاةِ الدُّنْیَا وَ هُمْ عَنِ الْآخِرَةِ هُمْ غَافِلُونَ﴾ (روم: ۷)</td></tr>
+      <tr><td>آسمان دوم ملکوتی</td><td>با ورود نفس به نخستین بهشت ملکوتی، <b>روح ایمان</b> همراهش می‌شود و حقیقتش با تجلی نور ایمان دگرگون می‌گردد؛ نفس چهار روح پیدا می‌کند</td></tr>
+      <tr><td>آسمان دوم تا ششم</td><td>قلمرو <b>روح ایمان</b>؛ هر مؤمنی به اندازهٔ عمل و اخلاصش در این آسمان‌ها مقام دارد و روح ایمانش به همان اندازه است</td></tr>
+      <tr><td>آسمان هفتم (آسمان عقل)</td><td>با ورود به پایین‌ترین مرتبهٔ آن، <b>روح‌القدس</b> و عقل همراه نفس می‌شود؛ هرچه صعود بیشتر، روح‌القدس بزرگ‌تر و عقل کامل‌تر</td></tr>
+    </tbody>
+  </table>
+  <p>آسمان هفتم، <b>آسمان عقل</b> است: پایین‌ترین مراتب عقل از همین آسمان کلی آغاز می‌شود و هرچه پایین‌تر از آن — حتی در آسمان ششم ملکوتی — «سایهٔ عقل» است، نه عقل. با ورود به آسمان دوم، سایهٔ عقل رو به نور عقل می‌کند و با ورود به آسمان هفتم، روح‌القدس و عقل با نفس همراه می‌شوند. و هیچ پیامبری مبعوث نشد مگر این‌که در آسمان هفتم کلی مقام داشته باشد؛ با همین عقلِ کامل‌شده — که سبب عصمت است — و با روح‌القدسِ همراه نفسش.</p>
+  <blockquote>رسول خدا (ص) فرمود: «خدا برای بندگان چیزی برتر از عقل قسمت نکرد… و خدا هیچ پیامبر و رسولی را مبعوث نکرد تا عقلش کامل شود و عقلش از همهٔ عقل‌های امتش برتر باشد.»<span class="src">— حدیث رسول خدا (ص)، در متن بخش</span></blockquote>
+</section>
+
+<section id="yamin">
+  <div class="sec-head"><span class="sec-num">بخش ۷</span><h2 class="sec-title">اصحاب یمین و مقربان: دو سرنوشتِ صعود</h2></div>
+  <div class="grid two">
+    <div class="card"><span class="tag">گروه ۱</span><h4>اصحاب یمین</h4><p>مؤمن تا وقتی در آسمان‌های ملکوتی است، از <b>اصحاب یمین</b> شمرده می‌شود؛ روح ایمان همراهش است. اما چون هنوز به آسمان هفتم — آسمان عقل — نرسیده، عقلش کامل نیست و آنچه دارد سایهٔ عقل است. هرچه مقام پایین‌تر، دوری از عصمت و نزدیکی به خطا بیشتر؛ و هرچه صعود بزرگ‌تر، سایهٔ عقل نورانی‌تر و شبیه‌تر به عقل کامل و نزدیک‌تر به عصمت — ولی با این همه، سایهٔ خطا همچنان باقی است.</p></div>
+    <div class="card"><span class="tag">گروه ۲</span><h4>مقربان</h4><p>هر که به آسمان هفتم برسد، از <b>مقربان</b> می‌شود؛ روح‌القدس همراهش است. نتیجه‌اش هنگام مرگ شگفت است: مقربان حساب نمی‌شوند و حتی هنگام مرگ عذاب نمی‌بینند — در روزی که هیچ شفاعتی نیست — چون وارد آسمان عقل شده‌اند و عقل کلی آنان را به اندازهٔ مرتبهٔ صعودشان از افتادن در گناه نگه داشته و روح‌هایشان در آسمان روح‌القدس مقدس و پاک شده است. و معصومِ منصوب از میان آنان، در مقامش ثابت است، چون هرگز ناپاکی را به جای پاکی برنمی‌گزیند.</p></div>
+  </div>
+  <p>پس نقشهٔ نهایی بخش ساده است: در آسمان‌های ملکوتی، <b>روح ایمان</b> حکومت می‌کند و در آسمان هفتم، <b>روح‌القدس</b>. فاصلهٔ اصحاب یمین و مقربان، فاصلهٔ همین یک صعود است: از سایهٔ عقل به خود عقل.</p>
+</section>
+
+<section id="summary">
+  <div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی بخش</h2></div>
+  <div class="conclusion">
+    <h3>اگر از این بخش فقط پنج چیز بماند:</h3>
+    <ul>
+      <li><b>روح، موجود زندهٔ بیرون از عالم جسمانی است:</b> نفس‌های انسان و جن و همهٔ فرشتگان ارواح‌اند؛ و نخستین و بزرگ‌ترین روح آفریده، روح‌الله و عقل اول، محمد (ص) است — همان که در آدم دمیده شد و سجدهٔ فرشتگان برای او بود.</li>
+      <li><b>نفس انسانی در آسمان اول ساخته شد:</b> طینت آدم برافراشته شد، روح ایمان و روح‌القدس در آن دمیده شد، نفس حوا از نفس آدم جدا شد و همهٔ ذریه در عالم ذر امتحان اول را دادند؛ پس هر انسان ابزار صعود را در فطرت خود دارد.</li>
+      <li><b>آدم آسمانی است و ما نیز:</b> آدم در بهشت دنیویِ آسمان اول آفریده شد، پوششش لباس تقوا بود و هبوطش از آسمان اول به زمین بود؛ طینت برافراشته واسطه‌ای است که روحِ ناتوان از لمس مستقیم جسم را به جسم می‌رساند.</li>
+      <li><b>نفس سه روح دارد و دو روحِ صعودی:</b> حیات، قوت و شهوت برای همهٔ نفس‌هاست؛ روح ایمان با ورود به آسمان دوم می‌آید و تا آسمان ششم مرتبه دارد، و روح‌القدس در آسمان هفتم — آسمان عقل — همراه می‌شود و هیچ پیامبری بی‌مقام در آن آسمان مبعوث نشد.</li>
+      <li><b>اصحاب یمین و مقربان:</b> مؤمنانِ آسمان‌های ملکوتی با روح ایمان، اصحاب یمین‌اند و هنوز سایهٔ خطا بر آنان هست؛ رسیده‌ها به آسمان هفتم با روح‌القدس، مقربان‌اند که عقل کلی از گناهشان نگهشان داشته و هنگام مرگ عذاب نمی‌بینند.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="quiz">
+  <div class="sec-head"><span class="sec-num">سنجش</span><h2 class="sec-title">آزمون کوتاه: بخش را چقدر گرفته‌ای؟</h2></div>
+  <div class="quiz" id="quizBox">
+    <div class="q" data-right="1">
+      <p class="qt">۱) طبق این بخش، «روح» بر چه چیزی اطلاق می‌شود؟</p>
+      <div class="opts">
+        <button type="button" class="opt">فقط بر فرشتگان</button>
+        <button type="button" class="opt">بر هر موجود زنده‌ای بیرون از این عالم جسمانی؛ نفس‌های انسان و جن و همهٔ فرشتگان</button>
+        <button type="button" class="opt">فقط بر نفس انسان پس از مرگ</button>
+      </div>
+      <p class="fb"></p>
+    </div>
+    <div class="q" data-right="2">
+      <p class="qt">۲) روحی که در آدم دمیده شد و فرشتگان برایش سجده کردند، کیست؟</p>
+      <div class="opts">
+        <button type="button" class="opt">جبرئیل</button>
+        <button type="button" class="opt">روح خود آدم</button>
+        <button type="button" class="opt">روح اعظم و روح اول آفریده، محمد (ص)</button>
+      </div>
+      <p class="fb"></p>
+    </div>
+    <div class="q" data-right="0">
+      <p class="qt">۳) نفس انسانی از چه ساخته شده و کجا ساخته شد؟</p>
+      <div class="opts">
+        <button type="button" class="opt">از طینت برافراشته و تجلی روح ایمان و روح‌القدس، در آسمان اول (عالم ذر)</button>
+        <button type="button" class="opt">از خاک زمین، روی همین زمین</button>
+        <button type="button" class="opt">از نور محض، در آسمان هفتم</button>
+      </div>
+      <p class="fb"></p>
+    </div>
+    <div class="q" data-right="1">
+      <p class="qt">۴) سه روحی که هر نفس انسانی دارد کدام‌اند؟</p>
+      <div class="opts">
+        <button type="button" class="opt">روح ایمان، روح‌القدس و روح اعظم</button>
+        <button type="button" class="opt">روح حیات، روح قوت و روح شهوت</button>
+        <button type="button" class="opt">روح عقل، روح ایمان و روح حیات</button>
+      </div>
+      <p class="fb"></p>
+    </div>
+    <div class="q" data-right="2">
+      <p class="qt">۵) فرق اصحاب یمین و مقربان چیست؟</p>
+      <div class="opts">
+        <button type="button" class="opt">اصحاب یمین مؤمن نیستند و مقربان مؤمن‌اند</button>
+        <button type="button" class="opt">هیچ فرقی ندارند، دو نام برای یک گروه‌اند</button>
+        <button type="button" class="opt">اصحاب یمین در آسمان‌های ملکوتی با روح ایمان‌اند و عقلشان سایهٔ عقل است؛ مقربان به آسمان هفتم رسیده‌اند و روح‌القدس همراهشان است</button>
+      </div>
+      <p class="fb"></p>
+    </div>
+    <p class="score" id="quizScore" aria-live="polite"></p>
+  </div>
+</section>
+
+<section id="glossary">
+  <div class="sec-head"><span class="sec-num">مرجع</span><h2 class="sec-title">واژه‌نامهٔ بخش</h2></div>
+  <div class="gloss">
+    <div class="term"><b>روح</b><p>هر موجود زنده‌ای بیرون از عالم جسمانی؛ نفس‌های انسان و جن و همهٔ فرشتگان ارواح‌اند و هرچه را در آن حلول کنند به حرکت درمی‌آورند.</p></div>
+    <div class="term"><b>روح‌الله / روح اعظم</b><p>نخستین روح آفریده، عقل اول و تجلی لاهوت در خلق: محمد (ص)؛ همان که در آدم دمیده شد و فرشتگان برایش سجده کردند.</p></div>
+    <div class="term"><b>نفس</b><p>محرک پنهان جسم، ساخته‌شده از طینت برافراشته و روح؛ آینه‌ای که روح ایمان و روح‌القدس در آن منعکس می‌شود.</p></div>
+    <div class="term"><b>طینت برافراشته</b><p>گِل آدم که از زمین به آسمان اول بالا برده شد؛ واسطهٔ اتصال روح به جسم و سازندهٔ نفس انسانی.</p></div>
+    <div class="term"><b>عالم ذر (آسمان اول)</b><p>آسمان نفس‌ها؛ جایی که نفس‌ها ساخته شدند و امتحان اول — «ألست بربکم» — در آن گرفته شد.</p></div>
+    <div class="term"><b>روح حیات، قوت، شهوت</b><p>سه روح هر نفس انسانی: انرژی زندگی، توان عمل و کشش خواستن؛ در مثال کتاب: برق، موتورها و دستگاه‌های کارخانه.</p></div>
+    <div class="term"><b>روح ایمان</b><p>روحی که با ورود نفس به آسمان دوم ملکوتی همراهش می‌شود و تا پایان آسمان ششم مرتبه دارد؛ نشان مؤمنان و اصحاب یمین.</p></div>
+    <div class="term"><b>روح‌القدس</b><p>روحی که در آسمان هفتم همراه نفس می‌شود؛ نمی‌خوابد و غافل نمی‌شود و پس از پیامبر (ص) به امام منتقل می‌شود.</p></div>
+    <div class="term"><b>روح‌القدس اعظم</b><p>بزرگ‌ترین مرتبهٔ روح‌القدس، مخصوص محمد و آل محمد (ع)، و برای هر یک از ایشان به اندازهٔ مقام خودش.</p></div>
+    <div class="term"><b>آسمان هفتم (آسمان عقل)</b><p>جایی که عقل حقیقی و روح‌القدس آغاز می‌شود؛ پایین‌تر از آن، سایهٔ عقل است و هیچ پیامبری بی‌مقام در آن مبعوث نشد.</p></div>
+    <div class="term"><b>لباس تقوا</b><p>پوشش نفس در بهشت دنیوی که با اطاعت پوشیده و با نافرمانی کنده می‌شود؛ خدا به نفس و پوشش آن می‌نگرد، نه به جسم.</p></div>
+    <div class="term"><b>اصحاب یمین و مقربان</b><p>مؤمنانِ آسمان‌های ملکوتی با روح ایمان، اصحاب یمین‌اند؛ رسیده‌ها به آسمان هفتم با روح‌القدس، مقربان‌اند.</p></div>
+  </div>
+</section>
+
+<section id="questions">
+  <div class="sec-head"><span class="sec-num">گفت‌وگو</span><h2 class="sec-title">پرسش‌های بحث</h2></div>
+  <details>
+    <summary>اگر روحِ دمیده‌شده در آدم، محمد (ص) بود، سجدهٔ فرشتگان چه معنایی پیدا می‌کند؟</summary>
+    <div class="body"><p>بخش می‌گوید سجده در حقیقت برای گِل نبود؛ برای روح اعظم بود که در آدم دمیده شد. محمد (ص) نخستین قبلهٔ شناخت خداست: فرشتگان با سجده بر او، راه معرفت خدا را از همان آغاز از مسیر خلیفهٔ او آموختند — همان اصل استخلافی که کل کتاب بر آن بنا شده است.</p></div>
+  </details>
+  <details>
+    <summary>«ما آسمانی هستیم» یعنی چه، و چه فرقی با این تصور دارد که آدم روی زمین آفریده شد؟</summary>
+    <div class="body"><p>یعنی نفس انسان در آسمان اول و از طینت برافراشته ساخته شد و آدم ابتدا در بهشت دنیویِ همان آسمان زیست؛ زمین فقط عرصهٔ امتحان است و هبوط، فرود از آسمان اول به این عالم بود. نشانه‌اش هم لباس تقواست: پوشش آدم با نافرمانی کنده شد، در حالی که لباس زمینی با گناه ناپدید نمی‌شود.</p></div>
+  </details>
+  <details>
+    <summary>چرا هر نفس سه روح حیات و قوت و شهوت دارد، ولی روح ایمان و روح‌القدس را باید به دست آورد؟</summary>
+    <div class="body"><p>سه روح اول، ابزار کار نفس در این عالم‌اند و به همه — مؤمن و غیرمؤمن — داده شده‌اند. اما روح ایمان و روح‌القدس به ایمان و صعود بسته‌اند: از پاسخ «بلی» در عالم ذر شروع می‌شوند و با بالا رفتن نفس در آسمان‌ها کامل می‌شوند. به همین دلیل است که نفسِ بی‌صعود، فقط سایهٔ روح را دارد.</p></div>
+  </details>
+  <details>
+    <summary>چرا مقربان هنگام مرگ عذاب نمی‌بینند، ولی اصحاب یمین هنوز در معرض خطا هستند؟</summary>
+    <div class="body"><p>چون مقربان وارد آسمان هفتم — آسمان عقل — شده‌اند و عقل کلی به اندازهٔ مرتبه‌شان از گناه نگهشان می‌دارد و روحشان در آسمان روح‌القدس پاک شده است. اصحاب یمین اما هنوز در آسمان‌های ملکوتی‌اند؛ روح ایمان را دارند ولی عقلشان سایهٔ عقل است، پس سایهٔ امکان خطا بر آنان باقی است، هرچند با صعود بیشتر کم‌رنگ‌تر می‌شود.</p></div>
+  </details>
+</section>
+
+<footer>
+  <p><b>منبع:</b> کتاب «عقاید الاسلام و یلیه یسألونک عن الروح»، سید احمد الحسن، چاپ اول ۱۴۳۷ هـ / ۲۰۱۶ م — بخش پایانی کتاب با عنوان «یسألونک عن الروح»، در متن رسمی کتاب در سایت احمد الحسن (ahmedalhasan.org).</p>
+  <p>این صفحه خلاصه و تدریس بخش است، نه متن کامل کتاب؛ برای مطالعهٔ اصل بخش به متن رسمی کتاب مراجعه کنید.</p>
+</footer>
+
+</div>
+
+<script>
+(function(){
+  var qs = Array.prototype.slice.call(document.querySelectorAll('#quizBox .q'));
+  var answered = 0, right = 0;
+  var scoreEl = document.getElementById('quizScore');
+  qs.forEach(function(q){
+    var rightIdx = parseInt(q.getAttribute('data-right'), 10);
+    var opts = Array.prototype.slice.call(q.querySelectorAll('.opt'));
+    var fb = q.querySelector('.fb');
+    opts.forEach(function(btn, i){
+      btn.addEventListener('click', function(){
+        if (q.getAttribute('data-done')) return;
+        q.setAttribute('data-done', '1');
+        opts.forEach(function(b){ b.disabled = true; });
+        opts[rightIdx].classList.add('right');
+        answered++;
+        if (i === rightIdx) {
+          right++;
+          fb.innerHTML = '<b>درست است.</b>';
+        } else {
+          btn.classList.add('wrong');
+          fb.innerHTML = 'پاسخ درست، گزینهٔ سبزرنگ است.';
+        }
+        if (answered === qs.length) {
+          scoreEl.textContent = 'نتیجه: ' + right + ' از ' + qs.length + ' پاسخ درست.';
+        }
+      });
+    });
+  });
+})();
+</script>
+<script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body>
+</html>

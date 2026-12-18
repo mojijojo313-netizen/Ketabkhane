@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>خاستگاه اخلاق انسانی — بخش 4: فلسفهٔ مدرن و اخلاق؛ هیوم و کانت</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">خاستگاه اخلاق انسانی · دکتر توفیق مسرور</span><h1>خاستگاه اخلاق انسانی — بخش 4: فلسفهٔ مدرن و اخلاق؛ هیوم و کانت</h1><p class="bookline">تدریس کتاب <b>«خاستگاه اخلاق انسانی»</b> نوشتهٔ <b>دکتر توفیق مسرور</b>، پایان‌نامهٔ دکتری، مجموعه پایان‌نامه‌های علمی شمارهٔ ۱۰، دانشکدهٔ عالی پژوهش‌های دینی و زبان‌شناسی نجف اشرف، توفیق محمد حسن مسرور، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، نوبت اول ۱۳۹۹، کتاب اصلی «أصل الأخلاق الإنسانية» (۱۴۳۸ق/۲۰۱۷م)؛ پژوهشی در فرضیه‌های فلسفه، آنتروپولوژی، جامعه‌شناسی، روان‌شناسی، اعصاب و زیست‌شناسی</p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>دو مدل اصلی فلسفهٔ مدرن، عاطفه‌گرای هیوم و عقل‌گرای کانت، همچنان محور بحث اخلاق‌اند، ولی عواطف جذب‌کننده به اخلاق شریف از جامعه و مصلحت‌گرایی و حساب سود و زیان نمی‌آیند و جامعه و آموزش و اخلاق و قوانین از منبعی بیرونی آمده‌اند <span class="pg">ص ۲۴۹–۳۰۶</span>.</b></p><p>این درس روی <b>چهار پایه</b> ساخته شده است:</p><p>1. خیر معروف و ضد شر است و جریان لذت‌گرا خیر را لذت می‌داند <span class="pg">ص ۲۵۱–۲۵۵</span></p><p>2. هیوم حکم اخلاقی را محصول انطباع و احساس و خاستگاه اخلاق را جامعه می‌داند <span class="pg">ص ۲۶۵–۲۷۹</span></p><p>3. کانت ارادهٔ خیر و قانون‌گذاری انسان بر خویش را پایهٔ اخلاق می‌داند <span class="pg">ص ۲۷۹–۲۸۷</span></p><p>4. عواطف اخلاق شریف از جامعه و حساب سود و زیان نمی‌آیند <span class="pg">ص ۲۹۱–۲۹۹</span></p></div><div class="meta"><span class="chip">صفحات درس: <b>۲۴۹ تا ۳۰۶</b></span><span class="chip">تعداد بخش‌ها: <b>7</b></span><span class="chip">کتاب: <b>خاستگاه اخلاق انسانی</b></span><span class="chip">نویسنده: <b>دکتر توفیق مسرور</b></span></div></header><nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">1) خیر و شر و مبدأ اخلاق</a><a href="#t2">2) مدل شهودی عاطفه‌گرای هیوم</a><a href="#t3">3) مدل عقل‌گرای کانت</a><a href="#t4">4) بررسی دو مدل هیوم و کانت</a><a href="#t5">5) جمع‌بندی فصل سوم</a><a href="#t6">6) نکتهٔ لذت‌گرایی و رفتارگرایی</a><a href="#t7">7) نکتهٔ عدالت مصنوعی و فضیلت طبیعی نزد هیوم</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش 1</span><h2 class="sec-title">خیر و شر و مبدأ اخلاق</h2><span class="pages">ص ۲۴۹–۲۶۵</span></div><p class="lede">عقل یا عاطفه و جریان لذت‌گرا</p><p>فصل سوم فلسفهٔ مدرن و اخلاق را بررسی می‌کند. خیر «معروف» و ضد شر است و خیر مطلق و خیر و شر مقیّد از هم جدا می‌شوند <span class="pg">ص ۲۵۱</span>. جریان لذت‌گرا می‌گوید هیچ خیری جز لذت و هیچ شری جز درد نیست <span class="pg">ص ۲۵۵</span> و مبدأ اخلاق در فلسفهٔ مدرن میان عقل و عاطفه دست‌به‌دست می‌شود <span class="pg">ص ۲۵۸</span>.</p><p>دو مدل اصلی هیوم عاطفه‌گرا و کانت عقل‌گرا همچنان محور بحث‌اند <span class="pg">ص ۲۵۹</span>. رفتارگرایی پاولوف نیز اخلاق را فقط با کارهایی تفسیر می‌کند که جامعه مجازات یا داوری می‌کند و به آگاهی نیاز نمی‌بیند <span class="pg">ص ۲۶۳</span>؛ کتاب این فروکاستن اخلاق به شرطی‌شدن را نیز ناکافی می‌داند.</p></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش 2</span><h2 class="sec-title">مدل شهودی عاطفه‌گرای هیوم</h2><span class="pages">ص ۲۶۵–۲۷۹</span></div><p class="lede">انطباعات، افکار و جامعه خاستگاه اخلاق</p><p>هیوم انطباعات را ادراکات مستقیم و نیرومند و افکار را کم‌جان‌تر می‌داند <span class="pg">ص ۲۶۷</span>. حکم اخلاقی نزد او محصول انطباعی است که به احساس بدل می‌شود و انسان را به عمل می‌کشاند و فضیلت و رذیلت از همین احساس‌ها برمی‌خیزد <span class="pg">ص ۲۷۱</span>. پایه‌های اجتماعی و سیاسی اخلاق عاطفه‌گرا نیز بر منفعت و قرارداد استوار است <span class="pg">ص ۲۷۶</span>.</p><p>تمایز‌های اخلاقی از احساسات اخلاقی سرچشمه می‌گیرد که بیشترین فایده را برای خودخواهی فراهم می‌کند و قواعدش ثبات ملکیت و انتقال آن با موافقت است <span class="pg">ص ۲۷۹</span>. پس اخلاق هیومی در نهایت برای حفظ منفعت و ملکیت ساخته شده و ایثار بدون چشم‌داشت، که ضد منفعت است، در آن جایی ندارد.</p><blockquote>«تمایز‌های اخلاقی از احساسات اخلاقی سرچشمه می‌گیرد»<span class="src">ص ۲۷۹</span></blockquote></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش 3</span><h2 class="sec-title">مدل عقل‌گرای کانت</h2><span class="pages">ص ۲۷۹–۲۸۷</span></div><p class="lede">ارادهٔ خیر و قانون‌گذار خویش</p><p>کانت ارادهٔ خیر را اصلاح‌کنندهٔ رفتارها می‌داند و کار اخلاقی نزد او به محرک‌های شخصی وابسته نیست <span class="pg">ص ۲۸۳</span>. انسان هم موجود حسی طبیعی است و هم قانون‌گذار خویش و آزادی‌اش التزام ارادی به قوانین خودش است <span class="pg">ص ۲۸۷</span>. اخلاق کانتی از عقل عملی و تکلیف برمی‌خیزد، نه از احساس و منفعت.</p><p>کتاب ارزش این جدایی اخلاق از منفعت را می‌بیند، ولی می‌پرسد قانون‌گذار خویش، معیار خیر و شر را از کجا می‌آورد؟ عقل ترازوست و به وزنهٔ سنجش نیاز دارد و بدون آموزگار بیرونی، قانون‌گذاری انسان به سلیقه و قرارداد بازمی‌گردد. از این‌رو مدل عقل‌گرا نیز به‌تنهایی خاستگاه اخلاق را تفسیر نمی‌کند.</p></section><section id="t4"><div class="sec-head"><span class="sec-num">بخش 4</span><h2 class="sec-title">بررسی دو مدل هیوم و کانت</h2><span class="pages">ص ۲۸۷–۳۰۶</span></div><p class="lede">عواطف شریف از جامعه نمی‌آیند</p><p>نقد کتاب این است که عواطف جذب‌کننده به اخلاق شریف، مانند به‌خطر‌انداختن خود برای نجات غریبه‌ها، از جامعه و مصلحت‌گرایی و حساب سود و زیان نمی‌آیند و باید خاستگاه دیگری داشته باشند <span class="pg">ص ۲۹۱–۲۹۹</span>. خداوند منبع این فرهنگ و تمدن بوده است <span class="pg">ص ۲۹۹</span>.</p><p>فصل با حدیث امام صادق (ع) در کافی پایان می‌یابد که عقل زینت خلق و نور آنان است و بندگان با عقل خالق خود را شناختند <span class="pg">ص ۳۰۳</span>. پس عقل حقیقی انسان را به خدا و آموزگار او می‌رساند، نه این‌که خود جای او را بگیرد؛ و عاطفهٔ شریف نیز از فطرت و روح برمی‌خیزد، نه از قرارداد منفعت.</p><blockquote>«خداوند منبع این فرهنگ و تمدن بوده است»<span class="src">ص ۲۹۹</span></blockquote></section><section id="t5"><div class="sec-head"><span class="sec-num">بخش 5</span><h2 class="sec-title">جمع‌بندی فصل سوم</h2><span class="pages">ص ۲۴۹–۳۰۶</span></div><p class="lede">نه عاطفهٔ هیوم و نه عقل کانت به‌تنهایی</p><p>هیوم اخلاق را به احساس و جامعه و منفعت و کانت به عقل و تکلیف و قانون‌گذاری خویش بازگرداند، ولی کتاب نشان داد عواطف شریف ضد منفعت از جامعه نمی‌آیند و عقل بدون وزنهٔ بیرونی معیار خیر و شر ندارد <span class="pg">ص ۲۴۹–۳۰۶</span>.</p><p>نتیجهٔ فصل هم‌سو با فصل‌های پیش است: اخلاق و آموزش و قوانین از منبعی بیرونی آمده‌اند و عقل حقیقی نور و زینت خلق و راه شناخت خالق است <span class="pg">ص ۲۹۹–۳۰۳</span>. فصل بعد همین دو مدل را در روان‌شناسی و علوم اعصاب، جایی که با آزمایش سنجیده شده‌اند، بررسی می‌کند.</p></section><section id="t6"><div class="sec-head"><span class="sec-num">بخش 6</span><h2 class="sec-title">نکتهٔ لذت‌گرایی و رفتارگرایی</h2><span class="pages">ص ۲۵۵–۲۶۵</span></div><p class="lede">خیر جز لذت نیست و اخلاق شرطی‌شدن نیست</p><p>جریان لذت‌گرا خیر را لذت و شر را درد می‌داند <span class="pg">ص ۲۵۵</span>، ولی ایثار و فداکاری که با درد و زیان همراه است در این معیار شر شمرده می‌شود، درحالی‌که وجدان انسانی آن را برترین خیر می‌داند. رفتارگرایی پاولوف نیز اخلاق را به مجازات و داوری جامعه و شرطی‌شدن فرومی‌کاهد و به آگاهی نیاز نمی‌بیند <span class="pg">ص ۲۶۳</span>.</p><p>کتاب این دو فروکاستن را کنار مدل‌های هیوم و کانت می‌گذارد تا نشان دهد فلسفهٔ مدرن، هرچند از عقل و عاطفه سخن گفته، خاستگاه اخلاق متعالی را نیافته است؛ زیرا یا اخلاق را به منفعت و لذت و شرطی‌شدن بازگردانده یا عقل را بی‌وزنه رها کرده است.</p></section><section id="t7"><div class="sec-head"><span class="sec-num">بخش 7</span><h2 class="sec-title">نکتهٔ عدالت مصنوعی و فضیلت طبیعی نزد هیوم</h2><span class="pages">ص ۲۴۹–۳۰۶</span></div><p class="lede">اخلاق منفعت‌محور ایثار را نمی‌گیرد</p><p>در گزارش مدل هیوم آمده است که برخی فضیلت‌ها و رذیلت‌ها طبیعی هستند و برخی دیگر، از جمله عدالت، مصنوعی هستند و تمایزهای اخلاقی از احساسات موافق و مخالف تماشاگران سرچشمه می‌گیرد <span class="pg">ص ۲۷۶</span>. احکام اخلاقی نزد هیوم واقعی و عینی نیستند، بلکه ذاتی و نسبی و غیرثابت‌اند.</p><p>کتاب می‌گوید چنین اخلاقی که بر احساس تماشاگر و منفعت و ثبات ملکیت استوار است، عواطف جذب‌کننده به اخلاق شریف و به‌خطر‌انداختن خود برای غریبه‌ها را تفسیر نمی‌کند <span class="pg">ص ۲۹۱–۲۹۹</span>. در برابر آن، عقل در حدیث امام صادق (ع) نور و زینت خلق و راه شناخت خالق است <span class="pg">ص ۳۰۳</span> و اخلاق و قوانین از منبعی بیرونی آمده‌اند <span class="pg">ص ۲۹۹</span>.</p></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ol><li>خیر معروف و ضد شر است و لذت‌گرایی خیر را فقط لذت می‌داند <span class="pg">ص ۲۵۱–۲۵۵</span>.</li><li>هیوم حکم اخلاقی را احساس و خاستگاه اخلاق را جامعه و منفعت می‌داند <span class="pg">ص ۲۶۵–۲۷۹</span>.</li><li>کانت ارادهٔ خیر و قانون‌گذاری انسان بر خویش را پایهٔ اخلاق می‌داند <span class="pg">ص ۲۸۳–۲۸۷</span>.</li><li>عواطف اخلاق شریف از جامعه و حساب سود و زیان نمی‌آیند <span class="pg">ص ۲۹۱–۲۹۹</span>.</li><li>اخلاق و آموزش و قوانین از منبعی بیرونی آمده‌اند و عقل نور خلق است <span class="pg">ص ۲۹۹–۳۰۳</span>.</li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p><div class="quiz" id="quizBox"><div class="q" data-right="1"><p class="qt">1. دو مدل اصلی فلسفهٔ مدرن در اخلاق کدام‌اند؟</p><div class="opts"><button type="button" class="opt">لذت‌گرا و رفتارگرا</button><button type="button" class="opt">هیوم عاطفه‌گرا و کانت عقل‌گرا</button><button type="button" class="opt">مورگان و دورکیم</button><button type="button" class="opt">پاولوف و فروید</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">2. خاستگاه اخلاق نزد هیوم چیست؟</p><div class="opts"><button type="button" class="opt">خدا</button><button type="button" class="opt">جامعه و منفعت</button><button type="button" class="opt">عقل</button><button type="button" class="opt">فطرت</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">3. قواعد اخلاق هیومی چیست؟</p><div class="opts"><button type="button" class="opt">ایثار</button><button type="button" class="opt">ثبات ملکیت و انتقال با موافقت</button><button type="button" class="opt">عبادت</button><button type="button" class="opt">قانون الهی</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">4. آزادی نزد کانت چیست؟</p><div class="opts"><button type="button" class="opt">بی‌قیدی</button><button type="button" class="opt">التزام ارادی به قوانین خویش</button><button type="button" class="opt">لذت</button><button type="button" class="opt">قدرت</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">5. عواطف اخلاق شریف از نظر کتاب از کجا نمی‌آیند؟</p><div class="opts"><button type="button" class="opt">فطرت</button><button type="button" class="opt">جامعه و حساب سود و زیان</button><button type="button" class="opt">روح</button><button type="button" class="opt">آموزگار الهی</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۲۵۵</span><b>لذت‌گرایی</b><p>جریانی که خیر را لذت و شر را درد می‌داند.</p></div><div class="term"><span class="p">ص ۲۶۷</span><b>انطباعات</b><p>ادراکات مستقیم و نیرومند نزد هیوم.</p></div><div class="term"><span class="p">ص ۲۶۵</span><b>عاطفه‌گرایی</b><p>مدل هیوم که حکم اخلاقی را احساس می‌داند.</p></div><div class="term"><span class="p">ص ۲۸۳</span><b>ارادهٔ خیر</b><p>اصلاح‌کنندهٔ رفتارها نزد کانت.</p></div><div class="term"><span class="p">ص ۲۷۹</span><b>عقل‌گرایی</b><p>مدل کانت که اخلاق را از عقل و تکلیف می‌داند.</p></div><div class="term"><span class="p">ص ۲۶۳</span><b>رفتارگرایی</b><p>تفسیر پاولوف از اخلاق با مجازات و داوری جامعه.</p></div><div class="term"><span class="p">ص ۲۹۱</span><b>مصلحت‌گرایی</b><p>حساب سود و زیان که عواطف شریف از آن نمی‌آیند.</p></div><div class="term"><span class="p">ص ۳۰۳</span><b>عقل نور خلق</b><p>حدیث امام صادق (ع) در پایان فصل سوم.</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «خاستگاه اخلاق انسانی» نوشتهٔ دکتر توفیق مسرور، پایان‌نامهٔ دکتری، مجموعه پایان‌نامه‌های علمی شمارهٔ ۱۰، دانشکدهٔ عالی پژوهش‌های دینی و زبان‌شناسی نجف اشرف، توفیق محمد حسن مسرور، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، نوبت اول ۱۳۹۹، کتاب اصلی «أصل الأخلاق الإنسانية» (۱۴۳۸ق/۲۰۱۷م)؛ پژوهشی در فرضیه‌های فلسفه، آنتروپولوژی، جامعه‌شناسی، روان‌شناسی، اعصاب و زیست‌شناسی، ۷۵۵ صفحه؛ صفحات این درس: ۲۴۹ تا ۳۰۶.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پاورقی‌های مهم کتاب در متن گنجانده شده است.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script>
+<script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>
