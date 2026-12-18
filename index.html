@@ -297,47 +297,76 @@ function shelfView(id){
   app.innerHTML=h;window.scrollTo(0,0);
 }
 
-/* ---------- book ---------- */
-function bookView(id){
+/* ---------- book / volume ---------- */
+function volTitle(v){return v.title||('جلد '+fa(Number(v.index)+1))}
+function volCover(b,v){
+  var e=(b.covers||[]).find(function(c){return String(c.volumeIndex)===String(v.index)});
+  return e?e.path:b.cover;
+}
+function chapterListHTML(b,chs,read){
+  var h='<div class="sec-head"><h2>تدریس فصل‌ها</h2><span class="chip">'+fa(chs.length)+' فصل</span><span class="line"></span></div>';
+  chs.forEach(function(ch){
+    h+='<a class="chapter'+(read[ch.id]?' read':'')+'" href="#/lesson/'+encodeURIComponent(b.id)+'/'+encodeURIComponent(ch.id)+'">'+
+       '<span class="ch-num">'+(read[ch.id]?'✓':fa(ch.number!=null?ch.number:'•'))+'</span><div>'+
+       '<div class="ct">'+esc(ch.title)+'</div>'+
+       (ch.thesis?'<div class="cs">'+esc(String(ch.thesis).slice(0,200))+(String(ch.thesis).length>200?'…':'')+'</div>':'')+
+       (ch.pages?'<div class="cp">'+esc(fa(ch.pages))+'</div>':'')+'</div></a>';
+  });
+  return h;
+}
+function bookView(id,volIdx){
   var b=booksById[id];if(!b)return errView('این کتاب پیدا نشد.','#/');
   var vols=b.volumes||[],texts=b.texts||[],chs=b.chapters||[],read=readSet();
-  var h=chrome('#/shelf/'+encodeURIComponent(b._shelfId))+'<div class="wrap">';
-  h+='<div class="book-top">'+coverHTML(b,b.cover,vols.length)+'<h1>'+esc(b.title)+'</h1>'+
-     (b.author?'<div class="author">'+esc(b.author)+'</div>':'')+
-     '<div class="pills book-pills">'+
-     (b.pubYear?'<span class="pill">انتشار '+fa(b.pubYear)+'</span>':'')+
-     (vols.length>1?'<span class="pill">'+fa(vols.length)+' جلد</span>':'')+
-     (chs.length?'<span class="pill">'+fa(chs.length)+' فصل</span><span class="pill gold">'+fa(bookRead(b))+' فصل خوانده شده</span>':'')+
-     '</div></div>';
-  if(b.note)h+='<div class="note">'+esc(b.note)+'</div>';
-  if(vols.length>1){
+  var multi=vols.length>1;
+  var vol=multi&&volIdx!=null?vols.find(function(v){return String(v.index)===String(volIdx)}):null;
+  if(multi&&volIdx!=null&&!vol)return errView('این جلد پیدا نشد.','#/book/'+encodeURIComponent(b.id));
+  /* multi-volume book page: volumes only, each opens its own page */
+  if(multi&&!vol){
+    var h=chrome('#/shelf/'+encodeURIComponent(b._shelfId))+'<div class="wrap">';
+    h+='<div class="book-top">'+coverHTML(b,b.cover,vols.length)+'<h1>'+esc(b.title)+'</h1>'+
+       (b.author?'<div class="author">'+esc(b.author)+'</div>':'')+
+       '<div class="pills book-pills">'+
+       (b.pubYear?'<span class="pill">انتشار '+fa(b.pubYear)+'</span>':'')+
+       '<span class="pill">'+fa(vols.length)+' جلد</span>'+
+       (chs.length?'<span class="pill">'+fa(chs.length)+' فصل</span><span class="pill gold">'+fa(bookRead(b))+' فصل خوانده شده</span>':'')+
+       '</div></div>';
+    if(b.note)h+='<div class="note">'+esc(b.note)+'</div>';
     h+='<div class="sec-head"><h2>جلدها</h2><span class="line"></span></div><div class="vols">';
     vols.forEach(function(v){
-      var vce=(b.covers||[]).find(function(c){return String(c.volumeIndex)===String(v.index)});var vc=vce?vce.path:null;
-      var hasText=texts.some(function(t){return String(t.volumeIndex)===String(v.index)});
-      var inner=coverHTML(b,vc||b.cover)+'<div class="bt" style="min-height:0">'+esc(v.title||('جلد '+fa(Number(v.index)+1)))+'</div>';
-      h+=hasText?'<a class="book-card" href="#/read/'+encodeURIComponent(b.id)+'/'+encodeURIComponent(v.index)+'">'+inner+'</a>':'<div class="book-card">'+inner+'</div>';
+      var vchs=chs.filter(function(c){return String(c.volumeIndex)===String(v.index)});
+      var vtext=texts.find(function(t){return String(t.volumeIndex)===String(v.index)});
+      var meta=[];
+      if(vchs.length)meta.push(fa(vchs.length)+' فصل تدریس');
+      if(vtext&&vtext.pages)meta.push(fa(vtext.pages)+' صفحه');
+      h+='<a class="book-card" href="#/book/'+encodeURIComponent(b.id)+'/vol/'+encodeURIComponent(v.index)+'">'+
+         coverHTML(b,volCover(b,v))+
+         '<div class="bt" style="min-height:0">'+esc(volTitle(v))+'</div>'+
+         (meta.length?'<div class="by">'+meta.join(' · ')+'</div>':'')+'</a>';
     });
-    h+='</div>';
+    h+='</div></div>';
+    app.innerHTML=h;window.scrollTo(0,0);
+    return;
   }
-  if(texts.length){
-    texts.forEach(function(t){
-      var v=vols.find(function(x){return String(x.index)===String(t.volumeIndex)});
-      var label='متن کامل کتاب'+(texts.length>1&&v?' — '+esc(v.title||('جلد '+fa(Number(v.index)+1))):'')+(t.pages?' ('+fa(t.pages)+' صفحه)':'');
-      h+='<a class="btn" href="#/read/'+encodeURIComponent(b.id)+'/'+encodeURIComponent(t.volumeIndex)+'">'+label+'</a>';
-    });
-  }
-  if(chs.length){
-    h+='<div class="sec-head"><h2>تدریس فصل‌ها</h2><span class="chip">'+fa(chs.length)+' فصل</span><span class="line"></span></div>';
-    chs.forEach(function(ch){
-      h+='<a class="chapter'+(read[ch.id]?' read':'')+'" href="#/lesson/'+encodeURIComponent(b.id)+'/'+encodeURIComponent(ch.id)+'">'+
-         '<span class="ch-num">'+(read[ch.id]?'✓':fa(ch.number!=null?ch.number:'•'))+'</span><div>'+
-         '<div class="ct">'+esc(ch.title)+'</div>'+
-         (ch.thesis?'<div class="cs">'+esc(String(ch.thesis).slice(0,200))+(String(ch.thesis).length>200?'…':'')+'</div>':'')+
-         (ch.pages?'<div class="cp">'+esc(fa(ch.pages))+'</div>':'')+'</div></a>';
-    });
-  }
-  if(!texts.length&&!chs.length)h+='<div class="empty">متن این کتاب هنوز آماده نشده است.</div>';
+  /* single-volume book, or one volume of a multi-volume book:
+     only that volume's full text and teaching chapters */
+  var vtexts=vol?texts.filter(function(t){return String(t.volumeIndex)===String(vol.index)}):texts;
+  var vchs=vol?chs.filter(function(c){return String(c.volumeIndex)===String(vol.index)}):chs;
+  var vread=vchs.filter(function(c){return read[c.id]}).length;
+  var h=chrome(vol?'#/book/'+encodeURIComponent(b.id):'#/shelf/'+encodeURIComponent(b._shelfId))+'<div class="wrap">';
+  h+='<div class="book-top">'+coverHTML(b,vol?volCover(b,vol):b.cover,multi?0:vols.length)+'<h1>'+esc(b.title)+'</h1>'+
+     (b.author?'<div class="author">'+esc(b.author)+'</div>':'')+
+     '<div class="pills book-pills">'+
+     (vol?'<span class="pill">'+esc(volTitle(vol))+'</span>':'')+
+     (!vol&&b.pubYear?'<span class="pill">انتشار '+fa(b.pubYear)+'</span>':'')+
+     (vchs.length?'<span class="pill">'+fa(vchs.length)+' فصل</span><span class="pill gold">'+fa(vread)+' فصل خوانده شده</span>':'')+
+     '</div></div>';
+  if(!vol&&b.note)h+='<div class="note">'+esc(b.note)+'</div>';
+  vtexts.forEach(function(t){
+    var label=(vol?'متن کامل این جلد':'متن کامل کتاب')+(t.pages?' ('+fa(t.pages)+' صفحه)':'');
+    h+='<a class="btn" href="#/read/'+encodeURIComponent(b.id)+'/'+encodeURIComponent(t.volumeIndex)+'">'+label+'</a>';
+  });
+  if(vchs.length)h+=chapterListHTML(b,vchs,read);
+  if(!vtexts.length&&!vchs.length)h+='<div class="empty">متن این '+(vol?'جلد':'کتاب')+' هنوز آماده نشده است.</div>';
   h+='</div>';
   app.innerHTML=h;window.scrollTo(0,0);
 }
@@ -386,6 +415,7 @@ function readerView(bookId,volIdx,pageParam){
   var b=booksById[bookId];if(!b)return errView('این کتاب پیدا نشد.','#/');
   var t=(b.texts||[]).find(function(x){return String(x.volumeIndex)===String(volIdx)})||(b.texts||[])[0];
   if(!t)return errView('متن این کتاب آماده نشده است.','#/book/'+encodeURIComponent(bookId));
+  var backHash=(b.volumes||[]).length>1?'#/book/'+encodeURIComponent(b.id)+'/vol/'+encodeURIComponent(t.volumeIndex):'#/book/'+encodeURIComponent(b.id);
   var key=b.id+'/'+t.volumeIndex;
   function show(pages){
     var saved=parseInt(localStorage.getItem('ketab-pos-'+key)||'0',10);
@@ -398,7 +428,7 @@ function readerView(bookId,volIdx,pageParam){
       '<div class="reader-top"><button class="fbtn" id="fsm">الف-</button><button class="fbtn" id="fsp">الف+</button>'+
       '<div class="ttl">'+esc(b.title)+'</div>'+
       '<span class="jump"><input id="jp" inputmode="numeric" placeholder="صفحه"><button id="jpb">برو</button></span>'+
-      '<button class="circle-btn" aria-label="برگشت" onclick="location.hash=\'#/book/'+encodeURIComponent(b.id)+'\'"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M14.5 5.5 8 12l6.5 6.5" stroke="#2b2620" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>'+
+      '<button class="circle-btn" aria-label="برگشت" onclick="location.hash=\''+backHash+'\'"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M14.5 5.5 8 12l6.5 6.5" stroke="#2b2620" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>'+
       '<div class="page-outer"><div class="page" id="pg" style="--fs:'+fs+'px">'+renderBody(p.body)+
       '<div class="pageno">— '+fa(p.num)+' —</div></div></div>'+
       '<div class="reader-nav"><button id="next" '+(idx===pages.length-1?'disabled':'')+'>بعدی</button>'+
@@ -437,7 +467,12 @@ function readerView(bookId,volIdx,pageParam){
 /* ---------- lesson ---------- */
 function lessonView(bookId,chapterId){
   markRead(chapterId);
-  app.innerHTML=chrome('#/book/'+encodeURIComponent(bookId))+
+  var lb=booksById[bookId];
+  var lch=lb?(lb.chapters||[]).find(function(c){return String(c.id)===String(chapterId)}):null;
+  var lback=(lb&&(lb.volumes||[]).length>1&&lch&&lch.volumeIndex!=null)
+    ?'#/book/'+encodeURIComponent(bookId)+'/vol/'+encodeURIComponent(lch.volumeIndex)
+    :'#/book/'+encodeURIComponent(bookId);
+  app.innerHTML=chrome(lback)+
     '<iframe class="lesson-frame" title="تدریس"></iframe>';
   window.scrollTo(0,0);
   var frame=app.querySelector('.lesson-frame');
@@ -465,7 +500,7 @@ function route(force){
   var parts=location.hash.replace(/^#\/?/,'').split('/').map(decodeURIComponent);
   var go=function(){
     if(parts[0]==='shelf')shelfView(parts[1]);
-    else if(parts[0]==='book')bookView(parts[1]);
+    else if(parts[0]==='book')bookView(parts[1],parts[2]==='vol'?parts[3]:null);
     else if(parts[0]==='read')readerView(parts[1],parts[2],parts[3]);
     else if(parts[0]==='lesson')lessonView(parts[1],parts[2]);
     else homeView();
