@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>ام البراهین صغری با شرح سنوسی — بخش 1: حکم شرعی، عادی و عقلی و اقسام حکم عقلی</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero" id="map">
+<span class="kicker">ام البراهین صغری با شرح سنوسی · دکتر علا سالم</span>
+<h1>ام البراهین صغری با شرح سنوسی — بخش 1: حکم شرعی، عادی و عقلی و اقسام حکم عقلی</h1>
+<p class="bookline">تدریس کتاب <b>«ام البراهین صغری با شرح سنوسی»</b> تهیه و تنظیم <b>دکتر علا سالم</b>، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، چاپ اول ۱۴۰۱</p>
+<div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>حکم عقلی به سه قسم منحصر می‌شود: وجوب، استحاله و جواز؛ و شناخت این اقسام سه‌گانه همان عقل است و کسی که معانی آن‌ها را نداند اصلاً عاقل نیست. <span class="pg">ص ۹، ۲۶</span></b></p>
+<p>این درس روی <b>سه پایه</b> ساخته شده است:</p>
+<p>1. حکم اثبات چیزی یا نفی آن است و حکم‌کننده‌اش یا شرع است یا عادت یا عقل <span class="pg">ص ۹–۱۰</span></p>
+<p>2. اشاعره علیت را انکار می‌کنند و سوزانندگی آتش را فقط عادت می‌دانند، ولی قرآن تأثیر به اذن خدا را ثابت می‌کند <span class="pg">ص ۱۳–۱۶</span></p>
+<p>3. هرکدام از واجب و مستحیل و جایز به ضروری و نظری تقسیم می‌شود و مجموعاً شش قسم است <span class="pg">ص ۲۰–۲۶</span></p></div>
+<div class="meta"><span class="chip">صفحات درس: <b>۱ تا ۲۸</b></span><span class="chip">تعداد بخش‌ها: <b>4</b></span><span class="chip">کتاب: <b>ام البراهین صغری با شرح سنوسی</b></span><span class="chip">نویسنده: <b>دکتر علا سالم</b></span></div>
+<nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">1) شناسنامهٔ کتاب و پیش‌درآمد؛ چرا عقیدهٔ اشاعره؟</a><a href="#t2">2) معنی حکم و حکم شرعی</a><a href="#t3">3) حکم عادی و انکار علیت نزد اشاعره</a><a href="#t4">4) حکم عقلی و اقسام سه‌گانهٔ آن</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+</header>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش 1</span><h2 class="sec-title">شناسنامهٔ کتاب و پیش‌درآمد؛ چرا عقیدهٔ اشاعره؟</h2><span class="pages">ص ۱–۸</span></div><p class="lede">مذهب رسمی بیشتر اهل‌سنت و تفاوت با وهابیت</p><p>کتاب «ام البراهین صغری با شرح سنوسی» مطالعهٔ توضیحی مختصر اعتقادات اشاعره است، تهیه و تنظیم دکتر علاء سالم، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، نوبت انتشار اول ۱۴۰۱، کتاب اصلی «ام البراهین الصغری بشرح السنوسي» با تاریخ انتشار ۲۰۱۶ میلادی / ۱۴۳۷ قمری. فهرست کتاب از پیش‌درآمد و مقدمه و معنی حکم شرعی، عادی و عقلی آغاز می‌شود و تا آنچه در حق فرستادگان واجب و محال و جایز است ادامه دارد. پیش از شروع بررسی اعتقادات اشاعره چند نکته خاطرنشان می‌شود: شناخت عقیدهٔ اشاعره مسئلهٔ مهمی است، زیرا مذهب رسمی بیشتر اهل‌سنت اشعری است و شناخت این عقیده فرصت را از وهابیونی می‌گیرد که اخیراً اهل‌سنت را به نفع خود مصادره کرده‌اند و به‌جای تمامی اهل‌سنت صحبت می‌کنند و شدت تفاوت میان اعتقادات اشاعره و وهابیون سفیانی را خواهیم دید. <span class="pg">ص ۱–۷</span></p>
+<p>خلاصه‌ای از مذهب کلامی اشاعره این است که این مذهب توسط ابوالحسن اشعری (۲۶۰ تا ۳۲۴ قمری) پس از این‌که روش استادش ابوعلی جبایی را رها کرد و روش اختصاصی خود را بنا نهاد تأسیس شد و به کسانی که بعد از آن به روش او عمل می‌کنند «اشاعره» گفته می‌شود. امامان بزرگ اشاعره عبارت‌اند از بیهقی، نووی، غزالی، فخر رازی، ابن حجر عسقلانی، قرطبی، سبکی و ابن عساکر. اشاعره پیرو رویکرد عقلی هستند و در استدلالات اعتقادی در کنار استفاده از متون دینی از مقدمات کلامی یا فلسفی و منطقی نیز بهره می‌برند و چنانچه نتوانند به ظاهر آیات یا روایات عمل کنند از روش تأویل متون دینی در بازگرداندن ظاهر متون استفاده می‌کنند و این دو تفاوت رویکردی از مهم‌ترین تفاوت‌های روش اشاعره و وهابیت سلفی محسوب می‌شود. <span class="pg">ص ۷–۸</span></p>
+<p>این پژوهش بر مبنای خلاصه‌گویی و شناخت بنیان‌های اعتقادات اشاعره و نیز شرح اصطلاحات کلامی مرسوم آن‌ها و آنچه دانستنش برای دانشجو ضروری است پایه‌ریزی شده، اما جزئیات و انشعابات دیگر به درس‌ها و مطالعات عمیق‌تر موکول می‌شود. این پژوهش تا حد امکان مقایسهٔ عقیدهٔ اشاعره با عقیدهٔ راستین در بعضی موضوعات خواهد بود و در بعضی موضوعات دیگر فقط جنبهٔ توضیحی خواهد داشت و غرض اصلی از این درس شناخت اعتقادات اشاعره است. کتابی که برای این درس انتخاب شده «ام البراهین صغری» نوشتهٔ ابوعبدالله سنوسی محمد بن یوسف بن عمر بن شعیب است که متنی موجز و مختصر دارد و عدهٔ زیادی از علمای اهل‌سنت به شرح و توضیح آن پرداخته‌اند. سنوسی اهل قبیله‌ای در مراکش و از علمای بزرگ تلمسان بوده و اغلب مورخین معتقدند پس از سال ۸۳۰ قمری متولد و در سال ۸۹۵ قمری وفات کرده است. <span class="pg">ص ۸</span></p>
+<blockquote>«غرض اصلی از این درس، شناخت اعتقادات اشاعره است»<span class="src">ص ۸</span></blockquote></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش 2</span><h2 class="sec-title">معنی حکم و حکم شرعی</h2><span class="pages">ص ۹–۱۳</span></div><p class="lede">طلب و اباحه و وضع؛ سبب و شرط و مانع</p><p>سنوسی می‌گوید بدان که حکم عقلی به سه قسم منحصر می‌شود: وجوب، استحاله و جواز. واجب چیزی است که نبودش از نظر عقلی تصور نمی‌شود، مستحیل چیزی است که وجودش از نظر عقلی تصور نمی‌شود و جایز چیزی است که وجودش و نبودش از نظر عقلی درست است. تمام این تحقیق برای بیان مسائل مرتبط با اساس عقیده و الاهیات و نیز توضیح آنچه حق سبحان و متعال به آن وصف می‌شود از آنچه از آن نفی می‌شود شکل گرفته، بنابراین نویسنده ابتدا با مقدمه‌ای شروع کرده که در آن معناهایی را که عقل درک می‌کند توضیح می‌دهد، یعنی مفاهیم وجوب، استحاله و جواز. او با چنین مقدمه‌ای عقلی شروع کرده، به این دلیل که رویکرد قابل‌اتکا برای اشاعره در شناخت مسائل اعتقادی روش عقلی است نه نقلی و این مشابه وضعیت علمای کلامی شیعه است.</p>
+<blockquote>«بدان که حکم عقلی به سه قسم منحصر می‌شود: وجوب، استحاله، و جواز»<span class="src">ص ۹</span></blockquote>
+<p>حکم گاهی ایجابی است، مثل احمدالحسن (ع) حق است و گاهی سلبی است، مثل علمای بی‌عمل حق نیستند. حاکم این حکم یا شرع است که در این صورت به آن «حکم شرعی» می‌گوییم، یا عادت است که «حکم عادی» نامیده می‌شود، یا عقل است که «حکم عقلی» می‌گوییم. طلب چهار حالت دارد: وجوب، طلب فعل به‌صورت قطعی و یقینی مثل ایمان به خدا و فرستادگانش و ارکان پنج‌گانهٔ اسلام؛ استحباب، طلب فعل به‌صورت غیر قطعی مثل نافلهٔ صبح؛ تحریم، طلب انجام‌ندادن فعلی به‌صورت قطعی مثل شرک و زنا؛ و کراهت، طلب انجام‌ندادن فعلی به‌صورت غیرقطعی مثل خواندن قرآن در رکوع و سجود. اباحه تخییر و حق انتخاب بین انجام یا ترک است، مثل ازدواج و خرید و فروش. <span class="pg">ص ۱۰–۱۱</span></p>
+<p>سبب آنچه ذاتاً از وجودش وجود و از عدمش عدم لازم می‌آید، مثل زوال ظهر که شارع آن را سبب وجوب نماز ظهر وضع کرده است. گاهی به‌دلیل وجود مانع یا برآورده‌نشدن شرط با وجود سبب، مسبب حاصل نمی‌شود و این ایرادی به سبب نامیده‌شدن آن وارد نمی‌کند، زیرا اگر به ذات آن بدون در نظر گرفتن برآورده‌نشدن شرط یا وجود مانع نگاه کنیم وجود آن وجود مسبب را اقتضا می‌کند. شرط آنچه ذاتاً عدمش عدم را لازم می‌کند ولی وجودش نه وجود و نه عدمی را لازم نمی‌گرداند، مثل سررسید سال برای وجوب زکات که تمام‌نشدنش زکات را واجب نمی‌کند و تمام‌شدنش هم به‌تنهایی وجوب زکات را لازم نمی‌کند، زیرا وجوب زکات متوقف بر مالکیت تمام نصاب است. مانع آنچه ذاتاً وجودش عدم را لازم می‌کند و عدمش وجود و عدم را لازم نمی‌کند، مثل حیض که لازمهٔ وجودش عدم وجوب نماز است و از عدمش وجوب نماز و عدم آن لازم نمی‌آید، زیرا وجوب نماز متوقف بر عوامل دیگری است. <span class="pg">ص ۱۱–۱۲</span></p>
+<p>در توضیح دکتر علا سالم حکم شرعی دو قسم دارد: اول حکم شرعی تکلیفی، یعنی درخواست انجام یا ترک کاری از مکلفین یا اباحه برای آنان، با چهار حالت وجوب مثل نماز، استحباب مثل نمازهای نافله، حرمت مثل دروغ‌گفتن و کراهت مثل خوابیدن بعد از طلوع آفتاب و اباحه به‌معنی تخییر بین انجام یا ترک و هر کاری که نه واجب باشد نه مستحب نه حرام نه مکروه مباح است. دوم حکم شرعی وضعی، که شارع علت یا سبب یا شرط یا مانعی را برای انجام یا ترک کاری که از مکلفین خواسته یا دربارهٔ امر مباحی وضع کرده است. <span class="pg">ص ۱۲–۱۳</span></p></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش 3</span><h2 class="sec-title">حکم عادی و انکار علیت نزد اشاعره</h2><span class="pages">ص ۱۳–۱۸</span></div><p class="lede">آتش و سوزاندن؛ تأثیر به اذن خداوند</p><p>حکم عادی اثبات ارتباط وجودی یا عدمی میان دو چیز به‌واسطهٔ تکرار همراهی میان آن‌هاست که با حس ادراک شده است، مثل حکم به سوزاننده‌بودن آتش، چون سوزاننده‌بودن آتش در بسیاری از اجسام با لمس آن همراه است و در موارد متعدد با حس مشاهده شده و معنای این حکم عادی این نیست که آتش همان عاملی است که در گرم‌کردن یا سوختن آنچه لمس شده تأثیر گذاشته، زیرا عادت هرگز به چنین معنایی دلالت نمی‌کند و نهایت آنچه عادت به آن دلالت می‌کند فقط اقتران و همراهی میان دو چیز است، اما دربارهٔ مشخص‌کردن فاعل آن به عادت مربوط نمی‌شود. فاعل همراه با این آثار فقط با دلیل عقلی و نقلی شناخته می‌شود و هم عقل و هم نقل هر دو خداوند متعال را ایجادکنندهٔ تمام هستی می‌دانند و هر چه ماسوای او هیچ اثری نه کلی و نه جزئی ندارد و غیرخدا سببی نیست.</p>
+<blockquote>«و اما حکم عادی: اثبات ارتباط «وجودی» یا «عدمی» میان دو چیز به‌واسطهٔ تکرار همراهی میان آن‌ها که با حس ادراک شده است»<span class="src">ص ۱۳</span></blockquote>
+<p>حکم عادی در حس حقیقت اثبات ارتباط یا عدم ارتباط میان دو چیز است و این ارتباط بر پایهٔ ملاحظهٔ اقتران و همراهی تکرارشونده میان دو چیز حاصل می‌شود، مثل آمدن زید برای غذاخوردن که با صدای مؤذن همراه شود و بارها تکرار و منجر به این شده که برای زید هنگام شنیده‌شدن صدای اذان به نزدیکی زمان غذاخوردن وی حکم می‌کند، زیرا بنا به سبب و مسببی حقیقی ایجاد نشده و فقط حکمی بر مبنای اقتران و همراهی بین دو امر به‌علت مشاهدهٔ حسی از تکرار این همراهی بوده است. او ارتباط میان آتش و سوزاندن یا سوختن و گرما را صرفاً به‌عنوان یک عادت تکرار به تصویر می‌کشد و بر همین اساس این‌که آتش سوزنده یا گرمابخش باشد را حکمی عادی قلمداد کرده و در حکم‌کردن او به این‌که خورشید نورانی و چاقو بران است نیز همین وضعیت وجود دارد.</p>
+<p>اما او در فهم و برداشتی غلط و نادرست گرفتار شده است؛ دفاع از توحید که اساس و پایهٔ دین خداست به آن صورتی که اشاعره پنداشته‌اند با منحصرکردن تمام خلقت‌ها و تأثیرگذاری‌ها در فقط خداوند سبحان و نفی تأثیرگذاری دیگران محقق نمی‌شود. قرآن می‌فرماید: «فَتَبَارَكَ اللَّهُ أَحْسَنُ الْخَالِقِينَ» و عیسی (ع) می‌گوید: «أَنِّي أَخْلُقُ لَكُم مِّنَ الطِّينِ كَهَيْئَةِ الطَّيْرِ فَأَنفُخُ فِيهِ فَيَكُونُ طَيْرًا بِإِذْنِ اللَّهِ وَأُبْرِئُ الْأَكْمَهَ وَالْأَبْرَصَ وَأُحْيِي الْمَوْتَىٰ بِإِذْنِ اللَّهِ». همچنین «فَالْمُدَبِّرَاتِ أَمْرًا» سوگند به آن‌ها که تدبیر می‌کنند و جز برای کسی که خدا بپسندد شفاعت نمی‌کنند و همواره نگهبانانی برای شما می‌فرستد تا هنگامی که یکی از شما را مرگ دررسد فرستادگان ما جانش را می‌گیرند و آنان کوتاهی نمی‌کنند. پس خلقت، بهبودبخشیدن، زنده‌کردن، تدبیر، شفاعت و قبض روح کارهایی هستند که مخلوقاتِ مأذون از سوی خدا انجام می‌دهند؛ علت‌هایی وجود دارند و معلول‌هایی از آن‌ها ناشی می‌شود و باور به این با تصریح قرآن واجب است و مخالف توحید نیست، بلکه خود توحید است. <span class="pg">ص ۱۵–۱۶</span></p>
+<p>سید احمدالحسن (ع) در توضیح کلمهٔ توحید «لا إله إلا الله» می‌فرماید آشکار می‌سازد که اتصاف به صفت الوهیت مقید به فقر و نیازمندی به خدای سبحان و متعال گروه خاصی از خلق خدا را شامل می‌شود که دیگران در رفع نیازها به آن‌ها رو می‌کنند، یعنی از آن‌ها درخواست می‌کنند و این عده به اذن خدا حوایج و نیازها را برآورده می‌سازند و به اذن خدا می‌آفرینند و به اذن خدا شفاعت می‌کنند. همچنین می‌فرماید آنان جز کسانی را که خداوند از آن‌ها خشنود است شفاعت نمی‌کنند و از بیم او هراسان‌اند و آیاتی که به این موضوع دلالت می‌کنند بسیار هستند.</p></section><section id="t4"><div class="sec-head"><span class="sec-num">بخش 4</span><h2 class="sec-title">حکم عقلی و اقسام سه‌گانهٔ آن</h2><span class="pages">ص ۱۸–۲۸</span></div><p class="lede">واجب و مستحیل و جایز؛ ضروری و نظری</p><p>حکم عقلی عبارت است از آنچه عقل ثبوت یا نفی‌اش را درک می‌کند بدون این‌که به تکرار یا وضع واضع نیاز داشته باشد و این سومین قسمی بود که در اصل اعتقادات به آن پرداختیم و بیان حکم عقلی توسط ما به‌جهت احتراز از حکم شرعی و عادی است که معنای‌شان را پیش‌تر دانستیم. آنچه نویسنده می‌خواهد در مباحث اعتقادی اثبات کند احکام عقلی هستند، بدون دو حکم دیگر یعنی حکم عادی و شرعی و این به این معناست که طبق نظر اشاعره اصل عقیده فقط با عقل ثابت می‌شود، درست به همان صورتی که در ابتدای درس کتاب عقاید امامیه از شیخ مظفر دانستیم. اما شناخت خداوند و منبع و راه شناخت او به‌واسطهٔ خلیفهٔ خدا در زمینش به دست می‌آید و برای افراد دارای عقل سالم راهی جز ایمان به خلیفهٔ خدا در زمان‌شان نیست تا هدف نهایی خلقت‌شان را از او فراگیرند؛ گمان این‌که با روش عقلی و اجتهاد و تفکر، بدون نیاز به خلیفهٔ خدا و سخنانش، می‌توان به اصول اعتقادی دست یافت گفته‌ای پوچ است، زیرا خلیفهٔ خدا هدف خلقت یعنی شناخت و معرفت را محقق می‌سازد و خلقت بدون هدف سفیهانه است و از حکیم مطلق سر نمی‌زند. <span class="pg">ص ۱۹–۲۰</span></p>
+<blockquote>«اگر حجت نباشد زمین اهلش را فرومی‌برد»<span class="src">ص ۱۹</span></blockquote>
+<p>حکم عقلی در سه قسم منحصر است، یعنی هرآنچه عقل تصور می‌کند و از ذات یا صفات وجودی یا سلبی یا احوال قدیم یا حادث خالی نیست حتماً یکی از این اقسام سه‌گانه است: وجوب، محال یا جواز. واجب چیزی است که عقل عدمش را تصور نمی‌کند، حال یا از همان ابتدا تصور وجوب به دقت‌نظر نیازی ندارد که در این صورت «ضروری» نامیده می‌شود، مثل اشغال فضا توسط جرم، چرا که عقل از همان ابتدا جدایی جرم از تحیز و اشغال فضا را تصور نمی‌کند، یا این وجوب نیازمند دقت‌نظر و تفکر است که در این صورت به آن «نظری» می‌گویند، مثل صفت قدمت برای مولای ما خداوند عزوجل، زیرا فقط وقتی عقل تفکر کند و نتایج ناشی از حدوث خدا مثل دور و تسلسل را که محال است می‌بیند وجوب قدمت را برای خدا درک می‌کند.</p>
+<p>در توضیح نکاتی وجود دارد: ادراکات عقل گاهی ذاتی است مثل ذات خداوند متعال و گاهی صفاتی است که ذات به‌صورت ایجابی به آن‌ها متصف می‌شود مثل علم و قدرت، یا صفات سلبی است که ذات به آن‌ها متصف نمی‌شود مثل عدم اتصاف به جسمیت و حرکت و سوم احوال گذشته است به‌طوری که مسبوق به عدم نیست یا احوال حادث است. منظور از احوال صفات و معانی هستند مثل علم و قدرت که اشاعره آن‌ها را «معانی» و معتزله «احوال» می‌نامند و منظور از معانی علم و قدرت است که به نظر آن‌ها اضافه بر ذات هستند، به این صورت که ذات یک چیز است و علم چیز دیگری قائم به ذات است. مستحیل (محال) چیزی است که وجودش در عقل تصور نمی‌شود؛ ضروری‌اش مثل این‌که جسم هم‌زمان از حرکت و سکون خالی باشد و نظری‌اش مثل جرم‌بودن ذات خدا که به اجتماع نقیضین می‌انجامد، زیرا خدا به‌دلیل الوهیت واجب‌القدیم و به‌دلیل جرم‌بودن واجب‌الحدوث می‌شود. جایز (ممکن) آنچه وجود و عدم وجودش در عقل صحیح است، ضروری مثل اتصاف جسم به حرکت و نظری مثل عذاب‌کردن افراد مطیع توسط خدا که اشاعره می‌گویند از نظر عقلی جایز است، زیرا وقتی تمام افعال مخلوق خداوند باشند ایمان مؤمن و سرپیچی گنهکار هیچ اثری نخواهند داشت. <span class="pg">ص ۲۳–۲۵</span></p>
+<p>نویسنده وقتی جایز را تعریف کرده گفته است آنچه در عقل وجود و عدم وجودش صحیح است، چون فقط عقل جواز ثواب و عقاب در حق مطیع را درک می‌کند، اما بر اساس شرع خداوند متعال از فضل خودش بهشت را برای مطیع و جهنم را برای گنهکار برگزیده است. حرکت و سکون برای جسم مثال هر سه قسم است: وجوب، ثبوت یکی از این دو بدون تعیین؛ محال، نفی هر دو به‌طور هم‌زمان؛ و جواز، ثبوت یکی از این دو به‌صورت مشخص. پرسش‌های پایان این بخش از اقسام حکم و حکم شرعی و علت ذکر مثال‌های علیت در حکم عادی و اعتقاد اشاعره به مؤثر‌بودن فقط خداوند و اقسام حکم عقلی می‌پرسد.</p>
+<blockquote>«شناخت این اقسام سه‌گانه همان عقل است و کسی که معانی آن‌ها را نداند اصلاً عاقل نیست»<span class="src">ص ۲۶</span></blockquote></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div>
+<div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ol><li>مذهب رسمی بیشتر اهل‌سنت اشعری است و غرض اصلی درس شناخت اعتقادات اشاعره است <span class="pg">ص ۷–۸</span></li><li>حکم اثبات یا نفی است و حاکمش شرع یا عادت یا عقل است <span class="pg">ص ۹–۱۰</span></li><li>حکم شرعی تکلیفی و وضعی دارد و سبب و شرط و مانع از وضعی‌هاست <span class="pg">ص ۱۲–۱۳</span></li><li>حکم عادی فقط اقتران تکرارشونده است و اشاعره علیت را انکار می‌کنند <span class="pg">ص ۱۳–۱۵</span></li><li>قرآن خلقت و شفاعت و تدبیر به اذن خدا را ثابت می‌کند و این خود توحید است <span class="pg">ص ۱۵–۱۶</span></li><li>شناخت خدا به‌واسطهٔ خلیفهٔ خدا در زمینش به دست می‌آید <span class="pg">ص ۱۹</span></li><li>واجب و مستحیل و جایز هرکدام ضروری و نظری‌اند، مجموعاً شش قسم <span class="pg">ص ۲۶</span></li><li>حرکت و سکون جسم مثال هر سه قسم حکم عقلی است <span class="pg">ص ۲۶</span></li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div>
+<p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p>
+<div class="quiz" id="quizBox"><div class="q" data-right="1"><p class="qt">1. حکم عقلی به چند قسم منحصر می‌شود؟</p><div class="opts"><button type="button" class="opt">دو قسم</button><button type="button" class="opt">سه قسم: وجوب، استحاله و جواز</button><button type="button" class="opt">پنج قسم</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">2. سبب در حکم وضعی چیست؟</p><div class="opts"><button type="button" class="opt">آنچه از وجودش وجود و از عدمش عدم لازم می‌آید</button><button type="button" class="opt">فقط عدمش عدم را لازم می‌کند</button><button type="button" class="opt">فقط وجودش عدم را لازم می‌کند</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">3. مبنای اشاعره در حکم عادی چیست؟</p><div class="opts"><button type="button" class="opt">اثبات علیت آتش</button><button type="button" class="opt">انکار ارتباط علی و فقط اقتران و همراهی</button><button type="button" class="opt">تأثیر مستقل مخلوق</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">4. شناخت خداوند به‌واسطهٔ چه کسی به دست می‌آید؟</p><div class="opts"><button type="button" class="opt">اجتهاد بدون خلیفه</button><button type="button" class="opt">خلیفهٔ خدا در زمینش</button><button type="button" class="opt">عادت و تکرار</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">5. اقسام حکم عقلی با ضروری و نظری چند قسم می‌شود؟</p><div class="opts"><button type="button" class="opt">سه قسم</button><button type="button" class="opt">شش قسم</button><button type="button" class="opt">نه قسم</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div>
+<input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه">
+<div class="gloss" id="glossList"><div class="term"><span class="p">ص ۹</span><b>حکم</b><p>اثبات چیزی یا نفی آن</p></div><div class="term"><span class="p">ص ۹</span><b>واجب عقلی</b><p>چیزی که نبودش از نظر عقلی تصور نمی‌شود</p></div><div class="term"><span class="p">ص ۹</span><b>مستحیل</b><p>چیزی که وجودش از نظر عقلی تصور نمی‌شود</p></div><div class="term"><span class="p">ص ۱۰</span><b>حکم شرعی</b><p>خطاب خداوند متعال به افعال مکلفین</p></div><div class="term"><span class="p">ص ۱۱</span><b>سبب</b><p>از وجودش وجود و از عدمش عدم لازم می‌آید</p></div><div class="term"><span class="p">ص ۱۱</span><b>شرط</b><p>عدماش عدم را لازم می‌کند، وجودش هیچ‌کدام را نه</p></div><div class="term"><span class="p">ص ۱۳</span><b>حکم عادی</b><p>اثبات ارتباط دو چیز به‌واسطهٔ تکرار همراهی</p></div><div class="term"><span class="p">ص ۱۸</span><b>حکم عقلی</b><p>آنچه عقل ثبوت یا نفی‌اش را بدون تکرار و وضع درک می‌کند</p></div></div>
+<p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «ام البراهین صغری با شرح سنوسی» تهیه و تنظیم دکتر علا سالم، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، چاپ اول ۱۴۰۱، ۱۳۰ صفحه؛ صفحات این درس: ۱ تا ۲۸.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پاورقی‌های مهم کتاب در متن گنجانده شده است.</p></footer>
+</div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script>
+<script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body>
+</html>

@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>اسراری از سومر — بخش 2: راز جهش فرهنگی، سیاه‌سرها و پیامبران سومر</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">اسراری از سومر · دکتر علاء سالم</span><h1>اسراری از سومر — بخش 2: راز جهش فرهنگی، سیاه‌سرها و پیامبران سومر</h1><p class="bookline">تدریس کتاب <b>«اسراری از سومر»</b> نوشتهٔ <b>دکتر علاء سالم</b>، پژوهشی تطبیقی میان دو دیدگاه، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، سلسله پژوهش‌های تخصصی ـ شمارهٔ ۶، چاپ اول ۱۴۰۰</p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>جهش ناگهانی تمدن سومر نه محصول تکامل تدریجی بود و نه کار موجودات فضایی؛ علت منطقی آن ورود «دین» و علم الهی به معادلهٔ زندگی انسان بود و پیامبران خدا در سومر دیده می‌شوند: آدم نخستین خلیفه، ادریس و نوح در میان پادشاهان پیش از طوفان، و ابراهیم زادهٔ اور سومری <span class="pg">ص ۳۳–۳۴ و ۴۱ و ۴۴–۴۷</span></b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>1. پیش از سومری‌ها هیچ تمدن و مدنیتی وجود نداشت و جهش فرهنگی آنان ناگهانی و بدون سابقهٔ قبلی بود <span class="pg">ص ۲۷</span></p><p>2. خود سومری‌ها گفته‌اند فرهنگ و تمدن خود را از پیشینیان‌شان به ارث برده‌اند و منشأ آن آسمانی و الهی است <span class="pg">ص ۳۰–۳۲</span></p><p>3. «سیاه‌سرها» نیاکان سومری‌ها بودند که از آفریقا آمده بودند و پوست سرشان سیاه بود <span class="pg">ص ۴۱</span></p></div><div class="meta"><span class="chip">صفحات درس: <b>۲۷ تا ۵۲</b></span><span class="chip">تعداد بخش‌ها: <b>6</b></span><span class="chip">کتاب: <b>اسراری از سومر</b></span><span class="chip">نویسنده: <b>دکتر علاء سالم</b></span></div></header>
+<nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">1) راز جهش فرهنگی</a><a href="#t2">2) توجیه تکاملی</a><a href="#t3">3) توجیه فضایی</a><a href="#t4">4) علت جهش: دین</a><a href="#t5">5) سیاه‌سرها</a><a href="#t6">6) پیامبران و فهرست پادشاهان</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش 1</span><h2 class="sec-title">راز جهش فرهنگی در سومر: تمدنی ناگهانی و بدون مقدمه</h2><span class="pages">ص ۲۷–۲۸</span></div><p class="lede">نخستین تمدن انسانی که تاریخ را به نقطهٔ عطف رساند</p><p>پس از دیدن دستاوردهای سومر، پرسش مهمی با قوت رخ می‌نمایاند: راز تمدنی شگفت‌آور که هزاران سال پیش به‌صورت ناگهانی در سرزمین سومر رخ داد چه بود؟ <span class="pg">ص ۲۷</span> علم، موضوع نخستین تمدن انسانی را به سرانجام رسانده است: سومر از نظر دانشمندان مهد نخستین تمدن بوده و پیش از سومری‌ها هیچ تمدن و مدنیتی وجود نداشته است؛ با سومری‌ها تاریخ به نقطهٔ عطفی رسید تا زمین صورت دیگری از انسان را شاهد باشد که قبل از آن سابقه نداشت <span class="pg">ص ۲۷</span>.</p><blockquote>«قبل از سومری‌ها، قوانین و بنیان‌های تمدن وجود نداشت، مگر در قالب برخی از اشکال ابتدایی‌اش، آن هم به‌صورتی که تبلور چندانی نداشت یا به حد به بارآوردن نوعی تأثیرگذاری نرسیده بود»<span class="src">دربارهٔ پیش از سومر <span class="pg">ص ۲۷</span></span></blockquote><p>در نتیجه این جهش فرهنگی باید به‌گونه‌ای تفسیر شود که این ظهور ناگهانی و بدون سابقهٔ قبلی را در سرزمین بین‌النهرین توجیه کند. برای تفسیر آن دو تلاش توجیهی از سوی برخی دانشمندان دیده می‌شود که کتاب هر دو را بررسی و رد می‌کند و سپس تفسیر سوم، یعنی تفسیر دینی، را پیش می‌نهد <span class="pg">ص ۲۷–۲۸ و ۳۳–۳۴</span>.</p></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش 2</span><h2 class="sec-title">توجیه اول: تکامل تدریجی و پاسخ‌های کتاب به آن</h2><span class="pages">ص ۲۸–۳۲</span></div><p class="lede">سومری‌ها خودشان وارث دورهٔ طلایی پیشینیان بودند</p><p>توجیه اول تلاش برخی از خداناباوران برای بازگرداندن این جهش فرهنگی به عوامل طبیعی و تجربیات انباشته‌شدهٔ بشری است که در ابتدا به‌صورت ابتدایی و عقب‌مانده شروع شد و سپس آرام‌آرام تکامل یافت <span class="pg">ص ۲۸</span>. اما کتاب می‌گوید چیزی که دکتر طه باقر «انقلاب مهم» نامیده در پی یک تکامل تدریجی حاصل نشده است؛ تکامل در مراحل بعد از آن، در حرکت به‌سوی رسیدن به سطح بالنده‌ای از تمدن، حاصل شده است <span class="pg">ص ۲۸</span>. دو پژوهشگر روسی، کنستانتین ماتیوف و همکارش سازونوف، به‌صراحت بیان داشته‌اند که کشفیات باستان‌شناسی از وجود یک جهش فرهنگی ناگهانی در نیمهٔ دوم هزارهٔ چهارم قبل از میلاد صحبت می‌کنند <span class="pg">ص ۲۹</span>. در سطح زمین‌شناسی و باستان‌شناسی نیز هیچ نشانی از تکامل مرحله‌به‌مرحلهٔ پیش از سومر نیست، در حالی که چنین دستاوردهایی دست‌کم ده‌ها هزار سال وقت می‌خواست و باید داده‌های فراوانی بر جای می‌گذاشت <span class="pg">ص ۲۹</span>.</p><p>برخی از دستاوردهای سومری‌ها را نمی‌توان در ضمن سنت تکامل بشری گنجاند؛ مثل برخی معارف الهی و عالی‌ترین آرمان‌های اخلاقی که ژن‌های خودخواه و طبیعت غریزی انسان آن‌ها را برنمی‌تابند؛ آرمان‌های متعالی مثل ایثار و عدالت و ایثارگری بدون چشمداشت، که ورود مؤلفه‌های جدیدی در زندگی انسان سومری را تأکید می‌کند <span class="pg">ص ۲۹</span>. برخلاف فرض خداناباوران، طبق متون سومری خود سومری‌ها به‌صراحت بیان کرده‌اند فرهنگ و تمدن خود را از پیشینیان‌شان به ارث برده‌اند و تمدن‌شان ابتدا به ساکن ایجاد نشده است و آنان حتی تمدن پیشینیان خود را بسیار پیشرفته‌تر و متعالی‌تر می‌دانستند <span class="pg">ص ۲۹–۳۰</span>.</p><p>مثال آن حماسهٔ گیلگمش است که در آن به داستان طوفان و حضرت نوح (ع) پرداخته‌اند و حماسهٔ انمرکار و سرزمین ارته که در آن فرهنگ نیاکان خود را ستوده‌اند. دکتر کریمر توصیف سومری‌ها از دوران پیشینیان خود را نقل کرده و آن دوران را با صفت «طلایی» ستایش کرده است: در ادبیات سومری نخستین تصور انسان را از دوران طلایی شاهد هستیم <span class="pg">ص ۳۰</span>. کریمر تنها کسی نیست که اعتقاد سومری‌ها را مبنی بر وارث دورهٔ طلایی و تمدنی پیشرفته بودن نقل می‌کند؛ پژوهشگران دیگری هم چنین نکته‌ای را نقل کرده و افزوده‌اند <span class="pg">ص ۳۱</span>.</p><blockquote>«در نوشته‌هایی که به خط خودشان نوشته‌اند و به ما رسیده، اشاره شده است که آن‌ها تمدن، فرهنگ و علوم‌شان را از پیشینیان خود به ارث برده‌اند.»<span class="src">گواهی خود متون سومری <span class="pg">ص ۳۲</span></span></blockquote><p>نظر سومری‌ها دربارهٔ پیشینیان‌شان این بود که از اخلاق و علم فزون‌تری برخوردار بوده‌اند و مهم‌تر از همه، داستان کاملی پیش روی ما می‌گذارند و مجالی برای گمانه‌زنی ملحدان بر جای نمی‌گذارند؛ چرا که توضیح می‌دهند منشأ و مبدأ این علوم و تمدن و فرهنگ، صبغهٔ آسمانی و الهی دارد. بنابراین نمی‌توان تمدن سومری را تکامل‌یافته از فرهنگ ابتدایی پیش از خودش به شمار آورد و گمانه‌زنی‌هایی که در این خصوص گفته می‌شود صرفاً فرضیه‌هایی هستند که از نظر علمی ثابت نشده‌اند <span class="pg">ص ۳۲</span>.</p></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش 3</span><h2 class="sec-title">توجیه دوم: موجودات فضایی و نقد آن</h2><span class="pages">ص ۳۲–۳۳</span></div><p class="lede">فرضیهٔ زکریا سیچین و ناتوانی آن در برابر نقد علمی</p><p>توجیه دوم این است که برخی پژوهشگران به این دیدگاه متمایل شده‌اند که سومری‌ها محصول عملیات تلقیح هومو ارکتوس بوده‌اند که موجودات فضایی فرودآمده به زمین انجام دادند و نتیجهٔ آن تولد انسان خردمند، هوموساپینس، بود که توانست نخستین تمدن انسانی را در سرزمین سومر پایه‌ریزی کند؛ عامل جهش تمدنی سومری‌ها نیز داده‌هایی بوده که از سوی این مخلوقات فضایی به آنان رسیده بود <span class="pg">ص ۳۲–۳۳</span>.</p><p>ولی این فرضیه که پژوهشگر زکریا سیچین در کتاب خود «سیارهٔ دوازدهم» در سال ۱۹۷۶ م منتشر کرد، بر اساس داده‌ها و شواهدی برخاسته از مستندات غیرعلمی بود و نمی‌تواند به نقد علمی واردشده پاسخ بدهد؛ علاوه بر این‌که با حقایق علمی صریح، مثل داده‌های زیست‌شناسی تکاملی، منافات دارد. به این ترتیب این سؤال همچنان باقی می‌ماند: چگونه جهش فرهنگی و تمدنی برای سومری‌ها به‌شکل دفعی و ناگهانی رخ داد و چگونه آنان به این سطح از تفکر دینی، اخلاقی، علمی، سیاسی، صنعتی و کشاورزی رسیدند؟ <span class="pg">ص ۳۳</span></p><blockquote>«بنابراین سومریان (اکدیان) قومی هستند که تمدن آن‌ها که فرهنگی بسیار عالی و ممتاز است، به‌طور ناگهانی و بدون مقدمه پدیدار شده است.»<span class="src">نتیجهٔ بحث جهش فرهنگی <span class="pg">ص ۳۳</span></span></blockquote><p>این جهش آشکار تمدن و فرهنگ سومری‌ها شاهدی روشن بر واردشدن عنصر جدیدی در معادله است که باعث شد انسان از تعامل خودپرستانه و حیوانی ظالمانه، صرف‌نظر از برپایی تمدن مادی، به‌سمت تعامل اخلاقی، ایثارگری و انسانی متمایل شود <span class="pg">ص ۳۳</span>.</p></section><section id="t4"><div class="sec-head"><span class="sec-num">بخش 4</span><h2 class="sec-title">حقایق علمی و دینی، علت جهش فرهنگی را مشخص می‌کنند</h2><span class="pages">ص ۳۳–۳۹</span></div><p class="lede">ورود دین و نفس آدم (ع) و سلطنت فرودآمده از آسمان</p><p>علت منطقی که هم واقعیت‌های علمی و هم حقایق دینی برای تفسیر جهش حاصل‌شده در جنوب عراق تأیید می‌کنند، ورود «دین» و علم الهی است؛ تنها تفسیر منطقی که در تأیید یافته‌های باستان‌شناسی نیز هست، واردشدن دین در این معادله است و فقط تفسیر دینی می‌تواند این جهش تمدن را به‌گونه‌ای صحیح شرح دهد <span class="pg">ص ۳۳–۳۴</span>. وقتی نفس آدم (ع) به این جسم مادی که از لحاظ بیولوژیکی خودخواه است متصل شد، این نفس پاک ارزش‌های والای اخلاقی همچون ایثار را از طرف خداوند انتقال داد و سایر انسان‌ها نیز پذیرفتند و به‌وسیلهٔ ایثار، جنگ با خودخواهی را آغاز کردند <span class="pg">ص ۳۴</span>.</p><blockquote>«فقط تفسیر دینی می‌تواند این جهش تمدن را به‌گونه‌ای صحیح شرح دهد.»<span class="src">علت جهش فرهنگی <span class="pg">ص ۳۴</span></span></blockquote><p>از امام صادق (ع) در تفسیر سخن حق‌تعالی ﴿وَعَلَّمَ آدَمَ الْأَسْمَاءَ كُلَّهَا﴾ روایت شده است: یعنی زمین‌ها، کوه‌ها، شکاف‌ها و دره‌ها؛ سپس به فرش زیر پای خود نگریست و فرمود همین فرش نیز از چیزهایی بود که به او آموخت <span class="pg">ص ۳۵</span>.</p><p>متن دیگری می‌گوید پس از آن‌که سلطنت از آسمان نازل شد و تاج و تخت سلطنتی از آسمان به زمین فرود آمد، آیین‌های مذهبی و قوانین الهی را به سر حد کمال رساند و پنج شهر در جاهای پاکیزه بنا کرد و آن‌ها را کانون عبادت و پرستش قرار داد <span class="pg">ص ۳۷–۳۸</span>. این متن تأکید می‌کند قوانین الهی و تأسیس شهرها تنها بعد از فرودآمدن پادشاهی از آسمان به زمین حاصل شد و پیش از آن چیزی به نام شهرها و فرهنگ و تمدن وجود نداشت. این پادشاهی آسمانی، یعنی خلافت و جانشینی خداوند در زمینش، همان است که در متون سومری‌ها به مردانی معین با نام مشخص ـ مثل گیلگمش، دموزی و زیوسودرا ـ اعطا شده است <span class="pg">ص ۳۸</span>. پیش از آن، موجودات آن دوران باستانی نه چیزی از خوردن نان می‌دانستند و نه از پوشاندن بدن‌های خود با لباس؛ همچون گوسفندان از علف‌ها تغذیه می‌کردند و جز از آب گودال‌ها نمی‌آشامیدند <span class="pg">ص ۳۹</span>.</p></section><section id="t5"><div class="sec-head"><span class="sec-num">بخش 5</span><h2 class="sec-title">عبارت نمادین «سیاه‌سرها» در متون سومری</h2><span class="pages">ص ۳۹–۴۳</span></div><p class="lede">قضیهٔ سومری و حل آن با نیاکان آفریقایی و انتخاب آدم (ع)</p><p>آیا توصیف «سیاه‌سرها» می‌تواند اصل و ریشهٔ سومری‌ها را آشکار کند و افق راه‌حل را در برابر مسئله‌ای که به «قضیهٔ سومری‌ها» معروف است بگشاید؟ از زمان کشف زبان سومری‌ها همواره این پرسش وجود دارد که سومری‌ها چه کسانی بودند، از کجا آمده‌اند و خاستگاه آنان کجا بوده است؛ قضیه‌ای که بحث و جدال‌های بدون راه‌حل بسیار داشته و پژوهشگران آن را قضیه‌ای می‌دانند که ممکن نیست در کوتاه‌مدت راه‌حلی داشته باشد <span class="pg">ص ۳۹–۴۰</span>. هرکس متون سومری را بخواند می‌بیند توصیف سیاه‌سرها بسیار در آن‌ها تکرار می‌شود، ولی این قضیه نیز معمای دیگری برای باستان‌شناسان شکل داده که از ارائهٔ راه‌حل برایش ناتوان بوده‌اند <span class="pg">ص ۴۰</span>.</p><p>سید احمدالحسن توانسته است هر دو قضیه را به‌شکلی حل کند که هم متون دینی، هم متون سومری و هم داده‌های علمی را شامل می‌شود: سومریان از نیاکان خود با عنوان «سیاه‌سرها» یاد می‌کنند ـ «پس از آن‌که آن، انلیل، انکی و ننخرساج، سیاه‌سران را آفریدند» ـ چون نیاکان آنان از آفریقا آمده بودند و پوست سرشان سیاه بوده است <span class="pg">ص ۴۰–۴۱</span>. سلطنت از آسمان نازل شد، یعنی خلیفه و جانشین خدا بر زمین تعیین شد و مسئلهٔ انتخاب آدم و نخستین جانشین خدا در زمین بودن او مطلبی است که همهٔ ادیان به آن اقرار دارند <span class="pg">ص ۴۱</span>.</p><blockquote>«اکنون به‌روشنی مشخص شده است دلیلش این بوده که نیاکان آن‌ها از آفریقا آمده بودند و پوست سر‌شان سیاه بوده است.»<span class="src">حل معمای سیاه‌سرها <span class="pg">ص ۴۱</span></span></blockquote><p>موطن انسان عاقل یا هوموساپینس، پیش از آن‌که ده‌ها هزار سال قبل آفریقا را ترک و به سرزمین حاصلخیز مهاجرت کند، آفریقا بود و داده‌های علمی جدید آن را تأیید می‌کنند <span class="pg">ص ۴۱</span>. پس از طوفان بزرگ، درهٔ حاصلخیز از آب دریا پر شد و خلیج کنونی پدید آمد و نوح (زیوسودرا) با همراهانش در جنوب عراق فرود آمد و مستقر شد <span class="pg">ص ۴۲–۴۳</span>. ساکنان آن دره (خلیج کنونی) را می‌توان صاحبان اولین تمدن انسانی بر زمین به شمار آورد و جزئیات آن با شواهد دینی و علمی در کتاب «توهم بی‌خدایی» آمده است <span class="pg">ص ۴۳</span>.</p></section><section id="t6"><div class="sec-head"><span class="sec-num">بخش 6</span><h2 class="sec-title">پیامبران سومر و فهرست پادشاهان سومری</h2><span class="pages">ص ۴۳–۵۲</span></div><p class="lede">ادریس و نوح در میان پادشاهان و راز عمرهای طولانی</p><p>قطعاً دین و علم الهی در مسیر نخستین تمدن سومری وارد شد و عاملی برای جهش تمدنی سومری‌ها گردید <span class="pg">ص ۴۳</span>. در داستان دو پادشاه پیش از طوفان و کارهای آنان، شباهت کاملی با پیامبران خدا ادریس و نوح (ع) وجود دارد. شارل ویرلو در خصوص هفتمین پادشاه دانش‌آموختهٔ پیش از طوفان می‌گوید این پادشاه که خدایان به او علم و دانش دادند، بر اساس ترتیب وراثتی به اخنوخ یا ادریس می‌رسد که مرتبهٔ هفتم از سلسلهٔ آدم را تشکیل می‌داد؛ اخنوخ مخترع کتابت، مؤلف نخستین کتاب و بنیان‌گذار دانش ستارگان و سیارات شمرده شده و به نظر می‌رسد همان «ویدورانکی» سومری باشد <span class="pg">ص ۴۴</span>.</p><p>آخرین پادشاه پیش از طوفان طبق حماسهٔ آتراحاسیس «آتراحاسیس: ایجادکننده، بسیار خردمند» و طبق حماسهٔ گیلگمش «اوتناپیشتیم: ایجادکنندهٔ زندگی، جاودانه» و هم‌معنای سومری آن «زیوسودرا: دارای زندگی طولانی، جاودانه» است؛ یعنی نوح (ع) <span class="pg">ص ۴۶</span>. در خصوص انبیای خدا که در سومر بعد از طوفان بوده‌اند، می‌توان به ابراهیم (ع) اشاره کرد که زادگاهش شهر اور سومری بود؛ اور یکی از مهم‌ترین شهرهای باستانی سومر و پایتخت سرزمین سومر در سه دههٔ مختلف بوده و بسیار طبیعی است که ابراهیم و پدرانش با تولیدات ادبی سومری ارتباط داشته باشند و به‌هیچ‌وجه ناممکن نیست که او و افراد خانواده‌اش برخی سنت‌ها و دانش‌های سومری را به‌همراه خود به فلسطین برده باشند <span class="pg">ص ۴۶–۴۷</span>.</p><p>آنچه آدم و ادریس و نوح و ابراهیم (ع) میان اقوام خود گسترش داده بودند، همان چیزی بود که بعدها موسی و عیسی و محمد (ص) انجام دادند؛ چرا که همهٔ آنان انبیای خدا بوده‌اند و از یک سرچشمه تغذیه می‌شده‌اند و بسیاری از داستان‌ها و حماسه‌های سومری خبرهای غیبی هستند که در آینده محقق خواهند شد <span class="pg">ص ۴۷</span>. البته دست تحریف برخی متون و اعتقادات سومری را بی‌نصیب نگذاشت، چون تعالیم رسولان مدتی طولانی به‌صورت شفاهی منتقل می‌شد و پس از کشف نوشتن مدون گشت؛ ولی میراث آنان از حقیقت خالی نشد و تحریف همه‌چیز را در سیطرهٔ خود فرو نگرفت <span class="pg">ص ۴۷–۴۸</span>.</p><p>فهرست پادشاهان سومری برای پژوهشگران معضلی است، چون مدت حکومت‌ها بسیار طولانی است؛ مثلاً زیوسودرا ۳۶۰۰۰ سال حکومت کرد. آنان این سند را آمیزه‌ای از حقیقت و خیال می‌دانند و راه‌حل‌هایی پیشنهاد داده‌اند؛ از جمله این‌که سومری‌ها در اندازه‌گیری مدت حکمرانی برخی پادشاهان به‌دلیل الوهیت آنان مبالغه کرده‌اند یا روز را سال می‌نامیدند و بعدها هفته و بعدها ماه را سال نامیده‌اند <span class="pg">ص ۴۸–۴۹</span>. کتاب آیهٔ عمر نوح را می‌آورد: ﴿وَلَقَدْ أَرْسَلْنَا نُوحًا إِلَىٰ قَوْمِهِ فَلَبِثَ فِيهِمْ أَلْفَ سَنَةٍ إِلَّا خَمْسِينَ عَامًا فَأَخَذَهُمُ الطُّوفَانُ وَهُمْ ظَالِمُونَ﴾ (عنکبوت ۱۴)؛ یعنی «پس در میان آنان ۹۵۰ سال درنگ کرد» و خداناباوران به قرآن اشکال می‌گیرند <span class="pg">ص ۴۹</span>. سید احمدالحسن پاسخ داده است: نخست آن‌که هیچ اشکالی ندارد خداوند معجزاتی انجام دهد؛ و اساساً برخی از این‌ها معجزه نیستند، بلکه گزاره‌هایی هستند که فهم آن‌ها برای کسانی که زبان متکلم را نمی‌دانند دشوار است؛ زیرا کسانی که عوالم بالایی را نمی‌شناسند، زبان قرآن را نیز نمی‌دانند <span class="pg">ص ۴۹–۵۰</span>.</p><p>مثال او اتاقی است که انسانی در آن زندگی می‌کند و با خط‌کش طول میز را اندازه می‌گیرد؛ اگر اتاق و هرآنچه در آن است به‌صورت هم‌گون در همهٔ ابعاد به یک نسبت منبسط شوند، انسان درون سیستم تغییری را که شامل همهٔ سیستم باشد نمی‌تواند بسنجد. اگر زمان منبسط یا منقبض شود، ما که درون این جهان زندگی می‌کنیم هرگز نمی‌توانیم این تغییر را تشخیص بدهیم، اما ناظری بیرون از سیستم می‌تواند آن را اندازه‌گیری کند و ارقامی متفاوت ارائه دهد. پس اگر از ناظر خارجی، مثل خداوند یا فرشتگان، در خصوص عمر نوح (ع) و قومش سؤال کنید، عددی می‌دهند که با اندازه‌گیری شما در داخل سیستم متفاوت خواهد بود <span class="pg">ص ۵۰–۵۲</span>. این پاسخ را می‌توان به فهرست پادشاهان سومری نیز گسترش داد، به شرط آن‌که مضمون آن دینی بوده باشد؛ و آسمان نخستین پادشاه انسانی را منصوب کرد که با آدم (ع)، نخستین خلیفهٔ خدا در زمین، همخوانی دارد و به نواده‌اش زیوسودرا، یعنی نوح (ع)، اشاره می‌کند <span class="pg">ص ۵۲</span>؛ و شتاب برخی پژوهشگران برای اسطوره و خرافه خواندن هر متن سومری که از فهم آن ناتوان‌اند، فقط به‌سبب ناآگاهی و سوءبرداشت آنان بوده است <span class="pg">ص ۵۲</span>.</p></section><section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ol><li>سومر مهد نخستین تمدن است و پیش از سومری‌ها تمدن و مدنیتی وجود نداشت <span class="pg">ص ۲۷</span></li><li>جهش فرهنگی سومر ناگهانی بود و «انقلاب مهم» در پی تکامل تدریجی حاصل نشده است <span class="pg">ص ۲۸–۲۹</span></li><li>سومری‌ها فرهنگ خود را از پیشینیانشان به ارث برده و خود را وارث دورهٔ طلایی آنان می‌دانستند و منشأ آن را آسمانی می‌گفتند <span class="pg">ص ۳۰–۳۲</span></li><li>فرضیهٔ موجودات فضایی زکریا سیچین غیرعلمی است و با زیست‌شناسی تکاملی منافات دارد <span class="pg">ص ۳۳</span></li><li>فقط تفسیر دینی جهش تمدن را درست شرح می‌دهد: ورود دین و نفس آدم (ع) به معادله <span class="pg">ص ۳۴</span></li><li>سلطنت از آسمان نازل شد؛ یعنی خلیفهٔ خدا بر زمین تعیین شد و شهرها و قوانین الهی پس از آن پدید آمدند <span class="pg">ص ۳۸ و ۴۱</span></li><li>سیاه‌سرها نیاکان آفریقایی سومری‌ها بودند و موطن نخستین انسان خردمند آفریقا بود <span class="pg">ص ۴۱–۴۲</span></li><li>ادریس هفتمین پادشاه پیش از طوفان، نوح آخرین پادشاه پیش از طوفان، و ابراهیم (ع) زادهٔ اور سومری بودند <span class="pg">ص ۴۴–۴۷</span></li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><div class="quiz" id="quizBox"><div class="q" data-right="1"><p class="qt">1. از نظر کتاب، علت منطقی جهش فرهنگی سومر چیست؟</p><div class="opts"><button type="button" class="opt">تکامل تدریجی ابزارها</button><button type="button" class="opt">ورود دین و علم الهی</button><button type="button" class="opt">فرود موجودات فضایی</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">2. سومری‌ها فرهنگ و تمدن خود را از چه کسانی به ارث برده می‌دانستند؟</p><div class="opts"><button type="button" class="opt">از بابلی‌ها</button><button type="button" class="opt">از پیشینیانشان؛ خود را وارث دورهٔ طلایی آنان می‌دانستند</button><button type="button" class="opt">از مصری‌ها</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">3. «سیاه‌سرها» در حلّی که سید احمدالحسن ارائه کرده چه کسانی بودند؟</p><div class="opts"><button type="button" class="opt">پادشاهان لاگاش</button><button type="button" class="opt">نیاکان سومری‌ها که از آفریقا آمده بودند</button><button type="button" class="opt">کاهنان معبد نفر</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">4. هفتمین پادشاه پیش از طوفان با کدام پیامبر شباهت کامل دارد؟</p><div class="opts"><button type="button" class="opt">ادریس (ع)</button><button type="button" class="opt">ابراهیم (ع)</button><button type="button" class="opt">موسی (ع)</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">5. پاسخ کتاب به عمرهای طولانی فهرست پادشاهان چیست؟</p><div class="opts"><button type="button" class="opt">اشتباه کاتبان سومری</button><button type="button" class="opt">تفاوت اندازه‌گیری ناظر بیرون از سیستم با انسان درون آن</button><button type="button" class="opt">سال را روز می‌نامیدند</button></div><p class="fb"></p></div><p id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه‌نامه</span><h2 class="sec-title">واژه‌نامهٔ این درس</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۲۷–۲۹</span><b>جهش فرهنگی</b><p>ظهور ناگهانی و بدون مقدمهٔ تمدن عالی سومری در نیمهٔ دوم هزارهٔ چهارم پیش از میلاد</p></div><div class="term"><span class="p">ص ۳۰–۳۱</span><b>دورهٔ طلایی</b><p>دوران پیشینیان سومری‌ها که آنان خود را وارث آن می‌دانستند</p></div><div class="term"><span class="p">ص ۴۱</span><b>سیاه‌سرها</b><p>نیاکان سومری‌ها که از آفریقا آمده بودند و پوست سرشان سیاه بود</p></div><div class="term"><span class="p">ص ۳۹–۴۰</span><b>قضیهٔ سومری</b><p>پرسش پژوهشگران دربارهٔ اصل و خاستگاه سومری‌ها که راه‌حل کوتاه‌مدتی برایش نمی‌دیدند</p></div><div class="term"><span class="p">ص ۳۸</span><b>سلطنت آسمانی</b><p>خلافت و جانشینی خداوند در زمین که به مردانی معین اعطا شد</p></div><div class="term"><span class="p">ص ۴۴</span><b>ویدورانکی</b><p>هفتمین پادشاه پیش از طوفان، که به نظر می‌رسد همان اخنوخ یا ادریس (ع) باشد</p></div><div class="term"><span class="p">ص ۴۶</span><b>زیوسودرا</b><p>آخرین پادشاه پیش از طوفان، دارای زندگی طولانی؛ همان نوح (ع)</p></div><div class="term"><span class="p">ص ۴۶</span><b>اور</b><p>شهر سومری زادگاه ابراهیم (ع) و پایتخت سومر در سه دههٔ مختلف</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «اسراری از سومر» نوشتهٔ دکتر علاء سالم، پژوهشی تطبیقی میان دو دیدگاه، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، سلسله پژوهش‌های تخصصی ـ شمارهٔ ۶، چاپ اول ۱۴۰۰، ۲۰۱ صفحه؛ صفحات این درس: ۲۷ تا ۵۲.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پاورقی‌های مهم کتاب در متن گنجانده شده است.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script><script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>

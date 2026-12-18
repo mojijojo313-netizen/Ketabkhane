@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>تحقیقی در دلایل تقلید — بخش 7: از منظر چهارم و پنجم و مخلص کلام</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero" id="map">
+<span class="kicker">تحقیقی در دلایل تقلید · دکتر علا سالم</span>
+<h1>تحقیقی در دلایل تقلید — بخش 7: از منظر چهارم و پنجم و مخلص کلام</h1>
+<p class="bookline">تدریس کتاب <b>«تحقیقی در دلایل تقلید»</b> نوشتهٔ <b>دکتر علا سالم</b>، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، چاپ اول ۱۴۰۰</p>
+<div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>دلایل تقلید باید قطعی و محکم و یقین‌آور باشند، ولی در حقیقت چیزی بیش از استدلالی مبتنی بر امور متشابه نیستند و مطالبهٔ سید احمدالحسن برای دلیل شرعی قطعی‌الصدور و قطعی‌الدلاله یا عقلی تام بر وجوب تقلید از غیرمعصوم همچنان پابرجاست. <span class="pg">ص ۱۲۶–۱۲۷</span></b></p>
+<p>این درس روی <b>سه پایه</b> ساخته شده است:</p>
+<p>1. تقلید در زمانی بسیار نزدیک راه خود را به کتاب‌های فقهی شیعه باز کرد و یزدی آن را مسئلهٔ اول فقه قرار داد <span class="pg">ص ۱۱۵–۱۱۶</span></p>
+<p>2. فتواهای ازدواج و نسب نشان می‌دهد مردم با تقلید احکام واقعی خداوند را به دست نمی‌آورند <span class="pg">ص ۱۱۶–۱۱۹</span></p>
+<p>3. اصل و اساس دین خلیفه و جانشین خداوند است و شناخت امام همان دین خداست <span class="pg">ص ۱۲۰</span></p></div>
+<div class="meta"><span class="chip">صفحات درس: <b>۱۱۶ تا ۱۲۷</b></span><span class="chip">تعداد بخش‌ها: <b>4</b></span><span class="chip">کتاب: <b>تحقیقی در دلایل تقلید</b></span><span class="chip">نویسنده: <b>دکتر علا سالم</b></span></div>
+<nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">1) پیدایش تقلید در کتاب‌های فقهی</a><a href="#t2">2) از منظر چهارم: آیا مردم احکام واقعی را به دست آوردند؟</a><a href="#t3">3) از منظر پنجم: اصل دین خلیفهٔ خداوند است</a><a href="#t4">4) مخلص کلام</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+</header>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش 1</span><h2 class="sec-title">پیدایش تقلید در کتاب‌های فقهی</h2><span class="pages">ص ۱۱۶</span></div><p class="lede">از یاد محدود قرن سیزدهم تا مسئلهٔ اول عروة الوثقی</p><p>در قرن سیزدهم هجری تنها یاد محدودی از موضوع تقلید در برخی رساله‌های فقهی در حین درگیری اصولی و اخباری به میان آمده بود، پس از آن جهشی صورت گرفت تا اولین مسئلهٔ فقهی به دست سید کاظم یزدی متوفای ۱۳۳۷ قمری مطرح شد، کسی که کتاب‌های فقهی را به روش رساله‌های عملی فقهی شناخته‌شدهٔ امروز آغاز و افتتاح کرد و اولین کسی بود که رساله‌اش موسوم به «عروة الوثقی» را با واجب‌بودن اجتهاد و تقلید آغاز کرد و آن را مسئلهٔ شمارهٔ یک در فقه شیعی قرار داد. شیخ علی خازم هنگام ذکر کتاب‌های فقهی و باب‌هایش می‌گوید کتاب اجتهاد و تقلید تنها در روزگار اخیر به فقه ملحق شده، آنجا که در اصول فقه از آن بحث به میان می‌آمد. افراد پس از یزدی پا جای پای او گذاشتند و رسالهٔ فقهی یزدی محور اجتهاد و سپس توضیحات مجتهدان پس از او تا به امروز شده است. <span class="pg">ص ۱۱۶</span></p>
+<blockquote>«این کتاب تنها در روزگار اخیر به فقه ملحق شده است؛ آنجا که در اصول فقه، از آن بحث به میان می‌آمد»<span class="src">ص ۱۱۶</span></blockquote></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش 2</span><h2 class="sec-title">از منظر چهارم: آیا مردم احکام واقعی را به دست آوردند؟</h2><span class="pages">ص ۱۱۶–۱۱۹</span></div><p class="lede">ازدواج و نسب و فتواهای متضاد</p><p>آنان می‌گویند مکلف برای به‌دست‌آوردن احکام خداوند باید تقلید کند و این توجیه را برای مردم بیچاره به‌شکلی فریبگونه مطرح کردند و مردم نیز تقلید کردند، ولی آیا آنان در عمل احکام واقعی خداوند را به دست آوردند؟ وضعیت در مسائل ازدواج و اموال نیز همین منوال است؛ در خصوص معامله‌ای یکسان یکی از مجتهدان آن را شرعی و مال حاصل از آن را حلال می‌داند و دیگری آن را ربای حرام و مال حاصل را حرام می‌داند. پاسخ حیدری این است مشهور در نظر فقهای شیعه حرام‌بودن ازدواج به‌شکل ابدی است بی‌آن‌که میان آگاهی و ناآگاهی به حرام‌بودن تفاوتی باشد و فتوا‌دهنده با احتیاط واجب دلیلی نیافته که بر حرام‌بودن اعتماد کند ولی نمی‌تواند به جایز بودن فتوا بدهد، چرا که توجیه‌هایی نزد او هست که مهم‌ترینشان مشهور‌بودن فتوای حرام‌بودن است و برخی فقها ازدواج را در این حالت حرام نمی‌دانند، بنابراین اگر کسی از فتوا‌دهندهٔ جایز بودن تقلید می‌کند مسئله روشن است و اگر از قائل به حرام‌بودن ابدی تقلید می‌کند عقد پس از طلاق حرام است و اگر از قائل به حرام‌بودن به‌شکل احتیاط واجب تقلید می‌کند می‌تواند به یکی از فقهای زندهٔ اجازه‌دهنده مراجعه کند.</p>
+<p>روشن است این عمل طبق نظر برخی مجتهدان زنای حرام است و فرزندان به‌وجودآمده فرزندان زنا محسوب می‌شوند و همین عمل طبق نظر برخی دیگر حلال و شرعی است و فرزندان نیز شرعی هستند؛ پرسش این است خداوند در این کار چه حکمی دارد، آیا زناست یا در نظر خداوند حلال است و فرزندان فرزند زنا یا حرام هستند یا تولدشان پاک و شرعی است؟ هر دو گروه مجتهدان بدون علم و آگاهی پاسخ می‌دهند. همین کاری که به نظر سیستانی حلال است به نظر مجتهدی دیگر حرام است؛ یکی مادر فرزند را کسی می‌داند که کودک در رحمش رشد کرده و او را متولد کرده و دیگری مادر را صاحب تخمک می‌داند و وضعیت زن به‌دنیاآورنده را مانند زن شیردهنده‌ای می‌داند که فقط استحقاق اجرت دارد نه چیزی دیگر و عدهٔ سومی آن را آزاد می‌گذارند و نظرشان این است فرزند بیچاره باید احتیاط کند و هر کدام از دو زن را مادر خود بداند و احتیاطاً پسران و دختران هر کدام برادر و خواهران او هستند و اگر کار به ارث و دیگر حقوق برسد چه بسا اصحاب رساله‌های عملیه شایسته باشد به فکر نوشتن رسالهٔ عملیهٔ احتیاطی مخصوصی بیفتند تا مشکلاتش حل‌وفصل شود و مثال‌های بسیار دیگری هست که جمع‌آوری‌شان نیازمند مجموعه‌ای چندجلدی است.</p>
+<blockquote>«پس این عذر شما کجا رفت؟ و این احکام خداوند که به آن‌ها عطا کردید کجاست؟!»<span class="src">ص ۱۱۹</span></blockquote>
+<p>آیا واجب‌کردن تقلید مورد ادعا بر مردم به این دلیل نبوده که مردم احکام خداوند را به دست بیاورند، آن‌گونه که آنان را در این پندار افکنده‌اید، پس این عذر کجا رفت و احکام خداوند که به آنان عطا کردید کجاست؟ امیرالمؤمنین (ع) می‌فرماید اگر به یکی از مطالب پیچیده و مشکل دچار شود نظریات پوچی برای آن بافته و آماده می‌کند و سپس حکم قطعی می‌دهد و شبهه‌بافی‌اش همچون تاربافتن عنکبوت است و نمی‌داند درست رفته یا اشتباه کرده و نمی‌پندارد در آنچه او منکر شده دانشی باشد و نداند در پس آنچه به آن دست یافته روش درستی وجود داشته باشد و اگر چیزی را به چیزی دیگر قیاس کند نظر خویش را تکذیب نکند و اگر مطلبی بر او تاریک باشد به‌سبب نادانی‌ای که در خود سراغ دارد آن را بپوشاند تا مبادا به او بگویند نمی‌داند، سپس گستاخی کرده حکم صادر نماید و او کلید تاریکی‌هاست و شبهه‌ها را بسیار مرتکب شود و در نادانی‌ها کورکورانه گام بردارد و از آنچه نداند پوزش نخواهد تا سالم بماند و در دانش ریشه‌دار و قاطع نیست تا بهره‌ای برد و روایات را پراکنده کند و بر باد دهد آن‌گونه که گیاهان خشک را بر باد دهند و میراث‌های به‌ناحق‌رفته از او گریان و خون‌های به‌ناحق‌ریخته از ستم او در شیون‌اند و زناشویی حرام به حکم او حلال و زناشویی حلال به حکم او حرام گردد و برای پاسخ به مسائلی که بر او وارد می‌شود سرشار نیست و برای ریاستی که به دارا بودن دانش راستین ادعا می‌کند شایستگی ندارد.</p></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش 3</span><h2 class="sec-title">از منظر پنجم: اصل دین خلیفهٔ خداوند است</h2><span class="pages">ص ۱۲۰–۱۲۵</span></div><p class="lede">غیبت و فراموشی امام در عقیدهٔ تقلید</p><p>اصل و اساس دین خلیفه و جانشین خداوند است؛ امام صادق (ع) به مفضل بن عمر می‌فرماید سپس به تو خبر می‌دهم دین و اصل دین یک مرد است و آن مرد همان یقین و همان ایمان است و او امام امت خویش و امام اهل زمانش است و کسی که آن امام را بشناسد خدا را شناخته و کسی که او را انکار کند خدا و دینش را انکار کرده و هرکه به او جاهل باشد به خدا و دین و حدود و شرایع او جاهل است و غیر از امام کسی آن‌ها را نمی‌شناسد و این‌چنین جاری شد که شناخت این مردان همان دین خداست.</p>
+<p>از ابوبصیر از امام صادق (ع) روایت شده قائم (ع) خروج نمی‌کند تا حلقه کامل شود و در پاسخ حلقه با چند نفر کامل می‌شود فرمود ده‌هزار نفر که جبرئیل در سمت راستش است و میکائیل در سمت چپش، سپس پرچم را برمی‌افرازد و به حرکت درمی‌آورد و کسی در مشرق و مغرب نمی‌ماند مگر این‌که او را لعنت می‌کند و این همان پرچم رسول خدا (ص) است که جبرئیل در روز بدر فروفرستاد.</p>
+<blockquote>«نه در امرش تعقل می‌کنید و نه از اولیایش می‌پذیرید. حکمتی است بالغه؛ ولی انذار‌ها برای قومی که ایمان ندارند سودی ندارد»<span class="src">ص ۱۲۲</span></blockquote>
+<p>محمد بن عبدالله بن جعفر حمیری می‌گوید پس از پرسش‌هایی توقیعی از ناحیهٔ مقدسه آمد که نه در امرش تعقل می‌کنید و نه از اولیایش می‌پذیرید، حکمتی است بالغه ولی انذارها برای قومی که ایمان ندارند سودی ندارد.</p>
+<p>از معلی بن خنیس نقل شده امام صادق (ع) در نامه‌ای فرمود جز این نیست که قرآن مثل‌هایی برای اهل دانش است و نه هیچ کس دیگر، برای گروهی که قرآن را آنچنان که شایسته‌اش است تلاوت می‌کنند و آنان کسانی هستند که به قرآن ایمان می‌آورند و آن را می‌شناسند، اما بر غیر آنان قرآن سخت و مشکل و از دسترس دل‌هایشان به‌دور است و رسول خدا (ص) فرموده هیچ‌چیزی به اندازهٔ تفسیر قرآن دورتر از دل‌های مردان نیست و در این خصوص همهٔ مخلوقات جز آن‌که خداوند بخواهد سرگردان‌اند و جز این نیست خدا با پوشاندن مطالب قرآن خواسته مردم به باب و راه او برسند و او را بپرستند و از راه قرآن به فرمانبرداری از برپادارندگان کتاب و گویندگان فرمان او برسند و آنچه از قرآن که به فهمش نیازمندند از آنان جویا شوند نه از خود و فرمود حال آن‌که اگر در آن به پیامبر و اولواالامرشان رجوع می‌کردند حقیقت امر را از آنان درمی‌یافتند، ولی از غیر آنان هرگز آن را نمی‌فهمند و فهمیدی همهٔ مردم اولیای امر باشند شدنی نیست، چرا که در این صورت کسی را که به او فرمان می‌دهند و کسی را که امر و نهی خدا را به او می‌رسانند نخواهند یافت، پس خداوند اولیا را خواص قرار داد تا دیگران به آن‌ها اقتدا کنند و هشدار می‌دهم از این‌که قرآن را با رأی و نظر خودت بخوانی، چرا که مردم در دانش آن مانند سایر مسائل مشترک و هم‌گون نیستند و بر تأویل آن توانایی ندارند مگر از مرز و راهی که خدا برای آن قرار داده است.</p>
+<p>اگر در آن روزگار غفلتی که هنوز کاملاً فراگیر نشده بود عرصه‌ای هرچند اندک برای ظهور برخی توقیعات باقی گذارده بود، در دوران اخیر غیبت و با به‌وجودآمدن عقیدهٔ تقلید از مجتهدان و برگرفتن نظرات و گمان‌ها و حتی اوهامشان به‌عنوان دین هرآنچه به امام مهدی (ع) اختصاص دارد و هرچه در نهایت به او ارتباط پیدا می‌کند بر زمین افکنده شد و در اذهان و دل‌های مردم از آن حضرت جز اسمی و شاید جز بر سرنهادن دست هنگام یاد ایشان باقی نماند، به‌خصوص پس از این‌که آنان خود را نایبان آن حضرت و جانشین او معرفی کردند و قاعده‌هایی دارند که به‌واسطهٔ آن‌ها مسائل زندگی منتظران بیچاره را در تمام جوانب دین حل می‌کند، حتی چه بسا اغلب ما از برخی آنان شنیده باشیم می‌گویند ما قواعدی در دست داریم که از طریق آن‌ها می‌توانیم احکامی به مردم بدهیم که کارهایشان را میسر سازد، حتی اگر غیبت امام هزاران یا میلیون‌ها سال به طول انجامد.</p>
+<p>این‌چنین امت فریب خوردند و دل‌هایشان اندک‌اندک ربوده شد و پدر حقیقی خود را فراموش کردند و دل‌ها مرد و دیگر هیچ احساس نیازی به امام باقی نماند، رهبری دینی موجود است و تقلید از او واجب و حتی عقیده است، همان‌طور که اخیراً به واجب‌بودن برگزیدن رهبر سیاسی رسیده‌اند و معلوم نیست آیا عرصه‌ای باقی مانده آنان با اوهام و خیالاتشان پر نکرده و رها نکرده باشند تا زیانکاری و کوتاهی مردم را به امام غایب‌شده‌ای بفهماند و یادآور شود به پروردگار مهربانشان پناه ببرند و تضرع کنند تا امام‌شان را برایشان بازگرداند و رضایت و خشنودی او را برایشان بخواهد.</p></section><section id="t4"><div class="sec-head"><span class="sec-num">بخش 4</span><h2 class="sec-title">مخلص کلام</h2><span class="pages">ص ۱۲۶–۱۲۷</span></div><p class="lede">استدلال بر متشابهات و مطالبهٔ پابرجا</p><p>خداوند می‌فرماید اوست کسی که این کتاب را بر تو نازل کرد، برخی از آن آیات محکم است و آن‌ها اساس کتاب‌اند و برخی دیگر متشابهات‌اند، اما کسانی که در دل‌هایشان انحراف است برای فتنه‌جویی و طلب تأویل آن به دلخواه خود از متشابه آن پیروی می‌کنند، با آن‌که تأویلش را جز خدا و ریشه‌داران در دانش کسی نمی‌داند و آنان که می‌گویند ما بدان ایمان آوردیم همه از جانب پروردگار ماست و جز خردمندان کسی متذکر نمی‌شود. در آنچه تقدیم شد به سخنان سید کمال حیدری و دفترش در استدلال بر وجوب تقلید از مجتهد پرداختیم، چه از نظر شرعی و چه عقلی که دلایل دیگر مجتهدان نیز است، دلایلی که باید قطعی و محکم باشند و در اثبات خواستهٔ موردنظر یقین‌آور، ولی در حقیقت چیزی بیش از استدلالی مبتنی بر امور متشابه ندیدیم، استدلالی که شخص دانای به استدلال علمی از بیانش دوری می‌کند. فرد منصف اگر گفته‌ها و پاسخ به کلام حیدری را بخواند می‌بیند در غالب اوقات وارد نقض‌کردن استدلال او نشدم، بلکه تمام کاری که انجام دادم باطل‌کردن استدلال او با سخن دیگر مجتهدان بود، یعنی طبق تعبیر خود حیدری همان اهل اختصاص داده‌شده، زیرا اعتقاد دارم برای پذیرفتن کسانی که تاکنون فریب او را خورده‌اند این روشی سهل‌الوصول‌تر است و حکم نهایی را به خوانندهٔ منصف واگذار می‌کنم تا خودش توصیف شایسته‌ای برای دلایل تقلید، آن‌گونه که حیدری آن را چنین نام نهاده، ارائه دهد. <span class="pg">ص ۱۲۶–۱۲۷</span></p>
+<blockquote>«حقیقتی که همیشه پابرجا است، همان مطالبهٔ سید احمدالحسن (ع) از اینان است. ارائهٔ دلیل شرعی قطعی (الصدور و الدلاله) یا عقلی تام و کامل، بر وجوب عقیدهٔ تقلید از غیرمعصوم»<span class="src">ص ۱۲۷</span></blockquote>
+<p>ولی حقیقتی که همیشه پابرجاست همان مطالبهٔ سید احمدالحسن (ع) از اینان است، ارائهٔ دلیل شرعی قطعی‌الصدور و قطعی‌الدلاله یا عقلی تام و کامل بر وجوب عقیدهٔ تقلید از غیرمعصوم و آیا پس از دانستن وضعیت سید حیدری شخص دیگری برای بیان دلیل قدم پیش می‌گذارد؟ از خداوند خواستار هدایت همه هستم و الحمدلله رب العالمین و صلی الله علی محمد و آل‌محمد الائمة و المهدیین و سلم تسلیما کثیرا. <span class="pg">ص ۱۲۷</span></p></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div>
+<div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ol><li>یزدی اجتهاد و تقلید را مسئلهٔ اول فقه شیعی در عروة الوثقی قرار داد <span class="pg">ص ۱۱۶</span></li><li>در ازدواج پس از زنا با محصنه فتواها از حرمت ابدی تا جواز گوناگون است <span class="pg">ص ۱۱۷–۱۱۸</span></li><li>در تلقیح و مادر فرزند نیز فتواها متضاد است <span class="pg">ص ۱۱۸–۱۱۹</span></li><li>اصل و اساس دین خلیفهٔ خداوند و شناخت امام همان دین خداست <span class="pg">ص ۱۲۰</span></li><li>حلقهٔ قائم با ده‌هزار نفر کامل می‌شود و با ۳۱۳ یار نزدیک ۱۰۳۱۳ نفر است <span class="pg">ص ۱۲۱</span></li><li>توقیع‌های غیبت صغری ۵۲ توقیع در نزدیک هفتاد سال بوده است <span class="pg">ص ۱۲۲</span></li><li>عقیدهٔ تقلید احساس نیاز به امام را از دل‌های مردم برده است <span class="pg">ص ۱۲۴–۱۲۵</span></li><li>مطالبهٔ دلیل قطعی بر وجوب تقلید همچنان پابرجاست <span class="pg">ص ۱۲۷</span></li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div>
+<p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p>
+<div class="quiz" id="quizBox"><div class="q" data-right="1"><p class="qt">1. چه کسی اجتهاد و تقلید را مسئلهٔ اول فقه قرار داد؟</p><div class="opts"><button type="button" class="opt">شیخ صدوق</button><button type="button" class="opt">سید کاظم یزدی در عروة الوثقی</button><button type="button" class="opt">شیخ طوسی</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">2. اصل و اساس دین از نظر امام صادق (ع) چیست؟</p><div class="opts"><button type="button" class="opt">تقلید از مجتهد</button><button type="button" class="opt">خلیفه و جانشین خداوند و امام اهل زمان</button><button type="button" class="opt">رسالهٔ عملیه</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">3. حلقهٔ قائم با چند نفر کامل می‌شود؟</p><div class="opts"><button type="button" class="opt">۳۱۳ نفر</button><button type="button" class="opt">ده‌هزار نفر</button><button type="button" class="opt">هفتاد میلیون نفر</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">4. توقیع‌های غیبت صغری چند توقیع جمع‌آوری شده است؟</p><div class="opts"><button type="button" class="opt">۵۲ توقیع</button><button type="button" class="opt">۳۱۳ توقیع</button><button type="button" class="opt">ده‌هزار توقیع</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">5. مخلص کلام کتاب چیست؟</p><div class="opts"><button type="button" class="opt">دلایل تقلید قطعی است</button><button type="button" class="opt">دلایل تقلید استدلالی بر متشابهات است و مطالبهٔ دلیل قطعی پابرجاست</button><button type="button" class="opt">تقلید مستحب است</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div>
+<input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه">
+<div class="gloss" id="glossList"><div class="term"><span class="p">ص ۱۱۶</span><b>عروة الوثقی</b><p>رسالهٔ سید کاظم یزدی آغازشده با اجتهاد و تقلید</p></div><div class="term"><span class="p">ص ۱۱۷</span><b>احتیاط واجب</b><p>فتوایی بدون دلیل اعتمادکردنی بر حرام‌بودن</p></div><div class="term"><span class="p">ص ۱۱۷</span><b>محصنه</b><p>زن شوهردار در مسئلهٔ ازدواج پس از زنا</p></div><div class="term"><span class="p">ص ۱۲۰</span><b>اصل دین</b><p>یک مرد که امام امت و اهل زمانش است</p></div><div class="term"><span class="p">ص ۱۲۱</span><b>حلقه</b><p>ده‌هزار نفر لازم برای خروج قائم (ع)</p></div><div class="term"><span class="p">ص ۱۲۱</span><b>مغیب</b><p>پنهان‌شده؛ امام مهدی (ع) خودش منتظر است</p></div><div class="term"><span class="p">ص ۱۲۲</span><b>توقیع</b><p>نوشتارهای ناحیهٔ مقدسه در غیبت صغری</p></div><div class="term"><span class="p">ص ۱۲۶</span><b>راسخون در علم</b><p>ریشه‌داران در دانش که تأویل متشابه را می‌دانند</p></div></div>
+<p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «تحقیقی در دلایل تقلید» نوشتهٔ دکتر علا سالم، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، چاپ اول ۱۴۰۰، ۱۲۷ صفحه؛ صفحات این درس: ۱۱۶ تا ۱۲۷.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پاورقی‌های مهم کتاب در متن گنجانده شده است.</p></footer>
+</div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script>
+<script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body>
+</html>

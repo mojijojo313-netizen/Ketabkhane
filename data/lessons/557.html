@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>هم‌جنس‌گرایی — بخش 6: سه پرسش تحریک جنسی، اختیاری‌بودن، سرمایه‌داری آزاد و نتایج پژوهش</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero" id="map">
+<span class="kicker">هم‌جنس‌گرایی · دکتر علا سالم</span>
+<h1>هم‌جنس‌گرایی — بخش 6: سه پرسش تحریک جنسی، اختیاری‌بودن، سرمایه‌داری آزاد و نتایج پژوهش</h1>
+<p class="bookline">تدریس کتاب <b>«هم‌جنس‌گرایی»</b> نوشتهٔ <b>دکتر علا سالم</b>، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، سلسله پژوهش‌های تخصصی شمارهٔ ۴، چاپ اول ۱۳۹۹</p>
+<div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>هدف طبیعی از تحریک جنسی در مرد یا زن، تماس جنسی میان مذکر و مؤنث با هدف باردارشدن و تولیدمثل است و هم‌جنس‌گرایی در مرد یا زن امری ناهنجار و انحراف از حالت طبیعی است که با تصمیم و انتخاب نادرست آن‌ها حاصل می‌شود. <span class="pg">ص ۹۰–۹۱</span></b></p>
+<p>این درس روی <b>سه پایه</b> ساخته شده است:</p>
+<p>1. تا امروز از نظر علمی ادعا نشده چیزی به‌صورت جبری هم‌جنس‌گراها را به رفتار هم‌جنس‌گرایانه سوق دهد، جز اراده و انتخاب خودشان <span class="pg">ص ۹۲</span></p>
+<p>2. سرمایه‌داری با جداکردن خانواده از استقلال اقتصادی و جنسیت از تولیدمثل، شرایط زندگی گرد تمایلات هم‌جنس را آفرید <span class="pg">ص ۹۸</span></p>
+<p>3. دانشمندان تا ۱۳ مارس ۲۰۱۹ به هیچ عامل ژنتیکی وراثتی برای هم‌جنس‌گرایی دست نیافته‌اند <span class="pg">ص ۱۰۱</span></p></div>
+<div class="meta"><span class="chip">صفحات درس: <b>۸۴ تا ۱۰۶</b></span><span class="chip">تعداد بخش‌ها: <b>5</b></span><span class="chip">کتاب: <b>هم‌جنس‌گرایی</b></span><span class="chip">نویسنده: <b>دکتر علا سالم</b></span></div>
+<nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">1) پرسش ۱ و ۲: پیشینیان و تحریک جنسی در مذکر</a><a href="#t2">2) پرسش ۳: تحریک جنسی در زن و خلاصهٔ حالت طبیعی</a><a href="#t3">3) هم‌جنس‌گرایی اختیاری است، نه جبری و از سر ناچاری</a><a href="#t4">4) تفکر سرمایه‌داری آزاد و هم‌جنس‌گرایی</a><a href="#t5">5) نتایج این پژوهش و منابع</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+</header>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش 1</span><h2 class="sec-title">پرسش ۱ و ۲: پیشینیان و تحریک جنسی در مذکر</h2><span class="pages">ص ۸۴–۸۹</span></div><p class="lede">از ماهی‌های ۳۸۰ میلیون سال پیش تا چهار مثال تحریک مرد</p><p>پرسش اول این است که آیا پیشینیان در میلیون‌ها سال قبل به رفتار جنسی می‌پرداختند؟ در سال ۲۰۱۴ مجلهٔ نیچر مقاله‌ای منتشر کرد که در آن فسیل‌شناس استرالیایی جان لانگ روشن ساخت اولین رابطهٔ ازدواج میان دو فرد در تاریخ میان دو موجود باستانی دریا صورت پذیرفته و ساده نبوده است؛ ماهی‌های ابتدایی برکه‌ها که میلیون‌ها سال پیش زندگی می‌کردند اولین موجوداتی بودند که چگونگی به‌دنیاآوردن فرزند از طریق ازدواج را شناختند و فرآیند زادوولد هنگامی صورت می‌پذیرفت که مذکر و مؤنث در کنار یکدیگر قرار گرفته باشند. این شکل حیات بیش از ۳۸۰ میلیون سال قبل در جریان بوده و فسیل‌هایی در چین و استونی و اسکاتلند کشف شده و نیچر از کشف ماهیان مذکری با اندام‌های نرینگی مشخص و بیضه‌های طرح‌ریزی‌شده برای انتقال مایع منی از نر به ماده خبر داد. پس از صدها میلیون سال پیش فعالیت جنسی در پیشینیان، از هنگام شروعش در مهره‌داران، فرایند ازدواج میان مذکر و مؤنث بوده و این همان حالت کاملاً طبیعی روابط جنسی بیشتر حیوانات از جمله انسان است. <span class="pg">ص ۸۴–۸۵</span></p>
+<p>پرسش دوم چگونگی تحریک جنسی در حیوان مذکر است و به چهار مثال بسنده می‌شود. مثال اول هورمون تستوسترون، هورمون مردانه و مسئول اصلی خصوصیت‌های جنسی مذکر مثل اندام تناسلی و استخوان و عضلات و صدا و مو و تولید اسپرم و تمایل جنسی است که با افزایشش تمایل بیشتر می‌شود؛ هورمون‌های جنسی در سیطرهٔ تکامل‌اند و تستوسترون از ۵۰۰ میلیون سال پیش، قبل از مهره‌داران نخستین، از استروژن تکامل یافته و پیشینیان مذکر از آن برای ازدواج و تولیدمثل استفاده می‌کرده‌اند تا سازوکار به انسان رسید؛ پس تأثیر طبیعی تستوسترون تحریک مذکر برای فعالیت جنسی با مؤنث و حاصل‌شدن زادوولد است. <span class="pg">ص ۸۵–۸۶</span></p>
+<p>مثال دوم پشت و باسن ماده است که مذکر انسان را تحریک می‌کند، خصوصاً با انحنای ۴۵ درجه نسبت به ستون فقرات؛ پژوهش دانشگاه بیلکنت ترکیه رمز جذابیت را صددرصد بیولوژیکی و مرتبط با بارداری دانست و پژوهش دیلی میرور چربی بیشتر ران و باسن را با کودکان باهوش‌تر پیوند داد، زیرا چربی امگا ۳ به رشد مغز کمک می‌کند و نزدیک به هشتاد درصد دی‌هیدروآندروسترون مورد نیاز مغز کودک از چربی‌های مادر تأمین می‌شود؛ پس هدف طبیعی این تأثیر تحریک جنسی برای رابطه و فرزندآوری است. مثال سوم سینهٔ زن است؛ مذکر انسان تنها پستاندار جذب‌شونده به سینهٔ زنان و مادهٔ زن تنها پستانداری است که سینه‌اش در بلوغ صرف‌نظر از بارداری بزرگ می‌شود و به نظر لری یانگ تکامل سازوکار عصبی رابطهٔ مادر و کودک در شیرخواری را برای رابطهٔ دو همسر به کار گرفته است. مثال چهارم دهان زن با سلول‌های عصبی حسی فراوان است که از تغذیه به کلام و انتخاب شریک از راه بوسیدن تکامل یافت؛ دزموند موریس بوسیدن را تکامل‌یافته از غذادادن مادران نخستی به کودکان دانست و گوردن گالوپ آن را تبادل پیچیدهٔ اطلاعات برای تصمیم‌گیری دربارهٔ سازگاری با شریک وراثتی خواند؛ پس هدف طبیعی دهان و لب‌ها برگزیدن زن برای رابطه و تولیدمثل است. <span class="pg">ص ۸۶–۸۹</span></p>
+</section><section id="t2"><div class="sec-head"><span class="sec-num">بخش 2</span><h2 class="sec-title">پرسش ۳: تحریک جنسی در زن و خلاصهٔ حالت طبیعی</h2><span class="pages">ص ۸۹–۹۱</span></div><p class="lede">هورمون و نوازش؛ انحراف از روش نادرست تحریک</p><p>پرسش سوم چگونگی حاصل‌شدن تحریک جنسی در زن است و به دو نمونه بسنده می‌شود. مثال اول هورمون استروژن، هورمون زنانه و مسئول ارتقای خصوصیت‌های جنسی اصلی و ثانویهٔ زنان است؛ در زنان تستوسترون نیز به مقدار بسیار کمتر وجود دارد و میانگینش در زمان تخمک‌گذاری، تقریباً نیمهٔ ماه و بهترین وقت تلقیح و تولیدمثل، بیشتر می‌شود و این وضعیتی طبیعی است؛ هدف طبیعی هورمون جنسی ایجاد تمایل در زنان برای تماس با شریک مذکر و بارداری و تولیدمثل است. مثال دوم نوازش‌کردن است که از راه لمس مناطق معین بدن زن در ایجاد میل جنسی سهم دارد و هدف طبیعی‌اش تحریک زن برای رابطه و فرزندآوری است و بالارفتن میانگین هورمون در زمان نوازش با افزایش آن در تخمک‌گذاری منطبق می‌شود و مشابهش در حیوانات هم هست. <span class="pg">ص ۸۹–۹۰</span></p>
+<blockquote>«هدف طبیعی از تحریک جنسی در مرد یا زن، به‌دست‌آمدن تماس جنسی میان مذکر و مؤنث با هدف باردارشدن و تولیدمثل است»<span class="src">ص ۹۰</span></blockquote>
+<p>خلاصهٔ شش مثال چنین است: در مرد هورمون جنسی و باسن زن و سینهٔ زن و دهان زن برابر تحریک جنسی مرد است و در زن هورمون جنسی و نوازش‌کردن برابر تحریک جنسی زن؛ و این حالت طبیعی انسان و بیشتر حیوانات تولیدمثل‌کنندهٔ جنسی روی زمین است. ولی گاهی در مذکر یا مؤنث از راه انتخاب و به‌کارگیری روش نادرست تحریک، انحراف از حالت طبیعی حاصل می‌شود؛ مثلاً مرد به‌جای باسن و سینهٔ زن با باسن و سینهٔ مرد یا مانکن جنسی یا حیوان تحریک می‌شود و زن به‌جای لمس و نوازش مرد با نوازش بدن خودش یا مؤنث دیگر؛ هر دو حالت طبیعی و درست شمرده نمی‌شوند تا هدف طبیعی تحریک و تماس جنسی را محقق سازند، بلکه نادر و انحراف از وضعیت طبیعی‌اند. پس هم‌جنس‌گرایی در مرد یا زن امری ناهنجار و انحراف از حالت طبیعی است و با تصمیم و انتخاب نادرست آن‌ها حاصل می‌شود. <span class="pg">ص ۹۰–۹۱</span></p></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش 3</span><h2 class="sec-title">هم‌جنس‌گرایی اختیاری است، نه جبری و از سر ناچاری</h2><span class="pages">ص ۹۲–۹۵</span></div><p class="lede">انتخاب شخصی تابع هوس، بدون هیچ ناچاری</p><p>تا امروز از نظر علمی ادعا نشده چیزی به‌صورت جبری، و نه حتی در سطحی پایین‌تر از جبرگرایی، هم‌جنس‌گراها را به‌سوی رفتار هم‌جنس‌گرایانه سوق دهد، جز اراده و انتخاب خودشان. نه پژوهش‌ها و نه گروه‌های پژوهشی با دانشمندان تأییدکنندهٔ هم‌جنس‌گرایی در رأس آن‌ها توانسته‌اند علتی ژنتیکی کشف کنند و همین برای مردوددانستن اندیشهٔ حتمی‌بودن ژنتیکی از پایه کافی است؛ حتی با فرض دست‌یافتن به ژن فرضی، با وجود توانایی انسان برای رویارویی و نبرد با ژن‌ها و نابودکردن نقشه‌هایشان، چنین دستاوردی برای تقدیر حتمی‌شمردن هم‌جنس‌گرایی کافی نخواهد بود. داوکینز می‌گوید بگذارید بفهمیم ژن‌های خودخواه ما چه می‌کنند، زیرا در آن صورت امکان به‌هم‌ریختن برنامه‌هایشان و طرحی نو درانداختن پدید می‌آید. <span class="pg">ص ۹۲</span></p>
+<blockquote>«بگذارید بفهمیم ژن‌های خودخواه ما چه می‌کنند؛ زیرا در آن صورت است که دست‌کم این امکان به وجود می‌آید که برنامه‌های‌شان را به هم بریزیم و طرحی نو دراندازیم»<span class="src">ص ۹۲</span></blockquote>
+<p>سید احمدالحسن در «توهم بی‌خدایی» می‌فرماید ما به‌عنوان گونهٔ انسانی در عمل خودپرستی ژن‌ها را نابود ساخته‌ایم، زیرا اخلاق والا و ایثارگری مروجان انبیا و توصیهٔ ادیان الهی آن را در هم کوبیده است؛ خودخواهی ژنتیکی پسرم را برتر از پسر برادرم و مردم کشورم را برتر از دیگر کشورها می‌داند، اما پیامبران به نیکی به غریبه‌ها و ترجیح آنان بر خود توصیه کرده‌اند. نمونه‌اش علی (ع) و فاطمه (س) و فرزندانشان‌اند که پس از بخشیدن غذا به فقیران گرسنه ماندند و قرآن در آیات ۸ و ۹ سورهٔ انسان از خوراک‌دادن بینوا و یتیم و اسیر برای خشنودی خدا سخن گفته است؛ آنان دنبال شهرت و منفعت متقابل نبودند و کارشان آن‌قدر ارزشمند است که زیست‌شناس تکاملی ملحد باید محاسباتش را بازبینی کند، زیرا بیش از هزار سال پیش از زیست‌شناسان تکاملی بیماری خودپرستی ژنتیکی را تشخیص داده و درمانش را وضع کرده‌اند. <span class="pg">ص ۹۳–۹۴</span></p>
+<p>مسئله فقط اجتناب‌ناپذیر و اجباری‌نبودن هم‌جنس‌گرایی نیست، بلکه نمی‌توان آن را انتخابی طبیعی و سودمند شمرد، زیرا انحراف و ناهنجاری هم در سطح ژنتیکی و هم طبیعی است و اندیشهٔ ناچاربودن هم‌جنس‌گراها صحیح نیست و پایهٔ علمی ندارد. هم‌جنس‌گرایی رفتاری منحرف و غیرطبیعی و بی‌فایده است و اقدام مرد برای رابطه با مرد دیگر یا زن با زن دیگر یا با حیوان یا ابزار جنسی صرفاً انتخابی شخصی تابع هوس خود اوست و این عده انحراف از سازوکار طبیعت را فقط با خواست و ارادهٔ خود برگزیده‌اند، بدون مطلقاً هیچ ناچاری یا اجباری. دلیل این انتخاب اشتباه سه چیز مرتبط است: وسوسه‌های فریبنده برای زنده‌کردن گذشتهٔ پنهان بدن در مرحلهٔ رشد جنینی؛ به‌کاربردن روش اشتباه و غیرطبیعی تحریک جنسی؛ و عوامل محیطی و تربیتی کمک‌کننده که شرایط مناسب‌تری برای کشیده‌شدن فراهم می‌کند؛ با تأکید مجدد که هم‌جنس‌گرایی هرقدر دلایلش فراوان باشد تنها «انتخاب شخصی خود فرد» می‌ماند، بدون سبب حتمی و مقهورکننده‌ای که او را به این مسیر بکشاند. <span class="pg">ص ۹۴–۹۵</span></p></section><section id="t4"><div class="sec-head"><span class="sec-num">بخش 4</span><h2 class="sec-title">تفکر سرمایه‌داری آزاد و هم‌جنس‌گرایی</h2><span class="pages">ص ۹۶–۱۰۰</span></div><p class="lede">از قانونی‌کردن کشورها تا اسکار و گولدن گلوب</p><p>از ابتدای قرن بیست‌ویکم حکومت‌ها شروع به قانونی‌کردن هم‌جنس‌گرایی کردند و بیشتر این کشورها پیرو الگو و اندیشهٔ سرمایه‌داری آزادند: هلند در ۲۰۰۱، بلژیک ۲۰۰۳، کنیا ۲۰۰۵، آفریقای جنوبی ۲۰۰۶، نروژ و سوئد ۲۰۰۹، پرتغال و ایسلند و آرژانتین و مکزیک ۲۰۱۰، دانمارک ۲۰۱۲، فرانسه و نیوزیلند و اوروگوئه و برزیل ۲۰۱۳، بریتانیا و اسکاتلند ۲۰۱۴، آمریکا و لوکزامبورگ ۲۰۱۵، کلمبیا ۲۰۱۶ و آلمان و فنلاند و مالت و استرالیا ۲۰۱۷ و برخی مثل اتریش و تایوان و نپال در مسیر قانونی‌کردن‌اند. پرسش این است که آیا سرمایه‌داری آزاد در سوق‌دادن به هم‌جنس‌گرایی یا آماده‌سازی زمینهٔ گسترش آن دخالتی دارد؟ نظام سرمایه‌داری رویکردی اقتصادی برای پایین‌کشیدن فئودالیسم قرن شانزدهم اروپا و بر مالکیت خاص فردی بنا شده بود، ولی به‌سرعت ریشه‌هایش را در زندگی اجتماعی و سیاسی گستراند و آزادی‌اش فقط به رهاشدن از قیدوبند اقتصادی متوقف نمی‌شود، بلکه وضع قیدوبند بر فرد با هر ماهیت و منبعی را برنمی‌تابد و اخلاق قربانی این خودخواهی و تکبر می‌شود. <span class="pg">ص ۹۶</span></p>
+<p>دموکراسی همراه و قرین سرمایه‌داری است و به نظر فوکویاما این دو سبک نهایی حکومت بشری‌اند. جان دمیلیو ظهور هم‌جنس‌گرایی در اواخر قرن بیستم را با روابط سرمایه‌داری آزاد مرتبط می‌داند که اجازه داد بسیاری خود را هم‌جنس‌گرا بنامند و سیاستی بر اساس این هویت نظم ببخشند، زیرا سرمایه‌داری نقش خانواده را تضعیف کرده و میان جنسیت و تولیدمثل فاصله افکنده و کارکردهای اقتصادی خانواده را سلب کرده است. <span class="pg">ص ۹۷</span></p>
+<blockquote>«سرمایه‌داری با جداکردن خانواده از استقلال اقتصادی‌اش و تلاش برای جداکردن جنسیت از تولیدمثل و زادآوری، شرایط خاصی را آفرید»<span class="src">ص ۹۸</span></blockquote>
+<p>دمیلیو می‌گوید این شرایط زندگی شخصی گرد تمایلات هم‌جنس و انجمن‌های مدنی و سیاست هویت جنسی را ممکن کرد، ولی از سرمایه‌داری نیز خشمگین است، زیرا خانواده را ریشه‌ای نابود نمی‌کند و اثری از آن برای حفظ کارگران باقی می‌گذارد؛ رابطهٔ سرمایه‌داری و خانواده از اصل دارای تناقض است: اساس مادی خانواده را ضعیف می‌کند تا زندگی خارج از آن ممکن شود، ولی برای تولد نسل بعدی کارگران به تشکیل خانواده نیاز دارد. چون محیط زندگی‌بخش هم‌جنس‌گرایی ازهم‌پاشیدن خانواده است، دمیلیو هم‌جنس‌گراها را به حمایت از زندگی بیرون از خانواده و ویران‌کردن کیان آن فرامی‌خواند و با شتاب حکومت‌ها به قانون‌مندکردن هم‌جنس‌گرایی، پرسش این است که بشریت به کجا می‌رود و چه دسیسه‌ای برایش چیده شده است. <span class="pg">ص ۹۸–۹۹</span></p>
+<p>نمونهٔ اخیر دخالت سیاست جهانی جوایز اسکار و گولدن گلوب ۲۰۱۹ به فیلم «بوهمین راپسودی» و هنرپیشه‌اش رامی مالک است که نقش خوانندهٔ انگلیسی ایرانی‌اصل فردی مرکوری معروف به تمایلات هم‌جنس‌گرایانه را بازی کرد؛ مالک گفت فیلمی دربارهٔ مرد هم‌جنس‌گرای مهاجر ساختیم که زندگی‌اش را بی‌هیچ عذر و بهانه‌ای برای رسیدن به آرزویش سپری می‌کند. معنای این جوایز آن است که هنر سیاسی شده و تابع ارادهٔ نظریه‌پردازان سیاست جهانی در ایالات متحده است که در پس بازارگرمی جهانی برای هم‌جنس‌گرایی قرار دارند. <span class="pg">ص ۹۹–۱۰۰</span></p>
+</section><section id="t5"><div class="sec-head"><span class="sec-num">بخش 5</span><h2 class="sec-title">نتایج این پژوهش و منابع</h2><span class="pages">ص ۱۰۱–۱۰۶</span></div><p class="lede">نه نتیجه و فهرست منابع کتاب</p><p>نتایج پژوهش چنین است. یکم، دانشمندان تا پایان ۱۳ مارس ۲۰۱۹ به هیچ عامل ژنتیکی وراثتی دست نیافته‌اند و ادعاهای رسانه‌ای صرفاً عوام‌فریبی بر اساس فرضیات و احتمالاتی است که نظریهٔ علمی نمی‌شوند. دوم، هورمون‌ها نیز علت هم‌جنس‌گرایی نیستند. سوم، عامل محیطی و اجتماعی تا حدودی نقش دارد و نقش تکنولوژی و جداکردن خانواده واضح است، ولی تأثیرش تنها به فراهم‌شدن محیطی مستعدتر منحصر می‌شود و عامل اصلی نیست. <span class="pg">ص ۱۰۱–۱۰۲</span></p>
+<p>چهارم، سید احمدالحسن از علت و سبب پس هم‌جنس‌گرایی که نزد دانشمندان معما مانده پرده برداشته و روشن رمزگشایی کرده و همین عامل در دیگر حیوانات و انحرافات جنسی وجود دارد و رفتار حیوانات توجیهی برای طبیعی‌شمردن هم‌جنس‌گرایی انسان نیست. پنجم، زنده‌کردن گذشتهٔ پنهان و محوشدهٔ بدن در دورهٔ رشد جنینی از راه کارهای فریبنده سبب انحراف از حالت طبیعی مسلط بر بدن می‌شود، با وجود نداشتن تأثیر واقعی آن گذشته، و با شناخت حالت طبیعی و هدف اسباب تحریک هر دو جنس می‌توان ناهنجاری رفتار هم‌جنس‌گرایانه را اثبات کرد. ششم، چون عامل هم‌جنس‌گرایی و رفتار ناهنجار جنسی یکسان است درمان هر دو یکسان و در درجهٔ نخست به خود انسان بازمی‌گردد و از نظر علمی شایسته نیست تغییر جنسیت درمان این دو حالت در نظر گرفته شود، چه رسد به جواز شرعی آن. <span class="pg">ص ۱۰۲–۱۰۳</span></p>
+<blockquote>«تمایلات جنسی هم‌جنس‌گرایانه، همگی در اختیار خود هم‌جنس‌گرا‌ها و ارادهٔ آن‌ها در رهسپارشدن به‌سوی چنین رفتار اشتباهی است»<span class="src">ص ۱۰۳</span></blockquote>
+<p>هفتم، تمایلات هم‌جنس‌گرایانه در اختیار خود هم‌جنس‌گراها و ارادهٔ آنان است و مجالی برای اجبار یا حتمی‌بودن نیست و کار درست وضع قوانین مناسب برای مهار چنین ناهنجاری اختیاری است نه برعکس آن‌چنان‌که امروز در کشورهای جهان شاهدیم. هشتم، موضع دین در رد هم‌جنس‌گرایی هم‌سو با حقیقت علمی و کاملاً درست است و طعنهٔ دانشمندان ملحد جفای آنان به دین و نادرست است، حتی با فرض دست‌یافتن به ژن عامل، زیرا انسان می‌تواند با ژن‌ها مقابله کند. نهم، پژوهش به میزان فریب‌کاری و تحریف هم‌زمان علمی و خبری در موضوع اشاره داشت و تأثیر سیاست جهانی واضح است و مسئله قضیه‌ای علمی با مهر و نشان طبیعت انسانی به حساب نمی‌آید. نویسنده از خداوند می‌خواهد عقل‌های نورانی خطیربودن وضعیت گسترش‌یابنده در بیشتر کشورها را درک کنند و با روش‌های علمی درست در برابر آن بایستند و فرصت را به تهدیدکنندگان جداسازی خانواده و کودکان و سرقت آنان ندهند، سرقتی که شریان حیات هم‌جنس‌گرایی است؛ پژوهش با امضای علاء سالم در ۱۳ مارس ۲۰۱۹ پایان می‌یابد. <span class="pg">ص ۱۰۳–۱۰۴</span></p>
+<p>منابع پژوهش شامل «توهم بی‌خدایی» و «پیک صفحه» سید احمدالحسن، گفت‌وگوی مستقیم با ایشان، «کافی» کلینی، «ژن خودخواه» داوکینز، کتاب وایتهد چاپ پنجم ۲۰۱۸ و مجلهٔ آتلانتیس جدید شمارهٔ ۵۰ و سایت‌های علمی و خبری و کلیپ‌های یوتیوب است. <span class="pg">ص ۱۰۵–۱۰۶</span></p>
+</section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div>
+<div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ol><li>از ۳۸۰ میلیون سال پیش فعالیت جنسی پیشینیان ازدواج میان مذکر و مؤنث بوده است <span class="pg">ص ۸۴–۸۵</span></li><li>تحریک مرد با تستوسترون و باسن و سینه و دهان زن و تحریک زن با هورمون و نوازش، هدف طبیعی تولیدمثل دارد <span class="pg">ص ۸۵–۹۰</span></li><li>هم‌جنس‌گرایی انحراف از حالت طبیعی و حاصل تصمیم و انتخاب نادرست است <span class="pg">ص ۹۱</span></li><li>هیچ جبری هم‌جنس‌گراها را سوق نمی‌دهد جز اراده و انتخاب خودشان <span class="pg">ص ۹۲</span></li><li>ایثار علی و فاطمه (ع) خودپرستی ژنتیکی را در هم کوبید <span class="pg">ص ۹۳–۹۴</span></li><li>سرمایه‌داری آزاد با تضعیف خانواده و جداکردن جنسیت از تولیدمثل زمینهٔ هم‌جنس‌گرایی را ساخت <span class="pg">ص ۹۷–۹۸</span></li><li>اسکار و گولدن گلوب ۲۰۱۹ به فیلم حکایت‌کنندهٔ هم‌جنس‌گرایی نشانهٔ سیاسی‌شدن هنر است <span class="pg">ص ۹۹–۱۰۰</span></li><li>تا ۱۳ مارس ۲۰۱۹ هیچ عامل ژنتیکی وراثتی برای هم‌جنس‌گرایی یافت نشده است <span class="pg">ص ۱۰۱</span></li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div>
+<p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p>
+<div class="quiz" id="quizBox"><div class="q" data-right="1"><p class="qt">1. اولین ازدواج تاریخ از نظر پژوهش نیچر میان چه موجوداتی بود؟</p><div class="opts"><button type="button" class="opt">انسان‌های نخستین</button><button type="button" class="opt">ماهی‌های ابتدایی برکه‌ها بیش از ۳۸۰ میلیون سال پیش</button><button type="button" class="opt">میمون‌های بونوبو</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">2. خلاصهٔ تحریک جنسی مرد در کتاب چیست؟</p><div class="opts"><button type="button" class="opt">هورمون و نوازش</button><button type="button" class="opt">هورمون جنسی و باسن و سینه و دهان زن</button><button type="button" class="opt">فقط تستوسترون</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">3. هدف طبیعی تحریک جنسی چیست؟</p><div class="opts"><button type="button" class="opt">لذت بدون تولیدمثل</button><button type="button" class="opt">تماس مذکر و مؤنث با هدف بارداری و تولیدمثل</button><button type="button" class="opt">انتخاب شریک هم‌جنس</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">4. هم‌جنس‌گرایی از نظر کتاب اختیاری است یا جبری؟</p><div class="opts"><button type="button" class="opt">جبری و تقدیری</button><button type="button" class="opt">اختیاری و انتخاب شخصی بدون ناچاری</button><button type="button" class="opt">نیمه‌جبری ژنتیکی</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">5. رابطهٔ سرمایه‌داری و خانواده از نظر دمیلیو چیست؟</p><div class="opts"><button type="button" class="opt">کاملاً هماهنگ</button><button type="button" class="opt">از اصل دارای تناقض است</button><button type="button" class="opt">سرمایه‌داری خانواده را تقویت می‌کند</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div>
+<input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه">
+<div class="gloss" id="glossList"><div class="term"><span class="p">ص ۸۵</span><b>مهره‌داران نخستین</b><p>پیشینیانی که فعالیت جنسی‌شان ازدواج مذکر و مؤنث بود</p></div><div class="term"><span class="p">ص ۸۵</span><b>تستوسترون</b><p>هورمون مردانهٔ مسئول خصوصیت‌های جنسی مذکر</p></div><div class="term"><span class="p">ص ۸۹</span><b>استروژن</b><p>هورمون زنانهٔ مسئول خصوصیت‌های جنسی زنان</p></div><div class="term"><span class="p">ص ۹۲</span><b>ژن‌های خودخواه</b><p>ژن‌هایی که انسان می‌تواند برنامه‌هایشان را به هم بریزد</p></div><div class="term"><span class="p">ص ۹۳</span><b>خودپرستی ژنتیکی</b><p>بیماری‌ای که ایثار انبیا و ادیان آن را در هم کوبید</p></div><div class="term"><span class="p">ص ۹۶</span><b>سرمایه‌داری آزاد</b><p>الگوی اقتصادی کشورهای قانونی‌کنندهٔ هم‌جنس‌گرایی</p></div><div class="term"><span class="p">ص ۹۷</span><b>جان دمیلیو</b><p>تصویرکنندهٔ پیوند ظهور هم‌جنس‌گرایی با روابط سرمایه‌داری</p></div><div class="term"><span class="p">ص ۹۹</span><b>بوهمین راپسودی</b><p>فیلم برندهٔ اسکار و گولدن گلوب ۲۰۱۹ دربارهٔ فردی مرکوری</p></div></div>
+<p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «هم‌جنس‌گرایی» نوشتهٔ دکتر علا سالم، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، سلسله پژوهش‌های تخصصی شمارهٔ ۴، چاپ اول ۱۳۹۹، ۱۰۶ صفحه؛ صفحات این درس: ۸۴ تا ۱۰۶.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پاورقی‌های مهم کتاب در متن گنجانده شده است.</p></footer>
+</div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script>
+<script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body>
+</html>

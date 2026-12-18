@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>تحقیقی در دلایل تقلید — بخش 3: توقیع حادثه‌ها، حدیث عوام می‌توانند تقلید کنند و زمام امور</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero" id="map">
+<span class="kicker">تحقیقی در دلایل تقلید · دکتر علا سالم</span>
+<h1>تحقیقی در دلایل تقلید — بخش 3: توقیع حادثه‌ها، حدیث عوام می‌توانند تقلید کنند و زمام امور</h1>
+<p class="bookline">تدریس کتاب <b>«تحقیقی در دلایل تقلید»</b> نوشتهٔ <b>دکتر علا سالم</b>، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، چاپ اول ۱۴۰۰</p>
+<div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>توقیع و حدیث عوام و حدیث زمام امور، هر سه نزد بزرگان علما یا ضعیف‌السند و متشابه‌اند یا منظور از راویان و فقها و علمای الهی در آن‌ها امامان (ع) هستند، نه مجتهدان؛ و هیچ‌کدام دلیل قطعی‌الصدور و قطعی‌الدلاله بر وجوب تقلید نیست. <span class="pg">ص ۴۵–۴۸ و ۵۷–۵۸ و ۶۰–۶۲</span></b></p>
+<p>این درس روی <b>سه پایه</b> ساخته شده است:</p>
+<p>1. ارجاع به راویان حدیث از آن نظر است که راوی‌اند، نه مجتهد، و نسبت راوی و مجتهد عموم من وجه است <span class="pg">ص ۴۵</span></p>
+<p>2. «فللعوام» یعنی عوام می‌توانند و اختیار دارند، نه «علی العوام» که بر عوام واجب است <span class="pg">ص ۵۲</span></p>
+<p>3. علمای الهی امینان حلال و حرام مخصوص امامان (ع) هستند، نه عالمان به احکام <span class="pg">ص ۶۰–۶۲</span></p></div>
+<div class="meta"><span class="chip">صفحات درس: <b>۴۳ تا ۶۲</b></span><span class="chip">تعداد بخش‌ها: <b>4</b></span><span class="chip">کتاب: <b>تحقیقی در دلایل تقلید</b></span><span class="chip">نویسنده: <b>دکتر علا سالم</b></span></div>
+<nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">1) توقیع اما در حادثه‌هایی که اتفاق می‌افتد</a><a href="#t2">2) ادامهٔ توقیع و خمس مباح؛ یک بام و دو هوا</a><a href="#t3">3) حدیث عوام می‌توانند از او تقلید کنند</a><a href="#t4">4) حدیث زمام اجرای امور و احکام به دست علمای خداوند است</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+</header>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش 1</span><h2 class="sec-title">توقیع اما در حادثه‌هایی که اتفاق می‌افتد</h2><span class="pages">ص ۴۳–۴۸</span></div><p class="lede">راوی‌بودن غیر از مجتهدبودن است</p><p>حیدری و سایر مجتهدان پیش از دیگران می‌دانند در اثبات عقاید به خبر صحیح ظنی‌الدلاله اکتفا نمی‌شود، چه برسد به این‌که علاوه بر متشابه‌بودن متن و قابل‌برداشت‌بودن محتوایش با بیش از یک صورت، از نظر سند و بر اساس مبانی رجالی‌ها و اصولی‌ها ضعیف نیز باشد. حیدری از توقیع دلالت بر تقلید مجتهد را فهمیده و می‌گوید در رجوع به متخصصان در مسائل عملی دلایلی بر جواز آن اقامه شده، همچون سیرهٔ عقلایی و پاره‌ای از روایات از جمله «آن‌ها حجت من بر شما هستند و من حجت خداوند بر آنان هستم» و در رساله‌اش می‌گوید چه بسا سر تعبیر به راویان حدیث و نه علما یا فقها این است که علمای مدرسهٔ اهل‌بیت رأی و نظری از خودشان در برابر امامان نداشتند و به قیاس باطل و استقرای ناقص و استحسان استناد نمی‌کنند و تنها بر اساس روایات امامان فتوا می‌دهند و فقط راویان حدیث آنان‌اند.</p>
+<p>اما فهم بزرگان علما از توقیع بسی به‌دور از فهم حیدری است. نخست ارجاع به راویان از این نظر بوده که آن‌ها راوی هستند و راوی‌حدیث‌بودن یک مطلب و مجتهدبودن مطلبی دیگر است؛ سید خویی می‌گوید روایت عمر بن حنظله از نظر سند ضعیف است و وضعیت توقیع نیز چنین است، در سند آن اسحاق بن یعقوب و محمد بن محمد بن عصام وجود دارد که موثق‌بودنشان به اثبات نرسیده، علاوه بر امکان بحث و مناقشه در دلالتش و در ظاهر ارجاع‌دادن به راویان حدیث از این نظر است که راویان حدیث هستند نه مجتهد و نسبت میان راوی و مجتهد نسبت عموم من وجه است و نباید با ارجاع‌دادن به راویان آحاد مثل محمد بن مسلم یا یونس بن عبدالرحمان یا زکریا بن آدم مقایسه شود که به شخص آنان مراجعه می‌شده است. شیخ مرتضی انصاری می‌گوید اگر ظاهر ابتدای روایت اختصاص به مراجعه به راویان و پرسیدن از آنان داشته باشد، تنها با توجیه حجت‌های امام‌بودنشان بر پذیرفتن خبر از آنان دلالت می‌کند.</p>
+<blockquote>«ارجاعدادن به راویان حدیث از این نظر است که آن‌ها راویان حدیث هستند، نه به این دلیل که مجتهد هستند»<span class="src">ص ۴۵</span></blockquote>
+<p>دوم چه بسا ارجاع‌دادن به آن‌ها در قضاوت باشد نه در فتوا؛ سید خمینی می‌گوید علاوه بر ضعف سند توقیع، ابتدای آن برای ما نقل نشده و چه بسا با قرائنی همراه بوده که فقط حجیت حکم آنان در شبهات اساسی یا کلی‌تر فهمیده می‌شده و ارجاع‌دادن در قضاوت بوده باشد نه در فتوا. سید محسن حکیم می‌گوید توقیع خالی از کلی‌گویی در معنا نیست که رجوع به آن آیا به‌منظور صدور حکم در حوادث است تا به حجیت فتوا دلالت کند یا کوتاه‌کردن دامنهٔ اثر آن تا دلالتی بر کارکرد قضاوت باشد. <span class="pg">ص ۴۶–۴۷</span></p>
+<p>چهارم اختصاص توقیع به دوران غیبت صغری است و شامل همهٔ حوادث غیبت کبری نمی‌شود؛ میرزای نائینی می‌گوید در پرسش او دربارهٔ تکلیف مسلمانان در غیبت کبری چیزی دیده نمی‌شود تا پاسخ بر تمامی حوادث منطبق شود، بلکه از وضعیت حوادث در زمان غیبت صغری می‌پرسد و منظور از عمری محمد بن عثمان عمری است که از طرف حضرت سفیر بوده و چه بسا به‌واسطهٔ او از منبع و مرجع در فروع جدیدی می‌پرسد که در آن زمان به وجود آمده بوده، نه از منبع و مرجع در تمامی امور. شایسته است مقلدهایش را با استدلال بر حدیثی متشابه دچار توهم نکند، حدیثی که بسیاری از مجتهدان معنایی بسی دورتر از تقلید از آن برداشت کرده‌اند، علاوه بر ضعف سندی که خمینی و خویی و حکیم گفته‌اند.</p></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش 2</span><h2 class="sec-title">ادامهٔ توقیع و خمس مباح؛ یک بام و دو هوا</h2><span class="pages">ص ۴۸–۵۱</span></div><p class="lede">بخش اول دلیل نیابت و بخش دوم ضعیف‌السند؟</p><p>توقیع پس از بخش مقدماتی مطلب خطیری را خاطرنشان می‌کند: اما در حادثه‌هایی که اتفاق می‌افتد به راویان حدیث ما مراجعه کنید، آنان حجت من بر شما هستند و من حجت خداوند بر آن‌ها؛ اما محمد بن عثمان عمری معتمد من و نوشتار او نوشتار من است؛ اما محمد بن علی بن مهزیار اهوازی خداوند دلش را اصلاح نماید و شک و تردیدش را از او بردارد؛ اما دربارهٔ آنچه به ما رساندی چیزی از آن را نمی‌پذیریم مگر این‌که پاک و طیب باشد؛ و اما کسانی که اموال ما را نزد خود نگاه می‌دارند اگر چیزی از آن را برای خود حلال بدانند و بخورند مثل این است که آتش خورده‌اند؛ و اما خمس برای شیعیان‌مان مباح و تا زمان ظهور امر ما حلال قرار داده شده است تا ولادت ایشان پاک باشد و آلوده نشود. آیا حیدری به مباح‌بودن خمس برای شیعه در زمان غیبت ملتزم است و واجب‌کردن آن بر مردم و گرفتن خمس از آنان را امروز حرام می‌داند؟ یا همان کاری را می‌کند که مرکز تحقیقات تخصصی زیرنظر سید سیستانی انجام داده که بخش اول توقیع را دلیل نیابت سید سیستانی از سوی امام مهدی (ع) معرفی کرده‌اند و وقتی از فقرهٔ دوم، مباح‌بودن خمس، پرسیده می‌شود پاسخ می‌دهند توقیع از نظر سند ضعیف است و نمی‌توان به آن استدلال کرد.</p>
+<p>خمسی که طبق توقیع به آن عمل نکردند و دلیل شرعی بر جایز بودن گرفتنش ارائه نکردند، پس از این‌که روایات تأکید کرده‌اند خمس واجبی است که خداوند برای خلیفه و جانشین خود واجب کرده است؛ از محمد بن زید روایت شده گروهی از خراسان خدمت امام رضا (ع) رسیدند و خواستند خمس آنان را مباح کند و حضرت فرمود این چه نیرنگی است، با زبان‌تان ادعای محبت ما را می‌کنید و از ما حقی را بازمی‌دارید که خداوند برای ما و ما را برای آن قرار داده است و آن خمس است. اگر خمس حقی است که خداوند برای آل‌محمد (ع) قرار داده، چه کسی به دیگران اجازه داده به‌نام آن‌ها و بدون اجازهٔ صاحب حق آن را از مردم دریافت کنند؟ فقط همین نیست، بلکه به نظر آنان حتی اگر مکلف خمس را به نیازمندی بدهد که قوت روزانه‌اش را هم ندارد ذمه‌اش بری نمی‌شود و تا خمس به دفتر مرجع نرسد همچنان مشغول ذمه است و واجب است آن را به دفتر یا وکیل مرتبط با دفتر بدهد؛ نمونهٔ فتوا این است که ذمهٔ مکلف بری نمی‌شود مگر با دادن خمس به کسی که رسید دفتر سید در نجف یا قم را بیاورد. چرا ذمهٔ مکلف بری نمی‌شود مگر با دریافت رسید خود دفتر؟ توضیح به شما واگذار می‌شود. این در واقع یک بام و دو هوا بودن است که هر شخص باانصافی به وضوح تمام مشاهده می‌کند. <span class="pg">ص ۴۹–۵۱</span></p>
+<blockquote>«این در واقع «یک بام و دو هوا بودن» است؛ نکته‌ای که هر شخص باانصافی به وضوح تمام مشاهده می‌کند»<span class="src">ص ۵۱</span></blockquote></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش 3</span><h2 class="sec-title">حدیث عوام می‌توانند از او تقلید کنند</h2><span class="pages">ص ۵۱–۵۸</span></div><p class="lede">اختیار، نه وجوب؛ و مصداقش معصوم است</p><p>حدیث متشابه دیگری که حیدری و دیگران تلاش کرده‌اند با آن بر عقیدهٔ واجب‌بودن تقلید از غیرمعصوم استدلال کنند و اکیداً از موارد استناد دفتر او با گفتهٔ روایات صحیح و صریح وارد شده است، حدیثی از امام عسکری (ع) در تفسیر منصوب به ایشان است: اما هر کدام از فقها که نگاهبان خویشتن و حافظ دینش و مخالف هوای نفسش و مطیع امر مولایش باشد عوام می‌توانند از او تقلید کنند و این‌چنین نخواهد شد مگر برای برخی علمای شیعه نه همه‌شان؛ اگر کسانی همانند فقهای فاسق عامه سوار بر مرکب ناپسندی‌ها و اعمال قبیح شوند از آنان هیچ‌چیزی را نپذیرید و اینان هیچ کرامتی ندارند، زیرا بسیاری از مطالب منقول از ما اهل‌بیت دستخوش فساد شده، فاسقان به ما گوش می‌سپارند و از سر جهل تحریف می‌کنند و جماعت دیگری از سر عمد بر ما دروغ می‌بندند تا از متاع ناچیز دنیا بهره‌ای به دست آورند که جز آتش جهنم بر آنان نیفزاید.</p>
+<p>هیچ عاقلی که برای عقلش احترامی قائل است نمی‌تواند نداند منظور از لفظ «فللعوام» اختیارداشتن است، یعنی مکلف عامی مختار است و می‌تواند تقلید کند یا نکند و تفاوت بین «فللعوام» و «علی العوام» واضح‌تر از روز روشن است، ولی دعوت‌کنندگان به تقلید تصور می‌کنند تقلید با این روایت واجب می‌شود و تعجب پایان ندارد چگونه از لفظی که منظورش اختیار و مباح‌بودن است واجب‌بودن فهمیده می‌شود.</p>
+<p>دوم سخنان بزرگان علما دربارهٔ دلالت و سند حدیث است.</p>
+<p>دوم نمی‌توان تقلید حدیث را به معنای امروزی تعبیر کرد؛ سید محمد محمدصادق صدر می‌گوید شایسته نیست تقلید بر معنایی حمل شود که بین فقها رواج دارد، یعنی مراجعهٔ جاهل به فقیه در شناخت مسائل دینی، چرا که این معنا اصطلاح اخیری است و شایسته نیست متن پیشین بر آن حمل شود و از همین رو سید خویی توضیح داده تقلید با این عنوان و مفهومش در هیچ روایتی نیامده و روایت احتجاج مرسل است و نمی‌توان به آن اعتماد کرد و عنوان تقلید در موضوع هیچ حکمی نیامده تا در مفهومش سخن بگوییم.</p>
+<blockquote>«تقلیدی که در این حدیث اجازه داده شده، پذیرفتن روایت است، نه پذیرفتن نظر و اجتهاد و گمان»<span class="src">ص ۵۳</span></blockquote>
+<p>چهارم مصداق شروط حدیث معصوم است نه کسی دیگر؛ سید خویی می‌گوید روایت از نظر سند ضعیف است و بر مدعا دلالتی ندارد و لازمهٔ بهره‌جستن از ظاهر و اطلاقش جایز نبودن مراجعه به کسی است که در پی هوای نفسش امر مباح شرعی انجام می‌دهد، زیرا بر این شخص صدق نمی‌کند با هوای نفسش مخالفت کرده باشد، بنابراین کسی که از او تقلید می‌شود حتی باید در مباحات هم با هوای نفسش مخالفت کند و چه کسی جز معصومین (ع) چنین ویژگی‌هایی دارند و این خصوصیتی است که کسی جز آنان به آن توصیف نمی‌شود و اگر کسی یافت شود در نهایت اندک‌بودن است.</p>
+<p>حال که دانستیم روایت به معنای تقلید امروزی اشاره‌ای ندارد و در بهترین حالت اختیارداشتن را می‌رساند و مصداقش فقط معصومین هستند و متنی آشفته و ناهمگون دارد، دستیافتن حیدری یا دیگران به دلالت روایت بر واجب‌بودن تقلید مانند آب در هاون کوبیدن است و حداقل این سخنان حدیث را از نظر دلالت بر معنای خواستارش جزو متشابهات قرار می‌دهد، علاوه بر ضعف سند و نداشتن صلاحیت اثبات تاریخی و آمدنش در کتابی جعلی طبق تعبیر خویی.</p></section><section id="t4"><div class="sec-head"><span class="sec-num">بخش 4</span><h2 class="sec-title">حدیث زمام اجرای امور و احکام به دست علمای خداوند است</h2><span class="pages">ص ۵۸–۶۲</span></div><p class="lede">علمای الهی همان آل‌محمد هستند</p><p>حدیث متشابه دیگری که حیدری برای دلیل‌آوردن بر وجوب تقلید بر آن تکیه کرده حدیثی از امام حسین (ع) است: مصیبت شما از مصایب همهٔ مردم سهمگین‌تر است، زیرا منزلت و مقام علمایی را از شما بازگرفته‌اند، چون زمام اجرای امور و احکام به دست عالمان الهی است که امینان بر حلال و حرام هستند، اما اینک مقام‌تان را از شما بازگرفته و ربوده‌اند و این‌که چنین مقامی را از دست داده‌اید هیچ علتی ندارد جز این‌که از پیرامون حق پراکنده‌اید و دربارهٔ سنت پس از دلایل روشنی بر حقیقت آن اختلاف کرده‌اید. خودش در این پرسش تأمل کرده و از ناتوانی‌اش از پاسخ آگاهی یافته، زیرا اگر خداوند آنان را در ذاتش آفرید ذات او مکان حادثه‌ها می‌شود و خداوند والاتر است و اگر بیرون از ذاتش آفرید این بیرون اگر حادث است خودش کجا آفریده شد و تسلسل حاصل می‌شود و اگر قدیم است تعدد قدیم‌ها پیش می‌آید، یا پاسخ این است که آفریدگان نه در ذات آفریده شده‌اند و نه در خارج از آن؟</p>
+<p>و به اعتبار این‌که او امین بر حلال و حرام خداوند است حکم خداوند دربارهٔ نمازخواندن در مناطق قطبی پرسیده می‌شود که شب یا روزش چند ماه پیوسته ادامه دارد یا طول شب و روزش بسیار کوتاه است؛ فتوای مستند به نظر شخصی بر اساس گمان‌ها خواسته نمی‌شود، بلکه فقط پاسخی مستند به روایات اهل‌بیت (ع)، زیرا حیدری می‌گوید علمای مدرسهٔ اهل‌بیت رأی و نظری از خودشان در برابر امامان نداشتند و به قیاس باطل و استقرای ناقص و استحسان استناد نمی‌کنند و تنها بر اساس روایات امامان فتوا می‌دهند و فقط راویان حدیث آنان‌اند. تا پاسخ برسد سخن بزرگان علمای شیعه عصر اخیر دربارهٔ این دلیل مطرح می‌شود که به‌اختصار می‌گویند منظور از علمای الهی امینان حلال و حرام همان آل‌محمد (ع) هستند و حیدری و سایر مجتهدان مدنظر نیستند.</p>
+<p>آخوند خراسانی می‌گوید در ظاهر عبارت علمای الهی که امینان حلال و حرام اویند مخصوص امامان (ع) است، همان‌طور که سایر بخش‌هایش گواهی می‌دهد و در جایگاه توبیخ مردم در جدایی‌شان از آن‌هاست، چرا که این جدایی سببی برای غصب خلافت و دورکردن خلافت از دست کسانی شده که زمام اجرای امور به دستان‌شان است و این خبری طولانی است که به‌شکل مرسل از امام حسین (ع) در تحف‌العقول نقل شده است. <span class="pg">ص ۶۰–۶۲</span></p>
+<blockquote>«در ظاهر عبارت "علمای الهی که امینان حلال‌وحرام اویند" مخصوص امامان است»<span class="src">ص ۶۰</span></blockquote>
+<p>سید خویی می‌گوید از جمیع مسائل آشکار می‌شود منظور از علما همان امامان (ع) هستند و عالمان الهی جز ائمه (ع) نیستند، بلکه غیر ایشان عالمان به حلال و حرام از راه‌های ظاهری هستند و حتی با پذیرفتن شمول عالمان الهی بر فقها در حدیث دلالتی بر مدعا وجود ندارد که زمام جریان امور فقط در دست فقیه باشد به‌طوری که اگر نباشد جریان کار متوقف شود و این فقط در صورتی است که کار حلال و حرام بدون او متوقف شود.</p></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div>
+<div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ol><li>ارجاع توقیع به راویان از آن نظر است که راوی‌اند نه مجتهد <span class="pg">ص ۴۵</span></li><li>توقیع چه بسا در قضاوت باشد و به حوادث شناخته‌شده و غیبت صغری اختصاص داشته باشد <span class="pg">ص ۴۶–۴۸</span></li><li>بخش خمس مباح توقیع با فتوای رسید دفتر یک بام و دو هواست <span class="pg">ص ۴۹–۵۱</span></li><li>فللعوام یعنی عوام می‌توانند و اختیار دارند، نه بر عوام واجب است <span class="pg">ص ۵۲</span></li><li>تقلید حدیث عوام پذیرفتن روایت است نه نظر و اجتهاد و گمان <span class="pg">ص ۵۳</span></li><li>مصداق شروط حدیث عوام فقط معصومین هستند و حدیث ضعیف و در کتابی جعلی است <span class="pg">ص ۵۶–۵۷</span></li><li>علمای الهی امینان حلال و حرام مخصوص امامان (ع) هستند <span class="pg">ص ۶۰</span></li><li>عالمان به خداوند غیر از عالمان به احکام‌اند و حدیث زمام امور اطلاق عام بر فقها ندارد <span class="pg">ص ۶۱–۶۲</span></li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div>
+<p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p>
+<div class="quiz" id="quizBox"><div class="q" data-right="1"><p class="qt">1. نسبت راوی و مجتهد از نظر خویی چیست؟</p><div class="opts"><button type="button" class="opt">تساوی</button><button type="button" class="opt">عموم من وجه</button><button type="button" class="opt">تباین</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">2. فللعوام چه معنایی دارد؟</p><div class="opts"><button type="button" class="opt">بر عوام واجب است</button><button type="button" class="opt">عوام می‌توانند و اختیار دارند</button><button type="button" class="opt">عوام نباید</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">3. تقلید در حدیث عوام از نظر حر عاملی چیست؟</p><div class="opts"><button type="button" class="opt">پذیرفتن نظر مجتهد</button><button type="button" class="opt">پذیرفتن روایت</button><button type="button" class="opt">پذیرفتن گمان</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">4. مصداق شروط حدیث عوام کیست؟</p><div class="opts"><button type="button" class="opt">هر فقیه</button><button type="button" class="opt">فقط معصومین</button><button type="button" class="opt">علمای شیعه</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">5. علمای الهی در حدیث زمام امور چه کسانی‌اند؟</p><div class="opts"><button type="button" class="opt">مجتهدان</button><button type="button" class="opt">امامان (ع)</button><button type="button" class="opt">عالمان به احکام</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div>
+<input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه">
+<div class="gloss" id="glossList"><div class="term"><span class="p">ص ۴۳</span><b>توقیع</b><p>پاسخ صاحب‌الزمان (ع) دربارهٔ حادثه‌ها و راویان حدیث</p></div><div class="term"><span class="p">ص ۴۵</span><b>عموم من وجه</b><p>نسبت میان راوی و مجتهد نزد خویی</p></div><div class="term"><span class="p">ص ۴۷</span><b>غیبت صغری</b><p>دورانی که توقیع چه بسا به آن اختصاص دارد</p></div><div class="term"><span class="p">ص ۴۹</span><b>خمس مباح</b><p>فقرهٔ دوم توقیع دربارهٔ مباح‌بودن خمس تا ظهور</p></div><div class="term"><span class="p">ص ۵۲</span><b>فللعوام</b><p>عوام می‌توانند؛ دلالت بر اختیار و جواز</p></div><div class="term"><span class="p">ص ۵۵</span><b>حدیث مرسل</b><p>روایتی که صلاحیت حجت و دلیل شرعی‌بودن ندارد</p></div><div class="term"><span class="p">ص ۶۰</span><b>علمای الهی</b><p>امینان حلال و حرام مخصوص امامان (ع)</p></div><div class="term"><span class="p">ص ۶۱</span><b>عالمان به خداوند</b><p>غیر از عالمان به احکام موضوع بحث تقلید</p></div></div>
+<p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «تحقیقی در دلایل تقلید» نوشتهٔ دکتر علا سالم، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، چاپ اول ۱۴۰۰، ۱۲۷ صفحه؛ صفحات این درس: ۴۳ تا ۶۲.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پاورقی‌های مهم کتاب در متن گنجانده شده است.</p></footer>
+</div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script>
+<script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body>
+</html>

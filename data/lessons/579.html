@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>اسراری از سومر — بخش 8: سفر گیلگمش در طلب جاودانگی و پایان پژوهش</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">اسراری از سومر · دکتر علاء سالم</span><h1>اسراری از سومر — بخش 8: سفر گیلگمش در طلب جاودانگی و پایان پژوهش</h1><p class="bookline">تدریس کتاب <b>«اسراری از سومر»</b> نوشتهٔ <b>دکتر علاء سالم</b>، پژوهشی تطبیقی میان دو دیدگاه، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، سلسله پژوهش‌های تخصصی ـ شمارهٔ ۶، چاپ اول ۱۴۰۰</p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>سفر گیلگمش به‌سوی جدش نوح در طلب جاودانگی روح بود، نه جاودانگی جسم و شهرت؛ و نتیجهٔ پژوهش این است که سومری‌ها پیش از ادیان یهودی و مسیحی و اسلام، داستان دین الهی را با تمام جزئیات و شخصیت‌ها و نمادهای آن در اختیار داشته‌اند <span class="pg">ص ۱۸۹ و ۱۹۷</span></b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>1. گیلگمش از همان ابتدا می‌دانست جسم را هیچ خلود و جاودانگی نیست <span class="pg">ص ۱۸۹</span></p><p>2. ورود دین الهی رمز جهش فرهنگی ناگهانی بین‌النهرین بوده است <span class="pg">ص ۱۹۵</span></p><p>3. سومریان تمام دین را از الف تا یاء در اختیار داشته‌اند <span class="pg">ص ۱۹۷</span></p></div><div class="meta"><span class="chip">صفحات درس: <b>۱۸۵ تا ۲۰۱</b></span><span class="chip">تعداد بخش‌ها: <b>6</b></span><span class="chip">کتاب: <b>اسراری از سومر</b></span><span class="chip">نویسنده: <b>دکتر علاء سالم</b></span></div></header>
+<nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">1) مرگ انکیدو</a><a href="#t2">2) جاودانگی مادی؟</a><a href="#t3">3) جاودانگی روح</a><a href="#t4">4) پایان پژوهش</a><a href="#t5">5) جهش فرهنگی</a><a href="#t6">6) منابع</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش 1</span><h2 class="sec-title">مرگ انکیدو، مرگ روح و سقوط به تاریکی جهان زیرین</h2><span class="pages">ص ۱۸۵</span></div><p class="lede">انکیدو سفر جاودانگی‌اش را به پایان نرساند</p><p>انکیدو در آوردگاه شجاعت و مردانگی، به همان صورتی که دموزی سقوط کرد، نمرد و سقوط نکرد؛ سقوط و مرگ او زندانی‌شدن در جهان زیرین، یعنی جهان ظلمت و تاریکی، بود، زیرا با وصیت‌های سرورش گیلگمش مخالفت کرد و مرتکب محرمات و گناهان شد؛ پس مرگ در این‌جا مرگ روح و قلب است <span class="pg">ص ۱۸۵</span>. از آنجا که منظور از جاودانگی و مرگ در داستان، جاودانگی و مرگ روح است، مرگ انکیدو نیز بر همین منوال است. انکیدو نتوانست سفر جاودانگی‌اش را بدون این‌که سقوط کند یا لغزشی یابد یا مرتکب محرمات شود و وصیت‌های گیلگمش به خود را زیر پا بگذارد به پایان برساند؛ نتیجه این شد که او به تاریکی‌های جهان زیرین سقوط کرد و گیلگمش کوشید وی را از این تاریکی‌های جهان زیرین و بازایستادن پس از لغزیدن نجات بدهد <span class="pg">ص ۱۸۵</span>.</p></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش 2</span><h2 class="sec-title">سفر گیلگمش در طلب جاودانگی: برداشت پژوهشگران</h2><span class="pages">ص ۱۸۵–۱۸۸</span></div><p class="lede">شهرت و نام ماندگار یا معناداری زندگی؟</p><p>سفر گیلگمش به‌سوی جدش زیوسودرا ـ اوتناپیشتیم ـ نوح در طلب جاودانگی از مهم‌ترین حوادث این حماسه شمرده می‌شود، ولی بیشتر پژوهشگران تصور می‌کنند منظور از جاودانگی در این‌جا جاودانگی مادی در همراهی با شهرت و باقی‌ماندن یاد و حالات مشابه دیگر است: آنچه گیلگمش به دنبالش بود و آرزویش را در سر می‌پروراند، شهرتی طولانی تهی از قهرمانی همیشگی و نامی ماندگار بود، و نه فقط وجود و زندگی جاودانگی مادی محسوس، انگیزه‌ای بود که روح او را می‌آزرد؛ همان روحی که تمایل شدیدی برای دست‌یافتن به جاودانگی را در وی برمی‌انگیخت، پس بر او لازم بود جست‌وجو کند و راز زندگی جاودانه را بیابد <span class="pg">ص ۱۸۵–۱۸۶</span>.</p><p>برخی گفته‌اند بعد از همهٔ کارهایی که گیلگمش به انجام رساند و رنج‌هایی که در سفر خود در جست‌وجوی جاودانگی تحمل کرد، گیلگمش بازگشت تا با واقعیتی روبه‌رو شود که تمایل نداشت با آن روبه‌رو گردد: این‌که نوع بشر جاودانه نیست و مرگ سرنوشتی است که گریزی از آن وجود ندارد. ولی این‌که مردم می‌میرند و در این دنیا جاودانه نیستند مسئله‌ای است که همهٔ مردم از آن آگاهی دارند، چه برسد به شخصی که حکیم دانا به همه‌چیز و دانای به زوایای پنهان اسرار است. خود گیلگمش برای دوستش انکیدو حال و روز اهل دنیا را توصیف می‌کند و این‌که روزهای دنیا محدود است؛ پس این‌که وی در طلب جاودانگی جسمانی در دنیا رنج سفر را تحمل کند چه معنایی می‌تواند داشته باشد، در حالی که قبلاً می‌دانسته چنین جاودانگی‌ای هرگز ممکن نیست؟ آیا این کاری بیهوده و عبث نیست، در حالی که از ساحت حکیم الهی بسی به‌دور است که چنین کند؟ <span class="pg">ص ۱۸۶</span></p><p>گیلگمش دهان گشود و به انکیدو گفت: دوست من! چه‌کسی می‌تواند به درجات آسمان اوج گیرد؟ و تنها الهه‌ها (صالحان) کسانی هستند که با شاماش تا ابد زندگی می‌کنند، اما نسل بشر روزگارش شمرده‌شده است و هر آنچه انجام دادند بر باد هواست <span class="pg">ص ۱۸۶–۱۸۷</span>. برخی پژوهشگران با وجود اعتراف به این‌که سفر گیلگمش به‌سوی نوح سفری ذهنی بوده نه واقعی، عمداً تلاش کرده‌اند جاودانگی را به‌معنای دیگری تعبیر کنند؛ این نظر فراس سواح است: جاودانگی از دید او یعنی زندگی معنایی داشته باشد و بازگشت او به اوروک شکست نیست، بلکه موفقیت و پیروزی برای زندگانی‌ای است که در آن معنا و هدف وجود دارد <span class="pg">ص ۱۸۷</span>. آنچه بیشتر پژوهشگران از جاودانگی فهمیده‌اند با شخصیت گیلگمش متناسب نیست و برخی باب را برای آیندگان مفتوح گذاشتند <span class="pg">ص ۱۸۷</span>. ولی اگر تمام زندگی‌اش معنایی داشته باشد، چرا او به‌طور خاص به‌سوی اوتناپیشتیم ـ نوح سفر کرد و نه هیچ‌کس دیگر، با این‌که می‌دانست او مدت‌ها قبل مرده است و مرگ جسمانی او مانع نشد با همان صفت جاودانگی توصیف شود که خدایان با آن توصیف می‌شوند؟ <span class="pg">ص ۱۸۷</span></p><p>شارل ویرلو می‌گوید آیندگان چه‌بسا جوابی ارائه بدهند که با جواب گناه‌آلود سابیتو به گیلگمش پادشاه اوروک کاملاً متفاوت باشد <span class="pg">ص ۱۸۸</span>. صاحب میکده نماد مستی مردم از دلباختگی به دنیا و منیت است <span class="pg">ص ۱۸۸</span>. سید احمدالحسن می‌فرماید برخلاف پندار برخی مفسران حماسه، این موضوع هیچ ارتباطی با جاودانگی جسمانی ندارد <span class="pg">ص ۱۸۸–۱۸۹</span>. گیلگمش سرود جاودانگی‌ای را زمزمه می‌کند که خدایان به آن آراسته‌اند و به نوح (ع) هم داده شده، در نتیجهٔ به‌دست‌آوردن کلید و رازی که با آن نام خود را در طومار زندگی ابدی درج کردند؛ سفرش برای پرسیدن چگونگی به‌دست‌آوردن آن کلید و رها‌شدن از یک‌سوم بشری خود و سرشار‌کردن صفحهٔ وجودش از نور است. سید احمدالحسن می‌فرماید از او رازی را می‌پرسد که با آن می‌تواند از یک‌سوم انسانی‌اش خالص شود؛ مسئله به روحش ـ که دوسومش الهه است ـ بستگی دارد و او می‌خواست یک‌سوم باقیمانده را نیز مانند آن دوسوم کند <span class="pg">ص ۱۸۸</span>.</p></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش 3</span><h2 class="sec-title">جاودانگی روح و ثبت نام در طومار زندگی ابدی</h2><span class="pages">ص ۱۸۹–۱۹۴</span></div><p class="lede">سفر به دنیای دیگر و پا گذاشتن بر نفس</p><p>آن آقا فکر خود را متوجه زمین زندگان کرد، آن آقا ـ گیلگمش ـ فکر خود را متوجه زمین زندگان کرد و به خدمتکار خود انکیدو گفت: نهایت مقدرشده، به دست نمی‌آید، ای انکیدو! هیچ پاداش و عاقبتی بعد از… می‌خواهم به زمین وارد شوم و می‌خواهم نام خود را جاودان کنم؛ در آن جایگاه‌هایی که نام‌ها در آن‌ها ثبت می‌شوند می‌خواهم نام خود را ثبت کنم و در آن جایگاه‌هایی که نام‌ها در آن‌ها ثبت نشد می‌خواهم نام‌های خدایان را ثبت کنم. گیلگمش می‌خواهد نام خود را در طومار زندگی ابدی ثبت کند، طومار جاودانگان؛ و جاودانگی ـ همان‌طور که خودش گفته است ـ برای غیر خدایان و نوع بشر که خدایان آن‌ها را برگزیدند ممکن نیست. پس این سفر سفری در جست‌وجوی جاودانگی روحی بوده است نه جسمانی و سفری به جهان دیگری غیر از همین جهان اجسام بوده که حقیقتش از فنا و نابودی فراتر نمی‌رود <span class="pg">ص ۱۸۹</span>.</p><blockquote>«سفر گیلگمش به‌سوی جدش نوح (اوتناپیشتیم) آغاز می‌شود و او در این سفر در جست‌وجوی جاودانگی است؛ جاودانگی روح و نه جاودانگی جسم.»<span class="src">سخن سید احمدالحسن در سفر گیلگمش <span class="pg">ص ۱۸۹</span></span></blockquote><p>گیلگمش از همان ابتدا می‌دانست جسم را هیچ خلود و جاودانگی نیست و جدش نوح سالیان دراز است که مرده و او این مطلب را به‌خوبی می‌داند؛ بنابراین سفر مزبور سفری به دنیای دیگر است. در این سفر گیلگمش بر نفس خویش پای می‌گذارد و آن جاودانگی‌ای را که برای رسیدن به آن سفرش را آغاز کرده بود به دست می‌آورد؛ در همان سفر و حتی پیش از آن‌که به جدش نوح برسد به خواسته‌اش می‌رسد: موهایم را رها می‌سازم و پوست شیر به تن می‌کنم و در صحراها سرگردان می‌شوم <span class="pg">ص ۱۸۹–۱۹۰</span>. گیلگمش وارد عالم حقیقت می‌شود و در سفرش به‌سوی جدش اوتناپیشتیم (نوح) (ع) امور را همان‌گونه که هست مشاهده می‌کند و به کوه ماشو می‌رسد که عقرب‌انسان‌ها نگهبان طلوع و غروب خورشید بر دروازهٔ آن‌اند <span class="pg">ص ۱۹۰</span>.</p><p>همسر عقرب‌مرد گفت: آری، دوسوم او از خدایان است و یک‌سومش از انسان <span class="pg">ص ۱۹۱</span>. عقرب‌مرد گیلگمش را خطاب کرد و گفت چه‌چیز تو را به این سفر دراز واداشت، چرا راه پیمودی و با گذر از دریاهای صعب‌العبور به‌سوی من آمدی، قصد خود را از آمدنت بازگوی. گیلگمش پاسخ داد: به قصد دیدار با پدرم اوتناپیشتیم، نوح، به این‌جا سفر کرده‌ام، همو که به جمع خدایان راه جسته است؛ آمده‌ام تا از او معمای زندگی و مرگ را جویا شوم. عقرب‌مرد گفت تاکنون هیچ‌کس نتوانسته چنین کند ای گیلگمش، هیچ بشری از مسیر کوه‌ها عبور نکرده است و مسافت دو برابر دوازده ساعت تاریکی بر آن سایه افکنده، طوری که نوری در آن وجود ندارد <span class="pg">ص ۱۹۱</span>. گیلگمش پاسخ داد قصد رفتن دارم حتی اگر بهره‌ام غم و درد باشد؛ حالا دروازهٔ کوهستان را برایم بگشای. عقرب‌مرد به او اجازه داد از کوهستان ماشو عبور کند و گیلگمش با دلاوری بسیار با منیت جنگید و درسی بلیغ و رسا در برابر همهٔ انسانیت قرار داد <span class="pg">ص ۱۹۲</span>.</p><p>بانوی صاحب میخانه، نماد مستی مردم از دلباختگی به دنیا و منیت، که در سفرش با او روبه‌رو می‌شود و او را به آسایش و راحتی و توجه به خویشتن و ترک آن سفر طاقت‌فرسا تشویق می‌کند، عزم او را سست نکرد. بانوی صاحب میخانه گفت تو هیچ‌گاه آن زندگی‌ای را که در پی آن هستی نخواهی یافت، چرا که خدایان مرگ را قسمت انسان قرار دادند و زندگی را برای خود نگاه داشتند؛ اندرون خود را از طعام آکنده ساز، شب و روز در جشن و طرب باش، جامه‌های پاکیزه و درخشنده به تن کن، سرت را بشوی، به کودک خردسال مهر بورز و همسری را که در آغوش داری شادمان ساز؛ این همان نصیب انسان است. اما گیلگمش پاسخ داد: ای بانوی صاحب میخانه، راه اوتناپیشتیم کدام است؟ راهنمایی‌ام کن چگونه به او برسم؟ اگر راهی باشد که به او برسم از دریاها نیز خواهم گذشت و اگر رسیدن به او ناممکن باشد همچنان در اقصای بیابان سرگردان خواهم رفت <span class="pg">ص ۱۹۲–۱۹۳</span>. اکنون هرکس بخواهد راز زندگی و جاودانگی را بشناسد و نامش را در طومار زندگی ابدی بنویسد باید به گیلگمش، همان منجی رهایی‌بخش، اقتدا و گام‌های او را دنبال کند و خود را به صفات و اخلاص و همت و اشتیاق او نزدیک کند که در این سفر نفس او را در خود پیچیده بود <span class="pg">ص ۱۹۳</span>. این سفر دشوار است و انسان باید با علم و حکمت، اخلاص، صبر، ایثار، عمل و فنا‌شدن در مبدأ و هدف حقیقی مسلح شود، از «من» نفرت‌انگیز و تمایلات حیوانی ژن‌هایش بگذرد، در برابر دنیا و زینت‌هایش و شیطان و ظلم و شرارت و فساد موضع جنگجو بگیرد و به اخلاق خدا آراسته شود تا نور صفحهٔ وجودش را پر کند و به کلید جاودانگی و زندگی ابدی در جهان دیگر دست یابد <span class="pg">ص ۱۹۴</span>.</p></section><section id="t4"><div class="sec-head"><span class="sec-num">بخش 4</span><h2 class="sec-title">پایان این پژوهش: نتایج به‌طور خلاصه</h2><span class="pages">ص ۱۹۵–۱۹۷</span></div><p class="lede">دو دیدگاه از سومر و نتایج کاملاً متفاوت</p><p>نتایج این پژوهش به‌طور خلاصه: ۱. تمدن سومر نخستین تمدن انسانی است که انسان به خود دیده و به عطای بی‌نظیرش رسیده است؛ ریشه‌های زمینی ابتدایی نداشته و نقش انبیای سومر در آن روشن و برجسته است و ورود دین الهی رمز جهش فرهنگی ناگهانی بین‌النهرین بوده است. ۲. قضیهٔ سومری دیگر مشکلی نیست؛ سید احمدالحسن از عبارت نمادین «سیاه‌سرها» معما را حل کرد: اصل انسان به آفریقا برمی‌گردد، مجموعه‌ای برگزیده به درهٔ حاصلخیز (خلیج فعلی) جابه‌جا شدند و پیشینیان سومری‌ها بعد از طوفان بزرگ از آنجا به جنوب عراق رفتند و واقعیت‌های علمی ژنتیک و زمین‌شناسی و اقلیم‌شناسی آن را تأیید می‌کنند <span class="pg">ص ۱۹۵</span>.</p><p>۳. ریشه‌های دینی و علمی دانش‌های بشری به سومر برمی‌گردد؛ به‌هیچ‌وجه انصاف علمی نخواهد بود که دستاوردهای سومر، افسانه خوانده شود و این موضع هدیه‌ای مجانی به الحاد است. تشابه بسیار و قطعی مضامین ادیان سه‌گانه و متون سومری انکارناپذیر است و موهبت علمی و فرهنگی سومر بر بعدی نظم‌دهنده و متفکر دلالت دارد و وجود خدا را ثابت می‌کند <span class="pg">ص ۱۹۵–۱۹۶</span>. ۴. تحقیقات روشن کرده است سومری‌ها، دین الهی پیشرفته‌ای با سیستم‌های اعتقادی، قانونی و اخلاقی داشته‌اند و به خدای یکتا و اصل حاکمیت خدا و تعیین حاکم از طرف خدا ایمان داشتند؛ هرچند دینشان دچار تحریف شد <span class="pg">ص ۱۹۶</span>.</p><p>۵. این پژوهش از نمادگرایی متون سومری پرده برداشت: شخصیت دموزی، هویت اینانا و ارتباطش با عقیدهٔ باروری، بدعت ازدواج مقدس، مصیبت دموزی و نوحه‌سرایی برای او و جهان زیرین؛ و با دیدگاه جدید سید احمدالحسن شخصیت، جایگاه، نسب و نقش دموزی و علت نوحه‌سرایی‌ها مشخص شد <span class="pg">ص ۱۹۶</span>. ۶. شخصیت گیلگمش نیز زیر سایهٔ نمادگرایی بود و پژوهشگران در توضیح حوادث حماسه ـ دوسوم خدا و یک‌سوم انسان بودن، مبارزه با انکیدو، نپذیرفتن ازدواج با ایشتار، مرگ انکیدو یا لغزش او در همراهی با رفیقش و سفر به‌سوی جدش اوتناپیشتیم ـ دچار مشکل شدند؛ دیدگاه جدید سید احمدالحسن هویت، خصوصیات، مقام و نقش او را به‌عنوان منجی و رهایی‌بخش موعود سومری مشخص کرد و حوادث حماسه را با حفظ یکپارچگی، اعتبار و انسجام متن تفسیر کرد <span class="pg">ص ۱۹۶–۱۹۷</span>. این پژوهش دو دیدگاه از سومر را با نتایج کاملاً متفاوت بررسی کرده و دیدگاه ما نشانهٔ روشنی از پیامبران سومر مثل نوح و ابراهیم نشان می‌دهد <span class="pg">ص ۱۹۷</span>.</p></section><section id="t5"><div class="sec-head"><span class="sec-num">بخش 5</span><h2 class="sec-title">جهش فرهنگی سومر و پایان پژوهش</h2><span class="pages">ص ۱۹۷–۱۹۸</span></div><p class="lede">سومریان تمام دین را از الف تا یاء در اختیار داشته‌اند</p><blockquote>«حماسه‌ها، داستان‌ها و اشعار سومریان ثابت می‌کند سومری‌ها، قبل از ظهور ادیان یهودی، مسیحی و اسلام، داستان دین الهی را با تمام جزئیات، شخصیت‌ها و نمادهای آن به‌طور کامل در اختیار داشته‌اند.»<span class="src">سخن سید احمدالحسن در پایان پژوهش <span class="pg">ص ۱۹۷</span></span></blockquote><p>در الواح گلین سومریان خداوندگار حقیقی یکتا بر همه‌چیز غالب است؛ آنان دارای عقاید، ارزش‌های اخلاقی، آرمان‌های مقدس، عبادت و شیوه‌های آن و روش‌های پیروزی بر شیطان و بر دنیا و بر منیت و حب ذات هستند؛ بنابراین سومریان تمام دین را از الف تا یاء در اختیار داشته‌اند. این مجموعهٔ پیچیده و کامل را که به‌طور ناگهانی در تاریخ سرزمین بین‌النهرین پدیدار شده از کجا آورده‌اند؟ واقعیتی که برای افراد عاقل همچون خورشید تابان روشن است این است که یک جهش فرهنگی و تمدنی، فرهنگ و تمدن سومریان را پدیدار ساخته است؛ فرضیه‌هایی برای تفسیر این جهش ارائه شده که اگر این‌طور نبود کار به طرح نظریهٔ آمدن موجوداتی از فضا نمی‌کشید. شگفتا از کسانی که برای شرح این جهش فرهنگی به ورود موجودات فرازمینی با مرکب‌ها و قدرت‌های کیهانی‌شان ـ که هیچ اثری از آن‌ها بر زمین نمی‌بینیم ـ استناد می‌کنند، ولی نمی‌پذیرند نفس آدم در بدنش دمیده یا به آن متصل شد، سپس تکامل یافت و در ایجاد، سازماندهی و توانایی اندیشیدن و درک‌کردن به سطحی بالاتر ارتقا یافت <span class="pg">ص ۱۹۸</span>. و الحمدلله رب العالمین؛ و سلام علی عباده المرسلین. و سپاس و ستایش از آن خداوند پروردگار جهانیان است؛ و سلام بر بندگان فرستادهٔ خداوند <span class="pg">ص ۱۹۸</span>.</p><blockquote>«واقعیتی که برای افراد عاقل همچون خورشید تابان، روشن و نمایان است، این است که یک جهش فرهنگی و تمدنی، فرهنگ و تمدن سومریان را برای ما پدیدار ساخته است.»<span class="src">جهش فرهنگی سومر <span class="pg">ص ۱۹۸</span></span></blockquote></section><section id="t6"><div class="sec-head"><span class="sec-num">بخش 6</span><h2 class="sec-title">منابع این پژوهش</h2><span class="pages">ص ۱۹۹–۲۰۱</span></div><p class="lede">کتاب‌ها و پژوهش‌های سومرشناسی و دینی مورد استفاده</p><p>صفحات پایانی کتاب فهرست ۳۵ منبع این پژوهش است: قرآن کریم و کتاب مقدس و نهج‌البلاغه و کتب روایی چون کافی و دعائم الاسلام و بحارالأنوار و تاریخ الأمم والملوک طبری؛ آثار سید احمدالحسن، «توهم بی‌خدایی» و «عقاید اسلام» و «کتاب توحید»؛ آثار سومرشناسی و تاریخ بین‌النهرین باستان از کریمر و طه باقر و دیگران، از جمله «ایشتار و مصیبت تموز»؛ و سه سایت اینترنتی <span class="pg">ص ۱۹۹–۲۰۱</span>.</p></section><section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ol><li>مرگ انکیدو مرگ روح بود و او به تاریکی جهان زیرین سقوط کرد <span class="pg">ص ۱۸۵</span></li><li>گیلگمش حکیم می‌دانست جاودانگی جسمانی در دنیا هرگز ممکن نیست <span class="pg">ص ۱۸۶</span></li><li>سفر گیلگمش جست‌وجوی جاودانگی روحی بود، نه جسمانی و نه شهرت <span class="pg">ص ۱۸۹</span></li><li>گیلگمش بر نفس خویش پای گذاشت و پیش از رسیدن به نوح به خواسته‌اش رسید <span class="pg">ص ۱۹۰</span></li><li>بانوی صاحب میخانه نماد مستی دلباختگی به دنیا و منیت است <span class="pg">ص ۱۹۲</span></li><li>ورود دین الهی رمز جهش فرهنگی ناگهانی بین‌النهرین بود <span class="pg">ص ۱۹۵</span></li><li>افسانه خواندن دستاوردهای سومر هدیه‌ای مجانی به الحاد است <span class="pg">ص ۱۹۵</span></li><li>سومریان تمام دین را از الف تا یاء در اختیار داشته‌اند <span class="pg">ص ۱۹۷</span></li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><div class="quiz" id="quizBox"><div class="q" data-right="1"><p class="qt">1. سفر گیلگمش به‌سوی جدش نوح در طلب چه بود؟</p><div class="opts"><button type="button" class="opt">جاودانگی جسم و شهرت</button><button type="button" class="opt">جاودانگی روح</button><button type="button" class="opt">ثروت اوروک</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">2. گیلگمش می‌خواست نام خود را کجا ثبت کند؟</p><div class="opts"><button type="button" class="opt">بر دیوار اوروک</button><button type="button" class="opt">در طومار زندگی ابدی، طومار جاودانگان</button><button type="button" class="opt">در فهرست پادشاهان</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">3. بانوی صاحب میخانه نماد چیست؟</p><div class="opts"><button type="button" class="opt">حکمت سومری</button><button type="button" class="opt">مستی مردم از دلباختگی به دنیا و منیت</button><button type="button" class="opt">الههٔ جنگ</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">4. رمز جهش فرهنگی ناگهانی بین‌النهرین چیست؟</p><div class="opts"><button type="button" class="opt">آمدن موجودات فضایی</button><button type="button" class="opt">ورود دین الهی در زندگی انسان سومری</button><button type="button" class="opt">تکامل تدریجی ابزارها</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">5. نتیجهٔ نهایی پژوهش دربارهٔ سومری‌ها چیست؟</p><div class="opts"><button type="button" class="opt">آنان افسانه‌ساز بودند</button><button type="button" class="opt">تمام دین را از الف تا یاء در اختیار داشته‌اند</button><button type="button" class="opt">دین آنان زمینی و ابتدایی بود</button></div><p class="fb"></p></div><p id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه‌نامه</span><h2 class="sec-title">واژه‌نامهٔ این درس</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۱۸۹</span><b>زمین زندگان</b><p>جایگاهی که گیلگمش فکر خود را متوجه آن کرد</p></div><div class="term"><span class="p">ص ۱۸۹</span><b>طومار زندگی ابدی</b><p>طومار جاودانگان که گیلگمش خواست نامش در آن ثبت شود</p></div><div class="term"><span class="p">ص ۱۸۸</span><b>سابیتو</b><p>صاحب میکده‌ای که گیلگمش را به ترک سفر طاقت‌فرسایش و توجه به خودش فراخواند؛ نماد مستی مردم از دلباختگی به دنیا و منیت</p></div><div class="term"><span class="p">ص ۱۸۶–۱۸۷</span><b>شاماش</b><p>شاماش (شمش)، خدای آفتاب آشوریان و بابلیان؛ الهه‌ها (صالحان) با او تا ابد زندگی می‌کنند</p></div><div class="term"><span class="p">ص ۱۹۰</span><b>پوست شیر</b><p>گیلگمش موهایش را رها کرد و پوست شیر به تن کرد و در صحراها سرگردان شد</p></div><div class="term"><span class="p">ص ۱۹۷–۱۹۸</span><b>جهش فرهنگی</b><p>ظهور ناگهانی مجموعهٔ پیچیده و کامل دین و تمدن سومری</p></div><div class="term"><span class="p">ص ۱۹۷</span><b>دو دیدگاه</b><p>دو قرائت از سومر با نتایج کاملاً متفاوت</p></div><div class="term"><span class="p">ص ۱۹۹–۲۰۱</span><b>منابع پژوهش</b><p>کتاب‌های سومرشناسی و دینی مورد ارجاع در صفحات پایانی</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «اسراری از سومر» نوشتهٔ دکتر علاء سالم، پژوهشی تطبیقی میان دو دیدگاه، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، سلسله پژوهش‌های تخصصی ـ شمارهٔ ۶، چاپ اول ۱۴۰۰، ۲۰۱ صفحه؛ صفحات این درس: ۱۸۵ تا ۲۰۱.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پاورقی‌های مهم کتاب در متن گنجانده شده است.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script><script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>

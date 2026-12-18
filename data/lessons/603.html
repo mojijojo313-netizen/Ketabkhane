@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>بررسی انتقادی کتاب عقاید امامیه — بخش 2: عقیدهٔ ما دربارهٔ اجتهاد؛ معنای اجتهاد و ادلهٔ وجوب آن و منابع تشریع</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">بررسی انتقادی کتاب عقاید امامیه · دکتر علاء سالم</span><h1>بررسی انتقادی کتاب عقاید امامیه — بخش 2: عقیدهٔ ما دربارهٔ اجتهاد؛ معنای اجتهاد و ادلهٔ وجوب آن و منابع تشریع</h1><p class="bookline">تدریس <b>«بررسی انتقادی کتاب عقاید امامیه»</b> نوشتهٔ <b>دکتر علاء سالم</b>، بررسی انتقادی «عقاید امامیه» شیخ محمدرضا مظفر، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، چاپ اول ۱۴۳۷ق / ۲۰۱۶م، انتشار ترجمه ۱۴۰۱</p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>اجتهاد در تعریف‌های خود مجتهدان تحصیل ظن به حکم شرعی است و ادلهٔ ادعاشده برای جواز و وجوب آن اجماع و ضرورت و بدیهی‌بودن و سیرهٔ عقلا و دو حدیث تفریع و آیهٔ نفر است و منابع تشریع آنان نزد شیعه کتاب و سنت و اجماع و عقل و نزد اهل‌سنت علاوه بر کتاب و سنت و اجماع، قیاس و استحسان و منابع دیگری است. <span class="pg">ص ۳۵–۵۴</span></b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>1. تعریف اجتهاد: دقت نظر در ادله برای کسب ظن به حکم <span class="pg">ص ۳۵–۴۱</span></p><p>2. ادلهٔ ادعاشده: اجماع و ضرورت و بدیهی‌بودن و سیرهٔ عقلا و تفریع و آیهٔ نفر <span class="pg">ص ۴۲–۵۱</span></p><p>3. منابع تشریع مجتهدان شیعه و سنی <span class="pg">ص ۵۲–۵۴</span></p></div><div class="meta"><span class="chip">صفحات درس: <b>۳۵ تا ۵۴</b></span><span class="chip">تعداد بخش‌ها: <b>8</b></span><span class="chip">بخش: <b>۲ از ۱۲</b></span><span class="chip">نویسنده: <b>دکتر علاء سالم</b></span></div></header><nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">1) متن مظفر در عقیدهٔ ما دربارهٔ اجته</a><a href="#t2">2) معنای اجتهاد نزد علامه حلی و محقق </a><a href="#t3">3) مجتهد معصوم نیست و نص در دست خلیفه</a><a href="#t4">4) نتیجهٔ اجتهاد فقط ظن به حکم خداست</a><a href="#t5">5) ادلهٔ وجوب اجتهاد از نظر آن‌ها</a><a href="#t6">6) ضرورت و بدیهی‌بودن اجتهاد</a><a href="#t7">7) آیهٔ نفر و حجیت سخن مجتهد</a><a href="#t8">8) منابع تشریع از نظر مجتهدان</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش 1</span><h2 class="sec-title">متن مظفر در عقیدهٔ ما دربارهٔ اجتهاد</h2><span class="pages">ص ۳۵–۳۸</span></div><p class="lede">دقت نظر در ادلهٔ شرعی برای احکام فرعی</p><p>مظفر اجتهاد را چنین تعریف می‌کند: دقت نظر در ادلهٔ شرعی برای کسب معرفت احکام فرعی که سید رسولان آن‌ها را آورده است و معرفت با تغییر زمان و حالات تغییر نمی‌کند و تبدیلی نمی‌یابد، حلال محمد تا روز قیامت حلال و حرام او تا روز قیامت حرام است <span class="pg">ص ۳۵–۳۶</span>. منظور از ادلهٔ شرعی کتاب کریم و سنت و اجماع و عقل است که با جزئیات گفته‌شده در کتاب‌های اصول فقه بیان شده‌اند و وجوب اجتهاد در وضعیت غیبت امام (ع) است نه همیشه <span class="pg">ص ۳۶</span>. مظفر اجتهاد در احکام فرعی را در دوران غیبت امام واجب کفایی می‌داند؛ مسلمانان باید از مجتهد جامع‌الشرایط تقلید کنند و تقلید از مجتهد مرده جایز نیست <span class="pg">ص ۳۵</span>. نویسنده این مطالب را جزئی از عقاید مظفر می‌شمارد و یادآور می‌شود که رسیدن به مرتبهٔ اجتهاد نیازمند دانش و معارف بسیاری است <span class="pg">ص ۳۶</span>. اجتهاد در لغت بذل تمام تلاش و توان و در اصطلاح به‌دست‌آوردن ظن و گمان نسبت به حکم شرعی است <span class="pg">ص ۳۶–۳۷</span>.</p><blockquote>«حلال محمد تا روز قیامت حلال، و حرام او تا روز قیامت حرام است»<span class="src">ص ۳۶</span></blockquote><p>کتاب توضیح خود را با معنای اجتهاد نزد بزرگان شیعه و سنی آغاز می‌کند تا روشن شود نتیجهٔ اجتهاد ظن است یا معرفت و حکم شرعی است یا حجت بر حکم <span class="pg">ص ۳۶–۴۱</span>. بیشتر علمای سنی و شیعه بر این تعریف اتفاق‌نظر دارند، اما قید ظن در آن منشأ اختلاف است <span class="pg">ص ۳۷–۳۸</span>.</p></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش 2</span><h2 class="sec-title">معنای اجتهاد نزد علامه حلی و محقق کرکی</h2><span class="pages">ص ۳۷–۳۸</span></div><p class="lede">به‌کار گرفتن توان برای کسب ظن</p><p>علامه حلی گفته است اجتهاد به‌کار گرفتن هرآنچه در توان است برای دقت نظر دربارهٔ آنچه از مسائل ظنی شرعی است، به‌گونه‌ای که زیادتی در آن نباشد و محقق کرکی گفته است به‌کار بستن هرآنچه در توان است برای کسب ظن نسبت به حکم شرعی <span class="pg">ص ۳۷</span>. تعریف دیگر به‌کار بستن توان برای کسب حکم شرعی به روش ظنی است و قید ظن منشأ اختلاف است، اما منظور ظنی است که شرعاً معتبر باشد و نه هیچ چیز دیگر <span class="pg">ص ۳۸</span>. برخی متأخرین، مانند سید خویی، برای اصلاح تعریف مشهور گفته‌اند اجتهاد تحصیل حجت برای حکم شرعی است و صاحب کفایه نیز سخنی همانند او گفته است <span class="pg">ص ۳۸</span>.</p><blockquote>«به‌کار بستن هرآنچه در توان است برای کسب ظن نسبت به حکم شرعی»<span class="src">ص ۳۷</span></blockquote><p>اجتهاد از نظر سید خویی و صاحب کفایه و پیروانشان وسیله‌ای برای کسب ظن نسبت به حکم شرعی نیست و فقط وسیله‌ای برای رسیدن به حجت بر حکم شرعی است <span class="pg">ص ۳۸</span>. نویسنده پاسخ می‌دهد که این اصلاحیه ارزشی ندارد، زیرا مجتهدان بزرگ شیعه تا قرن دوازدهم اجتهاد را طبق تعریف اهل‌سنت تعریف کرده‌اند و معلوم نیست چه کسی اجازهٔ چنین اجتهادی را با ابزارهایی مانند ملزمات عقلی و اجماع داده است <span class="pg">ص ۳۸</span>. کتاب این دو تعریف را کنار هم می‌گذارد تا نشان دهد خود مجتهدان در اینکه نتیجهٔ اجتهاد ظن است یا حجت اختلاف دارند <span class="pg">ص ۳۷–۳۸</span>.</p></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش 3</span><h2 class="sec-title">مجتهد معصوم نیست و نص در دست خلیفه است</h2><span class="pages">ص ۳۹–۴۰</span></div><p class="lede">امکان خطای مجتهد در بیشتر مسائل</p><p>مجتهد معصوم نیست، در نتیجه در اجتهاد نسبت به مسئله‌ای که به مجتهد عرضه می‌شود و چه‌بسا در بیشتر مسائل امکان خطای او وجود دارد و همهٔ مجتهدان به این نکته اعتراف می‌کنند <span class="pg">ص ۳۹</span>. در برابر آن دست خلیفه هنگام احتجاج خالی از نص نیست و مدعی باطل نیز نمی‌تواند با نص به دروغ استدلال کند و قرآن تصریح فرموده و نص را از بینات الهی برشمرده است و روایات ائمهٔ طاهر بر این واقعیت به رساترین شکل تأکید کرده‌اند <span class="pg">ص ۳۹</span>. نویسنده می‌پرسد اگر مجتهد خطا کند، آیا برای حکم اشتباه خود حجت اقامه کرده است و آیا خدا حجتی تعیین می‌کند که به احکام خودش نرسد؟ حجت الهی همیشه به صاحبش می‌رساند، اما حجتی که مجتهد اقامه می‌کند گاه به خطا و تعدد حکم در یک مسئله می‌انجامد <span class="pg">ص ۳۹</span>.</p><blockquote>«مجتهد، معصوم نیست»<span class="src">ص ۳۹</span></blockquote><p>پس تفاوت اجتهاد و راه خلیفه در همین است: مجتهد با ظن و امکان خطا حکم می‌دهد و خلیفه با نص و بینه احتجاج می‌کند <span class="pg">ص ۳۹</span>. سعید حکیم تعریف بهایی را برگزیده است که اجتهاد قابلیت و توانایی استنباط حکم فرعی از اصل، بالفعل یا بالقوهٔ نزدیک، است؛ اما نویسنده می‌گوید صاحب این قابلیت نیز به حکم حقیقی خدا یقین ندارد و نتیجه‌اش چیزی جز ظن نیست و تعدد آرا در یک مسئله نیز با ادعای قوهٔ قدسی سازگار نیست <span class="pg">ص ۳۹–۴۰</span>.</p></section><section id="t4"><div class="sec-head"><span class="sec-num">بخش 4</span><h2 class="sec-title">نتیجهٔ اجتهاد فقط ظن به حکم خداست</h2><span class="pages">ص ۴۰–۴۱</span></div><p class="lede">سخنان بزرگان مجتهد شیعهٔ معاصر</p><p>کتاب بعضی از سخنان بزرگان مجتهد شیعهٔ معاصر را ارائه می‌دهد که همگان ملاحظه کنند نتیجهٔ اجتهاد فقط ظن به حکم خداست و نه چیزی بیش از آن و اردبیلی گفته است ظنی که با اجتهاد حاصل می‌شود قوی‌تر از ظنی است که با تقلید حاصل می‌شود <span class="pg">ص ۴۰–۴۱</span>. وحید بهبهانی گفته است فرد عامی و بی‌سواد چاره‌ای ندارد که معتقد باشد شرع به تقلید از مجتهد رضایت می‌دهد و ظن مجتهد را به حساب شرع او که حق یقینی است بگذارد <span class="pg">ص ۴۱</span>.</p><blockquote>«نتیجهٔ اجتهاد، فقط ظن به حکم خداست و نه چیزی بیش از آن»<span class="src">ص ۴۰</span></blockquote><p>در نتیجه روشن می‌شود تعریف شیخ مظفر از اجتهاد و اینکه اجتهاد تحصیل شناخت حکم شرعی است، فقط شناختی ظنی و توهمی است <span class="pg">ص ۴۱</span>. پس معرفتی که مظفر در تعریف اجتهاد گفته بود در سخنان خود مجتهدان به ظن فروکاسته می‌شود <span class="pg">ص ۳۵ و ۴۱</span>. پس متون کتاب و سنت که از عمل به ظن نهی کرده‌اند، اجتهاد به معنای به‌کاررفته نزد مجتهدان را نیز شامل می‌شود؛ بحث بعدی بررسی این ادعاست که ادلهٔ جواز اجتهاد، عمومات نهی از عمل به ظن را تخصیص می‌زنند <span class="pg">ص ۴۱</span>.</p></section><section id="t5"><div class="sec-head"><span class="sec-num">بخش 5</span><h2 class="sec-title">ادلهٔ وجوب اجتهاد از نظر آن‌ها</h2><span class="pages">ص ۴۲–۴۳</span></div><p class="lede">اجماع ادعایی و نکوهش سید مرتضی</p><p>نخستین دلیل وجوب اجتهاد از نظر آنان اجماع است، اما سید مرتضی در الذریعة اجتهاد را نکوهش کرده و می‌گوید اجتهاد باطل است و امامیه عمل به ظن یا رأی و اجتهاد را جایز نمی‌دانند و شیخ طوسی گفته است اجتهاد از نظر ما باطل است و حق تنها در یک رأی است و ابن‌ادریس حلی گفته است قیاس و استحسان و اجتهاد از نظر ما باطل است <span class="pg">ص ۴۳</span>. اجماع دلیل اساسی مجتهدین اهل‌سنت پیش از آنان و ادعای وحید بهبهانی و اردبیلی بوده است و شیخ صدوق استنباط احکام با عقل‌های ناقص و نظرهای متفاوت را شایستهٔ مردم نمی‌داند <span class="pg">ص ۴۲</span>. نویسنده می‌گوید تا اواخر قرن ششم، در کتاب‌های فقهای متقدم اثری از بحث جواز اجتهاد، چه رسد به وجوب آن، دیده نمی‌شود <span class="pg">ص ۴۳</span>.</p><blockquote>«اجتهاد باطل است، و امامیه عمل به ظن یا رأی و اجتهاد را جایز نمی‌دانند»<span class="src">ص ۴۳</span></blockquote><p>پس اجماعی که دلیل وجوب اجتهاد دانسته شده با نکوهش بزرگان امامیه از اجتهاد و عمل به ظن سازگار نیست <span class="pg">ص ۴۳</span>. دلیل دوم ضرورت است که عامه و اهل‌سنت ادعا کرده و بسیاری از مجتهدان به آن اقرار داشته‌اند <span class="pg">ص ۴۴</span>.</p></section><section id="t6"><div class="sec-head"><span class="sec-num">بخش 6</span><h2 class="sec-title">ضرورت و بدیهی‌بودن اجتهاد</h2><span class="pages">ص ۴۴–۴۸</span></div><p class="lede">چاره‌ای از اجتهاد نیست؟</p><p>«چاره‌ای از اجتهاد نیست» و «گریزی از اجتهاد نیست» و «ضرورت اجتهاد را اقتضا می‌کند» سخنانی است که عامه و اهل‌سنت ادعا کرده و بسیاری از مجتهدان به آن اقرار داشته‌اند و صاحب کفایه می‌گوید امتناع اخباری‌ها از اجتهاد به این معنا درست نیست، زیرا بدیهی است گریزی از اجتهاد نیست و قاضی جرجانی سنی برای اجتهاد دلیلی غیر از اجماع افزوده که اجتهاد جایز است، زیرا ضروریات محظورها را مباح می‌کند و چیزی که تمامی‌اش درک نشود همه‌اش ترک نمی‌شود <span class="pg">ص ۴۴</span>. سید خویی نیز گفته است چاره‌ای از پایبندی به اجتهاد به این معنا نیست و بهبهانی ظن مجتهد را به دلیل اجماع و ضرورت از نهی‌ها خارج دانسته است <span class="pg">ص ۴۴</span>. نویسنده پاسخ می‌دهد که غیبت امام، جای خالی علم معصوم را با ظن دیگران پر نمی‌کند و برای تخصیص نهی از عمل به ظن باید آیه یا روایتی ارائه شود؛ ادعای ضرورت فراتر از استحسان باطل نیست <span class="pg">ص ۴۴–۴۵</span>. دلیل سوم بدیهی‌بودن جواز اجتهاد و تصدیق عقل و فطرت است؛ نویسنده می‌پرسد فطرت چه زمانی عمل به ظن را با وجود نهی کتاب و روایات تصدیق کرده و چرا بزرگانی مانند کلینی و صدوق و طوسی و مرتضی و ابن‌ادریس آن را درک نکرده‌اند <span class="pg">ص ۴۵</span>. دلیل چهارم سیرهٔ عقلا بر اخذ به ظن است؛ نویسنده پاسخ می‌دهد که سیره نیازمند امضای معصوم است، درحالی‌که معصوم آن را تأیید نکرده و با ده‌ها متن به اجتهاد ابوحنیفه و امثال او حمله کرده است <span class="pg">ص ۴۵</span>.</p><blockquote>«بر ماست که اصول را القا کنیم و بر شماست که تفریع کنید»<span class="src">ص ۴۶</span></blockquote><p>اگر ادعا کنند میان ظنیات اجتهادی‌ها تفاوت وجود دارد، لازم است دلیلی نشان دهند که اجتهاد آنان و نه اجتهاد دیگران را جایز شمرده باشد و در پایه و اساس اجتهادی‌ها هیچ تفاوتی وجود ندارد، اگرچه در استفاده از برخی سازوکارها اختلافی داشته باشند <span class="pg">ص ۴۵–۴۶</span>. امام رضا (ع) فرموده است بر ماست که اصول را القا کنیم و بر شماست که تفریع کنید و حر عاملی گفته است این دو خبر تضمین‌کنندهٔ جواز تفریع بر اصولی است که از آنان شنیده شده و قواعد کلی است که از آنان گرفته شده، نه تفریع چیزهای دیگر <span class="pg">ص ۴۶–۴۷</span>. محقق کرکی و دیگران پنداشته‌اند دو حدیث تفریع بر جواز و حتی وجوب اجتهاد دلالت دارد؛ حدیث امام صادق (ع) نیز می‌فرماید: «بر ماست که فقط اصول را به شما القا کنیم و بر شماست که تفریع کنید» <span class="pg">ص ۴۶</span>. نویسنده پاسخ می‌دهد که تفریع مستند به اصل واردشده از آل‌محمد (ع) موضوع بحث نیست؛ بحث اجتهاد در وقایعی است که متنی برای آن‌ها وجود ندارد و حکمشان با ظن استنباط می‌شود <span class="pg">ص ۴۶</span>. شیخ یوسف بحرانی نیز گفته است القای اصول فقط در انحصار اهل‌بیت (ع) است و اصلی که مستند به کلام آنان نباشد، اعتماد به آن جایز نیست <span class="pg">ص ۴۷–۴۸</span>. شیخ واعظ‌زاده دربارهٔ مجتهدان شیعه گفته است آنان از حد فقه منصوص فراتر رفتند و بر قواعد کلی و متون عمومی کتاب و سنت و ادلهٔ عقلی و مبانی اصول فقه تکیه کردند و ترکیب فقه، هدف نهایی اجتهاد و پایان مسیر آنان شد <span class="pg">ص ۴۶–۴۷</span>.</p></section><section id="t7"><div class="sec-head"><span class="sec-num">بخش 7</span><h2 class="sec-title">آیهٔ نفر و حجیت سخن مجتهد</h2><span class="pages">ص ۴۸–۵۱</span></div><p class="lede">کوچ‌کردن برای شناخت امام است</p><p>آیهٔ نفر ﴿وَمَا كَانَ الْمُؤْمِنُونَ لِيَنْفِرُوا كَافَّةً فَلَوْلَا نَفَرَ مِنْ كُلِّ فِرْقَةٍ مِنْهُمْ طَائِفَةٌ لِيَتَفَقَّهُوا فِي الدِّينِ وَلِيُنْذِرُوا قَوْمَهُمْ إِذَا رَجَعُوا إِلَيْهِمْ لَعَلَّهُمْ يَحْذَرُونَ﴾ (توبه: ۱۲۲) را دلیل حجت‌بودن سخن مجتهد بر سایر مردم و وجوب پذیرش فتوای او دانسته‌اند و مظفر گفته است عموم «تفقه» در آیه بر وجوب کفایی اجتهاد در عصرهای متأخر از عصر معصومین دلالت دارد و تفقه همان اجتهاد است <span class="pg">ص ۴۸</span>. نویسنده پاسخ می‌دهد که این تفسیر چیزی بیش از تفسیر به رأی نیست و روایات اهل‌بیت (ع) از تفسیر به رأی به‌شدت نهی کرده‌اند <span class="pg">ص ۴۸</span>. یعقوب بن شعیب از امام صادق (ع) پرسید اگر اتفاقی برای امام بیفتد مردم چه باید کنند؛ حضرت فرمود باید به فرمان آیهٔ نفر عمل کنند و آنان تا زمانی که در طلب‌اند معذورند و منتظران بازگشتشان نیز تا بازگشت اصحاب معذورند <span class="pg">ص ۴۹</span>. محمد بن مسلم دربارهٔ وصی امام پرسید؛ حضرت فرمود علی (ع) عالم بود و عالم نمی‌میرد مگر آنکه پس از او کسی باقی می‌ماند که علم را به ارث می‌برد و برای اهل مدینه روا نیست امام بعدی را نشناسند، اما سایر شهرها به مقدار مسیرشان تا مدینه معذورند <span class="pg">ص ۴۹</span>. در روایت عبدالاعلی نیز امام صادق (ع) فرمود اگر خبر وفات امام رسید باید کوچ کنید و اگر عده‌ای در راه بمیرند، اجرشان بر خداست <span class="pg">ص ۵۰</span>. نویسنده نتیجه می‌گیرد که نفر طلب شناخت امام است و کسی که بدون شناخت امام زمان خود بمیرد، به مرگ جاهلیت مرده است <span class="pg">ص ۵۰</span>. کوچ‌کردن در آیهٔ نفر برای شناخت امام و بازگشتن و بیم‌دادن مردم است و راز کوچ‌کردن همین است <span class="pg">ص ۵۰</span>.</p><p>کتاب می‌پرسد مجتهدان چگونه جرئت و ادعا کرده‌اند آیهٔ نفر که مقام و منزلت امام و شناخت امام را بیان می‌فرماید دلالت بر حجت‌بودن ظنیات مجتهدان است و عجیب‌تر آنکه ادعا کرده‌اند این آیه هم بر وجوب اجتهاد و هم بر وجوب تقلید دلالت می‌کند <span class="pg">ص ۵۰–۵۱</span>. پس آیهٔ نفر دلیل شناخت امام است، نه دلیل ظن مجتهد <span class="pg">ص ۴۹–۵۱</span>. به این ترتیب، اجتهاد به معنای موردنظر مجتهدان هیچ دلیلی ندارد و نهی کتاب خدا و سنت خلفای پاک خدا از عمل به ظن، شامل اجتهاد نیز می‌شود؛ زیرا معنای اجتهاد تحصیل ظن به حکم شرعی است و نه بیشتر <span class="pg">ص ۵۱</span>.</p></section><section id="t8"><div class="sec-head"><span class="sec-num">بخش 8</span><h2 class="sec-title">منابع تشریع از نظر مجتهدان</h2><span class="pages">ص ۵۲–۵۴</span></div><p class="lede">کتاب و سنت و اجماع و عقل و قیاس و استحسان</p><p>منابع تشریع در اجتهاد سنی عبارت‌اند از کتاب و سنت و اجماع و قیاس و استحسان و استصحاب و عرف و مصالح مرسله و سد ذرائع و قیاس طبق تعریف آمدی تساوی فرع و اصل در علتی است که از حکم اصل استنباط شده و مصالح مرسله حکم‌کردن دربارهٔ مسئله‌ای است که حکمی برایش نیست بنا به مصلحتی که مجتهد با نظر خود پیدا کرده و سد ذرائع منع‌کردن هر چیزی است که منجر به حرام می‌شود، به این معنا که در واقع حلال و مباح بوده است <span class="pg">ص ۵۲–۵۳</span>. محقق کرکی گفته است از نظر ما راه‌هایی که به احکام می‌رساند چهار منبع هستند: کتاب و سنت متواتر یا واحد و اجماع و ادلهٔ عقلی <span class="pg">ص ۵۳</span>. استحسان آن است که عقل چیزی را نیکو و غیرزشت بشمارد و قیاس پنهان دانسته شده است <span class="pg">ص ۵۲</span>. عرف چیزی است که مردم در کارها و عادت‌ها و معاملات و الفاظشان به آن عادت کرده‌اند و استصحاب حکم به ثبوت چیزی در زمان بعدی بنا بر ثبوتش در زمان گذشته یا برعکس است <span class="pg">ص ۵۳</span>. غزالیِ سنی نیز منابع را کتاب و سنت و اجماع و عقل دانسته است <span class="pg">ص ۵۳</span>. مؤسسهٔ سید سیستانی استصحاب را به چهار منبع شیعه افزوده و نویسنده تعیین منابع چهارگانهٔ تشریع اجتهاد شیعه را دارای هویتی سنی می‌داند؛ برخی مجتهدان نیز به شهرت فتوایی به‌عنوان منبع تشریع اعتماد کرده‌اند <span class="pg">ص ۵۴</span>.</p><p>تعامل اهل اجتهاد شیعی با کتاب و سنت شبیه تعامل اهل اجتهاد سنی با کتاب و سنت است و از مسائل منبع تشریع چهارم یعنی عقل، بحث ملزمات عقلی است و اینکه هرچه عقل به آن حکم کند قطعاً شرع نیز به آن حکم می‌کند، مثل بحث مقدمهٔ واجب <span class="pg">ص ۵۴</span>. بحث منابع تشریع در ص ۵۵–۶۰ ادامه می‌یابد و سپس کتاب متمم‌های اجتهاد، چگونگی تبدیل اجتهاد به عقیده و معنای دستور اهل‌بیت (ع) به برخی شیعیان برای فتوا دادن را بررسی می‌کند <span class="pg">ص ۶۱–۷۲</span>.</p><p>نتیجهٔ این بخش آن است که اجتهاد در اصطلاح مجتهدان تحصیل ظن نسبت به حکم شرعی است و نویسنده ادلهٔ ادعاشده برای جواز و وجوب آن، یعنی اجماع و ضرورت و بدیهی‌بودن و سیرهٔ عقلا و دو حدیث تفریع و آیهٔ نفر، را بررسی و رد می‌کند و نتیجه می‌گیرد که اجتهاد به معنای موردنظر آنان دلیلی ندارد و نهی کتاب و سنت از عمل به ظن شامل آن نیز می‌شود <span class="pg">ص ۴۲–۵۱</span> و سپس منابع تشریع مجتهدان سنی و شیعه را معرفی می‌کند <span class="pg">ص ۵۲–۵۴</span>.</p></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ol><li>اجتهاد دقت نظر در ادلهٔ شرعی برای احکام فرعی است <span class="pg">ص ۳۵</span></li><li>تعریف حلی و کرکی: کسب ظن نسبت به حکم شرعی <span class="pg">ص ۳۷</span></li><li>مجتهد معصوم نیست و امکان خطای او هست <span class="pg">ص ۳۹</span></li><li>نتیجهٔ اجتهاد فقط ظن به حکم خداست <span class="pg">ص ۴۰</span></li><li>سید مرتضی: اجتهاد باطل است و عمل به ظن جایز نیست <span class="pg">ص ۴۳</span></li><li>ضرورت و بدیهی‌بودن دلیل دیگر وجوب اجتهاد است <span class="pg">ص ۴۴–۴۵</span></li><li>آیهٔ نفر برای شناخت امام است نه حجیت ظن مجتهد <span class="pg">ص ۴۹–۵۱</span></li><li>منابع تشریع شیعه چهار منبع و منابع تشریع سنی نه منبع است <span class="pg">ص ۵۲–۵۳</span></li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p><div class="quiz" id="quizBox"><div class="q" data-right="1"><p class="qt">1. اجتهاد در تعریف مظفر چیست؟</p><div class="opts"><button type="button" class="opt">شناخت امام</button><button type="button" class="opt">دقت نظر در ادلهٔ شرعی برای کسب معرفت احکام فرعی</button><button type="button" class="opt">تقلید از مجتهد</button></div><p class="fb"></p></div><div class="q" data-right="2"><p class="qt">2. نتیجهٔ اجتهاد از نظر بزرگان مجتهد چیست؟</p><div class="opts"><button type="button" class="opt">یقین به حکم خدا</button><button type="button" class="opt">نص و بینه</button><button type="button" class="opt">فقط ظن به حکم خدا</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">3. سید مرتضی دربارهٔ اجتهاد چه گفت؟</p><div class="opts"><button type="button" class="opt">اجتهاد باطل است و عمل به ظن جایز نیست</button><button type="button" class="opt">اجتهاد واجب است</button><button type="button" class="opt">اجتهاد بدیهی است</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">4. آیهٔ نفر برای چه کوچ‌کردنی است؟</p><div class="opts"><button type="button" class="opt">حجیت ظن مجتهد</button><button type="button" class="opt">شناخت امام و بیم‌دادن مردم</button><button type="button" class="opt">وجوب تقلید</button></div><p class="fb"></p></div><div class="q" data-right="2"><p class="qt">5. منابع تشریع از نظر محقق کرکی چندتاست؟</p><div class="opts"><button type="button" class="opt">نه منبع</button><button type="button" class="opt">فقط کتاب</button><button type="button" class="opt">چهار: کتاب و سنت و اجماع و ادلهٔ عقلی</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۳۵</span><b>اجتهاد</b><p>دقت نظر در ادلهٔ شرعی برای احکام فرعی</p></div><div class="term"><span class="p">ص ۴۰</span><b>ظن</b><p>گمان؛ نتیجهٔ اجتهاد از نظر مجتهدان</p></div><div class="term"><span class="p">ص ۳۸</span><b>حجت</b><p>دلیل معتبر بر حکم شرعی</p></div><div class="term"><span class="p">ص ۴۶</span><b>تفریع</b><p>بیان جزئیات بر اصول القاشده از اهل‌بیت (ع)</p></div><div class="term"><span class="p">ص ۴۸–۵۰</span><b>آیهٔ نفر</b><p>آیهٔ کوچ‌کردن برای شناخت امام</p></div><div class="term"><span class="p">ص ۵۲</span><b>قیاس</b><p>تساوی فرع و اصل در علت حکم اصل</p></div><div class="term"><span class="p">ص ۵۲</span><b>مصالح مرسله</b><p>حکم بنا به مصلحتی که مجتهد با نظر خود یافته</p></div><div class="term"><span class="p">ص ۵۳</span><b>سد ذرائع</b><p>منع‌کردن هر چیزی که منجر به حرام می‌شود، به این معنا که در واقع حلال و مباح بوده است</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «بررسی انتقادی کتاب عقاید امامیه» نوشتهٔ دکتر علاء سالم، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، ۳۲۹ صفحهٔ چاپی؛ صفحات این درس: ۳۵ تا ۵۴.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پاورقی‌های مهم کتاب در متن گنجانده شده است.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script><script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>

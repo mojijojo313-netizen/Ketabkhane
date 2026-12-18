@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>تحقیقی در دلایل تقلید — بخش 6: قاعدهٔ رجوع جاهل به عالم؛ تقلید بهره‌ای جز ظن ندارد</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero" id="map">
+<span class="kicker">تحقیقی در دلایل تقلید · دکتر علا سالم</span>
+<h1>تحقیقی در دلایل تقلید — بخش 6: قاعدهٔ رجوع جاهل به عالم؛ تقلید بهره‌ای جز ظن ندارد</h1>
+<p class="bookline">تدریس کتاب <b>«تحقیقی در دلایل تقلید»</b> نوشتهٔ <b>دکتر علا سالم</b>، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، چاپ اول ۱۴۰۰</p>
+<div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>مجتهدها عالم به احکام خداوند نیستند و در بهترین حالت تنها گمان‌کننده‌اند، پس قاعدهٔ رجوع جاهل به عالم بر آنان منطبق نمی‌شود؛ و تقلید بهره‌ای جز ظن و گمان ندارد و قرآن و سنت از آن نهی کرده‌اند. <span class="pg">ص ۱۰۱ و ۱۰۴ و ۱۱۲–۱۱۳</span></b></p>
+<p>این درس روی <b>سه پایه</b> ساخته شده است:</p>
+<p>1. علمای واقعی محمد و آل‌محمد (ع) هستند و دیگران در بهترین وضعیت دانشجویی در راه نجات‌اند <span class="pg">ص ۱۰۱</span></p>
+<p>2. مقایسهٔ مراجعهٔ جاهل به مجتهد با مراجعهٔ بیمار به پزشک قیاس مع‌الفارق است <span class="pg">ص ۱۰۳</span></p>
+<p>3. آیات نهی از ظن و تقلید به اصول اختصاص ندارد و دلیل اختصاص سخن مفسر سنی زمخشری است <span class="pg">ص ۱۰۸–۱۰۹</span></p></div>
+<div class="meta"><span class="chip">صفحات درس: <b>۱۰۰ تا ۱۱۵</b></span><span class="chip">تعداد بخش‌ها: <b>4</b></span><span class="chip">کتاب: <b>تحقیقی در دلایل تقلید</b></span><span class="chip">نویسنده: <b>دکتر علا سالم</b></span></div>
+<nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">1) قاعدهٔ رجوع جاهل به عالم</a><a href="#t2">2) تقلید بهره‌ای جز ظن و گمان ندارد؛ در نتیجه از آن نهی شده است</a><a href="#t3">3) اختصاص آیات نهی به اصول و پاسخ آن</a><a href="#t4">4) اگر تقلید واجب نباشد مردم چه کنند؟ و منظر سوم</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+</header>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش 1</span><h2 class="sec-title">قاعدهٔ رجوع جاهل به عالم</h2><span class="pages">ص ۱۰۰–۱۰۴</span></div><p class="lede">مجتهد مصداق عالم نیست و مثال پزشک قیاس مع‌الفارق است</p><p>در فتواهای مناطق قطبی اختلافات بسیاری یافتیم، پس قطعاً و یقیناً از سوی غیرخداوند است و چرا دفتر حیدری و دیگران از سخن سید احمدالحسن نگران می‌شوند در حالی که ایشان حقیقتی را روشن می‌کند که خواسته می‌شود از دید مردم پنهان بماند، مانند دورکردن امام مهدی (ع) از آنان: هیچ دلیل عقلی تامی بر این عقیده در دست ندارند و قاعدهٔ وجوب رجوع به عالم که از آن دم می‌زنند بر ایشان منطبق نیست، زیرا در بهترین حالت عرضه‌کنندهٔ ظن و گمان هستند و جزو گمان‌برندگان محسوب می‌شوند و بعضاً فقط اوهام و خیالات خویش را عرضه می‌دارند، مثل احکام نماز در مناطق نزدیک به قطب. شاید این تنها راه نفس‌کشیدن معتقدان به واجب‌بودن تقلید از مجتهد باشد، همان مراجعهٔ جاهل به عالم یا غیرمتخصص به متخصص که برای حیدری و دیگران شیرین و دلنشین است و امروز بسیار تکرارش می‌کنند، ولی بطلان این سخن بدیهی است.</p>
+<p>اول می‌دانیم مجتهدها عالم به احکام خداوند نیستند و در بهترین حالت تنها گمان‌کننده‌اند و حتی در بسیاری مسائل بیش از توهمات و سخنانی ناروا ارائه نمی‌کنند، مانند توهمات فتواهایشان دربارهٔ نماز و روزه در مناطق قطبی، در نتیجه عالم به هیچ صورتی بر آنان منطبق نمی‌شود و عقل به‌هیچ‌وجه حکم نمی‌کند فرد بی‌اطلاع از حکم شرعی به کسی که گمان یا توهماتی دارد مراجعه کند و این برای باطل‌کردن استدلال بر اساس قاعدهٔ مذکور از اصل و اساس کافی است. <span class="pg">ص ۱۰۱–۱۰۲</span></p>
+<blockquote>«ما علما هستیم و شیعیان ما دانشجو و بقیهٔ مردم خار و خاشاک‌اند»<span class="src">ص ۱۰۱</span></blockquote>
+<p>به‌طور قطع عقل، اگر در سر فرزندان آدم مانده باشد، به رجوع همهٔ بندگان به آل‌محمد (ع) حکم می‌کند تا دین حقیقی را از ایشان برگیرند، هرکه قصد خدا کند با شما آغاز می‌کند و هرکه او را یگانه بشمارد از شما می‌پذیرد، و این قطعی‌بودن مصداق‌بودن مجتهد برای قاعدهٔ عقلی رجوع جاهل به عالم را از بین می‌برد و شامل‌شدن قاعده بر مجتهد تنها احتمالی در دورترین حالت محسوب می‌شود، پس استدلال عقلی محکم و تام و کامل کجاست که حیدری و افراد مشابه او مردم را در چنین توهمی می‌افکنند؟</p>
+<p>آیا دعوت دفتر حیدری در بطن خود به‌سوی بی‌نیازی از امام مهدی (ع) دعوت می‌کند، چرا که طبق نظر حیدری و مکتبش از آنان خواسته شده خودشان به احکام علم پیدا کنند و عمل نمایند، آن هم بدون مراجعه به عالم واقعی یعنی امامی از آل‌محمد، و به این ترتیب هر کسی امام خودش می‌شود و کار فیصله می‌یابد؟ جاهلان شکست‌خورده در پایان همانند عادت خود پاسخ را با ترساندن پرسشگر از یمانی آل‌محمد پایان می‌رسانند که اما آن کسی که بیان کردی انسان نادان غرض‌ورزی است که به مدرسهٔ اهل‌بیت افترا می‌زند و شما را از او بر حذر می‌داریم و این خوی و خصلت جاهلان است که چیزی جز متهم‌کردن و دروغ بستن بی‌دلیل درک نمی‌کنند.</p></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش 2</span><h2 class="sec-title">تقلید بهره‌ای جز ظن و گمان ندارد؛ در نتیجه از آن نهی شده است</h2><span class="pages">ص ۱۰۴–۱۰۷</span></div><p class="lede">آیات نهی از ظن و اعتراف خود مجتهدان</p><p>از بخش مجتهد به مقلدهایش چه تحفه می‌دهد دانستیم مجتهد احکام واقعی و حقیقی را نمی‌دهد، بلکه تنها ظن‌وگمان‌هایی را می‌دهد که مجتهدان به آن‌ها احکام ظاهری می‌گویند و حتی در بسیاری مسائل اوهام و پندارهایی می‌دهند، همانند مسئلهٔ نماز در قطب. بنابراین تقلیدی که بر مکلف‌ها واجب شده چیزی بیش از برگرفتن این گمان‌ها و اوهام از مجتهدان و آویختنشان بر گردن‌ها نیست و بهرهٔ تقلید در بهترین حالت از ظن و گمان نسبت به حکم خداوند فراتر نمی‌رود. حال که وضعیت چنین است آیات قرآنی از عمل به ظن و گمان و برگرفتن از آن بازمی‌دارد که قطعاً تقلید را نیز شامل می‌شود: ولی شما تنها از گمان پیروی می‌کنید و گزافه‌گویانی بیش نیستید؛ بیشترشان جز از ظن و گمان پیروی نمی‌کنند، در حالی که ظن و گمان به هیچ صورت از حق بی‌نیاز نمی‌کند و خدا به آنچه می‌کنند آگاه است؛ اینان را به آنچه می‌گویند هیچ دانشی نیست، تنها از پندار خود پیروی می‌کنند و پندار برای شناخت حقیقت کافی نیست. <span class="pg">ص ۱۰۴–۱۰۵</span></p>
+<blockquote>«تقلید بر‌خلاف اصل است؛ بلکه از خود تقلید منع شده است؛ چرا که تنها ظن و گمان و چیزی غیر از علم است»<span class="src">ص ۱۰۵</span></blockquote>
+<p>خود مجتهدها اعتراف می‌کنند آیاتی آمده که از تقلید حتی بیشتر از این بازمی‌دارد؛ سید خویی و دیگران می‌گویند آیاتی وجود دارد که از تقلید نهی و آن را مذمت می‌کنند، مانند سخن خداوند که چون به آنان گفته شود به‌سوی آنچه خدا نازل کرده و به‌سوی پیامبرش بیایید می‌گویند آنچه پدران خود را بر آن یافته‌ایم ما را بس است، آیا هرچند پدرانشان چیزی نمی‌دانسته و هدایت نیافته بودند باز از آن‌ها پیروی می‌کنند، و چون به اینان گفته شود از آنچه خدا نازل کرده پیروی کنید گویند نه، بلکه به همان راهی می‌رویم که پدرانمان می‌رفتند، آیا هرچند پدرانشان چیزی را درک نمی‌کرده و به راه صواب نمی‌رفته‌اند باز هم در خور پیروی هستند، و دیگر آیات از این دست. پیروی از ظن و گمان جایز نیست و آیات نشان می‌دهند پیروی از ظن‌وگمان هیچ حجیتی ندارد و آنچه باید از آن پیروی شود فقط علم است نه هیچ چیز دیگر و لباس حجیت همان لباس علم و آگاهی، یعنی وثوق و اطمینان، و فقط پیروی از علم و یقین تقلیدی است که از نظر عقل و نقل نیکو و پسندیده است. <span class="pg">ص ۱۰۵–۱۰۷</span></p>
+<p>اکنون به‌روشنی و طبق اعتراف خودشان نهی قرآنی برای تقلید را ملاحظه کردیم، چه این نهی از خود تقلید باشد یا از طریق کلی‌بودن منع از اعتماد به ظن و گمان و پس از دانستن این‌که تقلید صرفاً ظن و گمان به احکام خداوند است آنان این معضل را چگونه پاسخ می‌دهند؟ <span class="pg">ص ۱۰۷</span></p></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش 3</span><h2 class="sec-title">اختصاص آیات نهی به اصول و پاسخ آن</h2><span class="pages">ص ۱۰۸–۱۱۳</span></div><p class="lede">دلیل اختصاص سخن زمخشری سنی است</p><p>سید خویی می‌گوید این آیه از آنچه در صددش هستیم به‌دور است و محل سخن تنها در تقلید در احکام فرعی است، علاوه بر این‌که عامی نمی‌تواند نسبت به مسئله علم و یقین حاصل کند و آیات مبارک تنها در مذمت تقلید در اصول آمده، چرا که آنان در دینداری‌شان از پدرانشان پیروی می‌کردند، با وجود این‌که فطرت حتی در غیر اصول به جایز نبودن تقلید از چنین افرادی حکم می‌کند، زیرا از مصادیق مراجعهٔ جاهل به جاهلی مثل خودش و مثل کوری است که عصاکش کور دیگر می‌شود و در هیچ‌یک از آیات پیشین چیزی نیامده که از تقلید در فروع از کسانی که آن را می‌شناسند برای کسانی که نمی‌توانند آگاهی حاصل کنند بازبدارد.</p>
+<p>دربارهٔ آیات نهی‌کننده از برگرفتن بر اساس ظن و گمان که قطعاً تقلید را نیز شامل می‌شود نظر مجتهدان این است که به همان دلایل پیش‌گفتهٔ حیدری و دیگران برای تقلید اختصاص داده شده است؛ سید خویی می‌گوید به‌طور خلاصه دلالت آیهٔ نفر بر حجیت فتوا و جواز تقلید جزو مسائلی است که اشکالی در آن نیست و هیچ‌یک از آیات مبارکه با آن مخالفت و تعارض ندارد و از جملهٔ آن‌ها روایاتی است که بر جایز بودن عمل به تقلید و حجیت داشتن فتوا در فروع دلالت دارد و این روایات به حد تواتر اجمالی رسیده، هرچند متواتر مضمونی نیست. این منهج صحیح است اگر فرض کنیم روایات تقلید به دو گروه تقسیم می‌شوند، حال چه فکر می‌کنی اگر به این نتیجه برسیم حتی یک روایت هم برای پذیرش ظن و گمان ناشی از تقلید مجتهد به‌طور کامل دلالت ندارد، همان‌طور که نتیجهٔ بحث تاکنون چنین بوده است.</p>
+<blockquote>«شما را از تقلید برحذر می‌دارم. قطعاً کسی که در دینش تقلید کند، هلاک می‌شود»<span class="src">ص ۱۱۱–۱۱۲</span></blockquote>
+<p>نمونه‌های سخنان معصومین که از تقلید و برگرفتن بر اساس ظن و گمان در دین خداوند بازمی‌دارند چنین است: کلینی در کافی بابی در مذمت تقلید آورده که ابوبصیر از امام صادق (ع) دربارهٔ آیهٔ اینان دانشمندان و راهبان خویش را به‌جای الله به الوهیت گرفتند پرسید و فرمود به خدا سوگند آن‌ها را به عبادت خویشتن فرانخواندند که اگر فرامی‌خواندند مردم اجابت‌شان نمی‌کردند، ولی حلال را بر آنان حرام کردند و حرام را حلال و به این صورت آن‌ها را پرستیدند به‌گونه‌ای که خود نمی‌فهمیدند و در روایت دیگر فرمود به خدا سوگند برای آنان نه روزه گرفتند و نه نماز خواندند، بلکه حرامی را برایشان حلال و حلالی را حرام کردند و مردم از آنان پیروی کردند.</p>
+<p>از امیرالمؤمنین (ع) در حدیثی طولانی روایت شده هر کس کوردل شود ذکر را فراموش و از ظن و گمان پیروی می‌کند و با خالقش به ستیز برمی‌خیزد و کسی که از این رهایی یابد از فضیلت یقین است.</p></section><section id="t4"><div class="sec-head"><span class="sec-num">بخش 4</span><h2 class="sec-title">اگر تقلید واجب نباشد مردم چه کنند؟ و منظر سوم</h2><span class="pages">ص ۱۱۳–۱۱۵</span></div><p class="lede">توقف و بازگرداندن به امامان هدایت</p><p>می‌توان اشکال گرفت حمله به خانهٔ فاطمه (ع) صحیح نیست وگرنه شجاعت علی (ع) کجاست و رزیةالخمیس صحیح نیست وگرنه علی (ع) کجا بود تا برای پیامبر (ص) کتف و دوات بیاورد و وصیت مقدس رسول خدا (ص) صحیح نیست وگرنه چرا محمد بن حنفیه به علی بن حسین (ع) اعتراض کرد و مهدیون (ع) صحیح نیستند وگرنه چرا از علما و پیشینیان‌مان نشنیده‌ایم و دعوت سید یمانی صحیح نیست وگرنه چرا مراجع آن را تأیید نمی‌کنند و باطل‌بودن انتخابات صحیح نیست وگرنه حزب بعث بازخواهد گشت و فهرست نیست‌ها قطعاً طولانی می‌شود و فقط هنگامی پایان می‌پذیرد که اشکال‌گیرنده از بسنده‌کردن به اشکال‌تراشی در برابر دلیل روشن احساس شرم کند و از ناتوانی‌اش در ارائهٔ دلیلی که آن را نقض کند شرمنده شود و روزگار ما تعداد کسانی که حیا می‌کنند چند نفر است. <span class="pg">ص ۱۱۳–۱۱۴</span></p>
+<blockquote>«در آنچه برای شما اتفاق می‌افتد و شما نمی‌دانید، فقط می‌توانید توقف کنید و ثابت بمانید و آن را به امامان هدایت بازگردانید»<span class="src">ص ۱۱۴</span></blockquote>
+<p>از منظر دیگر فرض کنیم مردم نمی‌دانند اکنون دربارهٔ احکام دین‌شان چه باید بکنند و خداوند و خلفای خداوند حکم یا راه‌حلی بیان نکرده‌اند تا هنگام غیبت خلیفه تکلیف مردم را روشن کند، که هرگز چنین نیست، و خلیفه آنان را رها کرده و به‌طور کلی پشت کرده، که هرگز چنین نیست، و مردم در غیبت خلیفهٔ الهی کوتاهی نکرده‌اند و احساس نیاز شدید به آموزه‌های دین دارند و زندگی‌شان پیچیده شده و نیازمند راه‌حل‌های دینی هستند و همهٔ این فرضیات را در نظر بگیریم، ولی منطق عبودیت برای خداوند چه‌چیزی را فرض می‌گیرد، آیا در مسائل بدیهی دین توقف شود، که چه بسا با زیان‌دیدن اندکی از این دنیا همراه باشد، یا دین رو به گسترشی از نوآوری‌ها و احکام جدید بدعت نهاده شود تا با این مرحله و دنیا همگام شود همان‌طور که در سالیان اخیر از بسیاری بزرگان دینی می‌شنویم؟</p>
+<p>از منظر سوم نیاز شدید مردم به بیان احکام در سالیان اخیر قطعاً پس از گذشت یک یا دو قرن از وقوع غیبت کبری هم وجود داشته، هرچند با نسبتی کمتر، و تفاوت نیاز مردم آن زمان و زمان اخیر فقط در گستردگی یا کم‌وسعت‌بودن است و پرسش این است شیعه در آن روزگار چه می‌کرده است؟ هر پژوهشگری کتاب‌های فقهی بسیار علمای شیعهٔ آن روزگار را بررسی کند ملاحظه می‌کند هرچند کتاب‌ها تا حدودی و نه به‌صورت کامل نیاز را برطرف می‌کرده، چرا که نقص و کمبود بهای حتمی غیبت معصوم است، اما چیزی به‌نام تقلید یا مسئلهٔ فقهی پیدا نمی‌کند که به همان صورت امروز وجوب آن و بطلان عمل مکلف بدون آن را لازم گردانده باشد. حقیقتی که امروز بر مردم پوشیده است این است که تقلید در زمانی بسیار نزدیک راه خود را به کتاب‌های فقهی شیعه باز کرده و در قرن سیزدهم هجری تنها یاد محدودی از آن بوده است.</p></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div>
+<div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ol><li>مجتهدها عالم به احکام نیستند و در بهترین حالت گمان‌کننده‌اند <span class="pg">ص ۱۰۱</span></li><li>علمای واقعی محمد و آل‌محمد (ع) هستند و دیگران دانشجو در راه نجات‌اند <span class="pg">ص ۱۰۱–۱۰۲</span></li><li>مقایسهٔ مجتهد با پزشک قیاس مع‌الفارق است <span class="pg">ص ۱۰۳</span></li><li>تقلید بهره‌ای جز ظن و گمان ندارد و قرآن از عمل به ظن نهی کرده است <span class="pg">ص ۱۰۴–۱۰۵</span></li><li>خویی و رضا صدر به آیات نهی از تقلید و ظن اعتراف کرده‌اند <span class="pg">ص ۱۰۵–۱۰۷</span></li><li>اختصاص آیات نهی به اصول بر سخن زمخشری سنی استوار است <span class="pg">ص ۱۰۸–۱۰۹</span></li><li>امام صادق (ع) از تقلید برحذر داشته و تقلیدکننده در دین را هلاک‌شونده دانسته است <span class="pg">ص ۱۱۱–۱۱۲</span></li><li>در ندانستن باید توقف کرد و امر را به امامان هدایت بازگرداند <span class="pg">ص ۱۱۴</span></li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div>
+<p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p>
+<div class="quiz" id="quizBox"><div class="q" data-right="1"><p class="qt">1. چرا قاعدهٔ رجوع جاهل به عالم بر مجتهد منطبق نیست؟</p><div class="opts"><button type="button" class="opt">مجتهد عالم قطعی است</button><button type="button" class="opt">مجتهد در بهترین حالت گمان‌کننده است و عالم به احکام نیست</button><button type="button" class="opt">عقل چنین حکمی ندارد</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">2. علمای واقعی چه کسانی‌اند؟</p><div class="opts"><button type="button" class="opt">مجتهدان</button><button type="button" class="opt">محمد و آل‌محمد (ع)</button><button type="button" class="opt">راویان</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">3. بهرهٔ تقلید چیست؟</p><div class="opts"><button type="button" class="opt">علم و یقین</button><button type="button" class="opt">فقط ظن و گمان</button><button type="button" class="opt">حکم واقعی</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">4. دلیل اختصاص آیات نهی به اصول چیست؟</p><div class="opts"><button type="button" class="opt">آیهٔ صریح</button><button type="button" class="opt">سخن زمخشری مفسر سنی در کشاف</button><button type="button" class="opt">روایت قطعی</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">5. در آنچه نمی‌دانیم چه باید کرد؟</p><div class="opts"><button type="button" class="opt">تقلید از مجتهد</button><button type="button" class="opt">توقف و بازگرداندن به امامان هدایت</button><button type="button" class="opt">بدعت احکام جدید</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div>
+<input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه">
+<div class="gloss" id="glossList"><div class="term"><span class="p">ص ۱۰۰</span><b>قاعدهٔ رجوع جاهل به عالم</b><p>دلیل عقلی ادعایی دفتر حیدری برای تقلید</p></div><div class="term"><span class="p">ص ۱۰۰</span><b>گمان‌برندگان</b><p>عرضه‌کنندگان ظن و گمان در سخن سید احمدالحسن</p></div><div class="term"><span class="p">ص ۱۰۳</span><b>قیاس مع‌الفارق</b><p>مقایسهٔ مراجعه به مجتهد با مراجعهٔ بیمار به پزشک</p></div><div class="term"><span class="p">ص ۱۰۴</span><b>احکام ظاهری</b><p>نام مجتهدان برای ظن‌وگمان‌های داده‌شده به مقلدان</p></div><div class="term"><span class="p">ص ۱۰۷</span><b>تقلید کورکورانه</b><p>پیروی از پدران جاهل مذمت‌شده در قرآن</p></div><div class="term"><span class="p">ص ۱۰۸</span><b>کشاف</b><p>تفسیر زمخشری سنی مبنای اختصاص آیات نهی به اصول</p></div><div class="term"><span class="p">ص ۱۱۰</span><b>باب تقلید</b><p>باب کافی کلینی در مذمت تقلید</p></div><div class="term"><span class="p">ص ۱۱۳</span><b>رزیةالخمیس</b><p>از اشکال‌های نیست‌نیست در برابر دلیل روشن</p></div></div>
+<p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «تحقیقی در دلایل تقلید» نوشتهٔ دکتر علا سالم، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، چاپ اول ۱۴۰۰، ۱۲۷ صفحه؛ صفحات این درس: ۱۰۰ تا ۱۱۵.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پاورقی‌های مهم کتاب در متن گنجانده شده است.</p></footer>
+</div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script>
+<script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body>
+</html>

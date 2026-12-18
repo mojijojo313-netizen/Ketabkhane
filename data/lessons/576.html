@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>اسراری از سومر — بخش 5: نمادگرایی در الواح سومر: اینانا و مصیبت دموزی</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">اسراری از سومر · دکتر علاء سالم</span><h1>اسراری از سومر — بخش 5: نمادگرایی در الواح سومر: اینانا و مصیبت دموزی</h1><p class="bookline">تدریس کتاب <b>«اسراری از سومر»</b> نوشتهٔ <b>دکتر علاء سالم</b>، پژوهشی تطبیقی میان دو دیدگاه، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، سلسله پژوهش‌های تخصصی ـ شمارهٔ ۶، چاپ اول ۱۴۰۰</p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>اشتباه باستان‌شناسان و علمای دین تکیه بر تفسیر لغوی متون سومری و غافل‌شدن از نمادگرایی روشن آن‌هاست: اینانا ـ ایشتار همان «دنیا»ست و دموزی چوپان صالح و پادشاه الهی است که دنیا او را تسلیم شیاطین کرد و سومری‌ها هزاران سال بر مصیبت او نوحه‌سرایی کردند <span class="pg">ص ۱۰۹ و ۱۲۲ و ۱۲۹–۱۳۱</span></b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>1. نوحه‌سرایی هزاران‌سالهٔ سومری‌ها را نمی‌توان به باروری و سرسبزی و خشکسالی فصل‌ها نسبت داد <span class="pg">ص ۱۱۰ و ۱۲۷–۱۲۸</span></p><p>2. شخصیت دموزی همچنان برای پژوهشگران ناشناخته است و نظری قطعی در خصوص وی وجود ندارد <span class="pg">ص ۱۱۸</span></p><p>3. اوصاف اینانا ـ عشق و جنگ، اغواگری و بی‌ثباتی ـ به‌روشنی اوصاف «دنیا»ست <span class="pg">ص ۱۲۹</span></p></div><div class="meta"><span class="chip">صفحات درس: <b>۱۰۹ تا ۱۳۵</b></span><span class="chip">تعداد بخش‌ها: <b>6</b></span><span class="chip">کتاب: <b>اسراری از سومر</b></span><span class="chip">نویسنده: <b>دکتر علاء سالم</b></span></div></header>
+<nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">1) نمادگرایی</a><a href="#t2">2) اینانا کیست؟</a><a href="#t3">3) دموزی کیست؟</a><a href="#t4">4) ازدواج مقدس</a><a href="#t5">5) مصیبت و عزاداری</a><a href="#t6">6) واقعیت اینانا و دموزی</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش 1</span><h2 class="sec-title">نمادگرایی در الواح سومر: مصیبت دموزی و سفر نمادین گیلگمش</h2><span class="pages">ص ۱۰۹–۱۱۰</span></div><p class="lede">تفسیر لغوی، خطای بزرگ باستان‌شناسان و علمای دین</p><p>اشتباهی که بیشتر باستان‌شناسان ـ و نیز علمای دین ـ گرفتارش شدند، در بیشتر مواضع تکیه بر تفسیر لغوی متون سومری و غافل‌شدن از نمادگرایی روشنی است که در این متون وجود دارد؛ به‌خصوص متونی که با جنبهٔ دینی ارتباط دارند <span class="pg">ص ۱۰۹</span>. باستان‌شناسان با تکیه بر جنبه‌های ظاهری برخی متون دینی، علت نوحه‌سرایی‌های سومری‌ها را که هزاران سال ادامه داشته به باروری و سرسبزی و خشکسالی نسبت می‌دهند که همه‌ساله در طول فصول در پی یکدیگر می‌آیند <span class="pg">ص ۱۱۰</span>. نویسنده به پرداختن ماجرای دو شخصیت بزرگ بسنده می‌کند که نام‌شان بسیار در سرزمین بین‌النهرین تکرار شده است تا ببینیم دانشمندان در خصوص این دو شخصیت چه تصور کلی‌ای برداشت کرده‌اند <span class="pg">ص ۱۱۰</span>.</p><blockquote>«به‌طور معمول متون دینی، بنا به دلایل بسیاری رمزآلود و نمادین هستند که این‌جا مجال بحث آن نیست.»<span class="src">رمزآلود و نمادین بودن متون دینی <span class="pg">ص ۱۰۹</span></span></blockquote></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش 2</span><h2 class="sec-title">اینانا و مصیبت دموزی: عقیدهٔ باروری از نظر دانشمندان</h2><span class="pages">ص ۱۱۰–۱۱۴</span></div><p class="lede">الههٔ عشق و جنگ؛ تناقضی که تفسیر نشده است</p><p>دانشمندان سومرشناس چیزی به نام «عقیدهٔ باروری» را طرح می‌کنند و آن را در کنار عقیدهٔ پیدایش قرار می‌دهند. عقیدهٔ باروری از دید آنان دو جهت دارد تا کامل شود: اینانا و دموزی. به‌طور خلاصه اینانا یا ایشتار خدای مادر است که در سرزمین سومر در زمان‌های بسیار قدیم عبادت می‌شد؛ دکتر کریمر او را یک زن واقعی برنمی‌شمارد، بلکه مجسمه‌ای می‌داند که سومری‌ها برای تضمین بقای انسان و تولیدمثل در برابرش فروتنی می‌کردند؛ بنابراین او مسئول برانگیختن عشق و عاطفه و تمایل جنسی بوده و الهه‌ای زیبا و فریبنده توصیف شده است <span class="pg">ص ۱۱۰–۱۱۱</span>.</p><p>از خصوصیات او این است که بالأخره روزی هرکدام از عاشقانش را ـ با وجود بسیاربودن‌شان ـ رها می‌کند، درست مثل دنیا که در موضع‌گیری‌هایش مرتب رنگ‌به‌رنگ می‌شود و چهره عوض می‌کند و باعث مصیبت عاشقش می‌شود. به این ترتیب اینانا به الههٔ عشق و زیبایی و رابطهٔ جنسی معروف شد و الههٔ جنگ نیز یکی دیگر از صفات اوست؛ «عشق و جنگ» به نظر دانشمندان تناقضی را شکل می‌دهد که نتوانسته‌اند آن را به‌خوبی تفسیر کنند <span class="pg">ص ۱۱۱–۱۱۲</span>. توضیح‌هایی مثل تفاوت زمان ظهور ستارهٔ زهره ـ نماد ایشتار ـ که گاهی عصر و گاهی سحر است و به آن خصوصیت دوگانگی می‌دهد، یا این احتمال که صفت الههٔ جنگ را بعدها اهالی جزیره وارد کرده‌اند؛ واقعاً شگفت‌انگیز است الههٔ عشق خصوصیت الههٔ جنگ را در شخصیت خود جای داده باشد و تفسیری قابل‌قبول برای چنین پدیدهٔ متناقضی وجود ندارد <span class="pg">ص ۱۱۳</span>.</p><p>ولی تناقض عشق و جنگ را می‌توان از طریق همان متون باستانی تفسیر کرد؛ زیرا در بعضی از این متون آمده است اینانا یا ایشتار نوامیسی، قوانین و شرایعی، را که به او داده شده بود شماره کرد و در میان آن‌ها به‌وضوح عشق و جنگ وجود داشت؛ از جمله: ملک‌بودن، روحانیت متصل به بدن، سحر، برهنگی و زنا و فحشا، مهارت‌های جنسی، خنجر و شمشیر و خلع‌ید شهرها، جامهٔ سیاه و رنگی، دروغ‌بستن و زینت‌بخشیدن به خطابه، موسیقی، پیری، بهانه‌تراشی، ناله، تمرد، ترس و نگرانی، هیزم آتش (فتنه‌انگیزی) و دشمنی، فریبکاری، سرکشی و تولیدمثل و شکل‌گیری خانواده. قانون‌های اینانا حقیقتاً ترسناک‌اند و باعث سقوط انسان می‌شوند؛ ازاین‌رو گیلگمش ازدواج با ایشتار را با خشونت رد می‌کند: «بر عشق کدام‌یک از عاشقانت پایدار مانده‌ای؟» <span class="pg">ص ۱۱۳–۱۱۴</span>.</p></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش 3</span><h2 class="sec-title">دموزی چه کسی است؟ چوپان صالح و دموزی ورکا</h2><span class="pages">ص ۱۱۵–۱۱۸</span></div><p class="lede">تشابه اسم میان دموزی خدا و دموزی پادشاه</p><p>دموزی از دو جزء است: دمو یعنی پسر و زی یعنی صالح، نیکوکار، مخلص. از نظر پژوهشگران، سومریان او را خدایی تصور می‌کردند که در پدیدهٔ سرسبزی و باروری نمود دارد و برخی او را همسر اینانا یا ایشتار توصیف کرده‌اند. طبق فهرست پادشاهان سومر دو پادشاه هم‌نام بوده‌اند: دموزی چوپان در بادتبیرا پیش از طوفان، ۳۶۰۰۰ سال؛ و دموزی ماهیگیر از سلسلهٔ ورکای اول، حدود ۲۷۰۰ قبل از میلاد، ۱۰۰ سال. خود کریمر اعتراف می‌کند دلیل انتخاب دموزی همچنان ناشناخته است و هیچ‌گونه دادهٔ تاریخی در دست نیست <span class="pg">ص ۱۱۵</span>. دانشمندان دیگر ـ از جمله دکتر فاضل عبدالواحد علی ـ نتیجه‌گیری کریمر را قاطعانه رد می‌کنند؛ زیرا برای دموزی ورکا هیچ‌گونه کارکرد خاصی شناخته نشده است تا شایستهٔ منصب خداگونه باشد، و انمرکار دست‌کم دو نسل پیش از دموزی ورکا بوده و در حماسهٔ «انمرکار و فرمانروای ارته» که کریمر در ۱۹۵۲ منتشر کرد نام دموزی به‌صراحت در کنار اینانا آمده است که او را دوست می‌داشت <span class="pg">ص ۱۱۵–۱۱۸</span>. در پانوشت مترجم این حماسه آمده است: فرمانروای ارته مدعی شد اینانا او را به حکومت ارته برگزیده و پیک انمرکار رد کرد و گفت اینانا، ملکهٔ انه، به انمرکار نوید داده ارته را به قلمروی او ضمیمه کند؛ سرانجام مردم ارته سیم و زر و سنگ لاجورد به اوروک حمل می‌کنند و در معبد انه برای اینانا گرد می‌آورند <span class="pg">ص ۱۱۶–۱۱۸</span>.</p><p>زمان دموزی فقط به دو نسل قبل از او بازنمی‌گردد؛ متون اشاره کرده‌اند یاد دموزی صالح حتی نزد پیشینیان سومری‌ها یعنی سیاه‌سرها نیز متداول و شناخته‌شده بوده است. میان دموزی مقدس نیکوکار و دموزی ورکا فقط تشابه اسم وجود داشته است: تطابق اسمی میان دموزی خدا و دموزی پادشاه چیزی جز نامیده‌شدن پادشاه با اسم خدا نیست و این کار در شرق باستان شایع بوده است. نتیجه این‌که شخصیت دموزی همچنان برای پژوهشگران ناشناخته است و در میان آنان نظری قطعی و یقینی در خصوص وی وجود ندارد <span class="pg">ص ۱۱۸</span>.</p></section><section id="t4"><div class="sec-head"><span class="sec-num">بخش 4</span><h2 class="sec-title">ازدواج مقدس: بدعت کاهنان ورکا یا آیین دموزی واقعی؟</h2><span class="pages">ص ۱۱۹–۱۲۱</span></div><p class="lede">تمایز دموزی واقعی از دموزی جعلی</p><p>به نظر دکتر کریمر ایدهٔ ازدواج مقدس نوآوری است که کاهنان ورکا آن را بدعت نهادند تا شاید به پادشاه خود، دموزی ورکای ماهیگیر، نزدیک بشوند؛ راهبرد ظهور آیین ازدواج مقدسی که دموزی را در بر می‌گیرد، همان کسی که تصور می‌شود یکی از پادشاهان نشان‌گذاری‌شدهٔ اریک بوده و الههٔ آن اینانای شهوانی هوس‌برانگیز بوده که عمیقاً محترم است <span class="pg">ص ۱۱۹</span>. این آیین در ماه نیسان هر سال در معابد برگزار می‌شد و تضمینی برای باروری و رشد و نمو بود؛ پادشاه حاکم نقش دموزی و زن روحانی معبد نقش اینانا را بر عهده می‌گرفت <span class="pg">ص ۱۱۹</span>. در این آیین پادشاه آن‌ها عاشق و همسر اینانا می‌شد تا در باروری و جاودانگی او شریک شود؛ اما دموزی واقعی، چوپان صالح، را خود اینانا یا ایشتار به شیاطین تسلیم می‌کند تا او را به قتل برسانند <span class="pg">ص ۱۱۹–۱۲۱</span>.</p><p>آنچه دربارهٔ ازدواج مقدس گفته شده به‌هیچ‌وجه دربارهٔ دموزی الهی، چوپان صالح، نبوده است، بلکه تنها مربوط به پادشاهان و حاکمانی بوده که در آیین تشریفاتی ازدواج از طرف کاهنان به‌عنوان جلوه‌ای از او معرفی می‌شدند. به این ترتیب پژوهشگر آثار باستانی باید درک کاملی داشته باشد و بتواند به‌صورت علمی و دقیق میان دموزی واقعی و دموزی جعلی ـ تمثیل دموزی که شخصیت و نام و صفات او را جعل می‌کند ـ تمایز قائل شود <span class="pg">ص ۱۲۱</span>. مشخصهٔ این مراسم شادی و نشاط و اسراف و مسرت بود و حاکم در نقش دموزی صفت الوهیت می‌گرفت و با نام و اوصاف دموزی ستوده می‌شد <span class="pg">ص ۱۲۰</span>. از حاکمانی که نقش دموزی را جعل کردند: شولجی (اور، ۲۰۹۳–۲۰۴۳ ق.م)، شوسین (اور، ۲۰۳۶–۲۰۲۸ ق.م)، ایدین داجان (ایسین، ۱۹۷۴–۱۹۵۴ ق.م) و ایشمی داجان (ایسین، ۱۹۵۳–۱۹۳۵ ق.م) <span class="pg">ص ۱۲۱</span>.</p></section><section id="t5"><div class="sec-head"><span class="sec-num">بخش 5</span><h2 class="sec-title">مصیبت دموزی و آیین‌های عزاداری</h2><span class="pages">ص ۱۲۲–۱۲۸</span></div><p class="lede">نوحه و موکب هزاران‌ساله، نه برای سرسبزی بهار</p><p>طبق متون، اینانا ـ ایشتار کسی است که چوپان نیکوکار، دموزی، را تسلیم دشمنانش، یعنی شیاطین، کرد تا او را عذاب داده و به‌طرز دردناکی در حضور همه به قتل برسانند و گفتند سزای اوست، ببریدش <span class="pg">ص ۱۲۲</span>. چرا او این‌قدر بر دموزی ـ تموز خشمگین است و او را به مخلوقاتی تسلیم می‌کند که چیزی به نام رحمت یا پاکی در قاموس آن‌ها وجود ندارد؟ چرا گویا فقط دو احتمال مطرح است: یا باید دموزی بمیرد یا اینانا، و اینانا برمی‌گزیند دموزی بمیرد، نه این‌که خودش در جهان زیرین بمیرد؟ عامل مشکل و خشم او بر دموزی در بیان سومرشناسان واقعاً قانع‌کننده نیست و بعضی صرفاً تحلیل‌هایی پوچ و توخالی محسوب می‌شوند <span class="pg">ص ۱۲۳</span>.</p><p>نویسنده باور نمی‌کند صفت عشق که به اینانا ـ ایشتار منتسب است واقعی بوده باشد؛ کسی که واقعاً محبت داشته باشد با محبوب خود کاری را که اینانا با چوپان نیکوکار کرد انجام نمی‌دهد؛ پس عشقی که الهه با آن توصیف شده عشقی فریبنده و دروغین بوده، مناسب با نوامیس و قوانین اینانا <span class="pg">ص ۱۲۴</span>. عموماً سومری‌ها و کسانی که بعد از آنان در بین‌النهرین آمدند برای دموزی ـ تموز و مصیبت‌های بزرگی که بر وی گذشته نوحه‌سرایی‌های بزرگی می‌کردند و آیین عزاداری مخصوصی داشتند که هر سال تکرار می‌شد؛ علاوه بر نوحه‌سرایی و گریه و زاری، موکب‌های عزاداری بر پا می‌کردند که مشعل‌هایی با خود داشت و مراسمی شبیه مراسم امروز عراق برای عزاداری امام حسین (ع) اجرا می‌کردند <span class="pg">ص ۱۲۴</span>.</p><p>آیین عزاداری و نوحه‌سرایی برای دموزی تنها رفتارهایی ملی و مردمی بود و هیچ روزی در معابد کاهنان یا قصرهای حاکمان اجرا نشد؛ این به میزان انحراف حاکم و کاهن از مسیری اشاره می‌کند که پادشاه الهی دموزی تمثیل‌گر آن است. زنده‌نگه‌داشتن یاد مرگ دموزی فقط در اسطوره و موسیقی خلاصه نمی‌شد؛ در روزهای خاصی نوحه‌خوانی‌هایی در شهرهای مختلف سومری بر پا می‌شد و غم و اندوه عمیق و احساسات شدید از مشخصات بارز آن بود و تکرار بیت در ابتدا یا انتهای نوحه ملاحظه می‌شود؛ نمونهٔ آن قطعه‌ای است که شاعر سومری از زبان اینانا بیان می‌کند: قلبم سوگوار و غم‌زده رو به دشت نهاد <span class="pg">ص ۱۲۵</span>. در قطعهٔ سومری از نانسونا، مادر آن سرور بزرگ، سخن می‌رود <span class="pg">ص ۱۲۶</span>. کتاب این نوحه را یادآور نوحه‌سرایی برای امام حسین (ع) در عراق می‌داند و نمونهٔ عراقی آن را می‌آورد: «قلب تو کشتی نوح است… مصیبت‌ها، همچون دریا، وسیع شد» <span class="pg">ص ۱۲۶–۱۲۷</span>.</p><blockquote>«مردم بین‌النهرین هزاران سال و در نسل‌های پیاپی، همه‌ساله نعش دموزی را به تصویر می‌کشند و هر سال بر دموزی گریه می‌کنند و هر سال بر او مرثیه می‌خوانند.»<span class="src">نقد تفسیر باروری و خشکسالی <span class="pg">ص ۱۲۸</span></span></blockquote><p>آیا عامل نوحه‌سرایی‌های نخستین تمدن انسانی برای شخصیتی بزرگ مثل دموزی، پدیدهٔ سرسبزی و طراوت و خشکسالی بوده و نه چیز دیگر؟ گویا این مردمان مادهٔ مخدری استفاده کرده‌اند که خرد را از ایشان گرفته است تا هزاران سال بر شخصیتی داستانی که خود ساخته‌اند گریه و زاری کنند؛ برای اشاره به سرسبزی بهار و خشکسالی فصل دیگر همان سال! انتظار می‌رود برای عزاداری هزاران‌سالهٔ اولین تمدن انسانی بر دموزی، فرزند نیکوکار، پاسخ معقولی وجود داشته باشد؛ دیدگاهی که احمدالحسن تقدیم می‌کند و از ویژگی نمادین بودن که به‌روشنی بر متون سومری سایه افکنده غافل نمانده است <span class="pg">ص ۱۲۷–۱۲۸</span>.</p></section><section id="t6"><div class="sec-head"><span class="sec-num">بخش 6</span><h2 class="sec-title">واقعیت اینانا و دموزی از نگاهی دیگر: اینانا ـ ایشتار و جهان زیرین</h2><span class="pages">ص ۱۲۸–۱۳۵</span></div><p class="lede">اینانا همان دنیاست و جهان زیرین لاشهٔ آن</p><p>در توصیف اینانا گفته شد الههٔ عشق و جنگ بوده، به هیچ‌کدام از عاشقانش ارادتی نداشت، کسانی را که به وی اهمیت می‌دهند به قتل می‌رساند، آراسته و اغوا‌کننده و رنگارنگ و دمدمی و بی‌ثبات است و هیچ ایمنی‌ای از او وجود ندارد. این‌ها نوامیس و خصوصیاتی است که به او بخشیده شده و به‌روشنی اوصاف «دنیا»ست؛ اهل دنیا همواره هدف تیرهای بلا هستند که با تیرهایش آنان را می‌کوبد و با مرگ نابود می‌کند. جای شگفتی نیست بسیاری از ساکنان بین‌النهرین فریب دنیا را خورده و او را خدایی در نظر گرفته باشند که عبادت می‌شود <span class="pg">ص ۱۲۹–۱۳۰</span>. امام علی (ع) دنیا را چنین توصیف می‌فرماید: «دَارٌ بِالْبَلَاءِ مَحْفُوفَةٌ وَبِالْغَدْرِ مَعْرُوفَةٌ؛ لَا تَدُومُ أَحْوَالُهَا وَلَا يَسْلَمُ نُزَّالُهَا؛ أَحْوَالٌ مُخْتَلِفَةٌ وَتَارَاتٌ مُتَصَرِّفَةٌ؛ الْعَيْشُ فِيهَا مَذْمُومٌ وَالْأَمَانُ مِنْهَا مَعْدُومٌ؛ وَإِنَّمَا أَهْلُهَا فِيهَا أَغْرَاضٌ مُسْتَهْدَفَةٌ، تَرْمِيهِمْ بِسِهَامِهَا وَتُفْنِيهِمْ بِحِمَامِهَا»؛ یعنی خانه‌ای پوشیده از بلاها و شناخته‌شده به حیله و نیرنگ، که نه حالاتش پایدار است و نه مردمش از سلامت برخوردارند؛ زندگی در آن نکوهیده و امنیت در آن نابود است و اهلش هدف تیرهای بلا هستند <span class="pg">ص ۱۲۹</span>. قرآن نیز زندگی دنیا را بازی و سرگرمی و آرایش و فخرفروشی و فزون‌جویی می‌خواند (حدید ۲۰) و آن را به آبی مثل می‌زند که گیاه زمین با آن درآمیخت و خشک شد و بادها پراکنده‌اش کردند (کهف ۴۵)؛ و «وَاللَّهُ أَنْبَتَكُمْ مِنَ الْأَرْضِ نَبَاتًا» (نوح ۱۷). کتاب می‌گوید ما اکنون واقعاً در جهان زیرین هستیم و این باروری ظاهری فانی است <span class="pg">ص ۱۳۰</span>.</p><p>دنیا خشم و سختی خود را بر اولیای خدا افزون می‌کند و تمام اهل خودش و بندگانش را برای جنگ با آنان و یکسره‌کردن کارشان بسیج می‌کند؛ این دقیقاً همان واقعه‌ای است که برای چوپان نیکوکار، دموزی، روی داده است: ایشتار ـ اینانا، همسر دموزی پادشاه، وی را تسلیم شیاطین کرد تا او را به قتل برسانند. درک این مطلب برای کسانی که معنای حاکمیت خدا و سلطنتی را که از آسمان نازل شد درنمی‌یابند سخت است؛ اما این حقیقت در دین الهی بسیار تکرار شده که ایشتار ـ دنیا در بسیاری اوقات مطیع پادشاهانی است که خدا آنان را تعیین ننموده، چون آنان برای دنیا سجده می‌کنند و شهوات دنیوی‌شان را می‌پرستند؛ و ایشتار ـ دنیا علیه کسانی که از طرف خدا برای حکمرانی تعیین می‌شوند سرکشی می‌کند، زیرا آنان علیه دنیا سرکشی کرده‌اند <span class="pg">ص ۱۳۱</span>. سهم علی (ع) پنج سال تلخ بود که شیاطین زمین در جمل و صفین و نهروان علیه او برخاستند تا او را در کوفه به قتل رساندند؛ و سهم حسین (ع) کشتاری بود که حتی طفل شیرخوار از آن جان سالم به در نبرد <span class="pg">ص ۱۳۱</span>.</p><p>جهان زیرین در متون سومری جهان مردگان، جهانی بدون بازگشت، جهان تاریکی‌ها «کور» و جهان پست زیرین است و همهٔ مردم در این جهان بهره‌ای از وجود دارند؛ متون برای پادشاهی آسمان و اهلش صفاتی مثل عظمت و پاکی و تقدیس می‌آورند، اما وضعیت اهل جهان زیرین را به‌شکلی به تصویر می‌کشند که جان‌ها از آن بیزار می‌شوند. در متن فرودآمدن اینانا به جهان زیرین، وقتی اینانا به‌سوی آن پایین آمد داوری در حق او مرگ را صادر کرد و به جنازه‌ای بی‌جان تبدیل شد و چرک و کثیفی سبب زندگی جسد او شد: آنکی از زیر انگشتانش چرکی بیرون آورد که از آن کورکرا ساخته شد، نه مذکر و نه مؤنث، و چرکی دیگر که از آن جالتور ساخته شد، نه مذکر و نه مؤنث؛ سپس به آنان گفت به جهان زیرین بروید و غذای زندگی و آب زندگی بر جسد اینانا بپاشید تا اینانا برخیزد و به زندگی بازگشت <span class="pg">ص ۱۳۲–۱۳۳</span>.</p><p>این متن آکنده از نمادگرایی است: حقیقت دنیا، اینانا ـ ایشتار، به‌دلیل قوانین و نوامیسش لاشه و مرداری است و آب زندگی و غذای زندگی که بر او پاشیده می‌شود تا زنده‌اش کند قطعاً حقیقی نیست، حتی اگر از نظر برخی فریب‌خوردگان زندگی به نظر برسد. امام علی (ع) می‌فرماید: «دنیا لاشهٔ مرداری است و خواهندگانش سگان هستند» <span class="pg">ص ۱۳۳</span>. این جهان خانهٔ امتحان و آزمایش است و باید انتخاب «نجاست و شر» در برابر «خیر و پاکی» مهیا باشد تا امتحان محقق شود؛ پس زندگی با چرک به جنازهٔ دنیا بازمی‌گردد و آن دو، نه مذکر و نه مؤنث، نماد متاع باطل و فانی دنیوی‌اند <span class="pg">ص ۱۳۳–۱۳۴</span>. نیکوکاران از دنیا گریزان‌اند، همان‌طور که گیلگمش در طلب جاودانگی و زندگی واقعی به‌سوی جدش نوح گریخت. موطن اصلی انسان جهان بالاست، نه این جهان؛ دنیا خانهٔ گذر است نه محل استقرار <span class="pg">ص ۱۳۴</span>. جهانی موازی با عالم ذر به نام عالم رجعت، در برابر عالم بدون بازگشت، در انتظار ماست <span class="pg">ص ۱۳۵</span>. سپس قطعهٔ خصوصیات پادشاه دموزی، چوپان صالح، می‌آید: چوپان برگزیدهٔ حرم مقدس، پادشاه امانتدار اوروک، چراغ حرم بزرگ «آن»، در همهٔ عادت‌ها نیکوکار، بر تخت لاجورد، با تاج مقدس و عصای پادشاهی و شمشیر، پیشتاز <span class="pg">ص ۱۳۵</span>.</p><blockquote>«همان طور که دیدیم این‌ها نوامیس و خصوصیاتی است که به او بخشیده شده، و این به‌روشنی، اوصاف «دنیا»ست.»<span class="src">اینانا و اوصاف دنیا <span class="pg">ص ۱۲۹</span></span></blockquote><blockquote>«ایشتار ـ دنیا علیه کسانی که از طرف خدا برای حکمرانی در آن تعیین می‌شوند، سرکشی می‌کند؛ زیرا در حقیقت این‌ها علیه دنیا سرکشی و نافرمانی کرده‌اند.»<span class="src">سرکشی ایشتار ـ دنیا <span class="pg">ص ۱۳۱</span></span></blockquote></section><section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ol><li>خطای باستان‌شناسان و علمای دین تفسیر لغوی و غفلت از نمادگرایی متون سومری است <span class="pg">ص ۱۰۹</span></li><li>اینانا الههٔ عشق و جنگ است و این تناقض را دانشمندان تفسیر نکرده‌اند <span class="pg">ص ۱۱۱–۱۱۳</span></li><li>دموزی یعنی پسر صالح و نیکوکار؛ شخصیت او برای پژوهشگران همچنان ناشناخته است <span class="pg">ص ۱۱۵ و ۱۱۸</span></li><li>ازدواج مقدس مربوط به پادشاهان جعلی بود، نه دموزی الهی چوپان صالح <span class="pg">ص ۱۲۱</span></li><li>اینانا چوپان نیکوکار را تسلیم شیاطین کرد تا در حضور همه به قتل برسانند <span class="pg">ص ۱۲۲</span></li><li>عزاداری دموزی مردمی بود و در معابد کاهنان و قصر حاکمان اجرا نمی‌شد <span class="pg">ص ۱۲۵</span></li><li>نوحهٔ هزاران‌ساله بر دموزی برای سرسبزی و خشکسالی فصل‌ها نیست <span class="pg">ص ۱۲۷–۱۲۸</span></li><li>اینانا ـ ایشتار همان دنیاست و علیه منصوبان خدا سرکشی می‌کند <span class="pg">ص ۱۲۹–۱۳۱</span></li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><div class="quiz" id="quizBox"><div class="q" data-right="1"><p class="qt">1. اشتباه بزرگ باستان‌شناسان و علمای دین در خواندن متون سومری چیست؟</p><div class="opts"><button type="button" class="opt">ترجمهٔ غلط خط میخی</button><button type="button" class="opt">تکیه بر تفسیر لغوی و غفلت از نمادگرایی</button><button type="button" class="opt">نخواندن فهرست پادشاهان</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">2. معنای نام دموزی چیست؟</p><div class="opts"><button type="button" class="opt">پادشاه ورکا</button><button type="button" class="opt">پسر صالح و نیکوکار</button><button type="button" class="opt">خدای باروری</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">3. ازدواج مقدس از نظر کتاب مربوط به چه کسانی بود؟</p><div class="opts"><button type="button" class="opt">دموزی الهی چوپان صالح</button><button type="button" class="opt">پادشاهان و حاکمانی که جلوهٔ دموزی معرفی می‌شدند</button><button type="button" class="opt">کاهنان نفر</button></div><p class="fb"></p></div><div class="q" data-right="2"><p class="qt">4. آیین عزاداری دموزی کجا اجرا می‌شد؟</p><div class="opts"><button type="button" class="opt">در معابد کاهنان</button><button type="button" class="opt">در قصرهای حاکمان</button><button type="button" class="opt">مردمی بود و در معبد و قصر اجرا نمی‌شد</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">5. اینانا ـ ایشتار در نگاه نمادین کتاب چیست؟</p><div class="opts"><button type="button" class="opt">ستارهٔ زهره</button><button type="button" class="opt">دنیا</button><button type="button" class="opt">ملکهٔ ارته</button></div><p class="fb"></p></div><p id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه‌نامه</span><h2 class="sec-title">واژه‌نامهٔ این درس</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۱۰۹</span><b>نمادگرایی</b><p>ویژگی روشن متون سومری که تفسیر لغوی از آن غافل شده است</p></div><div class="term"><span class="p">ص ۱۱۰–۱۱۱</span><b>عقیدهٔ باروری</b><p>طرح دانشمندان با دو جهت اینانا و دموزی</p></div><div class="term"><span class="p">ص ۱۱۳</span><b>نوامیس اینانا</b><p>قوانین و شرایعی که به اینانا داده شده و عشق و جنگ در میان آن‌هاست</p></div><div class="term"><span class="p">ص ۱۱۸</span><b>دموزی ورکا</b><p>پادشاهی هم‌نام دموزی خدا که تشابهش فقط اسمی است</p></div><div class="term"><span class="p">ص ۱۱۹–۱۲۱</span><b>ازدواج مقدس</b><p>آیین تشریفاتی کاهنان ورکا برای پادشاهان جلوهٔ دموزی</p></div><div class="term"><span class="p">ص ۱۲۱–۱۲۲</span><b>چوپان صالح</b><p>دموزی واقعی و پادشاه الهی که تسلیم شیاطین شد</p></div><div class="term"><span class="p">ص ۱۲۹</span><b>اینانا ـ دنیا</b><p>الههٔ عشق و جنگ که اوصافش اوصاف دنیاست</p></div><div class="term"><span class="p">ص ۱۳۵</span><b>عالم رجعت</b><p>جهانی موازی با عالم ذر در برابر عالم بدون بازگشت</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «اسراری از سومر» نوشتهٔ دکتر علاء سالم، پژوهشی تطبیقی میان دو دیدگاه، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، سلسله پژوهش‌های تخصصی ـ شمارهٔ ۶، چاپ اول ۱۴۰۰، ۲۰۱ صفحه؛ صفحات این درس: ۱۰۹ تا ۱۳۵.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پاورقی‌های مهم کتاب در متن گنجانده شده است.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script><script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>

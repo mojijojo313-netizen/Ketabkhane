@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>تحقیقی در دلایل تقلید — بخش 1: درخواست دلیلی برای تقلید و شرط قطعی‌بودن آن</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero" id="map">
+<span class="kicker">تحقیقی در دلایل تقلید · دکتر علا سالم</span>
+<h1>تحقیقی در دلایل تقلید — بخش 1: درخواست دلیلی برای تقلید و شرط قطعی‌بودن آن</h1>
+<p class="bookline">تدریس کتاب <b>«تحقیقی در دلایل تقلید»</b> نوشتهٔ <b>دکتر علا سالم</b>، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، چاپ اول ۱۴۰۰</p>
+<div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>تقلید از نظر اصولیون متأخر یک عقیده است و باید درباره‌اش قطع و یقین حاصل شود و صرفاً دلیل‌آوردن از روی ظن و گمان کفایت نمی‌کند؛ و حتی اگر مسئله‌ای فقهی شمرده شود، جواز آن باید به دلیلی منتهی شود که باعث علم و یقین می‌شود. <span class="pg">ص ۱۶ و ۱۹</span></b></p>
+<p>این درس روی <b>سه پایه</b> ساخته شده است:</p>
+<p>1. دلیل خواسته‌شده یا شرعی است، آیهٔ محکم یا روایت قطعی‌الصدور و قطعی‌الدلاله، یا عقلی تام که دو عاقل در آن اختلاف ندارند <span class="pg">ص ۱۳</span></p>
+<p>2. خبر واحد حتی اگر صحیح باشد بهره‌ای جز ظن و گمان ندارد و برای اثبات تقلید کفایت نمی‌کند <span class="pg">ص ۱۸</span></p>
+<p>3. اصل در حجیت، عدم حجیت است تا حجیت با دلیلی قطعی ثابت شود <span class="pg">ص ۲۱</span></p></div>
+<div class="meta"><span class="chip">صفحات درس: <b>۱ تا ۲۴</b></span><span class="chip">تعداد بخش‌ها: <b>5</b></span><span class="chip">کتاب: <b>تحقیقی در دلایل تقلید</b></span><span class="chip">نویسنده: <b>دکتر علا سالم</b></span></div>
+<nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">1) شناسنامهٔ کتاب و ماجرای پرسش و پاسخ دفتر حیدری</a><a href="#t2">2) درخواست دلیلی برای تقلید؛ تقلید جزو عقاید است</a><a href="#t3">3) شرط قطعی و محکم‌بودن دلیل برای تقلید</a><a href="#t4">4) دلیل‌آوردن با خبر واحد کفایت نمی‌کند و جواز باید به یقین منتهی شود</a><a href="#t5">5) حیدری میان اجتهاد و تقلید تفاوتی قائل نمی‌شود</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+</header>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش 1</span><h2 class="sec-title">شناسنامهٔ کتاب و ماجرای پرسش و پاسخ دفتر حیدری</h2><span class="pages">ص ۱–۱۲</span></div><p class="lede">رساله‌ای مختصر در دلایل تقلید و پاسخ به آن‌ها</p><p>«تحقیقی در دلایل تقلید» رساله‌ای مختصر است که به دلایل سید کمال حیدری و دیگران در باب تقلید و پاسخ به آن‌ها پرداخته، به قلم علاء سالم و ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، چاپ اول ۱۴۰۰ شمسی و کتاب اصلی در ۱۴۳۴ قمری و ۲۰۱۳ میلادی با کد کتاب ۱۰۱۹/۱ منتشر شده است <span class="pg">ص ۱–۲ و ۵–۶</span>.</p>
+<p>مقدمه می‌گوید سید احمدالحسن (ع) سال‌هاست از کسانی که خود را مراجع دین می‌نامند درخواست کرده یک دلیل قطعی برای عقیدهٔ تقلید از غیرمعصوم ارائه بدهند و اخیراً این فراخوان را در صفحهٔ رسمی‌اش در فیس‌بوک تکرار کرده، ولی کسی پاسخی نداده است؛ اخیراً پاسخی از دفتر سید کمال حیدری آمده است <span class="pg">ص ۷–۸</span>.</p>
+<p>در بیانیهٔ سید احمدالحسن آمده است کسانی که خود را فقها و مراجع می‌نامند از ارائهٔ تنها یک دلیل شرعی یا عقلی بر عقیدهٔ وجوب تقلید ناتوان‌اند، زیرا هیچ آیهٔ قرآنی محکم‌الدلاله و تام و هیچ روایت قطعی‌الصدور و قطعی‌الدلاله و هیچ دلیل عقلی ندارند و قاعدهٔ وجوب رجوع به عالم بر ایشان منطبق نیست، زیرا در بهترین حالت عرضه‌کنندهٔ ظن و گمان‌اند و بعضاً فقط اوهام و خیالات خود را عرضه می‌دارند، مثل احکام نماز در مناطق نزدیک به قطب؛ و برخی از آنان امثال صادق شیرازی و کمال حیدری قادر به درک آنچه به آن‌ها گفته می‌شود نیستند و در برابر درخواست دلیل بر وجوب تقلید از غیرمعصوم، دلیل رجوع به متخصص را ارائه می‌دهند که در بهترین حالت صدور جواز است و نه وجوب و حتی در همین جواز هم بحث‌وجدل وجود دارد؛ پس یا نمی‌دانند چه گفته می‌شود یا اذعان دارند عقیده‌شان باطل و بدعت است و از وجوب به جواز یا استحباب تنزل کرده‌اند و باید این چشم‌پوشی را علنی کنند <span class="pg">ص ۸–۹</span>.</p>
+<blockquote>«کسانی که خود را فقها و مراجع می‌نامند، از ارائهٔ [تنها یک] دلیل شرعی یا عقلی بر عقیده‌شان مبنی بر وجوب تقلید ـ که دین مرجع‌گرای خود را بر پایهٔ آن بنا می‌کنند ـ ناتوان هستند»<span class="src">ص ۸</span></blockquote>
+<p>پاسخ دفتر سید کمال حیدری این بود که روایاتی صحیح و صریح در باب وجوب مراجعهٔ جاهل به احکام به عالم نقل شده و حتی اگر از نظر سند صحیح نباشند، به‌سبب موافق‌بودنشان با کتاب و سنت قطعی و دلیل عقلی به سندشان توجه چندانی نمی‌کنیم؛ ادعای این‌که تقلید جز استحباب را نمی‌رساند دلیلی ندارد، زیرا اصل در این امر واجب‌بودن است و استحباب نیازمند دلیل است؛ عقل به واجب‌بودن مراجعهٔ جاهل به عالم حکم می‌کند و بیمار به پزشک مراجعه می‌کند و صحیح نیست خوددرمانی کند و اگر بمیرد عقوبت شده است؛ و با وجود این‌که اصل در احکام دانستن و عمل‌کردن خود مکلف است، این کار برای بسیاری سخت است و بر آنان واجب است برای انجام مسئولیت تکلیف به عالم مراجعه کنند؛ و شخصی که بیان کردی انسان نادان غرض‌ورزی است که به مدرسهٔ اهل‌بیت (ع) افترا می‌زند و شما را از او بر حذر می‌داریم <span class="pg">ص ۹</span>.</p>
+<p>نویسنده می‌گوید به‌صورت علمی و موضوعی به این پاسخ می‌پردازد و فقط به آنچه در پاسخ آمده بسنده نمی‌کند، بلکه قسمت‌هایی را با سخنان دیگر حیدری در کتاب‌های منتشرشده‌اش شرح و بسط می‌دهد و دلایل دیگری را که حیدری از آن غافل مانده و سایر مجتهدان ذکر کرده‌اند، به‌جهت بهره‌مندی خواننده و انصاف نسبت به آنان، بیان می‌دارد و همراه مجتهدان تا نهایت بیان دلایل همگام خواهد شد <span class="pg">ص ۱۰–۱۱</span>.</p></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش 2</span><h2 class="sec-title">درخواست دلیلی برای تقلید؛ تقلید جزو عقاید است</h2><span class="pages">ص ۱۳–۱۶</span></div><p class="lede">دلیل شرعی قطعی یا عقلی تام</p><p>سید احمدالحسن از کسانی که خود را مراجع نامیده‌اند درخواست ارائهٔ دلیل بر عقیدهٔ واجب‌بودن تقلید کرده است و دلیل یا شرعی است، مانند آیهٔ قرآنی محکم که از جهت دلالت و معنا و اثبات عقیده قطعی است یا روایتی که از جهت صدور و دلالت و معنا برای اثبات آن عقیده قطعی باشد؛ یا عقلی تام و کامل است، به این معنا که دلالت و معنایش بر مطلوب قطعی است و دو فرد دارای عقل سالم در چنین دلیلی هیچ اختلافی ندارند <span class="pg">ص ۱۳</span>؛ این درخواستی مشروع است که هیچ دو نفری درباره‌اش اختلاف ندارند، به‌خصوص این‌که آنان یا دست‌کم بسیاری‌شان به این نتیجه رسیده‌اند که تقلید مسئله‌ای فقهی محدود به کتاب‌های فقهی نیست، بلکه جزو عقاید شیعهٔ امامیه است که اگر موضع‌گیری شخصی در جهت نپذیرفتن آن باشد چه بسا هویت شیعه‌بودنش از بین برود.</p>
+<p>شیخ علی کاشف‌الغطا می‌گوید مسئلهٔ جواز اجتهاد و تقلید و رجوع به عالم به احکام شرع جزو اصول دین است که با عقل یا نقل ثابت می‌شود، همانند معاد و وجود امام؛ همان‌طور که مکلف باید به وجود امام اعتقاد داشته باشد، باید به واجب‌بودن دنباله‌روی از عالم پس از غیبت امام (ع) نیز اعتقاد داشته باشد و سخن دربارهٔ واجب‌بودن مراجعه به او مانند سخن دربارهٔ وجوب مراجعه به امام (ع) و بازگشت‌کننده به مبدأ و معاد و جزو علم کلام است؛ میرزای قمی نیز، آن‌طور که دکتر فضلی از او نقل می‌کند، می‌گوید جواز اجتهاد و تقلید و واجب‌بودن مراجعه به مجتهد جزو مسائل کلامی متعلق به اصول دین و مذهب است، نه اصول فقه و نه فروع آن، و در حکم واجب‌بودن اطاعت از امام و تعیین امام است و مراجعه به عالم به احکام شرع در زمان نبود امام جزو اصول دین و مذهب است که با عقل و نقل ثابت می‌شود، مانند معاد و واجب‌بودن امام پس از پیامبر (ص) <span class="pg">ص ۱۴</span>.</p>
+<p>شیخ مظفر در «عقاید الامامیه» فصلی با عنوان «عقیدهٔ ما دربارهٔ تقلید در فروع» نهاده که امروز در حوزه‌های شیعه تدریس می‌شود و می‌گوید در فروع دین که احکام شریعت متعلق به اعمال است، تدبیر و اجتهاد واجب نیست، بلکه اگر جزو ضروریات دین ثابت‌شده با یقین نباشد یکی از مسائل سه‌گانه واجب است: یا اجتهاد می‌کند اگر شایستگی دارد، یا احتیاط می‌کند اگر در توانش است، یا از مجتهد جامع‌الشرایط تقلید می‌کند؛ بنابراین کسی که نه مجتهد است و نه احتیاط‌کننده، اگر از مجتهد جامع‌الشرایط تقلید نکند همهٔ عباداتش باطل است و از او پذیرفته نمی‌شود، حتی اگر نماز بخواند و روزه بگیرد و در طول عمرش عبادت کند، مگر عملش موافق نظر کسی باشد که پس از این از او تقلید می‌کند و از سخنان سید کمال حیدری نیز برمی‌آید تقلید را به‌عنوان عقیده پذیرفته است، چرا که دفترش آن را نفی نکرده و تمام نگرانی‌هایش فقط برای اثبات دلیل بوده است <span class="pg">ص ۱۵–۱۶</span>.</p></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش 3</span><h2 class="sec-title">شرط قطعی و محکم‌بودن دلیل برای تقلید</h2><span class="pages">ص ۱۶–۱۸</span></div><p class="lede">در امور اعتقادی یقین شرط است و ظن کفایت نمی‌کند</p><p>چرا این شرط؟ زیرا تقلید از نظر اصولیون متأخر یک عقیده است و طبیعتاً باطل‌کنندهٔ عمل کسی خواهد بود که آن را انکار می‌کند، پس باید درباره‌اش قطع و یقین حاصل شود و صرفاً دلیل‌آوردن از روی ظن و گمان کفایت نمی‌کند، همان‌طور که بی‌هیچ استثنایی خود آنان نیز چنین مطلبی را می‌پذیرند. سید خویی می‌گوید در امور اعتقادی یقین و شناخت شرط است و تنها بسنده‌کردن به تقلید در آن‌ها جایز نیست. سید حسن سبزواری در تقریرات سید ابوالحسن اصفهانی می‌گوید در امور اعتقادی که لازمه‌اش شناخت و پیوند قلبی است، هنگام ناتوان‌بودن از دستیابی به علم و یقین، شناخت به ظن و گمان تنزل پیدا نمی‌کند، زیرا ظن و گمان شناخت نیست، نه از جهت وجوب شناخت و معرفت و نه از جهت وجوب پیوند قلب <span class="pg">ص ۱۶</span>.</p>
+<p>شیخ جعفر سبحانی تفاوت روشن میان عقیده و احکام شرعی عملی را یادآور می‌شود: در عقیده اعتقاد یقینی مطلوب است و اذعان به چیزی متوقف بر ثبوت مقدمات بدیهی یا نگاهی منتهی‌شونده به آن است تا علم و یقین و اعتراف حاصل شود، برخلاف احکام شرعی که مطلوب در آن‌ها عمل و اجراست و متوقف بر قطع و یقین بر صادرشدنش از شارع نیست؛ از همین رو پیشوایان فقه در احکام و فروع به اخبار آحاد عمل می‌کنند و قطع و یقین را شرط نمی‌دانند، برخلاف عقاید که اطمینان دل و استوارشدن تفکر در دل و جان شرط است و خبر آحاد را رها می‌کنند و تواتر متن یا رسیدن آن به حدی که باعث یقین شود شرط می‌دانند <span class="pg">ص ۱۷–۱۸</span>. سید علی میلانی نیز می‌گوید رسیدن به جزم و یقین در امور اعتقادی شرط است و هر اعتقادی که به حد یقین نرسد اعتقاد نیست و کسی که در شک و تردید بمیرد مرگش مرگ جاهلیت است و قطع و یقین تنها از راه قرآن عظیم و سنت معتبر، به‌خصوص سنت مشترک میان مسلمانان، حاصل می‌شود. پس شرط‌دانستن علم و یقین در امور اعتقادی برای همگان روشن و بدیهی است و اگر هدف اثبات شرعی‌بودن تقلید است چاره‌ای نیست دلیل آن در چنین سطحی قرار گرفته باشد.</p>
+<blockquote>«در امور اعتقادی، یقین و شناخت، شرط است و تنها بسنده‌کردن به تقلید در آن‌ها جایز نیست»<span class="src">ص ۱۶</span></blockquote></section><section id="t4"><div class="sec-head"><span class="sec-num">بخش 4</span><h2 class="sec-title">دلیل‌آوردن با خبر واحد کفایت نمی‌کند و جواز باید به یقین منتهی شود</h2><span class="pages">ص ۱۸–۲۲</span></div><p class="lede">اصالت عدم حجیت تا اثبات قطعی حجیت</p><p>وقتی تقلید طبق نظر آنان عقیده است و برای اثباتش باید دلیلی آورده شود که باعث علم و یقین گردد، استدلال با خبر واحد حتی اگر صحیح‌السند باشد صحیح نیست، چه برسد به این‌که این‌گونه نباشد، چرا که خبر واحد حتی اگر صحیح باشد بهره‌ای جز ظن و گمان ندارد؛ در برابر خبر متواتر که مجموعه‌ای آن را در سطح لفظ یا معنا روایت می‌کنند به‌طوری که هم‌دستی‌شان بر دروغ محال باشد و نتیجه‌اش قطع و یقین است؛ شیخ طوسی می‌گوید آنچه اعتقاد دارم این است که خبر واحد باعث علم نمی‌شود، هرچند جایز است از نظر عقلی عبادت با عمل به آن ارجاع داده شود؛ سید مرتضی می‌گوید صحیح این است که خبر واحد باعث علم نمی‌شود و اگر عادلانه باشد تنها باعث غالب‌شدن ظن و گمان بر راستی آن می‌شود؛ و علامه حلی می‌گوید خبر واحد باعث ظن و گمان می‌شود حتی اگر خبر‌دهنده چند نفر باشند و این تقریباً عقیدهٔ همهٔ اصولی‌های متأخر است <span class="pg">ص ۱۸–۱۹</span>.</p>
+<blockquote>«خبر واحد: هر خبری است که به حد تواتر نرسیده و نتیجه‌ای جز ظن و گمان نمی‌دهد»<span class="src">ص ۱۸</span></blockquote>
+<p>اکنون کوتاه می‌آییم و تقلید را مسئله‌ای فقهی بی‌ارتباط با عقیده تصور می‌کنیم، ولی حتی با این فرض دلیل‌آوردن برای آن باید بر اساس چیزی باشد که باعث علم و یقین می‌شود نه گمان؛ خود مجتهدان می‌گویند جواز تقلید در دین باید به علم و یقین منتهی شود و دلیل آن حجیت داشتن سخن مجتهد در حق مقلد است و در اثبات شرعی‌بودنش به ظن و گمان اکتفا نمی‌شود؛ اثبات با خود تقلید لازمه‌اش دور یا تسلسل است و باطل است و اثبات با خبر واحد ثمربخش نیست، چرا که بهره‌اش تنها ظن و گمان است و شیخ محمدحسن قدیری می‌گوید جواز تقلید باید با دلیل قطعی غیر از خود تقلید ثابت شود و مکلف به حجتی استناد کند که حجیتش با دلیلی قطعی ثابت شده باشد <span class="pg">ص ۱۹–۲۰</span>.</p>
+<p>ضرورت دلیل قطعی برای اثبات شرعی‌بودن تقلید، حتی با صرف‌نظر از عقیده‌بودنش، مبتنی بر بحث اصولی حجیت است: اصل دربارهٔ امور احتمالی جواز و ورودشان به دین خدا حجیت داشتن است یا نداشتن <span class="pg">ص ۲۱–۲۲</span>؛ آنان می‌گویند اصل حجیت نداشتن است و این قاعده را «اصالت عدم حجیت» نامیده‌اند؛ اگر در حجیت سخن زبان‌شناس شک کنیم اصل حجیت نداشتن آن است تا با دلیلی قطعی ثابت شود سخنش حجت است؛ وضعیت تقلید نیز چنین است و اصل در آن عدم حجیت است تا حجیتش با دلیلی قطعی ثابت شود و بر معتقد به آن لازم است دلیل قطعی بیاورد تا آن را از اصل اولیهٔ علم اصول سربلند بیرون آورد.</p></section><section id="t5"><div class="sec-head"><span class="sec-num">بخش 5</span><h2 class="sec-title">حیدری میان اجتهاد و تقلید تفاوتی قائل نمی‌شود</h2><span class="pages">ص ۲۲–۲۴</span></div><p class="lede">تعریف‌های تقلید و پاسخ اجتهاد به پرسش تقلید</p><p>سید کمال حیدری در بیان معنای تقلید می‌گوید اجتهاد تخصص‌داشتن در علوم شریعت و تقلید اعتمادکردن به متخصصین است <span class="pg">ص ۲۲–۲۳</span>. تعریف‌های دیگر مجتهدان چنین است: ملا احمد نراقی تقلید را عمل‌کردن به خبر دیگری می‌داند حتی اگر ظن و گمان به‌همراه داشته باشد؛ محقق خراسانی مؤلف کفایه آن را گرفتن سخن و رأی شخصی دیگر برای عمل به آن در فرعیات بدون درخواست دلیل بر رأیش می‌داند؛ سید کاظم یزدی آن را التزام به عمل‌کردن بر اساس سخن مجتهدی مشخص می‌داند حتی اگر هنوز عمل نکرده و فتوایش را دریافت نکرده باشد؛ و سید خویی می‌گوید تقلید یعنی شخص صاحب قلاده‌ای شود و عامی که از مجتهد تقلید می‌کند مسئولیت اعمالش را بر عهدهٔ مجتهد قرار می‌دهد و اعمالش را با استناد به فتوای او انجام می‌دهد.</p>
+<p>سید خویی می‌گوید سخن در مفهوم تقلید چه بسا نتیجهٔ فقهی در بر نداشته باشد، زیرا در این خصوص چیزی در روایات نیامده است؛ آری در روایت احتجاج آمده اما هر کدام از فقها که نگاهبان خویشتن و حافظ دینش و مخالف هوای نفسش و مطیع امر مولایش باشد عوام می‌توانند از او تقلید کنند، ولی این روایتی مرسل است که نمی‌توان به آن اعتماد کرد و عنوان تقلید در موضوع هیچ حکمی نیامده تا دربارهٔ مفهومش سخن بگوییم و استفاده از آن در باقیماندن بر تقلید از میت و بازگشت از زنده به دیگری در سخنان اصحاب بیان شده، در حالی که آن دو مسئله با این دو عنوان در اخبار وارد نشده است <span class="pg">ص ۲۳–۲۴</span>. سید محمدتقی حکیم نیز می‌گوید درگیری و نزاع زمانی نتیجه دارد که لفظ تقلید در زبان دلایل جایگاهی داشته باشد، ولی این لفظ فقط در روایت ضعیفی آمده که صلاحیت ندارد مستند حکمی شرعی باشد.</p>
+<blockquote>«اجتهاد، تخصص‌داشتن در علوم شریعت؛ و تقلید، اعتمادکردن به متخصصین است»<span class="src">ص ۲۲</span></blockquote>
+<p>تعجب نویسنده پایان نمی‌پذیرد وقتی می‌بیند کسی که گمان می‌کند در عقاید اعلم است گاهی میان تقلید و اجتهاد تمایزی قائل نمی‌شود و در حالی که پرسش دربارهٔ جایز بودن تقلید و دلیل آن است، در خصوص اجتهاد و دلیلش پاسخ می‌گوید؛ این مطلب در پاسخ دفتر حیدری نیست، ولی متن سخن او در کتاب «تفقه در دین» است، در پرسش‌وپاسخی با باقری که باقری می‌پرسد دلیلی که در جایز بودن تقلید در عقاید به آن استناد می‌کنید چیست و حیدری پاسخ می‌دهد همان آیهٔ تفقه در دین است، بلکه همهٔ استدلال‌هایی که به واجب‌بودن اجتهاد در امور علمی شده می‌تواند برای اجتهاد در مسائل اعتقادی نیز آورده شود <span class="pg">ص ۲۴</span>.</p></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div>
+<div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ol><li>سید احمدالحسن دلیل قطعی بر عقیدهٔ تقلید از غیرمعصوم خواسته و دفتر حیدری به رجوع جاهل به عالم و مثال پزشک پاسخ داده است <span class="pg">ص ۷–۹</span></li><li>دلیل خواسته‌شده شرعی قطعی یا عقلی تام است <span class="pg">ص ۱۳</span></li><li>کاشف‌الغطا و میرزای قمی و مظفر تقلید را جزو اصول دین و عقاید شمرده‌اند <span class="pg">ص ۱۴–۱۵</span></li><li>در امور اعتقادی یقین شرط است و ظن و گمان کفایت نمی‌کند <span class="pg">ص ۱۶–۱۷</span></li><li>خبر واحد حتی صحیح بهره‌ای جز ظن ندارد و برای اثبات تقلید کافی نیست <span class="pg">ص ۱۸–۱۹</span></li><li>حجیت هر حجتی باید به علم و یقین ختم شود وگرنه احتمال عقوبت هست <span class="pg">ص ۲۰</span></li><li>اصل، اصالت عدم حجیت است تا حجیت با دلیل قطعی ثابت شود <span class="pg">ص ۲۱</span></li><li>حیدری اجتهاد را تخصص و تقلید را اعتماد به متخصصین تعریف کرده و به پرسش تقلید با دلیل اجتهاد پاسخ داده است <span class="pg">ص ۲۲ و ۲۴</span></li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div>
+<p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p>
+<div class="quiz" id="quizBox"><div class="q" data-right="1"><p class="qt">1. دلیل خواسته‌شده برای تقلید چه ویژگی‌ای باید داشته باشد؟</p><div class="opts"><button type="button" class="opt">ظنی و احتمالی</button><button type="button" class="opt">شرعی قطعی یا عقلی تام</button><button type="button" class="opt">فقط عقلی</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">2. تقلید از نظر کاشف‌الغطا و میرزای قمی جزو چیست؟</p><div class="opts"><button type="button" class="opt">فروع فقهی</button><button type="button" class="opt">اصول دین و مسائل کلامی</button><button type="button" class="opt">اصول فقه</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">3. خبر واحد حتی صحیح چه بهره‌ای دارد؟</p><div class="opts"><button type="button" class="opt">علم و یقین</button><button type="button" class="opt">فقط ظن و گمان</button><button type="button" class="opt">قطع و یقین</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">4. اصل در حجیت از نظر اصولیون چیست؟</p><div class="opts"><button type="button" class="opt">اصالت حجیت</button><button type="button" class="opt">اصالت عدم حجیت تا اثبات قطعی</button><button type="button" class="opt">اصالت جواز</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">5. حیدری تقلید را چگونه تعریف کرده است؟</p><div class="opts"><button type="button" class="opt">گرفتن سخن دیگری بدون دلیل</button><button type="button" class="opt">اعتمادکردن به متخصصین</button><button type="button" class="opt">التزام بدون عمل</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div>
+<input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه">
+<div class="gloss" id="glossList"><div class="term"><span class="p">ص ۷</span><b>تقلید از غیرمعصوم</b><p>عقیده‌ای که دلیل قطعی برای آن خواسته شده است</p></div><div class="term"><span class="p">ص ۸</span><b>محکم‌الدلاله</b><p>آیه‌ای که دلالتش بر مطلوب قطعی است</p></div><div class="term"><span class="p">ص ۱۳</span><b>قطعی‌الصدور و قطعی‌الدلاله</b><p>روایتی که صدور و دلالتش برای اثبات عقیده قطعی باشد</p></div><div class="term"><span class="p">ص ۱۵</span><b>عقاید الامامیه</b><p>کتاب شیخ مظفر با فصل عقیدهٔ ما دربارهٔ تقلید در فروع</p></div><div class="term"><span class="p">ص ۱۶</span><b>عقد القلب</b><p>پیوند قلبی لازم در امور اعتقادی</p></div><div class="term"><span class="p">ص ۱۸</span><b>خبر متواتر</b><p>خبری که هم‌دستی راویانش بر دروغ محال و نتیجه‌اش یقین است</p></div><div class="term"><span class="p">ص ۱۸</span><b>خبر واحد</b><p>خبری که به حد تواتر نرسیده و نتیجه‌اش ظن است</p></div><div class="term"><span class="p">ص ۲۱</span><b>اصالت عدم حجیت</b><p>اصل حجیت نداشتن تا اثبات قطعی حجیت</p></div></div>
+<p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «تحقیقی در دلایل تقلید» نوشتهٔ دکتر علا سالم، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، چاپ اول ۱۴۰۰، ۱۲۷ صفحه؛ صفحات این درس: ۱ تا ۲۴.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پاورقی‌های مهم کتاب در متن گنجانده شده است.</p></footer>
+</div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script>
+<script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body>
+</html>
