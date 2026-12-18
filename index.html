@@ -420,8 +420,16 @@ function readerView(bookId,volIdx,pageParam){
 function lessonView(bookId,chapterId){
   markRead(chapterId);
   app.innerHTML=chrome('#/book/'+encodeURIComponent(bookId))+
-    '<iframe class="lesson-frame" title="تدریس" src="'+esc(url('lessons/'+chapterId+'.html'))+'"></iframe>';
+    '<iframe class="lesson-frame" title="تدریس"></iframe>';
   window.scrollTo(0,0);
+  var frame=app.querySelector('.lesson-frame');
+  /* raw.githubusercontent serves .html as text/plain+nosniff, so an iframe src
+     shows source/blank; fetch the HTML (CORS is open) and inject via srcdoc. */
+  cachedFetch(url('lessons/'+chapterId+'.html')).then(function(r){return r.text()}).then(function(html){
+    if(frame&&frame.isConnected)frame.srcdoc=html;
+  }).catch(function(){
+    if(frame&&frame.isConnected)frame.srcdoc='<!doctype html><html lang="fa" dir="rtl"><body style="font-family:sans-serif;background:#0e3d2f;color:#f4ecd8;text-align:center;padding:40px 20px">صفحهٔ تدریس بارگذاری نشد. اتصال اینترنت را بررسی کنید.</body></html>';
+  });
 }
 
 /* ---------- router ---------- */
