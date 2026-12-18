@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>هم‌جنس‌گرایی — بخش 2: آیا ریشهٔ ژنتیکی برای هم‌جنس‌گرایی وجود دارد؟ دوقلوها، ژنتیک، مغز و داوکینز</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero" id="map">
+<span class="kicker">هم‌جنس‌گرایی · دکتر علا سالم</span>
+<h1>هم‌جنس‌گرایی — بخش 2: آیا ریشهٔ ژنتیکی برای هم‌جنس‌گرایی وجود دارد؟ دوقلوها، ژنتیک، مغز و داوکینز</h1>
+<p class="bookline">تدریس کتاب <b>«هم‌جنس‌گرایی»</b> نوشتهٔ <b>دکتر علا سالم</b>، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، سلسله پژوهش‌های تخصصی شمارهٔ ۴، چاپ اول ۱۳۹۹</p>
+<div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>پژوهش‌های علمی دانشمندان وراثت و ژنتیک و اعصاب و روان و جامعه‌شناسان به هیچ دلیل علمی محکم و مطمئنی برای اثبات وجود ارتباط میان ژن‌ها و هم‌جنس‌گرایی منجر نشده است. <span class="pg">ص ۲۶</span></b></p>
+<p>این درس روی <b>سه پایه</b> ساخته شده است:</p>
+<p>1. مطالعات دوقلوها نقش اصلی را به عوامل محیطی می‌دهند و هیچ دلیل علمی قطعی نیست که ژن‌ها تمایل جنسی فرد را مشخص کنند <span class="pg">ص ۱۹</span></p>
+<p>2. هامر و ساندرز هیچ ژن مشخصی تعیین نکردند و فقط جایگاه‌های احتمالی روی کروموزوم X مطرح شد، با تأثیری بسیار اندک <span class="pg">ص ۲۱–۲۳</span></p>
+<p>3. خود لوای اعتراف کرد که ژنتیکی‌بودن هم‌جنس‌گرایی را ثابت نکرده و به هیچ سبب ژنتیکی دست نیافته است <span class="pg">ص ۲۵</span></p></div>
+<div class="meta"><span class="chip">صفحات درس: <b>۱۷ تا ۳۱</b></span><span class="chip">تعداد بخش‌ها: <b>5</b></span><span class="chip">کتاب: <b>هم‌جنس‌گرایی</b></span><span class="chip">نویسنده: <b>دکتر علا سالم</b></span></div>
+<nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">1) ژن هم‌جنس‌گرایی؛ خبرهایی که منتشر می‌شود</a><a href="#t2">2) تحقیق روی دوقلوها</a><a href="#t3">3) پژوهش دانشمندان ژنتیک؛ هامر و ساندرز</a><a href="#t4">4) تحقیقات متخصصان مغز و اعصاب؛ لوای و اعتراف او</a><a href="#t5">5) آیا ریچارد داوکینز به ژن هم‌جنس‌گرایی دست یافته است؟</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+</header>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش 1</span><h2 class="sec-title">ژن هم‌جنس‌گرایی؛ خبرهایی که منتشر می‌شود</h2><span class="pages">ص ۱۷–۱۸</span></div><p class="lede">ویلیام رایس: می‌دانیم ژن هم‌جنس‌گرایی وجود ندارد</p><p>در عرصهٔ علمی هر از چند گاهی اخباری منتشر می‌شود که ژن هم‌جنس‌گرایی کشف شد و محافل علمی و خبری وابسته به‌سرعت فعال می‌شوند و آن را گسترده منتشر می‌کنند؛ این قسمت از پژوهش چندوچون حقیقت این وضعیت را روشن می‌کند. ویلیام رایس، دانشمند وراثت تکاملی دانشگاه کالیفرنیا در سانتا باربارا، می‌گوید ما می‌دانیم ژن هم‌جنس‌گرایی وجود ندارد و اگر ژنی برای هم‌جنس‌گرایی وجود داشته باشد، به‌طور قطع در یکی از پژوهش‌های گسترده‌ای که ژنوم انسان را کامل بررسی می‌کند آشکار و آلل‌های مشترک در افراد هم‌جنس‌گرا پیدا خواهد شد. این نکته نظر پروفسور ریچارد داوکینز، از مهم‌ترین دانشمندان نظریه‌پرداز الحاد در زمان حاضر، را نیز مطرح می‌کند که چون هم‌جنس‌گرایی به هدف او یعنی الحاد کمک می‌کند، طبیعتاً به عرصهٔ هم‌جنس‌گرایی در قالبی علمی بسیار علاقه‌مند است؛ ولی پیش از آن مهم‌ترین پژوهش‌های این عرصه بر اساس مجلات و انتشارات علمی شناخته‌شدهٔ جهانی مثل نیچر و آتلانتیس جدید بررسی می‌شود. <span class="pg">ص ۱۷–۱۸</span></p>
+<blockquote>«ما می‌دانیم ژن هم‌جنس‌گرایی وجود ندارد»<span class="src">ص ۱۷</span></blockquote></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش 2</span><h2 class="sec-title">تحقیق روی دوقلوها</h2><span class="pages">ص ۱۸–۲۰</span></div><p class="lede">از کالمن تا نیچر ۲۰۱۵؛ نقش اصلی با محیط است</p><p>دکتر فرانس ژوزف کالمن، دانشمند ژنتیک و روان‌پزشک، از نخستین پژوهشگرانی است که از دوقلوهای هم‌سان برای پژوهش تأثیر ژن‌ها بر ویژگی‌ها، از جمله تمایل جنسی، استفاده کرد؛ پژوهش او به سال ۱۹۵۲ بازمی‌گردد و طبق مجلهٔ نیوآتلانتیس در معرض انتقادات شدید قرار گرفت، از جمله از سوی دکتر ادوارد اشتاین که گفت کالمن هیچ دلیلی ارائه نمی‌کند که دوقلوهای چهارچوب تحقیقش از نظر ژنتیکی کاملاً منطبق‌اند و نمونه‌هایش از میان بیماران روانی و زندانیان و دیگرانی بود که مخفیانه در ارتباط مستقیم با هم‌جنس‌گرایی بوده‌اند، پس جامعهٔ نمونهٔ معقولی برای افراد هم‌جنس‌گرا ارائه نکرده است. <span class="pg">ص ۱۸</span></p>
+<p>روان‌پزشک نیکلاس لانگستروم و همکارانش در سال ۲۰۱۰ تحقیقی روی ۳۸۲۶ زوج دوقلوی هم‌سان و غیرهم‌سان انجام دادند و با وجود آن‌که اعداد نتایج عامل ژنتیکی را کامل حذف نمی‌کرد، نقش اصلی در رفتار هم‌جنس‌گرایی را به عوامل محیطی نسبت می‌داد. پیش از آن در سال ۲۰۰۲ پیتر برمن و هانا بروکنر پژوهش وسیعی روی ۱۸۸۴۱ زوج دوقلوی بالغ انجام دادند و به این نتیجه رسیدند که تأثیر ژنتیکی قابل‌توجهی روی کشش جنسیتی وجود ندارد. <span class="pg">ص ۱۹</span></p>
+<blockquote>«با جمع‌بندی مطالعات انجام‌شده روی دوقلو‌ها می‌توانیم بگوییم هیچ دلیل علمی قطعی وجود ندارد که نشان دهد ژن‌ها تمایل جنسی فرد را مشخص می‌کنند»<span class="src">ص ۱۹</span></blockquote>
+<p>این خلاصهٔ سخن پروفسورها لورنس مایر و پل مک‌هیو از مطالعاتشان روی دوقلوهاست. پژوهش دیگری که مجلهٔ نیچر در اکتبر ۲۰۱۵ منتشر کرد و پژوهشگران دانشگاه کالیفرنیا روی ۴۷ زوج دوقلوی هم‌سان انجام دادند، پنج عامل بالاتر از ژن‌ها، یعنی عوامل شیمیایی مؤثر در ترکیب اسیدهای نوکلئیک، را در هم‌جنس‌گرایی مردان تأثیرگذار دانست و نشان داد اگر یکی از دوقلوهای هم‌سان تمایل هم‌جنس‌گرایی داشته باشد با احتمال بیست درصد قل دیگر نیز چنین تمایلی دارد، ولی میانگین این نسبت هیچ‌گاه به صددرصد نمی‌رسد؛ پس عوامل محیطی نیز نقش دارند. اما همین پژوهش با نقد شدید بسیاری از متخصصان روبه‌رو شد، از جمله اندرو گلمن، کارشناس آمار و مدیر مرکز آمار تطبیقی دانشگاه کلمبیا، که نتایج را از نظر آماری در معرض شک‌وتردید قرار داد و رئیس گروه تحقیقاتی، تاک نگون، به ضعف تحقیقاتش و کوتاهی علمی و آماری‌اش اعتراف کرد. <span class="pg">ص ۱۹–۲۰</span></p></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش 3</span><h2 class="sec-title">پژوهش دانشمندان ژنتیک؛ هامر و ساندرز</h2><span class="pages">ص ۲۰–۲۴</span></div><p class="lede">جایگاه احتمالی، نه ژن مشخص</p><p>در سال ۱۹۹۳ دین هامر و گروهش پژوهشی روی ۴۰ زوج برادر هم‌جنس‌گرا انجام دادند و از تاریخچهٔ خانوادگی آن‌ها به احتمال وجود ارتباط میان هم‌جنس‌گرایی و ویژگی وراثتی Xq28 روی کروموزوم X رسیدند؛ ولی جورج رایس و گروهش همان تحقیقات را در سطح وسیع‌تری انجام دادند و در رسیدن به همان نتایج ناکام ماندند و گفتند یافته‌هایشان وجود هیچ ژنی را نشان نداده که تأثیر بزرگی بر میل جنسی در صفت ژنتیکی Xq28 داشته باشد. نکتهٔ مهم این‌که هامر و همکارانش نتوانستند ژن مشخصی را که عامل هم‌جنس‌گرایی باشد تعیین کنند و همهٔ آنچه انجام دادند صرفاً تعیین محلی روی یک کروموزوم، آن‌هم به‌صورت احتمالی، بود. <span class="pg">ص ۲۰–۲۱</span></p>
+<p>دکتر آلن ساندرز و دانشجویانش در سال ۲۰۱۵ یک جایگاه احتمالی جدید، و نه یک ژن مشخص، یعنی 8q12 را علاوه بر جایگاه قبلی Xq28 به‌عنوان نشانه‌های ژنتیکی مرتبط با هم‌جنس‌گرایی در ۴۰۹ زوج مرد هم‌جنس‌گرا شناسایی کردند؛ اما اندک‌بودن تأثیر ژنتیکی، اعلام دست‌یافتن به دلیل علمی ریشهٔ ژنتیکی را در جایگاهی غیرنهایی و ناواضح قرار داد و مایر و مک‌هیو گفتند چون این تأثیر بسیار اندک بود، به هیچ عنوان عنصر ژنتیکی شاخصی جدی برای تمایل جنسی مطرح نخواهد شد. <span class="pg">ص ۲۱–۲۲</span></p>
+<blockquote>«از آنجا که این تأثیر، بسیار اندک بود، به هیچ عنوان عنصر ژنتیکی، به‌عنوان شاخصی جدی برای تمایل جنسی مطرح نخواهد شد»<span class="src">ص ۲۲</span></blockquote>
+<p>تحقیقات ساندرز در نوامبر ۲۰۱۴ در مجلهٔ انگلیسی ایندپندنت با عنوان «بزرگ‌ترین مطالعه روی ژن‌های هم‌جنس‌گرایی نشان می‌دهد هم‌جنس‌گرایی پدیده‌ای انتخابی نیست» منتشر شد و ساندرز اعلام کرد تحقیقاتش انتخابی‌بودن هم‌جنس‌گرایی را تضعیف می‌کند؛ ولی در این عنوان ابهام بزرگی است، زیرا پژوهش چیز جدیدی نیاورده بود، احتمال هر دو جایگاه پیش‌تر در سال‌های ۱۹۹۳ و ۲۰۰۵ مطرح شده بود و ساندرز و همکارانش هیچ ژن مشخصی را به‌عنوان ریشهٔ ژنتیکی یا علت حتمی تعیین نکرده بودند. نویسندهٔ مقاله، جیمز وینسنت، می‌گوید ساندرز ادعا نکرده ژن مشخصی برای هم‌جنس‌گرایی مردان مشخص کرده و تأکید می‌کند برخی صفات انسان مانند تمایلات جنسی پیچیده و تحت‌تأثیر عوامل ژنتیکی و محیطی متعددند؛ پس ژن‌ها از نظر ساندرز تمام داستان نیست و میان این پژوهش و کارکردی که از آن خواسته می‌شود شکاف معنایی بزرگی وجود دارد. در همان مقاله سیمون لوای گفت این پژوهش میخ دیگری در تابوت الگوی زندگی دارای انتخاب می‌کوبد، ولی روشن نکرد چگونه؛ و سامانتا آلن در دیلی بیست نوشت تفسیرهای بیولوژیکی برای هم‌جنس‌گرایی در زمان حاضر مشابه تجهیزات موبایل است که هر سال مدل جدیدی از آن خودنمایی می‌کند. <span class="pg">ص ۲۲–۲۴</span></p></section><section id="t4"><div class="sec-head"><span class="sec-num">بخش 4</span><h2 class="sec-title">تحقیقات متخصصان مغز و اعصاب؛ لوای و اعتراف او</h2><span class="pages">ص ۲۴–۲۶</span></div><p class="lede">تجربهٔ جنسی می‌تواند ساختار مغز را تغییر دهد</p><p>در علم اعصاب، سیمون لوای در سال ۱۹۹۱ تلاشی برای ایجاد ربط‌دهندهٔ ژنتیکی به تمایلات هم‌جنس‌گرایی آغاز کرد که به آشکارشدن اختلاف بیولوژیکی در مغز مردان هم‌جنس‌گرا در مقایسه با مردان سالم انجامید: اختلاف در بزرگی مجموعهٔ سلولی معینی در هستهٔ سوم بینابینی هیپوتالاموس قدامی، INAH3. اما روان‌پزشک ویلیام پاین و همکارانش به نتایج دقیق‌تری رسیدند: هسته‌های INAH3 در مردان به‌طور کلی حجم بیشتری از زنان دارد، ولی در مردان هم‌جنس‌گرا هیچ اختلافی در تعداد سلول‌های عصبی درون هسته‌ها با مردان سالم وجود ندارد؛ پس کم‌بودن حجم به‌صورت قطعی به دلیل ژنتیکی بازنمی‌گردد و تجربیات بعد از تولد مسئول این اختلاف حجم بوده است. مایر و مک‌هیو نیز نتیجه گرفتند بر اساس این پژوهش و پژوهش‌های لوای نمی‌توان قطعی نتیجه گرفت میل جنسی تنها بر اساس حجم INAH3 است. <span class="pg">ص ۲۴–۲۵</span></p>
+<blockquote>«من ثابت نکردم که هم‌جنس‌گرایی، ژنتیکی است و به هیچ سبب ژنتیکی دست نیافتم تا یک شخص بر اساس آن هم‌جنس‌گرا شمرده شود و نیز اثبات نکردم که مردان هم‌جنس‌گرا «به همین صورت متولد شده‌اند»»<span class="src">ص ۲۵</span></blockquote>
+<p>خود لوای سال‌ها بعد از تحقیقاتش بازگشت و اعتراف کرد مهم است نتایجی را که به آن‌ها دست نیافته مورد تأکید قرار گیرند و او به هیچ جایگاه مشخصی برای هم‌جنس‌گرایی در مغز دست نیافته است. همچنین سایت مجلهٔ نیچر در اکتبر ۱۹۹۷ تحقیقات مارک بریدلوف را منتشر کرد که خواست تأثیر فعالیت‌های جنسی هم‌جنس‌گرایی را روی مغز بشناسد و نتیجه گرفت تجربهٔ جنسی، یعنی انتخاب روش هم‌جنس‌گرایی یا روش طبیعی، می‌تواند ساختار مغز را تغییر دهد، درست مثل ژن‌ها. <span class="pg">ص ۲۵–۲۶</span></p>
+<blockquote>«تجربهٔ جنسی (یعنی انتخاب روش هم‌جنس‌گرایی یا روش طبیعی) می‌تواند ساختار مغز را تغییر دهد، درست مثل ژن‌ها که این کار را انجام می‌دهند»<span class="src">ص ۲۵–۲۶</span></blockquote>
+<p>خلاصهٔ آنچه تقدیم شد این است که پژوهش‌های علمی دانشمندان وراثت و ژنتیک و اعصاب و روان و جامعه‌شناسان به هیچ دلیل علمی محکم و مطمئنی برای اثبات ارتباط میان ژن‌ها و هم‌جنس‌گرایی منجر نشده است؛ پس پرسش این است که آیا اشخاص دیگری مثل دکتر داوکینز، دانشمند بزرگ زیست‌شناسی تکاملی با گرایش‌های الحادی و تأیید هم‌جنس‌گرایی، توانسته‌اند چنین قضیه‌ای را اثبات کنند؟ <span class="pg">ص ۲۶</span></p></section><section id="t5"><div class="sec-head"><span class="sec-num">بخش 5</span><h2 class="sec-title">آیا ریچارد داوکینز به ژن هم‌جنس‌گرایی دست یافته است؟</h2><span class="pages">ص ۲۷–۳۱</span></div><p class="lede">فرضیه‌ای بدون دلیل علمی محکم و تناقض تکاملی</p><p>در پاسخ داوکینز به پرسشی دربارهٔ هم‌جنس‌گرایی، او می‌گوید این پرسش بسیار شایع است که چگونه هم‌جنس‌گرایی از نسلی به نسل دیگر منتقل می‌شود و چرا انتخاب طبیعی آن را از بین نمی‌برد؛ ارثی‌بودن ژنتیکی هم‌جنس‌گرایی مسئله‌ای علمی است که دلیلش از تحقیقات روی دوقلوها به دست می‌آید و دوقلوهای هم‌سان نسبت به ناهم‌سان شباهت بیشتری دارند و این خصوصیتی وراثتی است، پس عنصری ژنتیکی برای اختلاف میان انسان‌ها وجود دارد و در خصوص هم‌جنس‌گرایی نیز ارث‌بری وجود دارد. او پس از مطرح‌کردن دو فرضیه اضافه می‌کند هیچ‌کدام را ترجیح نمی‌دهد و وقتی از «ژن» هر چیزی سخن می‌گوییم منظور این نیست که آن ژن اجتناب‌ناپذیر یا عامل حتمی است؛ این ژن در محیط مناسب می‌تواند تأثیرگذار باشد و تمام قضیه به محیطی برمی‌گردد که فرد در آن رشد می‌کند، و برای روشن‌شدن مطلب مثالی بدون دلیل می‌آورد: کودکی که از سینهٔ مادر شیر می‌خورد از نظر جنسی متعادل و کودک دیگری که از شیشه شیر می‌خورد هم‌جنس‌گرا باشد. <span class="pg">ص ۲۷–۲۸</span></p>
+<blockquote>«وقتی در خصوص «ژن» هر چیزی سخن می‌گوییم ـ چه هم‌جنس‌گرایی باشد یا هرچیز دیگر ـ منظور ما این نیست که آن ژن، اجتناب‌ناپذیر یا عامل حتمی است»<span class="src">ص ۲۸</span></blockquote>
+<p>بررسی نویسنده سه نکته دارد. نخست، این مدح و ستایش اصل و ریشهٔ ژنتیکی در کلام داوکینز پذیرفتنی نیست و صرفاً فرضیه‌ای بدون دلیل علمی محکم است، وگرنه باید اسم ژن معین عامل هم‌جنس‌گرایی و جایگاه مشخص آن در نقشهٔ ژنتیکی انسان و نام دانشمند کشف‌کننده‌اش را بیان کند و رنج تحقیقات وسیع و پرهزینهٔ در جریان را از عرصه‌های علمی بردارد. دوم، اشارهٔ او به تحقیقات دوقلوها صرفاً متوهم‌ساختن پیگیران قضیه و سوءاستفاده از ناآگاهی مخاطبان برای پیش‌بردن تفکرات الحادی خودش است، وگرنه مهم‌ترین پژوهش‌های دوقلوها و تصریحات رهبران گروه‌های پژوهشی نشان می‌دهد قطع و یقین در عامل ژنتیکی و ارث‌بری هم‌جنس‌گرایی حاصل نشده و همچنان دور از دسترس است. <span class="pg">ص ۲۹–۳۰</span></p>
+<p>سوم، به‌فرض وجود ریشهٔ ژنتیکی، آیا انتخاب طبیعی نباید عهده‌دار ازبین‌بردن چنین ژنی باشد، چون هم‌جنس‌گراها نمی‌توانند زادوولد و بقای ژن‌های خود را تضمین کنند؟ پاسخ هرکس که نظریهٔ تکامل را درست درک می‌کند «بله» است، زیرا انتخاب طبیعی طبق نظریهٔ تکامل عهده‌دار ازبین‌بردن هر ژنی است که باعث نابودی مجموعهٔ ژنتیکی فردی می‌شود و استمرار چنین ژنی نیازمند فرض احتمالات برای توجیه است؛ داوکینز به‌عنوان دانشمند بزرگ زیست‌شناسی تکاملی باید به این اصل اشاره و سپس احتمالات توجیهی را مطرح می‌کرد، ولی برخلاف آنچه علم و حقیقت لازم می‌گرداند صرفاً به الحاد خود متمایل می‌شود. پروفسور پل واسی این را تناقض از دیدگاه تکاملی می‌خواند و می‌پرسد چگونه صفتی مثل ناهنجاری جنسی در مردان با عنصری وراثتی می‌تواند در دورهٔ تکاملی استمرار یابد، در حالی که حاملان ژن‌های مرتبط با آن همانندسازی نشده باشند. <span class="pg">ص ۳۰–۳۱</span></p></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div>
+<div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ol><li>ویلیام رایس: ما می‌دانیم ژن هم‌جنس‌گرایی وجود ندارد <span class="pg">ص ۱۷</span></li><li>مطالعات دوقلوها نقش اصلی را به عوامل محیطی می‌دهند و دلیل علمی قطعی برای تعیین تمایل جنسی با ژن‌ها نیست <span class="pg">ص ۱۹</span></li><li>پژوهش نیچر ۲۰۱۵ احتمال هم‌تمایلی قل هم‌سان را بیست درصد دانست، نه صددرصد، و با نقد آماری روبه‌رو شد <span class="pg">ص ۲۰</span></li><li>هامر فقط جایگاه احتمالی Xq28 را مطرح کرد و تکرار وسیع‌تر آن ناکام ماند <span class="pg">ص ۲۰–۲۱</span></li><li>ساندرز جایگاه احتمالی دیگری افزود، ولی تأثیر ژنتیکی بسیار اندک بود و ژن مشخصی تعیین نشد <span class="pg">ص ۲۱–۲۳</span></li><li>لوای اعتراف کرد ژنتیکی‌بودن هم‌جنس‌گرایی را ثابت نکرده و به سبب ژنتیکی دست نیافته است <span class="pg">ص ۲۵</span></li><li>تجربهٔ جنسی می‌تواند ساختار مغز را تغییر دهد، درست مثل ژن‌ها <span class="pg">ص ۲۵–۲۶</span></li><li>داوکینز ژن را اجتناب‌ناپذیر نمی‌داند و سخن او فرضیه‌ای بدون دلیل محکم و گرفتار تناقض تکاملی است <span class="pg">ص ۲۸–۳۱</span></li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div>
+<p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p>
+<div class="quiz" id="quizBox"><div class="q" data-right="1"><p class="qt">1. ویلیام رایس دربارهٔ ژن هم‌جنس‌گرایی چه گفت؟</p><div class="opts"><button type="button" class="opt">کشف شده است</button><button type="button" class="opt">ما می‌دانیم ژن هم‌جنس‌گرایی وجود ندارد</button><button type="button" class="opt">در کروموزوم Y است</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">2. جمع‌بندی مایر و مک‌هیو از مطالعات دوقلوها چیست؟</p><div class="opts"><button type="button" class="opt">ژن‌ها قطعاً تمایل جنسی را مشخص می‌کنند</button><button type="button" class="opt">هیچ دلیل علمی قطعی نیست که ژن‌ها تمایل جنسی را مشخص کنند</button><button type="button" class="opt">محیط هیچ نقشی ندارد</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">3. هامر در سال ۱۹۹۳ چه چیزی را مطرح کرد؟</p><div class="opts"><button type="button" class="opt">یک ژن مشخص قطعی</button><button type="button" class="opt">احتمال ارتباط با ویژگی وراثتی Xq28 روی کروموزوم X</button><button type="button" class="opt">درمان هم‌جنس‌گرایی</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">4. لوای سال‌ها بعد چه اعترافی کرد؟</p><div class="opts"><button type="button" class="opt">هم‌جنس‌گرایی ژنتیکی است</button><button type="button" class="opt">ثابت نکرده هم‌جنس‌گرایی ژنتیکی است و به سبب ژنتیکی دست نیافته</button><button type="button" class="opt">جایگاه هم‌جنس‌گرایی در مغز را یافته است</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">5. تناقض تکاملی ژن فرضی هم‌جنس‌گرایی چیست؟</p><div class="opts"><button type="button" class="opt">انتخاب طبیعی باید ژنی را که بقای مجموعهٔ ژنتیکی را نابود می‌کند از بین ببرد</button><button type="button" class="opt">ژن‌ها هرگز منتقل نمی‌شوند</button><button type="button" class="opt">دوقلوها همیشه هم‌سان‌اند</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div>
+<input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه">
+<div class="gloss" id="glossList"><div class="term"><span class="p">ص ۱۷</span><b>ژن هم‌جنس‌گرایی</b><p>ژن ادعایی که خبر کشفش هر از چند گاهی منتشر می‌شود</p></div><div class="term"><span class="p">ص ۱۸</span><b>دوقلوهای هم‌سان</b><p>ابزار پژوهش کالمن برای تأثیر ژن‌ها بر تمایل جنسی</p></div><div class="term"><span class="p">ص ۱۹</span><b>عوامل بالاتر از ژن‌ها</b><p>عوامل شیمیایی مؤثر در ترکیب اسیدهای نوکلئیک</p></div><div class="term"><span class="p">ص ۲۰</span><b>Xq28</b><p>جایگاه احتمالی مطرح‌شده از سوی هامر روی کروموزوم X</p></div><div class="term"><span class="p">ص ۲۲</span><b>8q12</b><p>جایگاه احتمالی جدید مطرح‌شده در پژوهش ساندرز</p></div><div class="term"><span class="p">ص ۲۴</span><b>INAH3</b><p>هستهٔ سوم بینابینی هیپوتالاموس قدامی در پژوهش لوای</p></div><div class="term"><span class="p">ص ۲۷</span><b>ارث‌بری</b><p>اصطلاح داوکینز برای وجود عنصر ژنتیکی موروثی</p></div><div class="term"><span class="p">ص ۳۰</span><b>انتخاب طبیعی</b><p>اصل تکاملی ازبین‌برندهٔ ژن نابودکنندهٔ مجموعهٔ ژنتیکی</p></div></div>
+<p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «هم‌جنس‌گرایی» نوشتهٔ دکتر علا سالم، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، سلسله پژوهش‌های تخصصی شمارهٔ ۴، چاپ اول ۱۳۹۹، ۱۰۶ صفحه؛ صفحات این درس: ۱۷ تا ۳۱.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پاورقی‌های مهم کتاب در متن گنجانده شده است.</p></footer>
+</div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script>
+<script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body>
+</html>

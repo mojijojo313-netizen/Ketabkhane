@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>هم‌جنس‌گرایی — بخش 1: این‌گونه متولد شدم؛ چرا هم‌جنس‌گرایی؟ و هم‌جنس‌گرایی در چند سطر</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero" id="map">
+<span class="kicker">هم‌جنس‌گرایی · دکتر علا سالم</span>
+<h1>هم‌جنس‌گرایی — بخش 1: این‌گونه متولد شدم؛ چرا هم‌جنس‌گرایی؟ و هم‌جنس‌گرایی در چند سطر</h1>
+<p class="bookline">تدریس کتاب <b>«هم‌جنس‌گرایی»</b> نوشتهٔ <b>دکتر علا سالم</b>، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، سلسله پژوهش‌های تخصصی شمارهٔ ۴، چاپ اول ۱۳۹۹</p>
+<div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>پرسش محوری کتاب این است که آیا دانشمندان، به‌خصوص دانشمندان ملحد و تأییدکنندگان هم‌جنس‌گرایی به‌عنوان رفتاری طبیعی، در عمل به عامل ژنتیکی هم‌جنس‌گرایی دست یافته‌اند یا نه؛ و حتی اگر به ژن مدنظرشان دست یابند، داستان‌پردازی آن‌ها برای ایراد واردکردن به خدا و دین الهی کامل نخواهد شد. <span class="pg">ص ۹</span></b></p>
+<p>این درس روی <b>سه پایه</b> ساخته شده است:</p>
+<p>1. فرضیهٔ «این‌گونه متولد شدم» یا «ژن‌هایم مرا وادار می‌کنند چنین رفتار کنم» ادعای الحاد علمی در طبیعی و اجتناب‌ناپذیر جلوه‌دادن هم‌جنس‌گرایی است <span class="pg">ص ۹</span></p>
+<p>2. هم‌جنس‌گرایی امروز یکی از محورهای اساسی تفکر الحادی برای اشکال واردکردن به خدا و دین الهی شده و حجم فریب‌کاری علمی و خبری در آن اندک نیست <span class="pg">ص ۱۰–۱۱</span></p>
+<p>3. هم‌جنس‌گرایی تا همین دوران اخیر بیماری و انحراف شمرده می‌شد، ولی در سال ۱۹۷۳ از راهنمای تشخیصی اختلالات روانی آمریکا و در ۱۷ می ۱۹۹۰ از فهرست بیماری‌های روانی سازمان بهداشت جهانی خارج شد <span class="pg">ص ۱۴–۱۵</span></p></div>
+<div class="meta"><span class="chip">صفحات درس: <b>۱ تا ۱۶</b></span><span class="chip">تعداد بخش‌ها: <b>4</b></span><span class="chip">کتاب: <b>هم‌جنس‌گرایی</b></span><span class="chip">نویسنده: <b>دکتر علا سالم</b></span></div>
+<nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">1) شناسنامهٔ کتاب و نقشهٔ پژوهش</a><a href="#t2">2) این‌گونه متولد شدم</a><a href="#t3">3) چرا هم‌جنس‌گرایی؟ انگیزه‌های پژوهش</a><a href="#t4">4) هم‌جنس‌گرایی در چند سطر؛ تعریف و تاریخ موضع رسمی</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+</header>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش 1</span><h2 class="sec-title">شناسنامهٔ کتاب و نقشهٔ پژوهش</h2><span class="pages">ص ۱–۸</span></div><p class="lede">پژوهشی در خصوص علت ماورایی در انسان</p><p>«هم‌جنس‌گرایی» با زیرعنوان «پژوهشی در خصوص علت ماورایی در انسان» نوشتهٔ دکتر علا سالم است و در سلسله پژوهش‌های تخصصی شمارهٔ ۴ دانشکدهٔ عالی پژوهش‌های دینی و زبان‌شناسی نجف اشرف، در سال ۲۰۱۹ میلادی منتشر شده است؛ ترجمهٔ آن کار گروه مترجمان انتشارات انصار امام مهدی (ع) و نوبت انتشار ترجمه، اول و تاریخ آن ۱۳۹۹ است و نام کتاب اصلی «المثلیة الجنسیة» است. <span class="pg">ص ۱–۲ و ۴</span></p>
+<p>فهرست کتاب مسیر پژوهش را نشان می‌دهد: آغاز با «این‌گونه متولد شدم» و «چرا هم‌جنس‌گرایی؟» و «هم‌جنس‌گرایی در چند سطر»، سپس بررسی ریشهٔ ژنتیکی ادعایی، علت هورمونی، علت محیطی و اجتماعی، دلیل شخصی (روانی)، ارتباط هم‌جنس‌گرایی در حیوانات و انسان، مشخص‌کردن دلیل هم‌جنس‌گرایی از سوی سید احمدالحسن، تغییر جنسیت، غیرطبیعی‌بودن هم‌جنس‌گرایی، سه پرسش تحریک جنسی، اختیاری‌بودن آن، تفکر سرمایه‌داری آزاد، جوایز اسکار و گولدن گلوب و در پایان نتایج و منابع پژوهش. <span class="pg">ص ۷–۸</span></p></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش 2</span><h2 class="sec-title">این‌گونه متولد شدم</h2><span class="pages">ص ۹</span></div><p class="lede">فرضیه‌ای که باید آزموده شود، نه حقیقتی پذیرفته‌شده</p><p>نویسنده از همان آغاز روشن می‌کند که منظورش از «این‌گونه متولد شدم» اسم موسیقی معروف لیدی گاگا نیست، بلکه تفکری است که الحاد علمی، در هماهنگی با تمایل سیاسی جهانی و تفکر سرمایه‌داری آزاد، با قدرت نظریه‌پردازی می‌کند تا هم‌جنس‌گرایی را «فعالیت طبیعی جنسی» و حتی از نظر ژنتیکی «اجتناب‌ناپذیر» جلوه دهد؛ چنان‌که گویی همان‌طور که انسان انتخاب نمی‌کند با چشم‌های سبز متولد شود، تمایل او به هم‌جنس‌گرایی نیز همین‌گونه است. <span class="pg">ص ۹</span></p>
+<blockquote>«وقتی انسان، خودش انتخاب نمی‌کند که به‌عنوان مثال با چشم‌های سبز متولد شود، وضعیت تمایل انسان برای هم‌جنس‌گرایی نیز به همین صورت خواهد بود»<span class="src">ص ۹</span></blockquote>
+<p>خواننده در مجلات و پژوهش‌ها و مقالات علمی بسیاری که تلاش می‌کنند علت ژنتیکی و وراثتی این رفتار را اثبات کنند، با فرضیهٔ «این‌گونه متولد شدم» یا «ژن‌هایم مرا وادار می‌کنند چنین رفتار کنم» روبه‌رو می‌شود. پس پرسش مطرح می‌شود که آیا دانشمندان در عمل به عامل ژنتیکی هم‌جنس‌گرایی دست یافته‌اند، یا نتوانسته‌اند چنین عاملی را کشف کنند و داستان‌پردازی آن‌ها برای ایراد واردکردن به خدا و دین الهی ناکامل است و هرگز کامل نخواهد شد، حتی اگر به ژن مدنظرشان دست یابند. نویسنده معتقد است این پژوهش مختصر برای پاسخ‌گویی به این پرسش و دیگر پرسش‌های این موضوع کافی باشد و یادآور می‌شود که هم‌جنس‌گراها به‌طور معمول موسیقی لیدی گاگا را در راهپیمایی‌های خود تکرار می‌کنند. <span class="pg">ص ۹</span></p></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش 3</span><h2 class="sec-title">چرا هم‌جنس‌گرایی؟ انگیزه‌های پژوهش</h2><span class="pages">ص ۱۰–۱۳</span></div><p class="lede">از خبر پارلمان فرانسه تا فریب‌کاری علمی و خبری</p><p>نخستین انگیزه خبری است: ظهر جمعه ۲۲ فوریهٔ ۲۰۱۹ نویسنده از عزم پارلمان فرانسه برای تصویب قانونی آگاه شد که به‌موجب آن، در جهت توجه به احساسات هم‌جنس‌گراها، واژه‌های «مادر و پدر» حذف و به‌جای آن‌ها «والد شمارهٔ ۱ و والد شمارهٔ ۲» به کار رود؛ همان پارلمانی که پیش‌تر در سال ۲۰۱۳ قانونی تصویب کرده بود که به هم‌جنس‌گراها اجازهٔ ازدواج می‌داد. <span class="pg">ص ۱۰</span></p>
+<p>دوم آن‌که هم‌جنس‌گرایی امروز یکی از محورهای اساسی است که تفکر الحادی به آن تکیه می‌کند: واقعیت آن را به‌عنوان انحراف و بیماری روانی یا حالتی غیرطبیعی نفی می‌کند و آن را انتخابی جنسی و قانونمند می‌شمارد، چون از نظر ملحدان خصوصیتی بیولوژیکی و ژنتیکی و ارثی است و شخص با این صفت متولد می‌شود و نمی‌توان آن را از او گرفت، چه رسد به آن‌که مسئله‌ای استثنایی یا گناه شمرده شود و لازم آید آن فرد نصیحت شود و از او خواسته شود از این عمل خودداری و آن را درمان کند یا به‌جهت چنین رفتاری مجازات شود؛ و این، دروازهٔ وسیعی برای اشکال واردکردن به خدا و دین الهی می‌گشاید. <span class="pg">ص ۱۰–۱۱</span></p>
+<blockquote>«حجم فریب‌کاری علمی و خبری ساخته‌وپرداخته‌شده در موضوع هم‌جنس‌گرایی اندک نیست»<span class="src">ص ۱۱</span></blockquote>
+<p>سوم، همین فریب‌کاری است: خداناباوران وظیفهٔ بیان توجیه علمی، و نه استدلال، برای هم‌جنس‌گرایی را از راه پژوهش‌های مبتنی بر احتمالات و فرضیات بر عهده گرفته‌اند، فرضیاتی که شرط‌های لازم برای پذیرفته‌شدن به‌عنوان نظریهٔ علمی را ندارند، ولی با این ادعا پیش آمده‌اند که به عامل ژنتیکی دست یافته یا به آن نزدیک شده‌اند یا دست‌کم ارثی‌بودن این خاصیت را نشان داده‌اند؛ چه بسا برای راضی‌نگه‌داشتن تمایلات الحادی و پیش‌داوری در رد هر چیز مرتبط با خدای حکیم مطلق، یا از ترس ایستادن در برابر سیل تمایل سیاسی جهانی کشورهای پیشرفته برای قانونی‌کردن ازدواج هم‌جنس‌گراها. نویسنده می‌گوید حتی اگر صرفاً فریب‌کاری علمی مطرح بود، همین برای شروع تحقیق و پرده‌برداشتن از توجیه علمی ادعایی، به‌جهت انصاف بر مردم و علم و حقیقت و دین الهی، کافی بود. <span class="pg">ص ۱۱</span></p>
+<p>چهارم، آثار فراوان تصویب قانون ازدواج هم‌جنس‌ها و تأثیر آن بر جوانب گوناگون زندگی فردی و اجتماعی و ارتقا و تکامل انسان است، چه اجتماعی و روانی و بیولوژیکی و چه اخلاقی و دینی. پنجم، مسئلهٔ علت‌یابی هم‌جنس‌گرایی همیشه محل بحث‌وجدل علمی گسترده بوده است، میان کسی که آن را به عامل محیط اجتماعی و کسی که به عامل ژنتیکی وراثتی بازمی‌گرداند، به‌خصوص پس از کنار گذاشته‌شدنش از فهرست بیماری‌های روانی در ابتدای دههٔ هفتاد قرن گذشته؛ پس موضوع نیازمند قطعیت و سخن نهایی است. <span class="pg">ص ۱۱–۱۲</span></p>
+<blockquote>«این موضوع، نیازمند قطعیت و سخن نهایی است تا امور را در محل درست خود قرار دهد»<span class="src">ص ۱۲</span></blockquote>
+<p>پژوهش به پرسش‌هایی پاسخ خواهد داد: آیا واقعاً اصل و ریشهٔ ژنتیکی جبری برای هم‌جنس‌گرایی وجود دارد و آیا این جبرگرایی هیچ فرصتی برای رویارویی انسان باقی نمی‌گذارد؟ هورمون‌ها یا محیط و عوامل اجتماعی تا چه حد نقش دارند؟ هم‌جنس‌گرایی اختیاری و در حوزهٔ اراده است یا انتخابی قهری؟ آیا اساساً مسئله‌ای استثنایی و خارج‌شدن از وضعیت طبیعت است و در ورای آن محرک‌های شخصی وجود دارد؟ و اگر چنین باشد، دلیل واقعی نهفته در پس این محرک‌ها چیست؟ وجود آن در جوامع حیوانی، وجودش در انسان را توجیه می‌کند و اساساً چه عاملی در پشت‌پردهٔ اقدام برخی حیوانات به هم‌جنس‌گرایی قرار دارد؟ ناهنجاری جنسی و هویت جنسی چه علتی دارد و آیا تغییر جنسیت درمانی برای آن و برای هم‌جنس‌گرایی است؟ و آیا در پشت‌پردهٔ هم‌جنس‌گرایی محرک‌های علمی و انسانی محض است یا با سیاست جهانی سرمایه‌داری آزاد ارتباط دارد؟ <span class="pg">ص ۱۲–۱۳</span></p><p>این پرسش‌ها در حقیقت نقشهٔ راه کل پژوهش‌اند و هرکدام در جای خود از کتاب پاسخ داده می‌شود: پرسش ریشهٔ ژنتیکی و جبرگرایی ژن‌ها در بخش نخست کتاب، پرسش هورمون‌ها و محیط و عوامل اجتماعی و دلیل شخصی روانی در بخش‌های بعدی، پرسش هم‌جنس‌گرایی حیوانات در بخش پنجم، پرسش ناهنجاری هویت جنسی و تغییر جنسیت در بخش هفتم و پرسش محرک‌های سیاسی و سرمایه‌داری آزاد در بخش دهم؛ و در میانهٔ این مسیر، بخش ششم سخن سید احمدالحسن را می‌آورد که دلیل هم‌جنس‌گرایی را مشخص می‌کند و بخش‌های هشتم و نهم به غیرطبیعی و اختیاری‌بودن آن می‌پردازد تا سرانجام نتایج پژوهش در پایان کتاب جمع‌بندی شود؛ و دیگر پرسش‌هایی نیز هست که نویسنده می‌گوید خواننده پاسخشان را در طول این تحقیق خواهد یافت. <span class="pg">ص ۷–۸ و ۱۲–۱۳</span></p>
+</section><section id="t4"><div class="sec-head"><span class="sec-num">بخش 4</span><h2 class="sec-title">هم‌جنس‌گرایی در چند سطر؛ تعریف و تاریخ موضع رسمی</h2><span class="pages">ص ۱۴–۱۶</span></div><p class="lede">از بیماری روانی تا روز جهانی و وارونه‌کردن قضیه</p><p>تصور سنتی این بوده که هم‌جنس‌گرایی بیماری روانی، انحراف اخلاقی و ناهنجاری از وضعیت طبیعی است، ولی امروز به دلایل متعدد به موجی جهان‌شمول تبدیل شده یا در مسیر چنین تبدیلی است و بر بسیاری از دولت‌ها هجوم آورده، به‌خصوص پس از تلاش‌های بی‌وقفه برای ایجاد توجیهی علمی برای آن. <span class="pg">ص ۱۴</span></p>
+<blockquote>«هم‌جنس‌گرایی: کشش روانی شدید و پی‌درپی به‌سوی فردی از همان جنسیت است که معمولاً به ارتباط جنسی میان دو نفر می‌انجامد»<span class="src">ص ۱۴</span></blockquote>
+<p>نگاهی سریع به تاریخ هم‌جنس‌گرایی برای پرده‌برداشتن از موضع‌گیری رسمی ردکنندهٔ این رفتار، هم از نظر علمی و هم دینی، تا همین دوران اخیر کافی است؛ رفتاری که بیماری و پریشانی روانی با نتایج منفی و خطرناک شمرده می‌شد و نیازمند درمان و حتی مانع قانونی الزام‌آور بود. ولی در ربع آخر قرن گذشته یا اندکی پیش از آن، نخستین تلاش‌ها برای کم‌کردن شدت واکنش‌ها صورت گرفت: در سال ۱۹۷۳ انجمن روان‌پزشکان آمریکا هم‌جنس‌گرایی را از «راهنمای تشخیصی و آماری اختلالات روانی» خارج کرد و دیگر مؤسسات بزرگ سلامت روانی همان مسیر را رفتند، تا آن‌جا که سازمان بهداشت جهانی در ۱۷ می ۱۹۹۰ هم‌جنس‌گرایی را از فهرست بیماری‌های روانی خارج کرد. <span class="pg">ص ۱۴–۱۵</span></p>
+<p>این حذف طبیعتاً زمینه‌ساز به‌تصویرکشیدن هم‌جنس‌گرایی به‌عنوان نوعی طبیعی از فعالیت جنسی انسانی بود و پرده‌ای بر دورهٔ طولانی توصیف آن به‌عنوان انحراف و بیماری روانی کشید؛ سپس برای پایداری این وضعیت، روز ۱۷ ماه می هر سال روز جهانی مخصوص هم‌جنس‌گراها و «روز ایستادگی در برابر ترس از هم‌جنس‌گرایی» تعیین شد. اما برخی پا را فراتر نهادند تا قضیه را برعکس جلوه دهند و بیمار روانی را کسی معرفی کنند که در برابر رویکرد هم‌جنس‌گرایی موضع می‌گیرد؛ چنان‌که دکتر امانوئل جانینی، استاد علوم غدد و پزشکی جنسی دانشگاه رم، در پژوهشی در سال ۲۰۱۵ گفت ترس از هم‌جنس‌گرایی اگر با خشونت همراه شود می‌تواند بیماری روانی تشخیص داده شود. <span class="pg">ص ۱۵</span></p>
+<blockquote>«ترس از هم‌جنس‌گرایی صرفاً یک شاخصه یا علامتی مرتبط با برخی خصوصیات فردی است و اگر با خشونت همراه شود می‌توان آن را به‌عنوان یک بیماری روانی تشخیص داد»<span class="src">ص ۱۵</span></blockquote>
+<p>تدابیر مؤسسات سلامت روانی در کاستن از شدت نپذیرفتن هم‌جنس‌گرایی نقش داشته، ولی در ورای این دگرگونی در هر دو سطح نخبگان و عامهٔ مردم علت یا علت‌هایی هست که شایستهٔ تحقیق است. طبق نظرسنجی مؤسسهٔ گالوپ در می ۲۰۱۸، آمریکایی‌های مخالف ازدواج هم‌جنس‌گراها در سال ۱۹۹۶ شصت‌وهشت درصد در برابر بیست‌وهشت درصد موافق بودند، در حالی که در ۲۰۱۸ موافقان به شصت‌وهفت درصد در برابر سی‌ویک درصد مخالف رسیدند. و به نوشتهٔ مجلهٔ هاروارد در آوریل ۲۰۱۳ از مورخ حقوقی آمریکایی مایکل کلارمن، درخواست پذیرفته‌شدن قانونی روابط جنسی میان دو هم‌جنس در اواخر دههٔ هشتاد قرن گذشته شروع شد، ولی آن زمان توجه زیادی به آن نشد. <span class="pg">ص ۱۶</span></p><p>کتاب می‌افزاید این روز را در همه‌جای جهان جشن می‌گیرند، درست مثل روز زن یا روز مادر یا کودک یا کارگر و دیگر روزهایی که در روز جهانی مخصوص به خودشان جشن گرفته می‌شوند؛ و در پاورقی، «راهنمای تشخیصی و آماری اختلالات روانی» را نخستین مرجع جهانی برای طبقه‌بندی بیماری‌ها و بی‌قراری‌های روانی و ذهنی معرفی می‌کند و گالوپ را مؤسسهٔ بین‌المللی آمریکایی نظرسنجی می‌داند. <span class="pg">ص ۱۴–۱۶</span></p>
+</section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div>
+<div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ol><li>کتاب «هم‌جنس‌گرایی؛ پژوهشی در خصوص علت ماورایی در انسان» از دکتر علا سالم، سلسله پژوهش‌های تخصصی شمارهٔ ۴، ۲۰۱۹ است <span class="pg">ص ۱–۲</span></li><li>فرضیهٔ «این‌گونه متولد شدم» ادعای الحاد علمی برای طبیعی و ژنتیکی و اجتناب‌ناپذیر جلوه‌دادن هم‌جنس‌گرایی است <span class="pg">ص ۹</span></li><li>پرسش محوری: آیا عامل ژنتیکی هم‌جنس‌گرایی در عمل کشف شده است یا نه؟ <span class="pg">ص ۹</span></li><li>انگیزه‌های پژوهش از خبر پارلمان فرانسه و محوریت هم‌جنس‌گرایی در تفکر الحادی تا فریب‌کاری علمی و آثار قانون ازدواج هم‌جنس‌ها و نیاز به سخن نهایی است <span class="pg">ص ۱۰–۱۲</span></li><li>هم‌جنس‌گرایی کشش روانی شدید و پی‌درپی به‌سوی فردی از همان جنسیت تعریف شده است <span class="pg">ص ۱۴</span></li><li>در ۱۹۷۳ از راهنمای اختلالات روانی آمریکا و در ۱۷ می ۱۹۹۰ از فهرست بیماری‌های روانی سازمان بهداشت جهانی خارج شد <span class="pg">ص ۱۴–۱۵</span></li><li>برخی قضیه را وارونه کرده‌اند و مخالف هم‌جنس‌گرایی را بیمار روانی معرفی می‌کنند <span class="pg">ص ۱۵</span></li><li>نظرسنجی گالوپ وارونگی نسبت موافقان و مخالفان ازدواج هم‌جنس‌گراها در آمریکا را میان ۱۹۹۶ و ۲۰۱۸ نشان می‌دهد <span class="pg">ص ۱۶</span></li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div>
+<p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p>
+<div class="quiz" id="quizBox"><div class="q" data-right="1"><p class="qt">1. منظور نویسنده از «این‌گونه متولد شدم» چیست؟</p><div class="opts"><button type="button" class="opt">اسم موسیقی لیدی گاگا</button><button type="button" class="opt">تفکری که هم‌جنس‌گرایی را طبیعی و از نظر ژنتیکی اجتناب‌ناپذیر جلوه می‌دهد</button><button type="button" class="opt">نام یک پژوهش ژنتیکی قطعی</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">2. خبر پارلمان فرانسه در فوریهٔ ۲۰۱۹ چه بود؟</p><div class="opts"><button type="button" class="opt">ممنوعیت ازدواج هم‌جنس‌گراها</button><button type="button" class="opt">حذف واژه‌های مادر و پدر و به‌کاربردن والد شمارهٔ ۱ و ۲</button><button type="button" class="opt">خارج‌کردن هم‌جنس‌گرایی از فهرست بیماری‌ها</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">3. تعریف کتاب از هم‌جنس‌گرایی چیست؟</p><div class="opts"><button type="button" class="opt">کشش روانی شدید و پی‌درپی به‌سوی فردی از همان جنسیت</button><button type="button" class="opt">یک بیماری جسمی ارثی</button><button type="button" class="opt">یک انتخاب سیاسی</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">4. هم‌جنس‌گرایی در چه سالی از راهنمای تشخیصی اختلالات روانی آمریکا خارج شد؟</p><div class="opts"><button type="button" class="opt">۱۹۹۰</button><button type="button" class="opt">۱۹۷۳</button><button type="button" class="opt">۲۰۱۳</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">5. سازمان بهداشت جهانی در چه تاریخی آن را از فهرست بیماری‌های روانی خارج کرد؟</p><div class="opts"><button type="button" class="opt">۱۷ می ۱۹۹۰</button><button type="button" class="opt">۲۲ فوریهٔ ۲۰۱۹</button><button type="button" class="opt">آوریل ۲۰۱۳</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div>
+<input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه">
+<div class="gloss" id="glossList"><div class="term"><span class="p">ص ۹</span><b>این‌گونه متولد شدم</b><p>فرضیهٔ ژنتیکی و اجتناب‌ناپذیر بودن هم‌جنس‌گرایی</p></div><div class="term"><span class="p">ص ۹</span><b>الحاد علمی</b><p>تفکری که هم‌جنس‌گرایی را فعالیت طبیعی جنسی جلوه می‌دهد</p></div><div class="term"><span class="p">ص ۹</span><b>تفکر سرمایه‌داری آزاد</b><p>جریانی هماهنگ با تمایل سیاسی جهانی در این موضوع</p></div><div class="term"><span class="p">ص ۱۱</span><b>فریب‌کاری علمی و خبری</b><p>توجیه علمی ساخته‌وپرداخته‌شده برای هم‌جنس‌گرایی</p></div><div class="term"><span class="p">ص ۱۴</span><b>هم‌جنس‌گرایی</b><p>کشش روانی شدید و پی‌درپی به‌سوی فردی از همان جنسیت</p></div><div class="term"><span class="p">ص ۱۴</span><b>راهنمای تشخیصی و آماری اختلالات روانی</b><p>نخستین مرجع جهانی برای طبقه‌بندی بیماری‌ها و بی‌قراری‌های روانی و ذهنی؛ هم‌جنس‌گرایی در ۱۹۷۳ از آن خارج شد</p></div><div class="term"><span class="p">ص ۱۵</span><b>روز ایستادگی در برابر ترس از هم‌جنس‌گرایی</b><p>روز جهانی ۱۷ می مخصوص هم‌جنس‌گراها</p></div><div class="term"><span class="p">ص ۱۶</span><b>مؤسسهٔ گالوپ</b><p>مؤسسهٔ آمریکایی نظرسنجی دربارهٔ ازدواج هم‌جنس‌گراها</p></div></div>
+<p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «هم‌جنس‌گرایی» نوشتهٔ دکتر علا سالم، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، سلسله پژوهش‌های تخصصی شمارهٔ ۴، چاپ اول ۱۳۹۹، ۱۰۶ صفحه؛ صفحات این درس: ۱ تا ۱۶.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پاورقی‌های مهم کتاب در متن گنجانده شده است.</p></footer>
+</div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script>
+<script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body>
+</html>

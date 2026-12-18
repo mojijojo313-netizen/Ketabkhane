@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>قانون معرف حجّت: علم — بخش ۱: قانون شناخت حجت و علم و حکمت فرستادگان</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">قانون معرف حجّت: علم · انصار امام مهدی (عج)</span><h1>قانون معرف حجّت: علم — بخش ۱: قانون شناخت حجت و علم و حکمت فرستادگان</h1><p class="bookline">تدریس کتاب <b>«قانون معرف حجّت: علم»</b> معرفی علم، یکی از ادلهٔ دعوت مرسلین، و روش‌های مخالفین در برابر دعوات فرستادگان الهی</p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>خداوند برای شناخت حجت‌ها و خلیفه‌اش قانونی قرار داده است: خلیفةالله با وصیت و نص می‌آید، با علم و حکمت می‌آید و دعوت او به سوی حاکمیت خداست؛ و علم متشابه قرآن مخصوص راسخون در علم، یعنی اهل‌بیت (ع)، است. <span class="pg">ص ۱ و ۵</span></b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>۱. معرفت خداوند جز با معرفت و پیروی از حجت خدا در هر زمان تحقق نمی‌یابد <span class="pg">ص ۱</span></p><p>۲. صاحب امر با سکینه و وقار و علم و وصیت شناخته می‌شود و دلیل امامت علم و استجابت دعاست <span class="pg">ص ۳</span></p><p>۳. تأویل متشابه قرآن را جز خدا و راسخون در علم کسی نمی‌داند و راسخون اهل‌بیت (ع) هستند <span class="pg">ص ۵</span></p></div><div class="meta"><span class="chip">صفحات درس: <b>۱ تا ۸</b></span><span class="chip">تعداد بخش‌ها: <b>۶</b></span><span class="chip">کتاب: <b>قانون معرف حجّت: علم</b></span><span class="chip">قفسه: <b>انصار امام مهدی(عج)</b></span></div></header><nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">۱) موضوع کتاب و قانون سه‌گانهٔ شناخت حجت</a><a href="#t2">۲) علم و حکمت چیست: آدم و پیامبران</a><a href="#t3">۳) طالوت: مسئله فقط علم است</a><a href="#t4">۴) روایات شناخت صاحب امر و امام</a><a href="#t5">۵) قرآن روشنگر اهل‌بیت و راسخون در علم</a><a href="#t6">۶) تفسیر به رأی و بطن‌های قرآن</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش ۱</span><h2 class="sec-title">موضوع کتاب و قانون سه‌گانهٔ شناخت حجت</h2><span class="pages">ص ۱</span></div><p class="lede">وصیت و نص، علم و حکمت، حاکمیت خدا</p><p>کتاب با تقدیم به سید احمدالحسن (ع) آغاز می‌شود و موضوعش را معرفی علم، که یکی از ادلهٔ دعوت مرسلین است، و بیان روش‌هایی می‌داند که مخالفین در برابر تمام دعوات فرستادگان الهی استفاده کردند. خداوند انسان را برای هدف و غایتی آفرید و آن معرفت اوست و امام صادق (ع) می‌فرماید اساس خلقت معرفت است و عبادت بدون معرفت عبادت نیست؛ برای رسیدن به آن غایت خداوند کسانی را برای راهنمایی و ارشاد انسان‌ها قرار داد که حجت او بر مردم‌اند تا مردم را به سرمنزل وصال برسانند و برای شناخت آنان کتاب و میزان را نازل کرد تا هر که حق را بخواهد با بینه و دلیل روشن به حق برسد و آن‌که باطل را بخواهد نیز با بینه و دلیل روشن باطل را انتخاب کند <span class="pg">ص ۱</span>.</p><blockquote>«اساس خلقت معرفت است، و عبادت بدون معرفت عبادت نیست»<span class="src">ص ۱</span></blockquote><p>خداوند با لطف و عنایتش برای مردم قانونی قرار داد تا با آن حجت‌ها و خلیفهٔ خود را بشناسند و آنان را از مدعیان دروغین در هر زمان متمایز کنند و آن قانون این است که اول همواره خلیفةالله با وصیت و نص می‌آید و دوم با علم و حکمت می‌آید و سوم دعوت او به سوی حاکمیت خداست. پس معرفت خداوند تحقق نمی‌یابد مگر با معرفت و پیروی از حجت خدا در هر زمان، همان‌گونه که از اهل‌بیت نقل شده با ما خداوند شناخته شد؛ و این مستلزم آن است که اول حجت خدا را باید شناخت وگرنه جهالت نسبت به حجت گمراهی از هدف و گمراهی از راه خداوند است <span class="pg">ص ۱</span>. این کتاب از سه جزء قانون، جزء دوم یعنی علم را معرفی می‌کند.</p></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش ۲</span><h2 class="sec-title">علم و حکمت چیست: آدم و پیامبران</h2><span class="pages">ص ۲</span></div><p class="lede">علم تمام اسماء و حکمت فرستادگان</p><p>پس از وصیت و نص خداوند در انتخاب خلیفه و اعتراض ملائکه که ما تو را حمد و تسبیح می‌کنیم و می‌خواهی کسی را قرار دهی که خون‌ریزی و فساد به راه اندازد، خداوند فرمود من چیزی را می‌دانم که شما نمی‌دانید و به آدم (ع) علم تمام اسماء را یاد داد و سپس آن را به ملائکه عرضه کرد و فرمود اگر راست می‌گویید اسماء این‌ها را به من بگویید و آنان از این علم باز ماندند؛ «وَعَلَّمَ آدَمَ الْأَسْمَاءَ كُلَّهَا» و به آدم همهٔ نام‌ها را آموخت <span class="pg">ص ۲</span>.</p><blockquote>«وَعَلَّمَ آدَمَ الْأَسْمَاءَ كُلَّهَا»<span class="src">ص ۲</span></blockquote><p>همهٔ انبیا و اوصیا با علم و حکمت آمدند: ابراهیم (ع) به پدرش گفت ای پدر من علمی نزد من آمده که نزد تو نیامده است پس از من پیروی کن تا تو را به راه راست هدایت کنم؛ موسی (ع) چون به رشد و کمال خویش رسید حکمت و دانش عطا شد؛ عیسی (ع) با بینات آمد و گفت برای شما حکمت آوردم تا دربارهٔ بعضی از آنچه در آن اختلاف می‌کردید برایتان توضیح دهم؛ و محمد (ص) در میان امیین برانگیخته شد تا آیات خدا را بر آنان بخواند و پاکشان گرداند و کتاب و حکمت بدیشان بیاموزد، در حالی‌که پیش از آن در گمراهی آشکار بودند <span class="pg">ص ۲</span>.</p></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش ۳</span><h2 class="sec-title">طالوت: مسئله فقط علم است</h2><span class="pages">ص ۲–۳</span></div><p class="lede">برگزیدهٔ خدا و بسطه در علم و جسم</p><p>برای روشن شدن موضوع کتاب مثال قرآنی طالوت را می‌آورد: پیامبرشان گفت خداوند طالوت را برای پادشاهی شما مبعوث کرده است و آنان گفتند چگونه او بر ما حکومت داشته باشد با اینکه ما از او شایسته‌تریم و او ثروت زیادی ندارد؛ پیامبر گفت خدا او را بر شما برگزیده و علم و قدرت جسم او را وسعت بخشیده است و خداوند ملکش را به هر کس بخواهد می‌بخشد. پیامبر پیری در زمان طالوت بود که مردم از او خواستند سرپرستی برای آنان انتخاب کند و او طالوت را به امر خدا انتخاب کرد و قوم باز اعتراض کردند که ما بهتر و اولی‌تریم چون او نه منزلت اجتماعی داشت و نه مال؛ پیامبرشان گفت خداوند او را انتخاب کرده و به او علمی می‌دهد <span class="pg">ص ۲–۳</span>.</p><blockquote>«إِنَّ اللَّهَ اصْطَفَاهُ عَلَيْكُمْ وَزَادَهُ بَسْطَةً فِي الْعِلْمِ وَالْجِسْمِ»<span class="src">ص ۲</span></blockquote><p>پس مسئله در اینجا نیز فقط علم است نه چیز دیگر و خداوند حجتش را در هر زمان با سلاح علم مسلح می‌کند و این در استدلال تمام ائمه (ع) به وضوح ذکر شده که حقشان را به وسیلهٔ علمشان روشن می‌کردند، مانند احتجاجی که بین علمای یهود و نصارا در مجلس مأمون شد <span class="pg">ص ۳</span>.</p></section><section id="t4"><div class="sec-head"><span class="sec-num">بخش ۴</span><h2 class="sec-title">روایات شناخت صاحب امر و امام</h2><span class="pages">ص ۳–۴</span></div><p class="lede">سکینه و وقار و علم و وصیت</p><p>حارث بن مغیره از امام صادق (ع) پرسید صاحب این امر با چه چیزی شناخته می‌شود و فرمود با سکینه و وقار و علم و وصیت. از امام رضا (ع) پرسیده شد امامت به مدعی‌اش به چه چیز ثابت می‌شود و فرمود با نص و دلیل و دلیل امامت علم و استجابت دعاست. امام صادق (ع) فرمود مثل سلاح در ما مثل تابوت در بنی‌اسرائیل است که تابوت بر در هر خاندان یافت می‌شد به آنان نبوت عطا می‌شد و سلاح به دست هر کدام از ما برسد به او امامت داده می‌شود <span class="pg">ص ۳</span>.</p><blockquote>«بِالسَّكِينَةِ وَالْوَقَارِ وَالْعِلْمِ وَالْوَصِيَّةِ»<span class="src">ص ۳</span></blockquote><p>ابوالجارود از امام باقر (ع) پرسید وقتی قائم اهل‌بیت رفت کسی که پس از اوست به چه وسیله شناخته می‌شود و فرمود با راهنمایی و کم‌سخنی و وقار و اقرار آل محمد به برتری او و از میان مشرق و مغرب، یعنی در همهٔ دنیا، چیزی از او پرسیده نمی‌شود مگر اینکه پاسخ می‌گوید. مفضل بن عمر از امام صادق (ع) شنید برای صاحب این امر دو غیبت است و وقتی پرسید در آن زمان چه کنیم فرمود اگر کسی مدعی شد از او مسائل عظیم و صعب‌الحل سؤال کنید که فقط کسی همانند او بتواند جواب دهد <span class="pg">ص ۳–۴</span>.</p><p>حارث بن مغیره باز پرسید امام با چه چیز شناخته می‌شود و فرمود با آرامش و وقار و او را به تعیین و تبیین حلال و حرام می‌شناسید و به اینکه مردم به او محتاج‌اند و او از آنان بی‌نیاز است و سلاح رسول خدا (ص) نزد اوست و او جز وصی و فرزند وصی نیست. عبدالاعلی پرسید حجت ما با مدعیان دروغین این امر چیست و فرمود از او در خصوص حلال و حرام سؤال می‌شود، یعنی علم. و سدیر از امام باقر (ع) نقل می‌کند ما خزائن علم خداوند و ترجمان وحی او و حجت بالغه بر آنچه پایین‌تر از آسمان و بالاتر از زمین است هستیم؛ از این روایات معلوم می‌شود حجت خدا باید عامل به علم دین و عامل به کتب الهی و خزانه‌دار و ترجمان قرآن باشد و با این روش می‌توان حجت خداوند را در هر زمان شناخت <span class="pg">ص ۴</span>.</p></section><section id="t5"><div class="sec-head"><span class="sec-num">بخش ۵</span><h2 class="sec-title">قرآن روشنگر اهل‌بیت و راسخون در علم</h2><span class="pages">ص ۵–۶</span></div><p class="lede">محکم و متشابه و تأویل اختصاصی</p><p>قرآن کتابی روشنگر برای شناساندن اهل‌بیت (ع) به خلق است: بخشی از آن آیات محکم و اساس کتاب است و بخشی دیگر متشابهات و آنان که در دل‌هایشان انحراف است برای فتنه‌جویی و طلب تأویل به دلخواه خود از متشابه پیروی می‌کنند، با آنکه تأویلش را جز خدا و ریشه‌داران در دانش کسی نمی‌داند. محمد (ص) و اهل‌بیت ایشان فرمودند کسی جز پیامبر و ائمهٔ اطهار از خاندان او به متشابه قرآن دانا نیست و کسی نمی‌داند مگر از راه آنان؛ ابوبصیر از امام باقر (ع) نقل می‌کند ما ریشه‌داران در علم هستیم و ما عالم به تأویل آن هستیم و امام باقر (ع) در آیهٔ ارجاع به رسول و اولی‌الامر فرمود آنان ائمهٔ معصوم‌اند <span class="pg">ص ۵</span>.</p><blockquote>«نَحْنُ الرَّاسِخُونَ فِي الْعِلْمِ وَنَحْنُ نَعْلَمُ تَأْوِيلَهُ»<span class="src">ص ۵</span></blockquote><p>احادیث در این مورد بسیار فراوان است و از آن‌ها معلوم می‌شود تفسیر و تأویل متشابه قرآن علمی است که به ائمهٔ اطهار از جانشینان پیامبر (ص) تا روز رستاخیز اختصاص دارد و نزد کسی جز آنان پیدا نخواهد شد مگر اینکه از آنان اقتباس شده باشد؛ بلکه همهٔ قرآن نزد اهل‌بیت (ع) محکم است و هیچ متشابهی در آن نزد آنان نیست، زیرا متشابه یعنی مشتبه شدن چیزی نزد صاحبش و اهل‌بیت چیزی از قرآن نزد آنان مشتبه نیست چون آنان ترجمان آن پس از پیامبر اکرم (ص) هستند. هارون بن حمزه از امام صادق (ع) در آیهٔ آیات بینات در سینه‌های علم‌یافتگان نقل می‌کند آنان اختصاصاً ائمهٔ اطهارند و برید بن معاویه از امام باقر (ع) پرسید شما آن‌هایید و فرمود چه کسانی ممکن است باشند جز ما <span class="pg">ص ۵–۶</span>.</p></section><section id="t6"><div class="sec-head"><span class="sec-num">بخش ۶</span><h2 class="sec-title">تفسیر به رأی و بطن‌های قرآن</h2><span class="pages">ص ۶–۸</span></div><p class="lede">کلام خدا شبیه کلام خلق نیست</p><p>همهٔ قرآن نزد ائمهٔ اطهار (ع) نشانه‌هایی روشن است و هیچ متشابهی در آن یافت نمی‌شود، بنابراین تفسیر قرآن منحصراً در پیشگاه اهل‌بیت (ع) است و غیر از آنان نه تفسیر آن را بلد است و نه تأویل آن را تفقه می‌کند و خود بی‌بهره کسی را بهره‌مند نمی‌کند. اهل‌بیت عصمت و طهارت این حقیقت را بارها در روایات خود بیان نموده‌اند و از تفسیر قرآن به رأی هشدار داده‌اند و نیز هشدار داده‌اند کلام خداوند متعال شبیه کلام انسان نیست تا با آن مقایسه شود <span class="pg">ص ۶</span>.</p><p>امام صادق (ع) فرمود خداوند محمد (ص) را برگزید و رسالت را با او خاتمه داد و کتاب را بر او نازل کرد و پیامبر اوصیایش را پرچمی برافراشته قرار داد و آنان شاهدان بر اهل هر زمان‌اند، ولی مردم آنان را ترک کردند و مدعیان آیات قرآن را بر ضد هم فهمیدند و با منسوخ احتجاج کردند و پنداشتند ناسخ است و با خاص احتجاج کردند و پنداشتند عام است و با اول آیه احتجاج نمودند و سنت پیامبر در تأویل آن را ترک کردند و موارد و مصادر آن را نمی‌دانند اگر آن را از اهلش اقتباس نکنند، پس گمراه شدند و دیگران را گمراه کردند؛ و کنه و معنی حقیقی تفسیر کلام خداوند را کسی نمی‌داند مگر پیامبرش و اوصیای او و گمراهی مردم در متشابه این است که در برابر آن وقوف نمی‌نمایند تا معنایش معلوم گردد و برای آن تأویلی از خودشان قرار دادند و از سؤال نمودن از جانشینان پیامبر خودداری نمودند <span class="pg">ص ۶–۷</span>.</p><blockquote>«يَا جَابِرُ إِنَّ لِلْقُرْآنِ بَطْنًا [وَلِلْبَطْنِ بَطْنًا] وَلَهُ ظَهْرٌ وَلِلظَّهْرِ ظَهْرٌ»<span class="src">ص ۷</span></blockquote><p>جابر بن یزید از امام باقر (ع) چیزی از تفسیر پرسید و جواب گرفت و دوباره پرسید و جواب دیگری گرفت و امام فرمود ای جابر برای قرآن باطنی است و برای باطن آن باطنی و برای قرآن ظاهری است و برای ظاهر آن ظاهری و چیزی دورتر از عقول انسان‌ها از تفسیر قرآن نیست و اول آیه به چیزی ربط دارد و آخر آن به چیز دیگری و قرآن کلامی متصل بر وجه‌های متعدد است. امام رضا (ع) به ابن جهم فرمود از خدا بپرهیز و کتاب خدا را به رأی خود تفسیر نکن و امام علی (ع) به قاضی فرمود آیا ناسخ را از منسوخ می‌دانی و چون گفت نه فرمود هلاک شدی و دیگران را به هلاکت رساندی و تأویل هر حرف قرآن بر صورت‌های متفاوت است <span class="pg">ص ۷</span>.</p><p>نتیجهٔ کتاب این است که برای کسی ممکن نیست مردم را به رأی خویش فتوا دهد یا قرآن را به رأی خود تفسیر کند مگر از کسانی باشد که محکم قرآن را از متشابه و ناسخ را از منسوخ بدانند و این علم خاص خاندان معصوم پیامبر (ع) و جانشینان او تا روز رستاخیز، ائمه و مهدیین (ع)، است؛ و از حکمت‌های اختصاص علم متشابه به ائمهٔ معصوم این است که مردم آنان را بشناسند و به طاعتشان نیازمند باشند و هر کس بخواهد امامت امت را ادعا کند نتواند، زیرا خود را در اقیانوسی از امواج متلاطم خواهد یافت و تناقض و به‌هم‌ریختگی‌اش در تفسیر قرآن مانند آتشی بر پرچم برافراشته نمایان می‌شود <span class="pg">ص ۷–۸</span>.</p><p>امیرالمؤمنین (ع) در احتجاج بر زندیقی که از آیات متشابه قرآن پرسیده بود فرمود خداوند برای علم اهلی قرار داد و اطاعت آنان را بر بندگان واجب کرد؛ خانه‌ها همان خانه‌های علم‌اند که انبیا آن را به ودیعه نهاده‌اند و درهای آن اوصیای آنان‌اند و هر عمل خیری که برخلاف اوصیا و عهدها و حدود و شرایع و سنت‌ها و معالم دین آنان انجام شود مردود و غیرقابل قبول است. خداوند کلامش را سه قسم کرد: قسمی که عالم و جاهل آن را می‌شناسند، قسمی که جز کسی که ذهنش صاف و حسش لطیف و تمیزش صحیح و سینه‌اش برای اسلام گشاده باشد آن را نمی‌شناسد، و قسمی که جز خدا و فرشتگان و راسخون در علم کسی آن را نمی‌داند؛ تا اهل باطلِ مسلط بر میراث رسول خدا (ص) علم کتابی را که خدا برای آنان قرار نداده ادعا نکنند و اضطرار آنان را به اقتدا به ولی امرشان بکشاند، ولی آنان از اطاعتش سر باز زدند. و روایت شده برای قرآن در هر زمان تأویلی است که جز امام معصوم برگزیدهٔ خدا کسی آن را نمی‌داند؛ اسحاق بن عمار از امام صادق (ع) نقل می‌کند برای قرآن تأویلی است، بخشی از آن آمده و بخشی هنوز نیامده و چون تأویل در زمان امامی از ائمه واقع شود امام آن زمان آن را می‌شناسد. از اینجا معلوم می‌شود تأویل قرآن و معرفت محکم از متشابه مختص معصوم است و جز اوصیای به‌حق پیامبر (ص) کسی آن را نمی‌داند و از غیر آنان فهمیده نمی‌شود، و تأویل قرآن در عصر غیبت امام (عج) را فقط امام مهدی (ع) می‌داند <span class="pg">ص ۸</span>.</p></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ol><li>قانون شناخت حجت وصیت و نص، علم و حکمت و دعوت به حاکمیت خداست <span class="pg">ص ۱</span></li><li>اساس خلقت معرفت است و عبادت بدون معرفت عبادت نیست <span class="pg">ص ۱</span></li><li>همهٔ انبیا و اوصیا با علم و حکمت آمدند <span class="pg">ص ۲</span></li><li>در طالوت مسئله فقط علم بود نه مال و منزلت <span class="pg">ص ۳</span></li><li>صاحب امر با سکینه و وقار و علم و وصیت شناخته می‌شود <span class="pg">ص ۳</span></li><li>مدعی را از مسائل عظیم و حلال و حرام باید آزمود <span class="pg">ص ۴</span></li><li>راسخون در علم اهل‌بیت (ع) هستند و تأویل متشابه نزد آنان است <span class="pg">ص ۵</span></li><li>تفسیر قرآن به رأی ممنوع است و قرآن بطن و ظهر دارد <span class="pg">ص ۷</span></li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p><div class="quiz" id="quizBox"><div class="q" data-right="0"><p class="qt">۱. سه جزء قانون شناخت حجت چیست؟</p><div class="opts"><button type="button" class="opt">وصیت و نص، علم و حکمت، حاکمیت خدا</button><button type="button" class="opt">مال و منزلت و قدرت</button><button type="button" class="opt">نحو و لغت و بلاغت</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">۲. اساس خلقت از نظر امام صادق (ع) چیست؟</p><div class="opts"><button type="button" class="opt">عبادت بدون معرفت</button><button type="button" class="opt">معرفت</button><button type="button" class="opt">قدرت</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">۳. اعتراض قوم طالوت بر چه بود؟</p><div class="opts"><button type="button" class="opt">علم او</button><button type="button" class="opt">مال و منزلت نداشتن او</button><button type="button" class="opt">جسم او</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">۴. دلیل امامت در سخن امام رضا (ع) چیست؟</p><div class="opts"><button type="button" class="opt">علم و استجابت دعا</button><button type="button" class="opt">ثروت</button><button type="button" class="opt">پیروان بسیار</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">۵. راسخون در علم چه کسانی هستند؟</p><div class="opts"><button type="button" class="opt">علمای نحو</button><button type="button" class="opt">اهل‌بیت (ع)</button><button type="button" class="opt">قاضیان</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۱</span><b>قانون معرف حجت</b><p>وصیت و نص، علم و حکمت و دعوت به حاکمیت خدا</p></div><div class="term"><span class="p">ص ۱</span><b>معرفت</b><p>هدف خلقت انسان و اساس عبادت</p></div><div class="term"><span class="p">ص ۲</span><b>علم اسماء</b><p>علمی که خداوند به آدم (ع) آموخت و ملائکه از آن باز ماندند</p></div><div class="term"><span class="p">ص ۲</span><b>بسطه در علم</b><p>وسعت علم طالوت که نشانهٔ اصطفای او بود</p></div><div class="term"><span class="p">ص ۳</span><b>صاحب امر</b><p>کسی که با سکینه و وقار و علم و وصیت شناخته می‌شود</p></div><div class="term"><span class="p">ص ۴</span><b>عظائم</b><p>مسائل عظیم و صعب‌الحل برای آزمودن مدعی</p></div><div class="term"><span class="p">ص ۵</span><b>راسخون در علم</b><p>ریشه‌داران در دانش که تأویل متشابه را می‌دانند</p></div><div class="term"><span class="p">ص ۵–۶</span><b>محکم و متشابه</b><p>دو بخش قرآن که نزد اهل‌بیت همهٔ آن محکم است</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «قانون معرف حجّت: علم» معرفی علم و روش‌های مخالفین در برابر دعوات فرستادگان الهی، ۳۰ صفحهٔ چاپی (صفحهٔ ۳۰ خالی).</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script>
+<script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>

@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>روش ائمه (ع) در پذیرش أحادیث — بخش ۱: اهمیت رجوع به روایات و مقدار نیاز به علم رجال</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">روش ائمه (ع) در پذیرش أحادیث · انصار امام مهدی (ع)</span><h1>روش ائمه (ع) در پذیرش أحادیث — بخش ۱: اهمیت رجوع به روایات و مقدار نیاز به علم رجال</h1><p class="bookline">تدریس کتاب <b>«روش ائمه (ع) در پذیرش أحادیث»</b> روش صحیح در شناخت روایات و مقدار نیاز به علم رجال و مسلک قدماء امامیه در حجیت روایات به قلم علی اکبر جوکار</p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>عقل حکم می‌کند به کلام و سیرهٔ نمایندگان معصوم الهی تمسک شود و نیاز به علم رجال در موارد کمی است نه بررسی سندی همهٔ روایات، زیرا اکثر اخبار موثوق‌الصدور و محفوف به قرینه‌اند. <span class="pg">ص ۵ و ۷</span></b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>۱. حاصل آنکه باید به همراه قرآن به روایات معتبرهٔ معصومین (ع) تمسک کرد، فقط از راه نص و ظهور مستقر و پایدار <span class="pg">ص ۵</span></p><p>۲. بررسی سندی در مقدار کمی از اخبار مجوز بررسی سندی در همهٔ اخبار نیست <span class="pg">ص ۷</span></p><p>۳. بهترین روش در تشخیص روایت حجت مسلک اجلاء قدماست که به اخبار مشهوره و معتمده و محفوف به قرینه عمل می‌کردند <span class="pg">ص ۸</span></p></div><div class="meta"><span class="chip">صفحات درس: <b>۱ تا ۸</b></span><span class="chip">تعداد بخش‌ها: <b>۴</b></span><span class="chip">کتاب: <b>روش ائمه (ع) در پذیرش أحادیث</b></span><span class="chip">قفسه: <b>انصار امام مهدی(عج)</b></span></div></header><nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">۱) شناسنامه و فهرست کتاب</a><a href="#t2">۲) اهمیت رجوع به روایات معصومین (ع) و حکم عقل</a><a href="#t3">۳) ثقلین و عقل حجت میان بندگان و خدا</a><a href="#t4">۴) مقدار نیاز به علم رجال و ادلهٔ قائلین</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش ۱</span><h2 class="sec-title">شناسنامه و فهرست کتاب</h2><span class="pages">ص ۱–۴</span></div><p class="lede">روش صحیح شناخت روایات و مسلک قدماء</p><p>کتاب «روش ائمه علیهم السلام در پذیرش احادیث» روش صحیح در شناخت روایات و مقدار نیاز به علم رجال و مسلک قدماء امامیه در حجیت روایات است و مؤلف آن علی اکبر جوکار است و بر جلد آن صلوات بر محمد و آل محمد کشتی جاری در گرداب‌های ژرف آمده که هر کس بر آن سوار شود ایمن است و هر کس آن را ترک کند غرق می‌شود و پیش‌افتاده بر آنان مارق و عقب‌مانده از آنان زاهق است و امیرالمؤمنین (ع) فرمود اولیای من کسانی‌اند که تسلیم امر ما شدند و آثار ما را پیروی کردند و در همهٔ امور ما به ما اقتدا نمودند. فهرست مطالب مسیر کتاب را نشان می‌دهد: اهمیت رجوع به روایات معصومین (ع)، چه روایتی حجت است، مقدار نیاز به علم رجال، ادلهٔ قائلین نیاز به علم رجال برای بررسی فرد به فرد راویان احادیث و رد بر ادلهٔ آنان، ادلهٔ عدم نیاز به علم رجال به شیوهٔ متأخرین که دانه به دانهٔ سندها بررسی می‌شود، مسلک قدماء و متأخرین در حجیت روایات، دلیل قدماء بر این روش درایه و عدم عمل به خبر واحد ثقهٔ غیرمحفوف به قرینه با قرآن و آیات نبأ و نفر و کتمان و سؤال از اهل ذکر و روایات و سیرهٔ عملی اصحاب و سیرهٔ عقلاء و عقل، گزیده‌ای از مبنای قدماء امامیه در حجیت احادیث، روش برخورد با حدیث بعد از احمد بن طاووس، نکاتی در مورد درایه و رجال، بیان قرائنی که موجب علم به مضمون خبر یا موجب وجوب عمل به خبر بوده است، بیان چند حدیث در مدح بعضی از اجلاء امامیه و گزیده‌ای از روش ائمه (ع) در پذیرش حدیث <span class="pg">ص ۱–۴</span>.</p><blockquote>«إنما أوليائي الذين سلموا لأمرنا واتبعوا آثارنا واقتدوا بنا في كل أمورنا»<span class="src">ص ۱</span></blockquote></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش ۲</span><h2 class="sec-title">اهمیت رجوع به روایات معصومین (ع) و حکم عقل</h2><span class="pages">ص ۵</span></div><p class="lede">مسلّم عقلی و نمایندگان معصوم الهی</p><p>همهٔ انسان‌ها توافق درونی دارند که قوهٔ ممیزه‌ای دارند به نام عقل و آن را حجت می‌دانند به این معنا که حاکم در بین آنان است و عدول‌کننده از آن را مورد ملامت قرار می‌دهند و از آنجا که این نیرو در همهٔ انسان‌ها مگر مجانین و مانند آنان وجود دارد، در صورتی حکمی را می‌شود عقلی خواند که برای همهٔ کسانی که در حد درک آن هستند قابلیت تصدیق داشته باشد و ما نام آن را مسلّم عقلی می‌گذاریم و به عبارتی بدیهی باشد یا نظری که منتهی به بدیهی باشد و نباید در معنای بدیهی و نظری منتهی به بدیهی نزاع و مغالطه شود چرا که همهٔ ملاک این است که آن حکم برای همهٔ صاحبان عقل که در حد درک آن مطلب هستند قابلیت تصدیق داشته باشد. اکنون به فضل الهی به حکم سدید عقل اشاره می‌کنیم که در مرحلهٔ درک قابل تصدیق برای همه است اگرچه عده‌ای به لجاجت و ظلم آن را نپذیرند که آیات ما را جز ظالمان انکار نمی‌کنند و آن‌ها را با اینکه نفس‌هایشان به آن یقین داشت از روی ظلم و برتری‌جویی انکار کردند؛ عقل بعد از آنکه خداوند را ثابت می‌کند و اطاعت از او را لازم می‌شمارد، در مرحلهٔ شناخت او و احکام و عقاید مورد رضایت او حکم می‌کند که تا خداوند تعالی نمایندگانی دارد که معصوم و عقل کل و معدن علم و محل رفت و آمد ملائکه و متصل به وحی و نور هستند و آنان را با نشانه‌هایی برای ما ثابت کرده است، باید به کلام و سیرهٔ آنان چه مستقیم به ما برسد و چه از روشی که حجت و مورد رضایت الهی باشد تمسک کرد و هیچ راه عدولی نیست و الا دچار ضلالت شده‌ایم که همان ۷۲ فرقهٔ ضاله است <span class="pg">ص ۵</span>.</p><blockquote>«حاصل آن‌که باید به همراه قرآن به روایات معتبرهٔ معصومین (ع) تمسک کرد آن هم فقط از راه نصّ و ظهور مستقرّ و پایدار و نه احتمال‌بافی و سلیقه‌های فردی و طایفه‌ای و خواب و ظهور لرزان و غیر مستقرّ»<span class="src">ص ۵</span></blockquote><p>اکنون که رجوع به نمایندگان الهی و کلمات آنان حکم عقل است، آیات و روایاتی در این باب آمده که برای ارشاد به حکم عقل و قوت قلب بیشتر و استقامت در این راه شریف است: خداوند می‌فرماید و ذکر را به سوی تو نازل کردیم تا برای مردم آنچه را به سوی آنان نازل شده است بیان کنی و ای کسانی که ایمان آورده‌اید خدا را اطاعت کنید و رسول و اولیای امر خود را اطاعت کنید و دیگر آیات شریفه مانند مائده/۵۵ و انفال/۴۶ و احزاب/۳۶ و فرقان/۲۷ و بقره/۱۸۹ <span class="pg">ص ۵</span>.</p><blockquote>«حاصل آن‌که باید به همراه قرآن به روایات معتبرهٔ معصومین (ع) تمسّک کرد»<span class="src">ص ۵</span></blockquote></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش ۳</span><h2 class="sec-title">ثقلین و عقل حجت میان بندگان و خدا</h2><span class="pages">ص ۶</span></div><p class="lede">برگرداندن اختلاف به کتاب و سنت</p><p>رسول خدا (ص) در حدیث متواتر فرمود من در میان شما دو ثقل را ترک می‌کنم که یکی بزرگ‌تر از دیگری است، کتاب خدا که ریسمانی کشیده از آسمان تا زمین است و عترت اهل‌بیتم، پس بنگرید چگونه پس از من با آن دو رفتار می‌کنید. خداوند سبحان فرموده اگر در چیزی اختلاف کردید آن را به خدا و رسولش برگردانید و امیرالمؤمنین (ع) فرمود برگرداندن اختلاف به خداوند این است که کتابش را حاکم قرار دهیم و ارجاع دادن اختلاف به پیامبرش این است که سنتش را اخذ کنیم، پس اگر از روی صدق در کتاب خدا حکم شود ما به آن حکم از همهٔ مردم سزاوارتریم و اگر به سنت رسول خدا (ص) حکم شود ما از همهٔ مردم به آن اولی‌تریم؛ و آنان اساس دین و ستون یقین‌اند. در این مورد که عقل حکم رجوع به نمایندگان الهی می‌کند امام (ع) فرمود عقل که به وسیلهٔ آن امام راستگو شناخته می‌شود و تصدیقش می‌کند و دروغگو شناخته می‌شود و تکذیبش می‌نماید و فرمودند حجت خدا بر بندگان پیغمبر است و حجت میان بندگان و خدا عقل است و روایات در باب رجوع به احادیث معصومین (ع) بسیار است مانند وسائل الشیعه و صلوات شعبانیه و خصال <span class="pg">ص ۶</span>.</p><p>پس پرسش کتاب از اینجا آغاز می‌شود که چه روایتی حجت است و پیش از بیان نظریهٔ قدماء و متأخرین مقدمه‌ای در مقدار نیاز به علم رجال ذکر می‌شود <span class="pg">ص ۷</span>.</p></section><section id="t4"><div class="sec-head"><span class="sec-num">بخش ۴</span><h2 class="sec-title">مقدار نیاز به علم رجال و ادلهٔ قائلین</h2><span class="pages">ص ۷–۸</span></div><p class="lede">خبر ثقه و تعارض و روایات جعلی و تقیه و اجماع</p><p>در علم رجال احوال راویان احادیث بررسی می‌شود به این انگیزه که حدیث معتبر و حجت شناخته شود و باید دید آیا روش شناخت حدیث معتبر بررسی فرد به فرد راویان احادیث است یا روش‌های دیگری هست که بتوان به روایات حجت دست یافت و آنگاه علم رجال که علماء گذشته منقح کرده‌اند برای مقام تعارض است و تشخیص قوت احادیث برای رفع تعارض و شناخت اجلاء امامیه که چگونه کتب معتمده و احادیث معتبره را جمع‌آوری می‌کردند تا با قلبی آرام‌تر به کتب آنان تمسک کنیم. بسیاری از متأخرین می‌گویند خبر ثقه حجت است و لذا برای بررسی رجال سند که ثقه هستند یا نه باید به علم رجال مراجعه کرد؛ جواب این است که خبر واحد ثقه بر فرض که حجت در احکام و عقاید باشد یکی از انواع خبرهای حجت است اما اکثر اخبار موثوق‌الصدور و محفوف به قرینه هستند مانند بودن در کتب معتبر اصحاب و وفاق مشهور قدماء بر آن و لذا بررسی سندی در مقدار کمی از اخبار مجوز بررسی سندی در همهٔ اخبار که از طرق دیگر حجت هستند نیست و بیان حجیت اکثر احادیث از طرق دیگر که روش اجلاء امامیه از قدماء و بعضی از متأخرین بوده خواهد آمد. در تعارض بین اخبار بنابر احادیثی مانند حدیث عمر بن حنظله یکی از مرجحات ملاحظهٔ احوال راویان است مانند اعلمیت و افهمیت و این هدف با علم رجال معلوم می‌شود؛ جواب این است که آری همهٔ قدماء این را قبول دارند ولی در باب تعارض مستقر که نتوان بین دو روایت جمع دلالی کرد که آن هم خیلی زیاد نیست و لذا ربطی به بررسی سندی همهٔ روایات ندارد و حاصل آنکه نیاز به علم رجال در موارد کمی است نه بررسی سندی همهٔ روایات <span class="pg">ص ۷</span>.</p><blockquote>«حاصل آن‌که: نیاز به علم رجال در موارد کمی است نه بررسی سندی همهٔ روایات»<span class="src">ص ۷</span></blockquote><p>وجود روایات جعلی که با بررسی سندی معلوم می‌شوند نیز دلیل آورده شده؛ جواب این است که آری وجود روایات جعلی بر هیچ‌کدام از اجلاء قدماء هم پوشیده نیست ولی اولاً کسانی که جعل روایت می‌کردند در بسیاری از موارد سند صحیح هم برای آن روایات می‌ساختند و آن را در کتب اصحاب وارد می‌کردند که امروزه هم با بررسی سندی نمی‌شود آن را تشخیص داد؛ ثانیاً چه بسیار روایاتی از مخالفین و واقفیه و فساق و کذابین در بین روایات هست که اگرچه بر مبنای رجالی صحیح‌السند نیست اما با قرائن دیگر روایت آنان یا کتاب آنان مورد قبول و تأیید واقع شده است که اگر ملاک بررسی سندی باشد همهٔ آنان کنار می‌رود؛ ثالثاً اجلاء امامیه در زمان ائمه (ع) روایات و کتب اصحاب را بر ائمه (ع) و بر محکمات کتاب و سنت عرضه کرده‌اند و روایات جعلی را کنار زدند یا قرینه بر جعل آن قرار دادند و لذا بهترین روش در تشخیص روایت حجت همان مسلک اجلاء از قدماء است که به اخبار مشهوره و معتمده و محفوف به قرینه عمل می‌کردند و آن را به دستور ائمه (ع) در کتب خود می‌نوشتند و شهادت به وجود این مسلک و قرائن دادند تا آیندگان به آن عمل کنند و به هر بهانه‌ای از آن عدول نکنند <span class="pg">ص ۷–۸</span>.</p><p>عامه و مخالفین از ائمه (ع) سؤال می‌کردند تا نظر علماء خود را بدانند و امام (ع) بنابر مبنای آنان جواب می‌دادند و این اشخاص روایات این‌گونه را نقل کرده‌اند و اکنون برای شناخت این‌گونه روایات باید احوال راویان حدیث دانسته شود؛ جواب این است که آری همهٔ اجلاء امامیه از این واقعیت خبر داشتند و لذا با رجوع به اصحاب خاص امام (ع) و عرضه کردن روایات بر محکمات قرآن و سنت اخبار تقیه و مانند آن را تشخیص می‌دادند و آن را یا نقل نمی‌کردند یا بر آن قرینه قرار می‌دادند و با رجوع به کتب اصحاب این عمل آنان بسیار مشهود است. اجماع علماء این است که علم رجال دخالت در استنباط دارد؛ جواب این است که آری ولی شما با این اجماع می‌خواهید روش نوع متأخرین را ثابت کنید که بررسی سندی دانه به دانهٔ احادیث است در حالی‌که اصل اجماع و اتفاقی که می‌تواند کاشف از رضایت معصوم (ع) باشد به تصریح شما همان اتفاق نظر قدماء است و حال آنکه مسلک قدماء در علم رجال و میزان دخالت در استنباط با نظر متأخرین متفاوت است و بیشتر در شناخت صاحبان کتب معتمده یا باب تعارض مستقر بحث رجال را مطرح می‌کردند نه برای بررسی دانه به دانهٔ سند احادیث و اگر سند احادیث را ذکر می‌کردند به همین منظور بود و برای اینکه وقتی احادیث کتاب معتبری را در کتاب خود نقل می‌کردند حدیث را با سند موجود در همان کتاب می‌آوردند و همهٔ ملاک آنان در پذیرش حدیث محفوف به قرینه و مورد اطمینان بودن آن بود اگرچه سند موجود برای آن سند درستی نبود و همهٔ علماء متأخرین هم به این اذعان دارند که بسیاری از احادیث معتبره از طریق قرائن سند رجالی درستی ندارند و اگر ذره‌ای از شبههٔ متأخرین در ذهن مرحوم کلینی بود سند احادیث را از امام (ع) می‌پرسید تا مذهب حقه مورد تزلزل واقع نگردد <span class="pg">ص ۸</span>.</p></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ol><li>عقل حکم رجوع به نمایندگان معصوم الهی می‌کند <span class="pg">ص ۵</span></li><li>تمسک به روایات فقط از راه نص و ظهور مستقر است <span class="pg">ص ۵</span></li><li>حجت میان بندگان و خدا عقل است <span class="pg">ص ۶</span></li><li>اکثر اخبار موثوق‌الصدور و محفوف به قرینه‌اند <span class="pg">ص ۷</span></li><li>نیاز به علم رجال در موارد کمی است نه همهٔ روایات <span class="pg">ص ۷</span></li><li>جاعلان سند صحیح هم برای روایت جعلی می‌ساختند <span class="pg">ص ۷–۸</span></li><li>بهترین روش مسلک اجلاء قدماء و اخبار مشهوره است <span class="pg">ص ۸</span></li><li>موضوع کتاب روش صحیح شناخت روایات و مقدار نیاز به علم رجال است <span class="pg">ص ۱–۴</span></li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p><div class="quiz" id="quizBox"><div class="q" data-right="0"><p class="qt">۱. حکم عقل در شناخت احکام چیست؟</p><div class="opts"><button type="button" class="opt">تمسک به کلام نمایندگان معصوم</button><button type="button" class="opt">احتمال‌بافی</button><button type="button" class="opt">خواب و ظهور لرزان</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">۲. اکثر اخبار چگونه‌اند؟</p><div class="opts"><button type="button" class="opt">ظنی‌الصدور</button><button type="button" class="opt">موثوق‌الصدور و محفوف به قرینه</button><button type="button" class="opt">جعلی</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">۳. نیاز به علم رجال چقدر است؟</p><div class="opts"><button type="button" class="opt">بررسی همهٔ روایات</button><button type="button" class="opt">موارد کمی مانند تعارض مستقر</button><button type="button" class="opt">هیچ مورد</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">۴. چرا بررسی سندی جعلی را همیشه نشان نمی‌دهد؟</p><div class="opts"><button type="button" class="opt">جاعلان سند صحیح هم می‌ساختند</button><button type="button" class="opt">سندها گم شده‌اند</button><button type="button" class="opt">راویان ناشناخته‌اند</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">۵. بهترین روش تشخیص روایت حجت چیست؟</p><div class="opts"><button type="button" class="opt">مسلک اجلاء قدماء و اخبار مشهورهٔ محفوف به قرینه</button><button type="button" class="opt">بررسی دانه به دانهٔ سند</button><button type="button" class="opt">خبر ظاهرالصالح</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۵</span><b>مسلّم عقلی</b><p>حکمی که برای همهٔ صاحبان عقل قابلیت تصدیق دارد</p></div><div class="term"><span class="p">ص ۵</span><b>ظهور مستقر</b><p>ظهور پایدار در برابر ظهور لرزان و احتمال‌بافی</p></div><div class="term"><span class="p">ص ۶</span><b>ثقلین</b><p>کتاب خدا و عترت اهل‌بیت پیامبر</p></div><div class="term"><span class="p">ص ۷</span><b>موثوق‌الصدور</b><p>خبری که صدور آن مورد وثوق و اطمینان است</p></div><div class="term"><span class="p">ص ۷</span><b>محفوف به قرینه</b><p>خبری همراه قرائن موجب اطمینان به صدور</p></div><div class="term"><span class="p">ص ۷ و ۸</span><b>تعارض مستقر</b><p>تعارضی که جمع دلالی در آن ممکن نیست</p></div><div class="term"><span class="p">ص ۸</span><b>کتب معتمده</b><p>کتاب‌های مورد اعتماد اصحاب و اجلاء</p></div><div class="term"><span class="p">ص ۸</span><b>مسلک قدماء</b><p>عمل اجلاء به اخبار مشهورهٔ معتمدهٔ محفوف به قرینه</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «روش ائمه (ع) در پذیرش أحادیث» روش صحیح در شناخت روایات و مقدار نیاز به علم رجال و مسلک قدماء امامیه در حجیت روایات به قلم علی اکبر جوکار، ۴۲ صفحهٔ چاپی.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script>
+<script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>
