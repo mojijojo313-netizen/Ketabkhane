@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>علم رجال شیعی؛ از نظریه‌پردازی تا کاربست‌پذیری — بخش 3: اجماع، سیره و راویان جاعل</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">علم رجال شیعی؛ از نظریه‌پردازی تا کاربست‌پذیری · احمد کاظم علیوی آل‌بوشیخ عبدالله</span><h1>علم رجال شیعی؛ از نظریه‌پردازی تا کاربست‌پذیری — بخش 3: اجماع، سیره و راویان جاعل</h1><p class="bookline">تدریس کتاب <b>«علم رجال شیعی؛ از نظریه‌پردازی تا کاربست‌پذیری»</b> نوشتهٔ <b>احمد کاظم علیوی آل‌بوشیخ عبدالله</b>، پژوهشی انتقادی، پایان‌نامهٔ دکتری مؤسسهٔ آموزش عالی مطالعات دینی و زبان‌شناسی نجف اشرف، زیر نظر دکتر علاء حسن عبید سالم، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، نوبت اول ۱۴۰۱، کد کتاب پایان‌نامهٔ شمارهٔ ۸</p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>اجماع و سیرهٔ عقلایی و وجود راویان جاعل نیز برای حجیت علم رجال آورده شده‌اند، اما اجماع بدون معصوم حجت نیست و سیره بدون امضای معصوم (ع) استقلال ندارد و روایت‌های جاعلان تقطیع‌شده و بدون بحث سندی آورده شده‌اند <span class="pg">ص ۷۳–۹۸</span>.</b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>1. التزام فقها به نقل سند‌ها و تحقیق احوال راویان دلیل سوم شمرده شده است <span class="pg">ص ۷۳–۷۴</span></p><p>2. محقق حلی اجماع را تنها در صورت پیوستن معصوم به آن حجت می‌داند <span class="pg">ص ۷۷</span></p><p>3. سیرهٔ عقلا به‌خودی‌خود مستقل نیست و فقط با امضای معصوم (ع) حجیت دارد <span class="pg">ص ۸۸</span></p></div><div class="meta"><span class="chip">صفحات درس: <b>۷۳ تا ۹۸</b></span><span class="chip">تعداد بخش‌ها: <b>5</b></span><span class="chip">کتاب: <b>علم رجال شیعی؛ از نظریه‌پردازی تا کاربست‌پذیری</b></span><span class="chip">نویسنده: <b>احمد کاظم علیوی آل‌بوشیخ عبدالله</b></span></div></header><nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">1) دلیل اجماع و تعریف آن</a><a href="#t2">2) حجیت اجماع و قاعدهٔ لطف</a><a href="#t3">3) سیرهٔ عقلایی و تعریف و حجیت آن</a><a href="#t4">4) نقد استدلال به سیره</a><a href="#t5">5) راویان جاعل و فریبکار</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش 1</span><h2 class="sec-title">دلیل اجماع و تعریف آن</h2><span class="pages">ص ۷۳–۷۵</span></div><p class="lede">التزام فقها به شناخت رجال</p><p>دلیل سوم اجماع است و گفته شده است اگر این علم در استنباط حکم الهی دخالتی نداشت اهتمام فقها و مجتهدین و بلکه محدثین در تمامی دوره‌ها به نقل سند‌های روایت‌ها و تحقیق دربارهٔ خصوصیات راویان از نظر عدالت و وثاقت و دقت‌نظر وجهی نداشت و این التزام دلالت دارد شناخت رجال روایت‌ها از ستون‌های اجتهاد است <span class="pg">ص ۷۳–۷۴</span>. در تعریف اجماع اختلاف‌نظر آنان دربارهٔ مقدار حجیتی بوده است که برای این اتفاق‌نظر ثابت شده است و این تعریف برای اجماع نزد عامه نیز مشهور است و ابن‌حجر گفته است کرمانی گفته است اجماع همان اتفاق‌نظر اهل حل و عقد، یعنی مجتهدین امت محمد (ص)، بر یکی از امور دینی است <span class="pg">ص ۷۵</span>.</p><p>حجیت اجماع قیل‌وقال‌های بسیاری به راه انداخته است، برخی حجیت اجماع را ثابت کرده‌اند و برخی آن را از بیخ و بن انکار کرده‌اند و عده‌ای هم آن را باز کرده و شرح داده‌اند و هر کدام ادعا و دلیل خودش را دارد <span class="pg">ص ۷۶</span>. شیخ طوسی در «العده» به حجیت اجماع پرداخته است <span class="pg">ص ۷۶</span>.</p><blockquote>«شناخت رجال روایات، از ستون‌های اجتهاد»<span class="src">ص ۷۴</span></blockquote></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش 2</span><h2 class="sec-title">حجیت اجماع و قاعدهٔ لطف</h2><span class="pages">ص ۷۶–۸۲</span></div><p class="lede">اجماع بدون معصوم حجت نیست</p><p>محقق حلی می‌گوید اجماع از نظر ما حجت است، البته در صورتی که معصوم به اجماع بپیوندد و اگر حتی صد نفر از فقهای ما از سخن معصوم خالی باشند چنین اجماعی حجت نیست و اگر اجماع میان دو نفر حاصل شود سخنشان حجت است، نه به دلیل اتفاق‌نظرشان بلکه به اعتبار سخن معصوم (ع) <span class="pg">ص ۷۷</span>. سید خویی قاعدهٔ لطفی را که شیخ طوسی بیان کرده است از پایه و اساس رد کرده و در پاسخ گفته است آن‌چه شیخ طوسی دربارهٔ قاعدهٔ لطف به آن استناد کرده است، یعنی این‌که بر مولا لطف به بندگانش واجب است و باید آنان را به سوی روش‌های سعادت و صلاح هدایت کند، پذیرفته نیست <span class="pg">ص ۷۸</span>. وجه چهارم حجیت اجماع، یعنی نشان‌دهندهٔ وجود دلیل معتبر، نیز نقد شده است، زیرا هرچند اجماع وجود اصل دلیل را به‌شکل قطعی آشکار می‌کند، چون فتوای بدون دلیل در حق آنان محتمل نیست، اما این‌که اجماع آشکارکنندهٔ سخن معصوم و هم‌نظر بودن معصوم با اجماع‌کنندگان را برساند دیگران آن را با قاطعیت رد کرده‌اند <span class="pg">ص ۷۹–۸۰</span>.</p><p>شیخ یوسف بحرانی گفته است از جمله کسانی که به منعقدنشدن اجماع در زمان غیبت تصریح کرده است محقق شیخ حسن در کتاب معالم بوده است و به‌طور خلاصه هیچ شک و شبهه‌ای نیست که نه از کتاب و نه از سنت دلیلی برای اجماع وجود ندارد، بلکه این کار طبق سلیقهٔ عامه انجام می‌شود و از ابداع‌های آن‌هاست ولی عده‌ای از اصحاب ما از روی غفلت از آنان پیروی کرده‌اند <span class="pg">ص ۸۰–۸۱</span>. شیخ کلینی برای دانستن صحت صدور روایت از ائمه (علیهم السلام) به صورتی که رجالی‌ها مطرح می‌کنند مرجحات سندی و خصوصیات راوی را ذکر نکرده است <span class="pg">ص ۸۲</span>.</p><blockquote>«اگر حتی صد نفر از فقهای ما از سخن معصوم خالی باشند چنین اجماعی حجت نیست»<span class="src">ص ۷۷</span></blockquote></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش 3</span><h2 class="sec-title">سیرهٔ عقلایی و تعریف و حجیت آن</h2><span class="pages">ص ۸۳–۸۷</span></div><p class="lede">عمل به نظر فرد خبره</p><p>دلیل چهارم برای حجیت علم رجال طبق پندار علمای رجال بنای عقلا و سیرهٔ آنان طبق عمل به نظر فرد خبره در احوال و خصوصیات راویان است و ادعا می‌کنند این سیره در زمان معصوم (ع) وجود داشته و ایشان (علیهم السلام) از آن باز نداشته‌اند و رد نکردن معصوم (ع) از آن نشان‌دهندهٔ رضایت اوست <span class="pg">ص ۸۳</span>. منظور از سیره سر زدن رفتار مشخصی توسط عاقلان در برابر حادثه‌ای است که به‌شکل اتفاقی روی می‌دهد و با وجود اختلاف دوره‌ها و مکان‌ها و اختلاف عقاید و ادیانشان در انجام این رفتار یکسان عمل می‌کنند و مثال‌های چنین رفتاری بسیار است، از جمله همهٔ عاقلان ظواهر کلام را برمی‌گیرند و مراجعهٔ همهٔ آنان به خبره است <span class="pg">ص ۸۴</span>. شیخ مظفر دربارهٔ مقدار مخالفت رفتار مردم با شارع و احکامش و میزان خطیر بودن این سیره توضیح می‌دهد، سیره‌ای که گسترش یافته و کسی که ادعای نمایندگی شارع را دارد نمی‌تواند آن را رد کند، چرا که تبدیل به تفکری مسلم و پذیرفته‌شده در میان عموم مردم عاقل شده است <span class="pg">ص ۸۵</span>.</p><p>بازنداشتن از سیره در صورتی که شارع از آن آگاه بوده و منعش نکرده باشد دلیل قطعی در مقام آشکارسازی واقعیت نیست، چرا که شارع می‌تواند چنین رویکردی را از سوی آنان نادرست قلمداد کند و شیخ مظفر می‌گوید بنای عقلا دلیل محسوب نمی‌شود مگر این‌که موافقت شارع و امضای او ثابت شود <span class="pg">ص ۸۶</span>. در غیر امامان چهارگانهٔ رجالی‌ها، یعنی طوسی و نجاشی و کشی و غضائری، امکان اطلاع از برداشت قول خبره به‌صورت متعارف فراهم نبوده است و آن‌چه مسلم است حاصل‌شدن قطع و اطمینان است <span class="pg">ص ۸۷</span>.</p><blockquote>«بنای عقلا دلیل محسوب نمی‌شود؛ مگر این‌که موافقت شارع و امضا»<span class="src">ص ۸۶</span></blockquote></section><section id="t4"><div class="sec-head"><span class="sec-num">بخش 4</span><h2 class="sec-title">نقد استدلال به سیره</h2><span class="pages">ص ۸۸–۸۹</span></div><p class="lede">سیره بدون امضا سود ندارد</p><p>نویسنده چند نکته دربارهٔ استدلال به سیرهٔ عقلایی برای اثبات حجیت علم رجال ثبت می‌کند: اول حجیت سیرهٔ عقلا به‌خودی‌خود مستقل نیست، بلکه فقط با استناد به امضا و تأیید آن توسط معصوم (ع) حجیت دارد و بدیهی است امضا و تأیید توسط امام (ع) معاصر بودن عملی با سیرهٔ مورد ادعا را لازم دارد <span class="pg">ص ۸۸</span>. دوم این سیرهٔ مورد ادعا چه در زمان ما و چه دوره‌های پیشین که به دنبال غیبت معصوم (ع) آمده‌اند هیچ سود و منفعتی برای ما نخواهد داشت، چرا که فرض می‌گیرد دلالت و حجیت سیره متوقف بر امضا و تأیید امام (ع) است، به‌خصوص که برخی از رجالی‌های متأخر ادعا می‌کنند دیدن و ملاقات با امام (ع) امکان‌پذیر نیست <span class="pg">ص ۸۹</span>.</p><p>دلیل پنجم وجود راویان جاعل و فریبکار است و سبحانی به‌عنوان دلیل برای سخن خود به برخی از روایت‌ها استدلال نموده و نویسنده متن آن‌چه را وی در کتاب خود آورده نقل خواهد کرد، روایت‌هایی که وی به‌صورت تقطیع‌شده آورده که جای شگفتی است و علاوه بر آن دربارهٔ صحت سندشان نیز هیچ بحثی نکرده است <span class="pg">ص ۸۹–۹۰</span>.</p><blockquote>«حجیت سیرهٔ عقلا ـبه‌خودی‌خودـ مستقل نیست»<span class="src">ص ۸۸</span></blockquote></section><section id="t5"><div class="sec-head"><span class="sec-num">بخش 5</span><h2 class="sec-title">راویان جاعل و فریبکار</h2><span class="pages">ص ۹۰–۹۸</span></div><p class="lede">روایت‌های تقطیع‌شدهٔ سبحانی</p><p>یونس بن عبدالرحمان در روایتی می‌گوید یکی از یاران ما از او پرسید ای ابومحمد چقدر در حدیث‌گفتن سخت می‌گیری و چه بسیار روایت‌های یاران ما را انکار می‌کنی، چه چیز باعث شده این احادیث را رد کنی و گفت هشام بن حکم برایم حدیث گفت <span class="pg">ص ۹۱</span>. از ابن‌سنان نقل شده است ابوعبدالله (ع) فرمود ما اهل‌بیت راستگویانی هستیم که از دروغگویانی که بر ما دروغ می‌بندند آسوده نیستیم، او با دروغ‌بستن بر ما راستی ما را برای مردم ساقط می‌کند و رسول خدا (ص) از نظر گفتار راستگو‌ترین فرد در میان مردم بود و مسیلمه به او دروغ می‌بست <span class="pg">ص ۹۲</span>. نویسنده می‌گوید روایت‌ها تقریباً از هر شکلی از قواعد کلی عمومی خالی هستند و تنها به ذکر اسم کسانی بسنده کرده‌اند که صراحتاً از نظر ائمه (علیهم السلام) از جایگاه توثیق برخوردار بوده‌اند و ذکر دروغگویان و کذابین نیز به همین صورت بوده است <span class="pg">ص ۹۳</span>. دربارهٔ اسم‌هایی که در یک روایت آمده‌اند عده‌ای ادعا کرده‌اند اسم او به جهت تقیه آمده است و دربارهٔ مذمت دیگر اسم‌های همان روایت قطع و یقین داشته‌اند، با وجود این‌که همهٔ آن‌ها در یک روایت ذکر شده‌اند و پرسش این است چرا احتمال تقیه دربارهٔ اسم‌های دیگر یا دیگر اخبار مطرح نشود <span class="pg">ص ۹۴</span>.</p><p>ابوجعفر بن بابویه از ابن‌ولید نقل کرده است به آن‌چه فقط محمد بن عیسی از کتاب‌های یونس روایت کرده است و به احادیث او اعتماد نمی‌شود و دیدم اصحاب ما این سخن را رد می‌کنند و همانند گفتهٔ ابوجعفر محمد بن عیسی را می‌گویند <span class="pg">ص ۹۵</span>. سبحانی روایت‌ها را به‌شکل تقطیع‌شده ذکر کرده و بدیهی است متن را به‌طور کامل بیان نکرده و به سند نیز نپرداخته است و عجیب‌تر سخنش دربارهٔ صحت استدلال به آن‌هاست که استدلال به این روایت‌ها با فرض تواتر یا مستفیض‌بودنشان آسان است <span class="pg">ص ۹۶</span>. نویسنده می‌پرسد آیا جز شیخ کلینی و طوسی و صدوق و مفید بوده‌اند و آیا آن‌ها را بدون هیچ درک و فهمی در کتاب‌های خود آورده‌اند، اگر پاسخ بله است پس باید دربارهٔ تمام روایت‌هایی که در کتاب‌هایشان آمده است شک و تردید داشته باشیم و اگر عکس آن است پس آنان با فهم و آگاهی نقل کرده‌اند <span class="pg">ص ۹۷</span>.</p><blockquote>«ما اهل‌بیت راستگویانی هستیم که از دروغگویانی که بر ما دروغ می‌بندد آسوده نیستیم»<span class="src">ص ۹۲</span></blockquote></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیز‌هایی که باید بماند</h3><ol><li>اجماع تنها در صورت پیوستن معصوم به آن حجت است و بدون او حتی صد فقیه نیز حجت نیستند <span class="pg">ص ۷۷</span>.</li><li>قاعدهٔ لطف شیخ طوسی را سید خویی از پایه رد کرده است <span class="pg">ص ۷۸</span>.</li><li>سیرهٔ عقلا بدون موافقت و امضای شارع دلیل محسوب نمی‌شود <span class="pg">ص ۸۶–۸۸</span>.</li><li>سیرهٔ مورد ادعا در زمان غیبت، با فرض توقف حجیتش بر امضای امام (ع)، سودی ندارد <span class="pg">ص ۸۹</span>.</li><li>روایت‌های راویان جاعل تقطیع‌شده و بدون بحث سندی آورده شده‌اند <span class="pg">ص ۹۰–۹۶</span>.</li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p><div class="quiz" id="quizBox"><div class="q" data-right="1"><p class="qt">1. محقق حلی اجماع را چه زمانی حجت می‌داند؟</p><div class="opts"><button type="button" class="opt">همیشه</button><button type="button" class="opt">در صورتی که معصوم به اجماع بپیوندد</button><button type="button" class="opt">با صد فقیه</button><button type="button" class="opt">در زمان غیبت</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">2. سید خویی قاعدهٔ لطف شیخ طوسی را چگونه رد کرد؟</p><div class="opts"><button type="button" class="opt">پذیرفت</button><button type="button" class="opt">از پایه و اساس رد کرد</button><button type="button" class="opt">تفسیر کرد</button><button type="button" class="opt">به اجماع ارجاع داد</button></div><p class="fb"></p></div><div class="q" data-right="3"><p class="qt">3. دلیل چهارم ثابت‌کنندگان چیست؟</p><div class="opts"><button type="button" class="opt">قرآن</button><button type="button" class="opt">روایت</button><button type="button" class="opt">اجماع</button><button type="button" class="opt">سیرهٔ عقلایی</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">4. حجیت سیرهٔ عقلا به چه وابسته است؟</p><div class="opts"><button type="button" class="opt">عمل عاقلان تنها</button><button type="button" class="opt">امضا و تأیید معصوم (ع)</button><button type="button" class="opt">اجماع فقها</button><button type="button" class="opt">تواتر روایت</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">5. روایت‌های سبحانی دربارهٔ جاعلان چگونه آورده شده‌اند؟</p><div class="opts"><button type="button" class="opt">کامل و با بحث سندی</button><button type="button" class="opt">تقطیع‌شده و بدون بحث دربارهٔ صحت سند</button><button type="button" class="opt">با تواتر قطعی</button><button type="button" class="opt">از قرآن</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۷۵</span><b>اجماع</b><p>اتفاق‌نظر اهل حل و عقد، یعنی مجتهدین امت، بر یکی از امور دینی در تعریف عامه.</p></div><div class="term"><span class="p">ص ۷۸</span><b>قاعدهٔ لطف</b><p>استناد شیخ طوسی که بر مولا لطف به بندگان واجب است و سید خویی آن را رد کرده است.</p></div><div class="term"><span class="p">ص ۸۳</span><b>سیرهٔ عقلایی</b><p>بنای عقلا و عمل به نظر فرد خبره در احوال راویان در ادعای علمای رجال.</p></div><div class="term"><span class="p">ص ۸۴–۸۶</span><b>بنای عقلا</b><p>رفتار مشخص عاقلان که بدون موافقت و امضای شارع دلیل محسوب نمی‌شود.</p></div><div class="term"><span class="p">ص ۹۲</span><b>راویان جاعل</b><p>دروغگویانی که بر اهل‌بیت (علیهم السلام) دروغ می‌بندند و راستی آنان را ساقط می‌کنند.</p></div><div class="term"><span class="p">ص ۹۰ و ۹۶</span><b>تقطیع روایت</b><p>آوردن روایت به‌صورت بریده و ناقص که سبحانی در دلیل جاعلان انجام داده است.</p></div><div class="term"><span class="p">ص ۹۶</span><b>مستفیض</b><p>وصفی که سبحانی استدلال به روایت‌های جاعلان را با فرض آن آسان دانسته است.</p></div><div class="term"><span class="p">ص ۸۸</span><b>امضای معصوم (ع)</b><p>تأییدی که حجیت سیرهٔ عقلا به آن وابسته دانسته شده است.</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «علم رجال شیعی؛ از نظریه‌پردازی تا کاربست‌پذیری» نوشتهٔ احمد کاظم علیوی آل‌بوشیخ عبدالله، پژوهشی انتقادی، پایان‌نامهٔ دکتری مؤسسهٔ آموزش عالی مطالعات دینی و زبان‌شناسی نجف اشرف، زیر نظر دکتر علاء حسن عبید سالم، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، نوبت اول ۱۴۰۱، کد کتاب پایان‌نامهٔ شمارهٔ ۸، ۳۶۱ صفحه؛ صفحات این درس: ۷۳ تا ۹۸.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پاورقی‌های مهم کتاب در متن گنجانده شده است.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script>
+<script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>

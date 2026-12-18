@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>رجعت، عالم امتحان سوم — بخش 1: هدف آفرینش، معرفت و امتحان الهی</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">رجعت، عالم امتحان سوم · احمد سعید عبدالحسینی</span><h1>رجعت، عالم امتحان سوم — بخش 1: هدف آفرینش، معرفت و امتحان الهی</h1><p class="bookline">تدریس کتاب <b>«رجعت، عالم امتحان سوم»</b> نوشتهٔ <b>احمد سعید عبدالحسینی</b>، پژوهشی تحلیلی دربارهٔ شناخت علمای شیعه از رجعت و ارتباط آن با ظهور مقدس و مهدیون، زیر نظر دکتر علاء حسن عبید سالم، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، نوبت اول ۱۴۰۱، پایان‌نامهٔ شمارهٔ ۱۵ مؤسسهٔ آموزش عالی مطالعات دینی و زبان‌شناسی نجف اشرف</p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>مخلوقات برای شناخت آفریده شده‌اند و این شناخت از راه امتحان و ارتقا در مراتب کمال به دست می‌آید؛ رجعت در این نقشه، عالم امتحان سوم است، نه بازگشتی ساده در همین دنیا <span class="pg">ص ۱۵–۳۴</span>.</b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>1. هدف آفرینش، معرفت و تجلی نام‌های خدا در خلق است <span class="pg">ص ۲۳–۲۸</span></p><p>2. نفس انسان نور آمیخته با تاریکی «من» است و با رهایی از آن ارتقا می‌یابد <span class="pg">ص ۲۵–۲۷</span></p><p>3. امتحان برای آشکارشدن ادعا‌های درونی نفس‌ها و درجه‌بندی آنان است <span class="pg">ص ۲۸–۳۴</span></p></div><div class="meta"><span class="chip">صفحات درس: <b>۱ تا ۳۴</b></span><span class="chip">تعداد بخش‌ها: <b>5</b></span><span class="chip">کتاب: <b>رجعت، عالم امتحان سوم</b></span><span class="chip">نویسنده: <b>احمد سعید عبدالحسینی</b></span></div></header><nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">1) شناسنامه و پرسش اصلی تحقیق</a><a href="#t2">2) هدف از آفرینش: معرفت و کمال</a><a href="#t3">3) امتحان الهی برای چه؟</a><a href="#t4">4) نقشهٔ سه فصل و روش تحقیق</a><a href="#t5">5) چرا تحقیق دربارهٔ عالم رجعت؟</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش 1</span><h2 class="sec-title">شناسنامه و پرسش اصلی تحقیق</h2><span class="pages">ص ۱–۲۲</span></div><p class="lede">رجعت، عقیده‌ای خطیر در سایهٔ گمان‌ها</p><p>«رجعت، عالم امتحان سوم» پژوهشی تحلیلی است که به بررسی شناخت علمای شیعه دربارهٔ رجعت و ارتباط آن با دو عقیدهٔ ظهور مقدس و مهدیون و ارائهٔ فهم عقیدتی درست دربارهٔ رجعت می‌پردازد <span class="pg">ص ۱–۲</span>. نویسنده احمد سعید عبدالحسینی است، زیر نظر دکتر علاء حسن عبید سالم، و ترجمه از گروه مترجمان انتشارات انصار امام مهدی (ع) است؛ کتاب در مجموعهٔ پایان‌نامه‌های علمی مؤسسهٔ آموزش عالی مطالعات دینی و زبان‌شناسی نجف اشرف، شمارهٔ ۱۵، آمده و نوبت انتشار اول، تاریخ انتشار ۱۴۰۱، ویرایش ترجمه اول و تاریخ کتاب اصلی ۱۴۴۰ق/۲۰۱۹م است <span class="pg">ص ۴</span>. فهرست کتاب از تشکر و تقدیم و مقدمهٔ تحقیق و پیش‌درآمد به فصل اول، نظرات علما دربارهٔ رجعت، فصل دوم، بررسی گفته‌های علما، و فصل سوم، رجعت بر اساس اعتقاد صحیح، می‌رسد و با پایان و منابع بسته می‌شود <span class="pg">ص ۷–۱۰</span>.</p><p>کتاب از این نقطه آغاز می‌کند که مخلوقات برای هدفی که خداوند حکیم مطلق اراده فرموده آفریده شدند، یعنی برای شناخت و معرفت، و حکمت او از وجود صادرکنندهٔ نخستین و بهترین پذیرنده، محمد (ص)، تجلی یافت <span class="pg">ص ۱۵</span>. از اولوالعزم با اقرار به ربوبیت و رسالت محمدِ رسول و علی امیرالمؤمنین و اوصیای پس از او به‌عنوان والیان امر و خزانه‌داران علم خدا پیمان گرفته شد و نیز این‌که خدا با مهدی دین خود را پیروز می‌کند و دولتش را آشکار می‌سازد و از دشمنانش انتقام می‌گیرد <span class="pg">ص ۱۵–۱۶</span>.</p><p>مسئلهٔ کتاب این است که رجعت از نظر بسیاری از علما از عقاید مهم و خطیر به حساب می‌آید، ولی در سایهٔ توهمات و گمان‌ها قرار دارد، در حالی که طبق گفته‌های خود آنان شایسته است درباره‌اش جزم و یقین حاصل شود <span class="pg">ص ۱۷</span>. با این حال، آنان متون مقدس ثقلین را تابع تفسیر‌ها و تأویل‌های خود قرار دادند و معارف حق را تباه کردند <span class="pg">ص ۱۷</span>. کتاب می‌پرسد آیا فهمی که علما از رجعت آورده‌اند مانعی سخت در راه منتظران امام مهدی (ع) و عاملی برای بازداشتن از اجرای طرح آسمانی برپایی دولت عدل الهی نبوده است <span class="pg">ص ۱۸</span>. این پرسش‌ها با جزئیات و عنوان‌هایشان موضوع تحقیق جدی کتاب است <span class="pg">ص ۱۸</span>.</p><p>پژوهش در سه فصل مرتب شده است: فصل اول به معنی رجعت و جایگاه و هدف آن و ارتباطش با ظهور مقدس و تصویری می‌پردازد که علمای شیعه بر اساس برداشت خود از متون دینی ارائه کرده‌اند <span class="pg">ص ۱۹</span>. محور‌های آن هفت مورد است: بیان قدرت خدا برای زنده‌کردن پس از میراندن، درستی و امکان‌پذیربودن و وقوع رجعت، رجعت کجا رخ می‌دهد، رجعت چگونه حاصل می‌شود، رجعت و زمان ظهور مقدس، روایات رجعت و مهدیون و رجعت و تکلیف <span class="pg">ص ۱۹–۲۰</span>. فصل دوم به بررسی سخنان علما اختصاص دارد تا کوتاهی‌ها و اشتباهات آنان روشن شود، زیرا سخنان آنان به سرگردانی واقعی خواننده می‌انجامد <span class="pg">ص ۲۰</span>. محور‌های فصل دوم پنج مورد است: رجعت از عظایم است و جز معصوم نباید به آن بپردازد، رجعت و جایگاه آن در ظهور مقدس، رجعت و نشانه‌های ظهور، رجعت و تصریح بر مهدیون و این پرسش که آیا پس از دولت مهدی (ع) دولتی هست <span class="pg">ص ۲۰–۲۱</span>. فصل سوم به تصفیهٔ عقیدهٔ رجعت از توصیف‌ها و نام‌هایی اختصاص دارد که از روی جهل به آن ملحق شده است <span class="pg">ص ۲۱</span>.</p></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش 2</span><h2 class="sec-title">هدف از آفرینش: معرفت و کمال</h2><span class="pages">ص ۲۳–۲۸</span></div><p class="lede">خلق برای شناخت و ارتقا آفریده شد</p><p>پیش‌درآمد برای فراهم‌کردن مقدمات علمی درست بر اساس الگو‌های راستین قرآنی و روایی و ایجاد زمینهٔ ورود به بحث، به مفاهیم مهم مرتبط با رجعت می‌پردازد تا تصویری جامع و متمرکز به دست دهد <span class="pg">ص ۲۳</span>. نخستین مفهوم، هدف از آفرینش است: مبحث با آیهٔ «جن و انس را نیافریدم مگر برای آن‌که مرا عبادت کنند» آغاز می‌شود و کتاب می‌گوید تحقق عبادت فقط با شناخت و معرفت صورت می‌پذیرد <span class="pg">ص ۲۳–۲۴</span>. امام حسین (ع) فرموده است ای مردم، خداوند خلایق را نیافرید مگر برای این‌که او را بشناسند؛ وقتی او را بشناسند بندگی‌اش می‌کنند و وقتی بندگی کردند با عبادت او از عبادت هر چه غیر اوست بی‌نیاز می‌شوند <span class="pg">ص ۲۴</span>.</p><p>خداوند با فضل و بخشش بر خلایق آنان را آفرید تا با رحمت واسعه و کرم و عطای خود بر آنان منت نهد و چون حکیم مطلق است، از او چیزی منافی حکمت صادر نمی‌شود؛ پس غایت و هدفی هست که مقتضای حکمت او از آفرینش مخلوقات است و این هدف، ارتقا در مراتب کمال است <span class="pg">ص ۲۵</span>. این ارتقا با معرفتی انجام می‌شود که از خصوصیاتش اندک‌اندک خلاص‌شدن از تاریکی و نزدیک‌شدن به کمال ممکن برای مخلوق است <span class="pg">ص ۲۶</span>. نفس انسانی مخلوقی از نور مخلوط‌شده با تاریکی است؛ نور از طرف خداست و ظلمت همان ظلمت وجود یا «من» است و به مقدار رهایی از تاریکی «من»، نقطهٔ نورانی در صفحهٔ وجود انسان گسترش می‌یابد <span class="pg">ص ۲۶</span>. پس مسیر معرفت، مسیر کم‌شدن «من» و بیشترشدن نور است.</p><p>کتاب می‌پرسد وقتی خدا نفس‌های خلایق را آفرید تا شناخته شود، آیا در نفس چیزی قرار داد که آن را در مسیر شناخت راهنمایی کند <span class="pg">ص ۲۷</span>. پاسخ این است که حکیم مطلق در آن نفس‌ها فطرت را به ودیعه نهاد: «همان سرشتی که خدا مردم را بر آن سرشته است» <span class="pg">ص ۲۷</span>. پس انسان بی‌ابزار رها نشده و فطرت، راهنمای درونی او به‌سوی معرفت است. مسئلهٔ شناخت خداوند به میزان قابلیت برای آشکارکردن نام‌ها و آراسته‌شدن به اخلاق او بستگی دارد، زیرا خداوند به همهٔ مخلوقات فرصت یکسانی عطا فرمود تا نام‌های برترش در آنان متجلی شود <span class="pg">ص ۲۸</span>. برای این‌که این فرصت مقام و بهرهٔ خود را از حقیقت برگیرد، امتحان لازم می‌شود تا قابلیت هر نفس در عمل آشکار شود <span class="pg">ص ۲۸</span>.</p><blockquote>«خداوند ـکه نامش بلند باد ـ خلایق را نیافرید مگر برای این‌که او را بشناسند»<span class="src">ص ۲۴</span></blockquote><blockquote>«نفس انسانی مخلوقی است از نور مخلوط‌شده با تاریکی»<span class="src">ص ۲۶</span></blockquote></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش 3</span><h2 class="sec-title">امتحان الهی برای چه؟</h2><span class="pages">ص ۲۸–۳۴</span></div><p class="lede">آشکارشدن ادعا‌های پنهان نفس</p><p>در این مسابقهٔ معرفت باید امتحانی برای نیرو‌هایی باشد که در درون خود ادعا‌هایی در عمق نفوس و جان‌ها دارند که هنوز برایشان آشکار نشده است <span class="pg">ص ۲۹</span>. آیهٔ «و به‌راستی ما انسان را آفریده‌ایم و می‌دانیم نفس او چه وسوسه‌ای به او می‌کند، و ما از رگ گردن به او نزدیکتریم» در همین‌جا آمده است <span class="pg">ص ۲۹</span>. در روایت امام صادق (ع)، ارواح اگر به حال خود واگذارده می‌شدند بیشترشان ادعای ربوبیت می‌کردند؛ ازاین‌رو خداوند آن‌ها را در بدن‌های مادی قرار داد <span class="pg">ص ۲۹–۳۰</span>. خداوند پیامبران را مبعوث داشت و نمایندگان و حجت‌هایش را با بشارت و انذار بر آنان گماشت تا آنان را به مراسم عبودیت و خاکساری در برابر معبود امر کنند و به انواع عبادت‌ها راهنمایی کنند و در دنیا و آخرت عقوبت‌ها و پاداش‌ها قرار داد تا آنان را در انجام کار‌های شایسته یاری دهد <span class="pg">ص ۳۰</span>.</p><p>اگر ارواح به‌صورت ارواح رها می‌شدند، امکان ادعای ربوبیت و نزاع با خدا در ربوبیت بود و فرجام بدی در انتظارشان بود، ولی خداوند با لطف با آنان تعامل کرد <span class="pg">ص ۳۰–۳۱</span>. سؤال این امتحان «ألست بربکم» (آیا من پروردگار شما نیستم؟) بود و نخستین پاسخ‌دهندگان، رسولان و انبیا و اوصیا (علیهم السلام)، پیروز شدند <span class="pg">ص ۳۱</span>. محور امتحانی که نفس‌ها با آن آزموده شدند از آن‌جا شروع می‌شود که انسان سرشته شده است تا نام‌های خدا را در خلق آشکار کند و مصداق آیهٔ «به‌راستی انسان را در نیکو‌ترین اعتدال آفریدیم» است <span class="pg">ص ۳۲</span>. منظور از نیکو‌ترین اعتدال هیکل و توانایی‌های جسمانی نیست؛ پس از دمیده‌شدن روح ایمان در بدن پدید آمد و با روح ایمان انسان از آسمان اول تا آسمان ششم ارتقا می‌یابد و جایگاه کسی که روح‌القدس در او دمیده شود آسمان هفتم است <span class="pg">ص ۳۲</span>. محمد (ص)، انسان کاملی که نام‌های خدا در او تجلی یافت، «صورت خدا» یا آشکارکنندهٔ نام‌های خداوند است <span class="pg">ص ۳۲–۳۳</span>.</p><p>بر اساس اطاعت محمد (ص) و اطاعت اهل‌بیت او و ولایت آنان، امتحان اول در عالم ذر شکل گرفت <span class="pg">ص ۳۳</span>. آنان که در مسابقه پیروز شدند راهنمایان به‌سوی خدا هستند و این فضل خدا بر خلق است که خلفا و جانشینان خود را وسیله‌ای برای گرفتن دست خلق به‌سوی ارتقا و رسیدن به شناخت قرار داد، پس از آن‌که آنان فرصت و بهرهٔ خود را تباه کرده بودند <span class="pg">ص ۳۴</span>.</p><p>از همین‌جا عنوان پیش‌درآمد روشن می‌شود: عوالم امتحان، جهان‌های تاریکی‌اند که نفس در آن‌ها با تاریکی «من» آزموده می‌شود و فرصت ارتقا می‌یابد <span class="pg">ص ۳۴</span>. کتاب سه عالم را در ادامه برمی‌شمارد: عالم ذر، عالم دنیا و عالم رجعت <span class="pg">ص ۳۴</span>.</p></section><section id="t4"><div class="sec-head"><span class="sec-num">بخش 4</span><h2 class="sec-title">نقشهٔ سه فصل و روش تحقیق</h2><span class="pages">ص ۱۵–۲۲</span></div><p class="lede">از گزارش فهم علما تا اعتقاد صحیح</p><p>روش کتاب سه گام دارد و همین سه گام، ترتیب فصل‌ها را ساخته است: نخست تصویری که علمای شیعه از رجعت ارائه کرده‌اند با آیات و دعا‌ها و روایات خودشان گزارش می‌شود، سپس همان تصویر با معیار ثقلین و اختصاص تفسیر به معصوم بررسی می‌شود و در پایان، اعتقاد صحیح از سخن حجت‌های معصوم خدا بیان می‌گردد <span class="pg">ص ۱۹–۲۱</span>.</p><p>پرسش‌های فصل اول و دوم چنین است: رجعت کجا اتفاق می‌افتد، چگونه اتفاق می‌افتد، نسبت آن با ظهور مقدس و نشانه‌ها چیست، روایات مهدیون چگونه با آن جمع می‌شود و تکلیف مکلفین در آن چیست <span class="pg">ص ۱۹–۲۱</span>. در فهرست فصل سوم آمده است که رجعت در آسمان اول است و مهدیون حاکمان دولت عدل الهی‌اند <span class="pg">ص ۹ و ۲۱</span>.</p></section><section id="t5"><div class="sec-head"><span class="sec-num">بخش 5</span><h2 class="sec-title">چرا تحقیق دربارهٔ عالم رجعت؟</h2><span class="pages">ص ۱۶–۲۲</span></div><p class="lede">پرسش‌هایی که تحقیق پاسخ می‌دهد</p><p>کتاب در چرا تحقیق دربارهٔ عالم رجعت می‌پرسد: چرا وقتی معصوم (ع) دربارهٔ چیزی سکوت کرده است علمای شیعه درباره‌اش سخن‌سرایی می‌کنند و چرا نتایجی ضدونقیض به بار آوردند <span class="pg">ص ۱۷</span>؟ و آیا فهمی که از رجعت آورده‌اند مانعی سخت در راه منتظران امام مهدی (ع) و عاملی برای بازداشتن از اجرای طرح آسمانی برپایی دولت عدل الهی نبوده است <span class="pg">ص ۱۸</span>؟ این پرسش‌ها با جزئیات و عنوان‌هایشان موضوع تحقیق جدی کتاب است <span class="pg">ص ۱۸</span>.</p></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیز‌هایی که باید بماند</h3><ol><li>کتاب پژوهشی تحلیلی دربارهٔ فهم علما از رجعت و پیوند آن با ظهور و مهدیون است <span class="pg">ص ۱–۴</span>.</li><li>رجعت نزد علما عقیده‌ای خطیر ولی گرفتار گمان و تأویل شخصی شده است <span class="pg">ص ۱۷–۱۸</span>.</li><li>هدف آفرینش معرفت و ارتقا در مراتب کمال با رهایی از تاریکی «من» است <span class="pg">ص ۲۴–۲۶</span>.</li><li>فطرت راهنمای درونی نفس و فرصت تجلی نام‌های خدا برای همه برابر است <span class="pg">ص ۲۷–۲۸</span>.</li><li>امتحان برای آشکارشدن ادعا‌های پنهان نفس و درجه‌بندی آن بر محور ولایت است <span class="pg">ص ۲۹–۳۴</span>.</li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p><div class="quiz" id="quizBox"><div class="q" data-right="1"><p class="qt">1. هدف آفرینش در کتاب چیست؟</p><div class="opts"><button type="button" class="opt">ثروت و قدرت</button><button type="button" class="opt">شناخت و معرفت خداوند</button><button type="button" class="opt">آزمایش فرشتگان</button><button type="button" class="opt">ساختن تمدن</button></div><p class="fb"></p></div><div class="q" data-right="2"><p class="qt">2. تاریکی نفس انسان چیست؟</p><div class="opts"><button type="button" class="opt">نبود نور خورشید</button><button type="button" class="opt">بدن مادی</button><button type="button" class="opt">ظلمت وجود یا «من»</button><button type="button" class="opt">فراموشی</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">3. رجعت نزد بسیاری از علما در چه وضعی است؟</p><div class="opts"><button type="button" class="opt">کاملاً روشن و بی‌اختلاف</button><button type="button" class="opt">عقیده‌ای خطیر در سایهٔ توهم و گمان</button><button type="button" class="opt">موضوعی بی‌اهمیت</button><button type="button" class="opt">فقط بحث تاریخی</button></div><p class="fb"></p></div><div class="q" data-right="3"><p class="qt">4. امتحان اول کجا شکل گرفت؟</p><div class="opts"><button type="button" class="opt">عالم دنیا</button><button type="button" class="opt">عالم رجعت</button><button type="button" class="opt">برزخ</button><button type="button" class="opt">عالم ذر</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">5. محور امتحان نفس‌ها چیست؟</p><div class="opts"><button type="button" class="opt">اطاعت محمد (ص) و اهل‌بیت او و ولایت آنان</button><button type="button" class="opt">ثروت‌اندوزی</button><button type="button" class="opt">شهرت میان مردم</button><button type="button" class="opt">قدرت بدنی</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۱۵</span><b>معرفت</b><p>شناخت خداوند که هدف آفرینش و غایت سفر نفس است.</p></div><div class="term"><span class="p">ص ۲۷</span><b>فطرت</b><p>سرشتی که خدا در نفس‌ها به ودیعه نهاد تا راهنمای شناخت باشد.</p></div><div class="term"><span class="p">ص ۲۶</span><b>من</b><p>ظلمت وجود در نفس که رهایی از آن سبب گسترش نقطهٔ نورانی می‌شود.</p></div><div class="term"><span class="p">ص ۱۷</span><b>ثقلین</b><p>متون مقدسی که علما آن‌ها را تابع تفسیر‌ها و تأویل‌های خود قرار دادند.</p></div><div class="term"><span class="p">ص ۳۳–۳۴</span><b>عالم ذر</b><p>نخستین عالم امتحان که پیمان ولایت در آن گرفته شد.</p></div><div class="term"><span class="p">ص ۳۰–۳۴</span><b>حجت</b><p>نمایندهٔ خدا با بشارت و انذار که دست خلق را به‌سوی ارتقا می‌گیرد.</p></div><div class="term"><span class="p">ص ۳۲</span><b>احسن تقویم</b><p>نیکو‌ترین اعتدال که پس از دمیده‌شدن روح ایمان در بدن پدید آمد، نه هیکل و توانایی جسمانی.</p></div><div class="term"><span class="p">ص ۳۴</span><b>امتحان سوم</b><p>رجعت به‌عنوان سومین عالم امتحان پس از ذر و دنیا.</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «رجعت، عالم امتحان سوم» نوشتهٔ احمد سعید عبدالحسینی، پژوهشی تحلیلی دربارهٔ شناخت علمای شیعه از رجعت و ارتباط آن با ظهور مقدس و مهدیون، زیر نظر دکتر علاء حسن عبید سالم، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، نوبت اول ۱۴۰۱، پایان‌نامهٔ شمارهٔ ۱۵ مؤسسهٔ آموزش عالی مطالعات دینی و زبان‌شناسی نجف اشرف، ۳۷۷ صفحه؛ صفحات این درس: ۱ تا ۳۴.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پاورقی‌های مهم کتاب در متن گنجانده شده است.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script>
+<script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>

@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>حافظه و فراموشی — بخش 3: دژاوو، راهبرد‌های بهبود و توصیه‌های عملی</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">حافظه و فراموشی · یاسین الحموی</span><h1>حافظه و فراموشی — بخش 3: دژاوو، راهبرد‌های بهبود و توصیه‌های عملی</h1><p class="bookline">تدریس کتاب <b>«حافظه و فراموشی»</b> نوشتهٔ <b>یاسین الحموی</b>، نظریه‌ها، راهبرد‌ها و کاربرد‌ها، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، نوبت اول ۱۴۰۲، کتاب اصلی ۱۴۴۴ق/۲۰۲۳م، نشر شرکت نجمة الصباح، بغداد</p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>دژاوو از رؤیای پیشین و حافظهٔ نفسانی توضیح داده می‌شود و حافظه با راهبرد‌های پیوند و تجمیع و فراحافظه و بیش از چهل توصیهٔ عملی، از خواب و غذا تا ورزش و عسل و آب ولرم، تقویت می‌گردد <span class="pg">ص ۵۵–۸۱</span>.</b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>1. کارشناسان دژاوو را به حافظه مربوط می‌دانند، اما عامل حقیقی آن در افراد سالم شناخته‌شده نیست <span class="pg">ص ۵۶–۵۷</span></p><p>2. شش راهبرد اصلی از روش مکان‌ها تا فراحافظه، کدگذاری و بازیابی را تقویت می‌کند <span class="pg">ص ۶۱–۶۴</span></p><p>3. پشت جلد کتاب هفت دستاورد آن را از حافظهٔ نفسانی تا بیش از چهل توصیه می‌شمارد <span class="pg">ص ۸۱</span></p></div><div class="meta"><span class="chip">صفحات درس: <b>۵۵ تا ۸۱</b></span><span class="chip">تعداد بخش‌ها: <b>6</b></span><span class="chip">کتاب: <b>حافظه و فراموشی</b></span><span class="chip">نویسنده: <b>یاسین الحموی</b></span></div></header><nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">1) پدیدهٔ دژاوو یا مشاهدهٔ قبلی</a><a href="#t2">2) راهبرد‌های بهبود حافظه: مکان‌ها تا تجمیع</a><a href="#t3">3) ایده‌ها و توصیه‌های بهبود حافظه: یادگیری و محیط</a><a href="#t4">4) توصیه‌های بدن: غذا، دارو، وزن، بازی و ویتامین</a><a href="#t5">5) توصیه‌های زندگی: دفترچه، طبیعت، آزمون و آموزش به دیگران</a><a href="#t6">6) منابع، پایان و پشت جلد</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش 1</span><h2 class="sec-title">پدیدهٔ دژاوو یا مشاهدهٔ قبلی</h2><span class="pages">ص ۵۵–۶۰</span></div><p class="lede">آشناپنداری، صرع، آشنایی و رؤیای پیشین</p><p>پدیدهٔ «دژاوو» یا مشاهدهٔ قبلی چنان سریع عبور می‌کند که اگر چیز زیادی درباره‌اش ندانی متوجه نمی‌شوی چه اتفاقی افتاده و ممکن است کمی گیج شوی، اما به‌سرعت تجربه را نادیده می‌گیری؛ کارشناسان دلایل مختلفی پیشنهاد داده‌اند و بیشتر آنان اتفاق‌نظر دارند دژاوو به نوعی به حافظه مربوط می‌شود <span class="pg">ص ۵۵–۵۶</span>. پژوهشگران کوشیده‌اند احساس‌های شدید دژاوو را تکرار کنند، اما عامل ایجاد آن در افراد سالم را نمی‌دانیم، زیرا هنوز پروب‌های الکتریکی در مغز افراد سالم متصل نشده و ترشحات و تحریک‌های مشابه ممکن است به همان احساس‌ها منجر شود، بی‌آن‌که عامل حقیقی شناخته شود <span class="pg">ص ۵۷</span>. آن کلری، روان‌شناس شناختی دانشگاه ایالت کولورادو که پژوهشگر دژاوو لقب گرفت، سال‌ها این پدیده را با دانشجوی تحصیلات تکمیلی بررسی و مقاله‌اش را در مجلهٔ روان‌شناسی منتشر کرد <span class="pg">ص ۵۸</span>.</p><p>کتاب توضیح‌های موجود را در چند نکته خلاصه می‌کند: نقص کارکرد مغز مشابه بیماران صرعی هنگام تشنج، نقص روش پردازش خاطره‌ها توسط مغز، احساس توانایی پیشگویی، احساس وجود زندگی گذشته که علمی تأیید نشده، احساس آشنایی و صمیمیت، و تجربهٔ روان‌شناختی ناشی از یادآوری رؤیا <span class="pg">ص ۵۹</span>. توضیح کتاب بر رؤیا تکیه دارد: در خواب از برخی غیب آینده آگاه می‌شوی و پس از مدتی در واقعیت محقق می‌شود؛ گاهی رؤیا را در بیداری فراموش می‌کنی، اما وقتی رخداد در واقعیت اتفاق می‌افتد احساس می‌کنی پیش‌تر برایت اتفاق افتاده و یا به یاد می‌آوری که در رؤیای گذشته‌ات بوده یا در غفلت می‌مانی <span class="pg">ص ۶۰</span>. این سخن از سید احمدالحسن (ع) در پاسخ‌های روشنگرانه نقل شده و کتاب آن را به حافظهٔ نفسانی بازمی‌گرداند، زیرا نفس بدن را مدیریت می‌کند و داده از عالم بالاتر آمده است <span class="pg">ص ۶۰</span>.</p><blockquote>«کارشناسان دلایل مختلفی را برای دژاوو پیشنهاد داده‌اند و بیشتر آن‌ها بر این ترجیح اتفاق‌نظر دارند که دژاوو به نوعی به حافظه مربوط می‌شود»<span class="src">ص ۵۶</span></blockquote></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش 2</span><h2 class="sec-title">راهبرد‌های بهبود حافظه: مکان‌ها تا تجمیع</h2><span class="pages">ص ۶۰–۶۴</span></div><p class="lede">پیوند دادهٔ تازه با ساختار دانستهٔ پیشین</p><p>فراموشی مشکلی فراگیر است و روان‌شناسان راهبرد‌هایی برای یادآوری و پایداری داده‌ها و حاضرکردنشان هنگام نیاز توسعه داده‌اند که بر تقویت کدگذاری، ارتباط‌ها، تخیل، بازیابی، شناسایی و حفظ‌کردن طراحی شده و فوایدی چون بهبود تحصیل دانشگاهی و سطح اجرایی داشته است <span class="pg">ص ۶۰–۶۱</span>. بیشتر راهبرد‌ها تلاش می‌کند شواهد و اشاره‌هایی برای ارتباط میان آموزه‌های گذشته و تعلیم‌های جدید فراهم کند و از ساختار قدیمی استوار بهره ببرد <span class="pg">ص ۶۱</span>. نخست روش لوسای یا مکان‌هاست که موضوع‌های یادگرفتنی را با مکان‌های شناخته‌شده به‌روش زنجیروار پیوند می‌زند؛ مثلاً مایع ظرفشویی و صابون را به دانشکدهٔ علوم و دپارتمان شیمی، لوازم‌التحریر را به دانشکدهٔ ادبیات و سبزیجات را به دانشکدهٔ کشاورزی ربط می‌دهیم <span class="pg">ص ۶۱</span>. دوم روش حروف اول است که از حروف نخست کلمه‌های فهرست، کلمه یا جمله‌ای معنادار می‌سازد؛ برای انواع حافظه بر اساس فعالیت انسان، حسی و انفعالی و حرکتی و لفظی، کلمهٔ «حنحل» ساخته می‌شود <span class="pg">ص ۶۲</span>.</p><p>سوم روش کلمات کلیدی است که برای عبارت‌های زبان بیگانه سودمند است و کلمهٔ بیگانه را با کلمه‌ای مشابه لفظ در زبان خود پیوند می‌زند؛ مثلاً Amigo به معنای دوست در اسپانیایی با go انگلیسی ربط داده می‌شود، چون دوست همیشه با تو می‌رود و نیز می‌توان آن را به نام «امجد» پیوند زد <span class="pg">ص ۶۲–۶۳</span>. چهارم روش تأمل یا تصور ذهنی است که میان دو کلمه با کلمهٔ سوم یا ایده‌ای ارتباط می‌سازد؛ برای «جمل: شتر» و «شباک: پنجره» تصور می‌کنیم شتر بزرگی می‌کوشد وارد پنجرهٔ کوچکی شود و این منظرهٔ طنزگونه برای یادآوری سودمند است <span class="pg">ص ۶۳</span>. پنجم روش تجمیع است که تعداد واحد‌های شناختی را کاهش می‌دهد تا در محدودهٔ حافظهٔ کوتاه‌مدت قرار گیرد؛ عدد ده‌رقمی ۲۴۱۳۱۴۴۳۱۳ به چهار قطعهٔ معنادار بدل می‌شود: ۲۴ تعداد اوصیای محمد پیامبر (ص)، ۱۳ وصی سیزدهم زمان ما، ۱۴۴ هزار انصار همراه امام مهدی (ع) و ۳۱۳ انصار بیعت‌کننده میان رکن و مقام <span class="pg">ص ۶۳–۶۴</span>. ششم استراتژی فراحافظه است که حول تفکر در نقاط قوت و ضعف و پردازش داده‌ها و گفت‌وگو و فعال‌سازی حافظه و شناخت راه‌های نقص یادآوری می‌چرخد <span class="pg">ص ۶۴</span>.</p><blockquote>«این روش مبتنی بر ایجاد ارتباط میان موضوعاتی که فرد می‌خواهد آن‌ها را یاد بگیرد با مکان‌های شناخته‌شده برای فرد»<span class="src">ص ۶۱</span></blockquote></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش 3</span><h2 class="sec-title">ایده‌ها و توصیه‌های بهبود حافظه: یادگیری و محیط</h2><span class="pages">ص ۶۴–۶۷</span></div><p class="lede">بازآموزی، نقشهٔ مفهومی، مطلب تازه و دوری از گوگل</p><p>توصیه‌های عملی کتاب با بازآموزی آغاز می‌شود: تکرار منظم مطالب آموخته‌شده ارزش حفظ‌شده‌ها را بیشتر و یادآوری را آسان‌تر می‌کند، چون مطالعهٔ مستمر نوشته‌های سید احمدالحسن (ع) دربارهٔ روح <span class="pg">ص ۶۴</span>. دوم ایجاد قانون‌های منظم برای دانش و سوم به‌کاربردن قالب داستان و شعر و آواز است که اطلاعات را با قصیدهٔ موزون، چون پایتخت کشور‌ها، به یاد می‌سپارد <span class="pg">ص ۶۴–۶۵</span>. چهارم نقشه‌های مفهومی است که متن را به مفاهیم زنجیروار چند گام بدل می‌کند و پنجم خلاصه‌نویسی و نوشتن با دست است که حجم زیاد مطالب را در نکته‌ها خلاصه و با نوشتن و تکرار در مخزن بلندمدت ذخیره می‌کند <span class="pg">ص ۶۵</span>. ششم شرایط محیطی و فیزیکی مناسب است: دوری از حواس‌پرتی و هیاهو و مطالعه با میز و صندلی و چراغ مطالعه، نه روی تخت یا کف زمین یا آشپزخانه <span class="pg">ص ۶۵</span>.</p><p>هفتم مطلب جدیدی آموختن است؛ یادگیری مداوم چیز‌های جدید مغز را به‌صورت مثبت تحریک و حافظه را تقویت می‌کند و در به‌تأخیرانداختن یا مانع‌شدن آلزایمر اثر دارد و می‌توان میان دو دورهٔ زمانی کوزهٔ گلی ساختن یا کتاب «تکامل بشری» خواندن یا مونتاژ آموخت <span class="pg">ص ۶۵–۶۶</span>. هشتم وابسته‌نشدن به گوگل و اپلیکیشن‌های موبایلی است؛ پیش از پناه‌بردن به گوگل بکوش داده را از حافظه به یاد آوری تا مسیر‌های عصبی تقویت شود و پژوهش سال ۲۰۱۳ در NCBI نشان داد تکیهٔ کامل به GPS هنگام رانندگی سلامت هیپوکامپ، مسئول حافظهٔ مکانی و انتقال کوتاه‌مدت به بلندمدت، را کاهش می‌دهد <span class="pg">ص ۶۶</span>. نهم دوری از صفحه‌های درخشان پیش از خواب است، زیرا نور آبی گوشی و تلویزیون و کامپیوتر از تولید ملاتونین، هورمون تنظیم خواب و بیداری، جلوگیری می‌کند و بی‌خوابی سلول‌های عصبی را فرسوده و انسجام داده‌ها را دشوار می‌سازد <span class="pg">ص ۶۶–۶۷</span>.</p><blockquote>«تکرار منظم مطالبی که فرد در گذشته آموخته است باعث می‌شود ارزش مطالب حفظ‌شده بیشتر»<span class="src">ص ۶۴</span></blockquote></section><section id="t4"><div class="sec-head"><span class="sec-num">بخش 4</span><h2 class="sec-title">توصیه‌های بدن: غذا، دارو، وزن، بازی و ویتامین</h2><span class="pages">ص ۶۷–۶۹</span></div><p class="lede">از آب گرم و عسل تا خواب منظم</p><p>دهم مصرف خوراکی‌های مفید است: آب گرم و عسل، به‌خصوص در ساعت‌های اولیهٔ صبح، و گیاهان برگ‌دار، توت، دانه‌ها، تره‌بار، آجیل، روغن زیتون یا نارگیل، فلفل و ماهی‌های چرب چون سالمون و ساردین که منبع امگا ۳ و سازندهٔ ساختار سلول‌ها و رشته‌های عصبی لازم برای یادگیری است <span class="pg">ص ۶۷</span>. یازدهم کاهش شکر و چربی است که هیپوکامپ را ضعیف می‌کند، هرچند کتاب یادآور می‌شود این تحقیقات الزاماً خیلی دقیق نیست و شکر و چربی عامل مستقیم بیماری‌های دیگر نیز هست <span class="pg">ص ۶۷</span>. دوازدهم آگاهی از دارو‌های ضعیف‌کنندهٔ حافظه است: استاتین کلسترول و گنگی مغزی، دارو‌های آرام‌بخش و فشار خون و خواب‌آور و متفورمین، با این تأکید که فقط داروی تجویز پزشک مصرف شود <span class="pg">ص ۶۷–۶۸</span>. سیزدهم مراقبت از وزن درست است، زیرا چربی خطر اختلال شناختی و مقاومت انسولین و التهاب و آلزایمر را بالا می‌برد و مطالعهٔ ۵۰ نفر ۱۸ تا ۳۵ ساله نشان داد بالارفتن چگالی بدن خطای آزمون‌های حافظه را افزایش می‌دهد <span class="pg">ص ۶۸</span>.</p><p>چهاردهم بازی‌های فکری و مفهومی چون جدول کلمات متقاطع و شطرنج و نرم‌افزار‌های آموزش حافظه است و پژوهشی روی ۴۲ بزرگسال با ضعف ادراکی خفیف نشان داد هشت ساعت آموزش مغز در چهار هفته کارایی حافظه را بهبود داد <span class="pg">ص ۶۸</span>. پانزدهم ویتامین D کافی است؛ مطالعهٔ ۳۱۸ سالمند در پنج سال نشان داد آنان که سطح ویتامین D کمتر از ۲۰ نانوگرم در میلی‌لیتر داشتند حافظه و توانایی شناختی را سریع‌تر از دست دادند و سطح پایین آن با کندذهنی رابطه دارد <span class="pg">ص ۶۸–۶۹</span>. شانزدهم ر‌هایی از صندوق افکار تنگ‌نظرانه و ارتباط برادرانه با دیگران است، زیرا مشکلات روانی و اجتماعی سلامت روان و فرایند‌های ذهنی را کند می‌کند <span class="pg">ص ۶۹</span>. هفدهم تنظیم اوقات خواب و بیداری است؛ ضرب‌المثل «شب‌بیداری چاره‌جویی‌ها را ویران می‌کند» و دانشمندان هفت ساعت خواب پیوسته در شب را توصیه می‌کنند و جدول کتاب ساعت خواب لازم هر سن را از نوزاد تا سالمند نشان می‌دهد <span class="pg">ص ۶۹–۷۰</span>.</p><blockquote>«مصرف آب گرم و عسل ـبه‌خصوص در ساعت‌های اولیهٔ صبحـ است»<span class="src">ص ۶۷</span></blockquote></section><section id="t5"><div class="sec-head"><span class="sec-num">بخش 5</span><h2 class="sec-title">توصیه‌های زندگی: دفترچه، طبیعت، آزمون و آموزش به دیگران</h2><span class="pages">ص ۷۰–۷۴</span></div><p class="lede">از تنظیم وقت تا عسل و سوره‌ها</p><p>هجدهم دفترچهٔ یادداشت همراه داشتن است تا اطلاعات و شماره‌ها با دست ثبت شود و با هر بار گشودن دفترچه آگاهی مستمر تازه گردد <span class="pg">ص ۷۰</span>. نوزدهم تنفس در هوای پاک و دیدن طبیعت ناب و رفتن به دشت و بیابان و دریا و جنگل برای نوسازی افکار است، چون اتاقی که پنجره‌اش روزانه باز نشود بوی تعفن می‌گیرد و بدن نیز نیاز دارد سلامتی‌اش را با آرامش بازسازی کند <span class="pg">ص ۷۰–۷۱</span>. بیستم تنظیم اوقات است و کسی که اوقاتش را تنظیم می‌کند بهرهٔ زیادی در نیروی روانی و بدنی می‌برد و تنظیم وقت فقط کار کارمندان و مدیران نیست، بلکه برای هر کس که بیش‌ترین یادگیری و حافظه را می‌خواهد لازم است <span class="pg">ص ۷۱</span>. بیست‌ویکم خود را در فضای آزمون قرار دادن است تا اضطراب امتحان و واکنش‌های بدنی آن با تمرین، چون نقش مراقب را مادر یا برادر بازی کند، مهار شود <span class="pg">ص ۷۱</span>.</p><p>بیست‌ودوم تقویت خود با افکار مثبت است؛ عبارت تشویقی بر در اتاق خواب یا یخچال یا دیوار، محیط را به عامل تقویت‌کنندهٔ استقامت و ایثار بدل می‌کند <span class="pg">ص ۷۲</span>. بیست‌وسوم همیشه سؤال‌کردن است تا داده پیش از نشستن در قفسه‌های حافظه منظم و کدگذاری شود، چون کتابخانه‌های عمومی قفسه‌ها را منظم و فهرست و بایگانی می‌کنند و باید از یک تا سه متخصص و مرجع پرسید <span class="pg">ص ۷۲</span>. بیست‌وچهارم آموخته‌ها را به دیگران یاد دادن است که داده را در حافظهٔ بلندمدت می‌نشاند و بازیابی را آسان می‌کند، چون انتقال درس استاد سر سفره به خانواده <span class="pg">ص ۷۲–۷۳</span>. بیست‌وپنجم استراحت و پاداش پس از ۲۵ تا ۳۰ دقیقه مطالعه، پنج دقیقه در همان مکان، است، زیرا تمرکز دانشجویان از ۳۰ دقیقه فراتر نرفت <span class="pg">ص ۷۳</span>. بیست‌وششم نظم‌بخشیدن به حضور در شبکه‌های اجتماعی و بیست‌وهفتم ورزش در خانه یا ورزشگاه برای تندرستی و سلامت روان و بیش‌ترین توان شناختی است <span class="pg">ص ۷۳–۷۴</span>. بیست‌وهشتم گوش‌دادن به نصیحت دانشمندان الهی است: سید احمدالحسن (ع) توصیه فرموده لیوانی عسل زنبور با آب ولرم برداری و سورهٔ فاتحه و آیةالکرسی و سورهٔ توحید بر آن بخوانی و پیش از صبحانه بنوشی و تا می‌توانی تکرار کنی که برای حافظه سودمند است <span class="pg">ص ۷۴</span>.</p><blockquote>«آن‌چه را یاد گرفته‌ای به دیگرانی که اطرافت هستند یاد بده»<span class="src">ص ۷۲</span></blockquote></section><section id="t6"><div class="sec-head"><span class="sec-num">بخش 6</span><h2 class="sec-title">منابع، پایان و پشت جلد</h2><span class="pages">ص ۷۵–۸۱</span></div><p class="lede">قصیدهٔ پایانی و هفت دستاورد کتاب</p><p>منابع و مراجع کتاب از آثار عربی چون «حافظهٔ کاری و دشواری‌های یادگیری» ابودیار، «توهم بی‌خدایی» و «عقاید اسلام» و «پاسخ‌های روشنگرانه» جلد هفتم و «سفر موسی به مجمع‌البحرین» سید احمدالحسن (ع)، و درآمدی بر روان‌شناسی زغول و هنداوی و روان‌شناسی شناختی عتوم و روان‌شناسی تربیتی فلفلی آغاز می‌شود و منابع خارجی حافظهٔ کاری و منابع اینترنتی دژاوو را دربرمی‌گیرد <span class="pg">ص ۷۵–۷۶</span>. پایان کتاب قصیدهٔ کوتاهی از دکتر زعل غزالی، دارای دکتری زبان عربی از دانشگاه دمشق، است که با الهام از کتابچه و پس از اصلاح لغوی و نحوی آن سروده و نویسنده تقدیم حضور می‌کند: «من به خالقم، پروردگار صبحگاه، پناه می‌برم از شرّ فراموشی، و از شرّ اندوه» و طالب علمی را تصویر می‌کند که شب‌ها بیدار ماند و علوم را با پشتکار به دست آورد <span class="pg">ص ۷۷</span>.</p><p>قصیده با بشارت پیروزی و توصیه به جدول منظم زندگی و اختصاص جایی برای درس و استراحت و غذا در وقت خود و ورزش و پرسیدن از مرشد ادامه می‌یابد <span class="pg">ص ۷۸</span> و کتاب با «تمّ بحمد الله» بسته می‌شود <span class="pg">ص ۷۹</span>. پشت جلد هفت دستاورد را می‌شمارد: تصوری جدید از حافظه از راه حافظهٔ نفسانی، تصوری جدید از اهمیت حافظهٔ کاری، تفسیری جدید از فراموشی با دیدگاه تلفیقی، توضیح علمی لتولوژیکا یا نوک زبان بودن، توضیح دژاوو، مهم‌ترین راهبرد‌های علمی بهبود حافظه و بیش از چهل توصیه و تمرین عملی برای تقویت و تنظیم عملکرد حافظه <span class="pg">ص ۸۱</span>. همین فهرست نقشهٔ کل کتاب است و خواننده پس از سه بخش می‌تواند هر دستاورد را در جای خود بازخواند.</p><blockquote>«من به خالقم، پروردگار صبحگاه، پناه می‌برم از شرّ فراموشی، و از شرّ اندوه»<span class="src">ص ۷۷</span></blockquote></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیز‌هایی که باید بماند</h3><ol><li>دژاوو در توضیح کتاب از رؤیای پیشین و حافظهٔ نفسانی می‌آید <span class="pg">ص ۶۰</span>.</li><li>شش راهبرد از مکان‌ها تا فراحافظه کدگذاری و بازیابی را تقویت می‌کند <span class="pg">ص ۶۱–۶۴</span>.</li><li>بازآموزی، نقشهٔ مفهومی، مطلب تازه و دوری از گوگل حافظه را می‌سازد <span class="pg">ص ۶۴–۶۶</span>.</li><li>غذا، خواب، وزن، بازی فکری و ویتامین D بر حافظه اثر دارد <span class="pg">ص ۶۷–۷۰</span>.</li><li>آموزش به دیگران و نصیحت عسل و آب ولرم و سوره‌ها پایان توصیه‌هاست <span class="pg">ص ۷۲–۷۴</span>.</li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p><div class="quiz" id="quizBox"><div class="q" data-right="1"><p class="qt">1. توضیح کتاب برای دژاوو چیست؟</p><div class="opts"><button type="button" class="opt">زندگی گذشتهٔ اثبات‌شده</button><button type="button" class="opt">رؤیای پیشین و حافظهٔ نفسانی</button><button type="button" class="opt">فقط صرع</button><button type="button" class="opt">خطای چشم</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">2. روش حنحل نمونهٔ کدام راهبرد است؟</p><div class="opts"><button type="button" class="opt">مکان‌ها</button><button type="button" class="opt">حروف اول</button><button type="button" class="opt">تجمیع</button><button type="button" class="opt">فراحافظه</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">3. عدد ۲۴ در مثال تجمیع یعنی چه؟</p><div class="opts"><button type="button" class="opt">۲۴ ساعت</button><button type="button" class="opt">تعداد اوصیای محمد پیامبر (ص)</button><button type="button" class="opt">۲۴ کتاب</button><button type="button" class="opt">سن نویسنده</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">4. پژوهش GPS چه نشان داد؟</p><div class="opts"><button type="button" class="opt">تقویت هیپوکامپ</button><button type="button" class="opt">کاهش سلامت هیپوکامپ</button><button type="button" class="opt">بی‌اثری کامل</button><button type="button" class="opt">بهبود خواب</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">5. نصیحت پایانی سید احمدالحسن (ع) چیست؟</p><div class="opts"><button type="button" class="opt">قهوهٔ صبح</button><button type="button" class="opt">عسل و آب ولرم با فاتحه و آیةالکرسی و توحید پیش از صبحانه</button><button type="button" class="opt">روزهٔ کامل</button><button type="button" class="opt">مطالعهٔ شبانه</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۵۵</span><b>دژاوو</b><p>آشناپنداری و احساس مشاهدهٔ قبلی صحنه</p></div><div class="term"><span class="p">ص ۶۱</span><b>روش لوسای</b><p>پیوند زنجیروار داده با مکان‌های شناخته‌شده</p></div><div class="term"><span class="p">ص ۶۳</span><b>روش تجمیع</b><p>کاهش واحد‌ها به قطعه‌های معنادار</p></div><div class="term"><span class="p">ص ۶۴</span><b>فراحافظه</b><p>تفکر در نقاط قوت و ضعف حافظهٔ خود</p></div><div class="term"><span class="p">ص ۶۶</span><b>هیپوکامپ</b><p>بخش مغز مسئول حافظهٔ مکانی و انتقال داده</p></div><div class="term"><span class="p">ص ۶۶</span><b>ملاتونین</b><p>هورمون تنظیم خواب و بیداری</p></div><div class="term"><span class="p">ص ۶۴</span><b>بازآموزی</b><p>تکرار منظم مطالب آموخته‌شده</p></div><div class="term"><span class="p">ص ۶۵</span><b>نقشهٔ مفهومی</b><p>بدل‌کردن متن به مفاهیم زنجیروار</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «حافظه و فراموشی» نوشتهٔ یاسین الحموی، نظریه‌ها، راهبرد‌ها و کاربرد‌ها، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، نوبت اول ۱۴۰۲، کتاب اصلی ۱۴۴۴ق/۲۰۲۳م، نشر شرکت نجمة الصباح، بغداد، ۸۱ صفحه؛ صفحات این درس: ۵۵ تا ۸۱.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پاورقی‌های مهم کتاب در متن گنجانده شده است.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script>
+<script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>

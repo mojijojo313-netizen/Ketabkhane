@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>رجعت، عالم امتحان سوم — بخش 4: رجعت چگونه، ظهور، مهدیون و تکلیف</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">رجعت، عالم امتحان سوم · احمد سعید عبدالحسینی</span><h1>رجعت، عالم امتحان سوم — بخش 4: رجعت چگونه، ظهور، مهدیون و تکلیف</h1><p class="bookline">تدریس کتاب <b>«رجعت، عالم امتحان سوم»</b> نوشتهٔ <b>احمد سعید عبدالحسینی</b>، پژوهشی تحلیلی دربارهٔ شناخت علمای شیعه از رجعت و ارتباط آن با ظهور مقدس و مهدیون، زیر نظر دکتر علاء حسن عبید سالم، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، نوبت اول ۱۴۰۱، پایان‌نامهٔ شمارهٔ ۱۵ مؤسسهٔ آموزش عالی مطالعات دینی و زبان‌شناسی نجف اشرف</p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>نزد علما فقط مؤمن محض و کافر محض بازمی‌گردند و حسین (ع) نخستین رجعت‌کننده و غسل‌دهندهٔ مهدی (ع) است، ولی روایات مهدیون و اختلاف در تکلیف، ناسازگاری این تصویر را آشکار می‌کند <span class="pg">ص ۹۹–۱۳۲</span>.</b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>1. بازگشت‌کنندگان ایمان محض یا کفر محض دارند و کشته‌شده بازمی‌گردد تا بمیرد <span class="pg">ص ۱۰۰</span></p><p>2. حسین (ع) نخستین رجعت‌کننده و غسل‌دهندهٔ مهدی (ع) دانسته شده است <span class="pg">ص ۱۱۴–۱۱۸</span></p><p>3. اعتقاد به رجعت و تکلیف در آن میان علما از ضرورت مذهب تا انکار اختلاف دارد <span class="pg">ص ۱۲۴–۱۳۱</span></p></div><div class="meta"><span class="chip">صفحات درس: <b>۹۹ تا ۱۳۲</b></span><span class="chip">تعداد بخش‌ها: <b>4</b></span><span class="chip">کتاب: <b>رجعت، عالم امتحان سوم</b></span><span class="chip">نویسنده: <b>احمد سعید عبدالحسینی</b></span></div></header><nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">1) رجعت چگونه اتفاق می‌افتد</a><a href="#t2">2) رجعت و ظهور مقدس و نشانه‌ها</a><a href="#t3">3) رجعت و روایات مهدیون نزد علما</a><a href="#t4">4) اعتقاد به رجعت و تکلیف مکلفین</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش 1</span><h2 class="sec-title">رجعت چگونه اتفاق می‌افتد</h2><span class="pages">ص ۹۹–۱۱۰</span></div><p class="lede">بدن جسمانی، بدن مثالی یا بازگشت دولت</p><p>روایت آغاز این مبحث می‌گوید کسانی که بازمی‌گردند کسانی هستند که ایمان محض یا کفر محض داشته‌اند و کسی که بمیرد برمی‌گردد تا کشته شود و کسی که کشته شود بازمی‌گردد تا بمیرد <span class="pg">ص ۱۰۰</span>. شیخ مرتضی در پاسخ به مسائل رجعت گفته است آنچه شیعهٔ امامیه اعتقاد دارد این است که خداوند هنگام ظهور امام زمان مهدی (ع) قومی از شیعیانش را که پیش‌تر مرده‌اند بازمی‌گرداند <span class="pg">ص ۱۰۱</span>. برخی علما تفسیر بازگشت به رجوع دولت بدون رجوع افراد را رد می‌کنند و سید مرتضی در این باره سخن گفته است <span class="pg">ص ۱۰۱</span>. رجعت از امور خارق‌العاده‌ای است که شایستگی دارد معجزه‌ای برای محمد (ص) و اهل‌بیتش شمرده شود، درست مانند معجزهٔ زنده‌کردن مردگان توسط مسیح (ع) و حتی رساتر، زیرا پس از پوسیدن اموات اتفاق می‌افتد <span class="pg">ص ۱۰۲</span>.</p><p>در چگونگی بدن بازگشت، گفته شده افراد بازگشت‌کننده از قبر‌های خود بیرون می‌آیند و بازگشت با بدن مثالی مفاسد بسیاری دارد، از جمله اگر بدن غیر از انسان اول پیش از مرگش باشد احادیث رجعت بر آن منطبق نمی‌شوند و به عقوبت خود نمی‌رسد، زیرا این بدن گناهی نکرده است <span class="pg">ص ۱۰۳</span>. فیض کاشانی از قائلان به پیدایش‌های مثالی است و شهر‌هایی مانند جابلقا و جابرسا را یاد می‌کند و می‌گوید شاید رجعت همان‌گونه که از اهل‌بیت (علیهم السلام) در اخبار فراوان بیان شده در عالم مثالی باشد <span class="pg">ص ۱۰۴</span>. سند خروج دابة‌الأرض را بازگشت حجت خدا پس از رسول خدا (ص) و زنده‌شدن او پس از مرگ می‌داند، زیرا خروج از زمین است نه از رحم‌ها <span class="pg">ص ۱۰۵</span>.</p><p>برخی رجعت را نهان‌شدن از زندگی ظاهری و بازگشت به آن دانسته‌اند و به نزول عیسی (ع) استدلال کرده‌اند و آن را شاهدی برای رجعت شمرده‌اند <span class="pg">ص ۱۰۶</span>. دورهٔ عیسی (ع) از رفع‌شدنش تا نزولش در زمان ظهور ادامه دارد و برخی علما بر اساس آیهٔ «ای عیسی، من تو را وفات می‌دهم و به‌سوی خود بالا می‌برم» تصور کرده‌اند عیسی بازمی‌گردد تا وفات کند <span class="pg">ص ۱۰۷</span>. احسایی گفته است منظور از رجعت در اصل بازگشت مردگان به دنیاست، گویی از دنیا خارج شدند و به آن بازگشتند و دربارهٔ کسی که غایب شده و بازگشته نیز به کار رفته است <span class="pg">ص ۱۰۸</span>. طباطبایی سنخیتی میان روز‌های سه‌گانه تصور می‌کند و هر یک را پیدایش مخصوص خود می‌داند: پیدایش جسمانی، پیدایش برزخی و پیدایش قیامت، و روز رجعت را از مراتب قیامت می‌شمارد <span class="pg">ص ۱۰۹</span>.</p><p>محمد آل عبدالجبار گفته است زمان ظهور مهدی دوازدهم تا کشته‌شدنش رجعت واقعی نامیده نمی‌شود، زیرا او زنده است و ظهوری از مرگ نیست <span class="pg">ص ۱۱۰</span>. کتاب می‌گوید تا وقتی دربارهٔ دو عقیدهٔ ظهور و رجعت نظریه‌پردازی می‌کنیم، سخن ما باید دقیق باشد <span class="pg">ص ۱۱۰</span>. روایت «بلکه چیزی را دروغ شمردند که به علم آن احاطه نداشتند و هنوز تأویلش برایشان نیامده است» در پایان این مبحث آمده است <span class="pg">ص ۱۱۱</span>. پس حتی در گزارش فصل اول، چگونگی رجعت یکدست نیست: بدن جسمانی، بدن مثالی، بازگشت دولت، نهان‌شدن و بازگشت و نزول عیسی (ع) همه در کنار هم آمده‌اند و این نایکدستی، زمینهٔ نقد فصل دوم است.</p><blockquote>«کسانی که بازمی‌گردند کسانی هستند که ایمان محض یا کفر محض داشته‌اند»<span class="src">ص ۱۰۰</span></blockquote></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش 2</span><h2 class="sec-title">رجعت و ظهور مقدس و نشانه‌ها</h2><span class="pages">ص ۱۱۱–۱۱۸</span></div><p class="lede">حسین (ع) نخستین رجعت‌کننده</p><p>رسول خدا (ص) و ائمه (علیهم السلام) پس از خودشان از ظهور مقدس و رجعت سخن گفته‌اند و برای کسی که اخبار ظهور و احوال رجعت را پیگیری می‌کند پوشیده نیست این اخبار نزد علمای شیعه از یک سمت‌وسو برخوردار بوده‌اند <span class="pg">ص ۱۱۱–۱۱۲</span>. در خصوص نشانه‌های ظهور، کتاب دو وجه سخن علما را یاد می‌کند: یک بار واقعهٔ ظهور مقدس برجسته شده و بار دیگر رجعت <span class="pg">ص ۱۱۲</span>. دیدگاهی که خروج دابة‌الأرض را در زمان رجعت می‌داند و او را همراه دیگر بازگشت‌کنندگان می‌آورد، از نظر برخی درست نیست، زیرا آیه نمی‌گوید او در نسلی طبیعی در نسل رجعت خروج می‌کند <span class="pg">ص ۱۱۳</span>. در روایت دابه، او با خاتم سلیمان بر چهرهٔ کافر داغ می‌نهد و بیشتر علما این روایات را بیان کرده و فقط بر رجعت استدلال کرده‌اند <span class="pg">ص ۱۱۴</span>.</p><p>حسین (ع) نخستین کسی است که پس از مهدی (ع) بازمی‌گردد و مهدی (ع) را غسل می‌دهد <span class="pg">ص ۱۱۴</span>. در روایت غسل، راوی می‌گوید به آنان گفتم اگر مولای من گفته باشد زیر عرش پروردگار او را غسل داده است تصدیقش می‌کنم و اگر گفته باشد در سرحدات زمین غسل داده راست گفته است؛ فرمود این‌طور نیست، به آنان بگو من او را غسل دادم <span class="pg">ص ۱۱۵</span>. در روایت دیگر، مردم متوجه خواهند شد این حسین (ع) است که خروج کرده است، به‌طوری که مؤمنان هیچ شکی درباره‌اش ندارند و او نه دجال است و نه شیطان و حجت قائم در میان آنان است؛ پس وقتی این معرفت در قلب‌های مؤمنان جای گرفت که او حسین (ع) است، مرگ حجت فرامی‌رسد <span class="pg">ص ۱۱۶</span>.</p><p>روایتی می‌گوید پس از قائم، حسین بن علی (ع) خارج می‌شود که فرزندی ندارد و علی بن ابوحمزه گفت درست گفتید، از جد شما به همین صورت شنیدم <span class="pg">ص ۱۱۷</span>. کتاب روشن می‌کند منظور از امام در این‌جا کسی است که حسین (ع) در رجعت بر او وارد می‌شود و فرزندی ندارد و این صفتی است که علما به امام محمد بن حسن (ع) نسبت می‌دهند <span class="pg">ص ۱۱۷</span>. در هر دو روایت اشتراک معنا و دلالت وجود دارد و در نتیجه از روایت‌های متشابه کلام آل‌محمد (علیهم السلام) هستند و شایسته است در برابر متشابه توقف نمود، به‌جای این‌که با معنای ظاهری با قطع و یقین اظهارنظر کنیم <span class="pg">ص ۱۱۸</span>. این توقف در برابر متشابه، یکی از کلید‌های نقد کتاب بر علما در فصل دوم خواهد بود.</p></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش 3</span><h2 class="sec-title">رجعت و روایات مهدیون نزد علما</h2><span class="pages">ص ۱۱۸–۱۲۴</span></div><p class="lede">دوازده مهدی یا رجعت ائمه</p><p>وصیت رسول خدا (ص) در این مبحث به‌صورت مختصر با سند آن آمده است: جماعت از اباعبدالله حسین بن علی بن سفیان بزوفری، از علی بن سنان موصلی، از علی بن حسین، از احمد بن محمد بن خلیل، از جعفر بن احمد مصری، از عمویش حسن بن علی، از پدرش، از امام صادق (ع)، از پدرش باقر (ع) و از پدرانش روایت کرده‌اند <span class="pg">ص ۱۱۹</span>. درک وجود دوازده مهدی پس از دوازده امام (علیهم السلام) برای حر عاملی دشوار بوده است، بنابراین به فرض اشتباه نسخه‌برداری در عبارت «باید آن را به پسرش تسلیم کند» پناه برده است <span class="pg">ص ۱۲۰</span>. محمد سند حدیث ابوحمزه را نقل کرده است که از ما پس از قائم، یازده یا دوازده مهدی از فرزندان حسین (ع) هستند و این حدیث در بصائر الدرجات به‌گونه‌ای دیگر بیان شده است <span class="pg">ص ۱۲۱</span>.</p><p>کتاب می‌پرسد آیا سخن «پس از قائم دوازده مهدی هستند» با اشتباه نسخه‌برداری نقل شده است، زیرا معنا با فرض ماندن بر این متن درست نمی‌شود و متنی در بحارالانوار متفاوت روایت شده است <span class="pg">ص ۱۲۲</span>. مجلسی می‌خواهد اشاره کند دوازده مهدی همان دوازده امام (علیهم السلام) هستند و احادیث بسیاری دربارهٔ رجعت آنان نقل شده و به سخن امام صادق (ع) به ابوبصیر استدلال کرده است که آنان قومی از شیعیان ما هستند <span class="pg">ص ۱۲۳</span>. حر عاملی بازمی‌گردد و می‌گوید این معنا، یعنی مهدیون دوازده‌گانه، حمل بر رجعت می‌شود به دلیل اخباری که به‌طور خاص دربارهٔ رجعتشان وارد شده است و ائمهٔ پس از مهدی همان ائمهٔ پیش از او هستند <span class="pg">ص ۱۲۴</span>.</p><p>پس در فهم بیشتر علما، مهدیون گروه مستقلی پس از امام مهدی (ع) نیستند، بلکه همان ائمهٔ رجعت‌کننده‌اند و روایات مهدیون با فرض تصحیف یا حمل بر رجعت توجیه می‌شود. کتاب این توجیه را در فصل دوم بررسی می‌کند و در فصل سوم سازگاری عقیدهٔ رجعت و مهدیون را با استقلال هر دو نشان می‌دهد. نکتهٔ مهم در گزارش فصل اول این است که متن وصیت و روایات دوازده مهدی در میراث علما حضور دارد، ولی فهم غالب آنان را در قالب رجعت ائمه حل کرده است. همین حل‌کردن، به گفتهٔ کتاب، سد راه شناخت مهدیون و قائم اول شده است.</p></section><section id="t4"><div class="sec-head"><span class="sec-num">بخش 4</span><h2 class="sec-title">اعتقاد به رجعت و تکلیف مکلفین</h2><span class="pages">ص ۱۲۴–۱۳۲</span></div><p class="lede">از ضرورت مذهب تا انکار</p><p>علما دربارهٔ اعتقاد به رجعت و این‌که آیا رجعت سرایی برای انجام تکلیف بازگشت‌کنندگان است یا نه اختلاف کرده‌اند <span class="pg">ص ۱۲۴–۱۲۵</span>. شیخ صدوق گفته است اعتقاد ما دربارهٔ رجعت این است که حق است و شیخ مفید نیز در این باب سخن گفته است <span class="pg">ص ۱۲۵</span>. در تکلیف، گفته شده در رجعت اجبارکننده‌ای برای کار واجب و بازدارنده‌ای از کار زشت وجود ندارد و هر یک از اصحاب ما که از اعتقاد به ثبوت تکلیف برای اهل رجعت شانه خالی کند، با این‌که تصور کند در راه درست قرار دارد، دچار اشتباه است <span class="pg">ص ۱۲۶</span>. اعتقاد به رجعت در مذهب امامیه شناخته‌شده و از ضروریات مذهب دانسته شده و ما مأمور به اقرار به رجعت و تجدید اعتراف به آن در دعا‌ها و زیارت‌ها و روز جمعه و هر زمان دیگر هستیم <span class="pg">ص ۱۲۷</span>.</p><p>محمد آل عبدالجبار بحرانی می‌گوید ایمان‌داشتن به رجعت شرطی در کمال دین و باب یقین و اطمینان است و هر کس در رجعت شک کند یا به آن اقرار نکند ایمانش کامل نمی‌شود و هر کس آن را پس از وضوح دلیل رد کند ایمانش ناقص یا از ایمان خارج می‌شود <span class="pg">ص ۱۲۸</span>. در برابر، محسن امین رجعت را چیزی نمی‌داند که اعتقاد به آن واجب باشد یا عدم اعتقاد به آن زیانی برساند و آن را شبیه امر تاریخی و حوادث آینده می‌شمارد که اگر درستی اخبارش ثابت شود نمی‌توان انکارش کرد و در اعتقادش ضرر دینی نیست <span class="pg">ص ۱۲۹</span>. محمد محمد صادق صدر می‌گوید در ادلهٔ رجعت تشویش و ابهامی خواهیم دید که آن را از کفایت اثبات تاریخی ساقط می‌کند و اگر اساس سوم را بپذیریم ضرورتی برای اعتقاد به رجعت وجود نخواهد داشت و اجماع شیعه و ضرورت مذهب هرگز اثبات نشده است <span class="pg">ص ۱۳۰</span>.</p><p>کتاب در پایان فصل اول، تصویر علما را جمع‌بندی می‌کند: نخستین کسی که پس از مهدی (ع) بازمی‌گردد حسین (ع) است که امام مهدی (ع) را غسل می‌دهد و دفن می‌کند، مصداق دابة‌الأرض امیرالمؤمنین (ع) در رجعت و در زمان ظهور است، کشته‌شدن ابلیس در روز معلوم در رجعت و به دست رسول خدا (ص) حاصل خواهد شد و هدف نهایی از رجعت نزد آنان انتقام و بازگشت دولت است <span class="pg">ص ۱۳۱</span>. این جمع‌بندی نشان می‌دهد فصل اول گزارشی از فهم غالب است، نه اعتقاد کتاب. از فصل دوم، کتاب همین تصویر را با معیار ثقلین و اختصاص تفسیر و تأویل به معصوم بررسی می‌کند تا نشان دهد کجای آن بر گمان و احتمال بنا شده است.</p></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیز‌هایی که باید بماند</h3><ol><li>فقط ایمان محض و کفر محض بازمی‌گردند و کشته‌شده بازمی‌گردد تا بمیرد <span class="pg">ص ۱۰۰</span>.</li><li>بدن بازگشت نزد علما جسمانی یا مثالی یا بازگشت دولت دانسته شده است <span class="pg">ص ۱۰۱–۱۰۸</span>.</li><li>حسین (ع) نخستین رجعت‌کننده و غسل‌دهندهٔ مهدی (ع) است <span class="pg">ص ۱۱۴–۱۱۶</span>.</li><li>روایات دوازده مهدی نزد بیشتر علما حمل بر رجعت ائمه یا تصحیف شده است <span class="pg">ص ۱۲۰–۱۲۴</span>.</li><li>اعتقاد به رجعت از ضرورت مذهب تا بی‌ضرری عدم اعتقاد و انکار اختلاف دارد <span class="pg">ص ۱۲۷–۱۳۰</span>.</li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p><div class="quiz" id="quizBox"><div class="q" data-right="2"><p class="qt">1. چه کسانی بازمی‌گردند؟</p><div class="opts"><button type="button" class="opt">همهٔ مردم</button><button type="button" class="opt">فقط مؤمنان عادی</button><button type="button" class="opt">ایمان محض یا کفر محض</button><button type="button" class="opt">فقط انبیا</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">2. حسین (ع) در فهم علما چه نقشی دارد؟</p><div class="opts"><button type="button" class="opt">آخرین رجعت‌کننده</button><button type="button" class="opt">نخستین رجعت‌کننده و غسل‌دهندهٔ مهدی (ع)</button><button type="button" class="opt">فقط شاهد رجعت</button><button type="button" class="opt">مفسر رجعت</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">3. حر عاملی روایات مهدیون را چگونه توجیه کرد؟</p><div class="opts"><button type="button" class="opt">پذیرش استقلال مهدیون</button><button type="button" class="opt">حمل بر رجعت ائمه و فرض تصحیف</button><button type="button" class="opt">انکار وصیت</button><button type="button" class="opt">حمل بر قیامت</button></div><p class="fb"></p></div><div class="q" data-right="2"><p class="qt">4. محسن امین دربارهٔ اعتقاد به رجعت چه گفت؟</p><div class="opts"><button type="button" class="opt">از ضروریات مذهب است</button><button type="button" class="opt">شرط کمال دین است</button><button type="button" class="opt">واجب نیست و عدم اعتقاد زیانی ندارد</button><button type="button" class="opt">انکارش کفر است</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">5. روایت‌های حسین (ع) و قائم نزد کتاب از چه نوع‌اند؟</p><div class="opts"><button type="button" class="opt">محکم</button><button type="button" class="opt">متشابه که باید در برابرشان توقف کرد</button><button type="button" class="opt">منسوخ</button><button type="button" class="opt">ضعیف بی‌اعتبار</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۱۰۰</span><b>ایمان محض</b><p>ایمان خالصی که صاحبش در رجعت بازمی‌گردد.</p></div><div class="term"><span class="p">ص ۱۰۴</span><b>بدن مثالی</b><p>بدنی غیر جسمانی که فیض کاشانی برای رجعت احتمال داده است.</p></div><div class="term"><span class="p">ص ۱۰۴</span><b>جابلقا و جابرسا</b><p>شهر‌های مثالی یادشده در سخن فیض کاشانی.</p></div><div class="term"><span class="p">ص ۱۲۰</span><b>تصحیف</b><p>اشتباه نسخه‌برداری که حر عاملی در عبارت وصیت فرض کرده است.</p></div><div class="term"><span class="p">ص ۱۱۸</span><b>متشابه</b><p>روایتی که باید در برابرش توقف کرد تا معصوم محکمش کند.</p></div><div class="term"><span class="p">ص ۱۲۶</span><b>تکلیف</b><p>وظیفهٔ شرعی بازگشت‌کنندگان که در ثبوت آن اختلاف شده است.</p></div><div class="term"><span class="p">ص ۱۲۷</span><b>ضرورت مذهب</b><p>جایگاهی که برخی علما برای اعتقاد به رجعت قائل شده‌اند.</p></div><div class="term"><span class="p">ص ۱۳۰</span><b>اساس سوم</b><p>مبنایی که صدر با پذیرش آن ضرورت اعتقاد به رجعت را منتفی دانسته است.</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «رجعت، عالم امتحان سوم» نوشتهٔ احمد سعید عبدالحسینی، پژوهشی تحلیلی دربارهٔ شناخت علمای شیعه از رجعت و ارتباط آن با ظهور مقدس و مهدیون، زیر نظر دکتر علاء حسن عبید سالم، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، نوبت اول ۱۴۰۱، پایان‌نامهٔ شمارهٔ ۱۵ مؤسسهٔ آموزش عالی مطالعات دینی و زبان‌شناسی نجف اشرف، ۳۷۷ صفحه؛ صفحات این درس: ۹۹ تا ۱۳۲.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پاورقی‌های مهم کتاب در متن گنجانده شده است.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script>
+<script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>

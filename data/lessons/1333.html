@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>پرتو‌هایی از نور عارف — بخش 1: عابد عارف عالم و سیرهٔ او</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">پرتو‌هایی از نور عارف · سید حسن حمامی</span><h1>پرتو‌هایی از نور عارف — بخش 1: عابد عارف عالم و سیرهٔ او</h1><p class="bookline">تدریس کتاب <b>«پرتو‌هایی از نور عارف»</b> نوشتهٔ <b>سید حسن حمامی</b>، گزیده‌هایی از خطبه‌های جمعه‌های مبارک سید حسن حمامی، تهیه و تنظیم جمعی از مؤمنان، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (عج)، نوبت اول ۱۴۰۴، کد کتاب ۲۳۱</p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>سید حسن حمامی در این کتاب «عابد عارف عالم» معرفی می‌شود؛ مردی که عبادت، تواضع، شجاعت و تسلیم در برابر سید احمدالحسن (ع) سیرهٔ او را ساخته بود <span class="pg">ص ۱۵ و ۲۳–۳۸</span>.</b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>1. پیام تسلیت سید احمدالحسن (ع) دیدار نخست، رؤیای پدر او و رنج بازداشت‌های پیاپی را بازگو می‌کند <span class="pg">ص ۱۹–۲۲</span></p><p>2. ناظم عقیلی عبادت، تواضع، شجاعت و تسلیم او را از نزدیک روایت می‌کند <span class="pg">ص ۲۳–۳۱</span></p><p>3. واثق حسینی و حبیب سعیدی او را سدی استوار و مدیری پدرانه برای مکتب می‌دانند <span class="pg">ص ۳۱–۳۸</span></p></div><div class="meta"><span class="chip">صفحات درس: <b>۱ تا ۳۸</b></span><span class="chip">تعداد بخش‌ها: <b>5</b></span><span class="chip">کتاب: <b>پرتو‌هایی از نور عارف</b></span><span class="chip">نویسنده: <b>سید حسن حمامی</b></span></div></header><nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">1) شناسنامه و معیار سه‌واژه‌ای</a><a href="#t2">2) پیام تسلیت و دیدار نخست</a><a href="#t3">3) سیره از زبان ناظم عقیلی: حوزه و عبادت</a><a href="#t4">4) تواضع، شجاعت و تسلیم</a><a href="#t5">5) سیره از زبان واثق حسینی و حبیب سعیدی</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش 1</span><h2 class="sec-title">شناسنامه و معیار سه‌واژه‌ای</h2><span class="pages">ص ۱–۱۷</span></div><p class="lede">عابد، عارف، عالم</p><p>«پرتو‌هایی از نور عارف» گزیده‌هایی از خطبه‌های جمعه‌های مبارک سید حسن حمامی است؛ تهیه و تنظیم آن با جمعی از مؤمنان و ترجمه‌اش با گروه مترجمان انتشارات انصار امام مهدی (عج) بوده، نوبت اول آن در سال ۱۴۰۴ منتشر شده و کد کتاب ۲۳۱ است؛ نام کتاب اصلی نیز «قبسات من نور العارف» آمده است <span class="pg">ص ۱–۴</span>. فهرست کتاب از مقدمه و پیام تسلیت سید احمدالحسن (ع) به گوشه‌ای از سیرهٔ سید حسن حمامی از زبان ناظم عقیلی، واثق حسینی و حبیب سعیدی می‌رسد و سپس پرتو‌های ایمانی معنوی، بعد اعتقادی و تکلیف الهی، گزیده‌های اجتماعی، گزیده‌هایی دربارهٔ زنان، ارشادات تربیتی و گزیده‌های پایانی را در بر می‌گیرد <span class="pg">ص ۷–۱۰</span>.</p><p>مقدمه از سخن امام احمدالحسن (ع) در سوگ‌نامه آغاز می‌شود: «و سلام بر آن عابد عارف عالم، سید حسن حمامی در مقام و جایگاهی که در آن قرار دارد» و این سه واژه را معیاری برای مؤمن راستین می‌داند؛ آغاز آن بندگی خدا و کفر به طاغوت و چنگ‌زدن به عروةالوثقی است و پایانش علم، یعنی گشوده‌شدن پرده‌های دل به روی معارف تا دل خزانه‌دار علم معصوم گردد <span class="pg">ص ۱۵</span>. از همین رو او علمای خاموش بی‌عمل را نکوهش می‌کرد و همهٔ نیرو و توان خود را برای یاری دین و عطای ثمرهٔ معرفت بسیج می‌نمود، به‌طوری که تقریبا هیچ لحظه‌ای از زندگی او خالی از تبلیغ نبود: در خطبه‌های جمعه، گفت‌وگو با انصار، مکتب مبارک، خیابان عمومی، مجالس عزاداری، ادارات رسمی، میان خویشان و خانواده و حتی در بازداشت و کنار زندانبانان <span class="pg">ص ۱۵–۱۶</span>. شعار او شعار انبیا بود و مقدمه سه آیه را می‌آورد: ﴿فَاصْدَعْ بِمَا تُؤْمَرُ﴾، ﴿بَلِّغْ مَا أُنْزِلَ إِلَيْكَ مِنْ رَبِّكَ﴾ و ﴿أُبَلِّغُكُمْ رِسَالَاتِ رَبِّي وَأَنْصَحُ لَكُمْ﴾؛ و مسئولیت رساندن سیرهٔ او به نسل‌های آینده را بر دوش خواننده می‌گذارد <span class="pg">ص ۱۶</span>. مقدمه با تاریخ ۱۲/۵/۲۰۲۵ و نام شیخ باسم القلاف پایان می‌یابد <span class="pg">ص ۱۷</span>.</p><blockquote>«سید حسن حمامی فضیلتی بزرگ و عظیم دارد»<span class="src">ص ۱</span></blockquote></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش 2</span><h2 class="sec-title">پیام تسلیت و دیدار نخست</h2><span class="pages">ص ۱۹–۲۲</span></div><p class="lede">از رؤیای شارع الرسول تا بازداشت</p><p>پیام تسلیت سید احمدالحسن (ع) با آیهٔ ﴿كُلُّ نَفْسٍ ذَائِقَةُ الْمَوْتِ﴾ آغاز می‌شود و می‌گوید نخستین مرتبه‌ای که سید حسن حمامی را ملاقات کرد مدتی بعد از سال ۲۰۰۳ و پس از سقوط نظام صدام بود؛ او به خانه‌اش آمد تا ایمانش را اعلام کند، در حالی که دیگران معمولا در مکتب، در دفتر شیخ حبیب مختار، دیدار می‌کردند <span class="pg">ص ۱۹–۲۰</span>. پیش از آن، سید احمدالحسن پس از نماز صبح در سجدهٔ شکر رؤیایی دیده بود: مرحوم سید محمدعلی حمامی، از مراجع بزرگ نجف اشرف، در وسط شارع الرسول نشسته، ایمان خود را به دعوت مهدوی اعلام و مردم را دعوت می‌کرد و برای آن‌ها دلیل می‌آورد؛ و تأویل رؤیا دربارهٔ خود سید حسن بود، زیرا پس از ایمان‌آوردنش جایگاه پدرش را در این امر بر عهده گرفت <span class="pg">ص ۲۰–۲۱</span>. شیخ حازم مختار خبر آورد که سید حسن، پسر مرجع محمدعلی حمامی، به دعوت مبارک مهدوی مؤمن است و می‌خواهد دیدار کند و دیدار در خانه‌ای دیواربه‌دیوار مسجد سهله انجام شد <span class="pg">ص ۲۰</span>.</p><p>در آن دیدار سید حسن از ادله درخواست نکرد و دربارهٔ ادله سؤالی نپرسید و دربارهٔ هیچ چیزی به بحث نپرداخت، بلکه مرتب بر محمد و آل‌محمد صلوات می‌فرستاد و گفت از مدت‌ها پیش منتظر شما بودم و سپاس خدایی را که توفیق شناخت و ایمان به شما را عطا فرمود <span class="pg">ص ۲۰</span>. او پس از درگذشت پدرش دفتر او را اداره و برخی دروس حوزوی را تدریس می‌کرد و پرسید آیا دفتر و تدریس را رها کند؛ سید احمدالحسن خواست همان کار را ادامه دهد، اما باند‌های احزاب حاکم بر نجف به مکتب یورش بردند و سید حسن و مؤمنان و طلاب حاضر را بدون هیچ حقی بازداشت کردند <span class="pg">ص ۲۱</span>. پیام می‌گوید این دلاورمرد نجیب و شجاع رنج بازداشت‌های پیاپی را تحمل کرد و طغیانگران بار پیامد‌های هر سخن سید احمدالحسن و هر اعتراض او به احزاب فساد و جنایت‌پیشه در عراق را بر دوش او نهادند و او به خاطر این سخنان بسیار تحمل کرد و بسیار رنج کشید <span class="pg">ص ۲۱–۲۲</span>. پیام با خطاب «ابومرتضی» و سلام خدا بر او در روز زاده‌شدن، بازپس‌گرفته‌شدن و برانگیخته‌شدن پایان می‌یابد و تاریخ آن یکشنبه ۱/۸/۲۰۲۱ است <span class="pg">ص ۲۲</span>.</p><blockquote>«من از مدت‌ها پیش منتظر شما بودم»<span class="src">ص ۲۰</span></blockquote></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش 3</span><h2 class="sec-title">سیره از زبان ناظم عقیلی: حوزه و عبادت</h2><span class="pages">ص ۲۳–۲۷</span></div><p class="lede">مهربانی با فقرا و مداومت بر زیارت</p><p>دکتر شیخ ناظم عقیلی می‌گوید سید حسن حمامی به همراه و بعد از پدرش مرحوم سید محمدعلی حمامی در حوزهٔ علمیهٔ نجف بود و دفتر پدرش نزدیک حرم امیرالمؤمنین (ع) قرار داشت؛ نماز مغرب و عشا در سمت راست صحن حیدری مقدس به امامت او، پس از پدرش، اقامه می‌شد و سمت راست صحن تقریبا از نمازگزاران پشت سر او پر می‌شد <span class="pg">ص ۲۳</span>. او با فقرا و مسکینان بسیار مهربان بود، از خانواده‌های بی‌سرپرست و یتیمان حمایت می‌کرد و همیشه به طلاب حوزه، چه فقیر و چه کم‌درآمد، رسیدگی می‌کرد و منتظر نمی‌ماند تا بیایند و درخواست کمک کنند؛ هرگاه آن‌ها را می‌دید با اشاره دعوتشان می‌کرد نزدیک شوند و با لهجهٔ عامیانه از اوضاع و جیب و مخارج خانواده می‌پرسید و مبالغی برای بهبود معیشتشان می‌داد <span class="pg">ص ۲۳–۲۴</span>. طلاب حوزه پس از ایمان او به دعوت مبارک نیز هم‌چنان دوستش داشتند و در پیاده‌روی زیارت امیرالمؤمنین (ع) با اشتیاق همراهش می‌شدند، گویی پدر آنان بود <span class="pg">ص ۲۴</span>.</p><p>برادران مؤمن نقل می‌کنند وقتی به او گفتند می‌خواهیم با ما به جایی بیایی، گفت: ﴿إِنِّي لَأَشُمُّ رِيحَ يُوسُفَ﴾، من بوی یوسف را استشمام می‌کنم؛ و بعد گفت در برابر آینه وضو می‌گرفت که تصویر سید احمدالحسن را در آینه دید و دانست با او دیدار خواهد کرد <span class="pg">ص ۲۵</span>. در عبادت، همواره به یاد خداوند بود، بسیار بر محمد و آل‌محمد صلوات می‌فرستاد، هم‌نشین قرآن کریم بود، در همهٔ امور بسیار استخاره می‌گرفت، بر دعا‌ها به‌ویژه پس از هر نماز مداومت داشت، مراقب وقت‌های نماز بود و دائما با وضو و پاکیزگی بود؛ دل‌بستهٔ زیارت امام حسین (ع) و مجالس حسینی بود، بر زیارت عاشورا مداومت داشت و دعای «اللهم کن لولیک الحجة بن الحسن» را همواره می‌خواند و از انصار می‌خواست آن را جمعی بخوانند <span class="pg">ص ۲۵–۲۶</span>. در روز دهم محرم عمامه‌اش را برمی‌داشت و با وجود کهولت سن و بیماری‌های بسیار، در تمام یا بیشتر ساعات بازخوانی ماجرای شهادت اباعبدالله الحسین (ع) ایستاده می‌ماند و با وجود بیماری و ناتوانی جسمی بر اقامهٔ نماز جماعت و نماز جمعه و خطبهٔ جمعه پایبند بود <span class="pg">ص ۲۶</span>. سینه‌ای گشاده داشت، از هم‌نشینی با مؤمنان و گوش‌سپردن به سخنانشان و حل مشکلاتشان خسته نمی‌شد و می‌گفت وقتی در میان مؤمنان است سینه‌اش گشاده می‌شود و بیماری و دردش کاهش می‌یابد و این دارو و درمان اوست <span class="pg">ص ۲۶–۲۷</span>.</p><blockquote>«من بوی یوسف را استشمام می‌کنم»<span class="src">ص ۲۵</span></blockquote></section><section id="t4"><div class="sec-head"><span class="sec-num">بخش 4</span><h2 class="sec-title">تواضع، شجاعت و تسلیم</h2><span class="pages">ص ۲۸–۳۱</span></div><p class="lede">یک رفتار با کودک و کهنسال</p><p>تواضع او چنان بود که رفتارش با کودک و جوان و کهنسال تفاوتی نداشت؛ با کودکی دو تا پنج‌ساله همان گونه رفتار می‌کرد که با جوان، و میان طلبهٔ حوزه و بقال و کشاورز هیچ تفاوتی نمی‌گذاشت <span class="pg">ص ۲۸</span>. حدود سه روز پیش از وفاتش، در بیمارستان و در سختی‌های مرگ، از پدر و مادر و برادر راوی می‌پرسید و با آنان شوخی و ملاطفت داشت و احوالشان را جویا می‌شد، در حالی که خودش رنجور و ناتوان بود <span class="pg">ص ۲۸–۲۹</span>. کودک چهار یا پنج‌سالهٔ راوی او را «جدو»، یعنی پدربزرگ دومش، صدا می‌کرد و او با پسرش امین‌الله چنان سخن می‌گفت که گویی با خود راوی سخن می‌گوید، بدون هیچ تفاوتی؛ با کشاورز و بقال و انسان عادی غیرتحصیل‌کرده همان گونه سخن می‌گفت که با طلبهٔ حوزه و فرد دانشگاهی <span class="pg">ص ۲۹</span>.</p><p>ناظم عقیلی از سال ۲۰۱۳ به‌طور مستمر، نزدیک هشت سال، با او در مکتب مبارک همراه بود و هرگز ندید سید حسن حمامی در موقعیت ترس و تردید یا هراس قرار بگیرد؛ همه از او شجاعت و نیرو و استواری می‌گرفتند و او هرگز عقب‌نشینی نمی‌کرد مگر آن‌گاه که از او می‌خواستند و التماس می‌کردند، تا آن‌جا که موضوع را به سید احمدالحسن رساندند و ایشان فرمود به خاطر من برخی امور را برای حفظ جانت رعایت کن <span class="pg">ص ۲۹–۳۰</span>. در مناظره‌ها و گفت‌وگو‌ها و مأموریت‌ها از حمایت و دعا و تشویق او کمک می‌گرفتند؛ چهرهٔ همیشه خندانش حتی در سخت‌ترین شرایط دلگرمشان می‌کرد و می‌گفت جزاکم‌الله خیر، موفق و مسدد و مؤید باشید و پس از مناظره می‌گفت آفرین، امروز درخشیدید <span class="pg">ص ۳۰</span>. در پذیرفتن نصیحت تکبر نداشت، حتی از کودکان؛ اما دربارهٔ اطاعت از سید احمدالحسن، به‌محض آن‌که نام احمدالحسن برده می‌شد همه چیز برای او پایان می‌یافت: شنیدن و اطاعت؛ در هیچ مأموریتی برای خود رأیی قائل نبود، درنگ نمی‌کرد و نمی‌پرسید چرا یا چگونه، فقط با قوت به سوی اجرا پیش می‌رفت و دستور‌ها را دقیقا و موبه‌مو اجرا می‌کرد و در برابر سید احمدالحسن بسیار با حیا و فروتن بود <span class="pg">ص ۳۰–۳۱</span>.</p><blockquote>«به‌خاطر من، سعی کن برخی از این امور را رعایت کنی، برای حفظ جانت»<span class="src">ص ۳۰</span></blockquote></section><section id="t5"><div class="sec-head"><span class="sec-num">بخش 5</span><h2 class="sec-title">سیره از زبان واثق حسینی و حبیب سعیدی</h2><span class="pages">ص ۳۱–۳۸</span></div><p class="lede">سدی استوار و مدیری پدرانه</p><p>دکتر سید واثق حسینی او را نخست در محل امانت‌داری تلفن‌های همراه و کیف‌ها در ورودی مکتب دید؛ مدیر مکتب با چنین سادگی در محل تحویل‌گرفتن تلفن‌های همراه می‌ایستاد <span class="pg">ص ۳۱</span>. زندگی او سرشار از عبرت‌ها و آکنده از دشواری‌ها و رنج‌ها بود، زیرا در سیرهٔ انبیا و اولیا دنیا با آنان همراه نیست و دعوت‌های انبیا با کمبود مال و یار و یاری‌گر همراه بوده است؛ او به خانواده‌اش گفته بود زندگی مرفه و اثاث و لباس و خوراک و تفریح تمام شد و از این پس دوران سختی در پیش است، اما زندگی خود را وقف خدمت به سید احمدالحسن و این دعوت الهی کرده است <span class="pg">ص ۳۲</span>. او سدی استوار در این دعوت و به‌ویژه برای مکتب سید احمدالحسن (ع) بود؛ فقط نام او کافی بود تا مدافع این دعوت باشد، از خانواده‌ای نجفی و علمی بود و اسم و اعتبارش را به‌طور کامل وقف این دعوت کرد <span class="pg">ص ۳۳</span>. در مدیریت، هرگز نگفت من مدیر مکتب هستم و اطاعت از من بر شما واجب است، بلکه همیشه مشورت می‌گرفت: راهنمایی‌ام کنید، نصیحتم کنید، نظر شما چیست، شما چه می‌گویید؛ و سپس تأیید می‌کرد <span class="pg">ص ۳۳</span>.</p><p>واثق حسینی تأکید می‌کند او دلیل نخواست به این معنا نیست که بدون دلیل ایمان آورد؛ قطعا با دلیلی ایمان آورد، اما وقتی با سید احمدالحسن دیدار کرد دربارهٔ دلیل سؤال نکرد، چون عارف و عابد بود <span class="pg">ص ۳۳–۳۴</span>. معرفتش او را شایسته گرداند تا خداوند برخی امور غیبی را برایش بگشاید و در ده سال همراهی، به بسیاری از مؤمنان و مهمانان از چیز‌هایی خبر می‌داد و از امور غیبی‌ای که برای راوی رخ می‌داد یا قصد انجامشان را داشت آگاهش می‌کرد <span class="pg">ص ۳۴</span>. در عبادت بسیار اهل نماز و ذکر و قرائت قرآن بود، قرآن همیشه در جیبش روی قلبش بود و در همهٔ کار‌هایش استخاره می‌گرفت و می‌گفت نمی‌خواهم به رأی خودم عمل کنم، از خداوند سبحان می‌پرسم و به رأی خدا عمل می‌کنم <span class="pg">ص ۳۴</span>. شیخ حبیب سعیدی می‌گوید او همهٔ آن‌چه را داشت در راه قائم آل‌محمد (ع) به کار گرفت، حتی قطعه‌ای با عبارت «البیعة لله» روی لباسش نمایان بود و هر اتهامی به دعوت یا سید احمدالحسن متوجه او می‌شد؛ و او گفته بود می‌خواهند با من بر سر یاری احمدالحسن معامله کنند، پس همه چیز را فدا می‌کنم، مالم را و جایگاهم را، تا قائم یاری شود <span class="pg">ص ۳۵</span>. مدیریت او پدرانه بود، خیمه‌ای برای همه بود و خود را به زحمت می‌انداخت تا احساسات مؤمنان حتی با کمترین چیز جریحه‌دار نشود و اگر از حل قطعی مأموریتی ناتوان می‌ماند آن را با دعا درمان می‌کرد <span class="pg">ص ۳۶</span>. در کارزار‌های تبلیغی با همان لباس حوزوی پیش‌قدم و در صف مقدم حاضر می‌شد و با صدای بلند ندا سر می‌داد و در کارزار ناصریه، وقتی سید احمدالحسن (ع) صدای او را شنید شروع به گریه کرد <span class="pg">ص ۳۶</span>. تواضعش چنان بود که همیشه می‌گفت من می‌روم، من می‌روم، حتی اگر دیگری مقصر بود یا به او بدی کرده بود؛ و در بخشش، نخست هرچه خودش داشت می‌داد و سپس از برادران انصار می‌پرسید شما چه دارید و می‌گفت بدهید، خداوند عوض‌تان می‌دهد <span class="pg">ص ۳۷</span>. پایان این بخش حدیث شکاف اسلام با رفتن مؤمن عالم و سخن سید احمدالحسن را می‌آورد که انصار مانند اعضای بدن هستند و هیچ عضوی جای نقش عضو دیگر را پر نمی‌کند <span class="pg">ص ۳۷–۳۸</span>.</p><blockquote>«انصار مانند اعضای بدن هستند»<span class="src">ص ۳۸</span></blockquote></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیز‌هایی که باید بماند</h3><ol><li>کتاب گزیدهٔ خطبه‌های جمعهٔ سید حسن حمامی است، تهیه و تنظیم جمعی از مؤمنان و ترجمهٔ گروه مترجمان، نوبت اول ۱۴۰۴ و کد ۲۳۱ <span class="pg">ص ۱–۴</span>.</li><li>معیار مقدمه سه واژهٔ عابد عارف عالم است و تبلیغ او در هیچ لحظه‌ای از زندگی‌اش خالی نبود <span class="pg">ص ۱۵–۱۶</span>.</li><li>دیدار نخست پس از سال ۲۰۰۳ و رؤیای شارع الرسول و بازداشت‌های پیاپی در پیام تسلیت آمده است <span class="pg">ص ۱۹–۲۲</span>.</li><li>عبادت، تواضع، شجاعت و تسلیم او را ناظم عقیلی از نزدیک روایت کرده است <span class="pg">ص ۲۳–۳۱</span>.</li><li>واثق حسینی و حبیب سعیدی او را سدی استوار، مدیری پدرانه و مردی بی‌جایگزین می‌دانند <span class="pg">ص ۳۱–۳۸</span>.</li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p><div class="quiz" id="quizBox"><div class="q" data-right="1"><p class="qt">1. کد کتاب «پرتو‌هایی از نور عارف» چیست؟</p><div class="opts"><button type="button" class="opt">۱۰۵</button><button type="button" class="opt">۲۳۱</button><button type="button" class="opt">۱۴۲</button><button type="button" class="opt">۱۰۶</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">2. سه واژهٔ معیار در مقدمه چیست؟</p><div class="opts"><button type="button" class="opt">عالم عابد زاهد</button><button type="button" class="opt">عابد عارف عالم</button><button type="button" class="opt">شجاع متواضع عابد</button><button type="button" class="opt">عارف عالم شجاع</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">3. دیدار نخست سید حسن حمامی با سید احمدالحسن (ع) کی بود؟</p><div class="opts"><button type="button" class="opt">پیش از سال ۲۰۰۳</button><button type="button" class="opt">مدتی بعد از سال ۲۰۰۳</button><button type="button" class="opt">سال ۲۰۱۳</button><button type="button" class="opt">سال ۲۰۱۹</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">4. او در برابر آینه هنگام وضو چه دید؟</p><div class="opts"><button type="button" class="opt">تصویر پدرش</button><button type="button" class="opt">تصویر سید احمدالحسن</button><button type="button" class="opt">تصویر مسجد سهله</button><button type="button" class="opt">تصویر شارع الرسول</button></div><p class="fb"></p></div><div class="q" data-right="2"><p class="qt">5. به گفتهٔ واثق حسینی، او در مدیریت مکتب چه می‌گفت؟</p><div class="opts"><button type="button" class="opt">اطاعت از من واجب است</button><button type="button" class="opt">من مسئول این‌جا هستم</button><button type="button" class="opt">شما چه می‌گویید؟</button><button type="button" class="opt">حرف من باید نافذ باشد</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۱۵</span><b>عابد عارف عالم</b><p>سه واژهٔ توصیف سید حسن حمامی در سوگ‌نامهٔ سید احمدالحسن (ع) و معیار مؤمن راستین در مقدمه.</p></div><div class="term"><span class="p">ص ۱۵</span><b>عروةالوثقی</b><p>رشتهٔ استوار در آیهٔ بقره ۲۵۶ که با کفر به طاغوت و ایمان به خدا به دست می‌آید.</p></div><div class="term"><span class="p">ص ۲۰</span><b>شارع الرسول</b><p>خیابان معروفی در نجف که در رؤیای سید احمدالحسن، سید محمدعلی حمامی در وسط آن نشسته بود.</p></div><div class="term"><span class="p">ص ۲۲</span><b>ابومرتضی</b><p>خطاب سید احمدالحسن (ع) به سید حسن حمامی در پایان پیام تسلیت.</p></div><div class="term"><span class="p">ص ۲۹</span><b>جدو</b><p>نام کودک راوی برای سید حسن حمامی، به معنای پدربزرگ دومش.</p></div><div class="term"><span class="p">ص ۳۱</span><b>ایام‌الله</b><p>روز‌های خدا؛ سید حسن حمامی انسان را به یاد آن می‌انداخت.</p></div><div class="term"><span class="p">ص ۳۵</span><b>البیعة لله</b><p>عبارت روی قطعه‌ای بر لباس سید حسن حمامی، نشانهٔ اعلام یاری قائم آل‌محمد (ع).</p></div><div class="term"><span class="p">ص ۳۸</span><b>اعضای بدن</b><p>تشبیه انصار در سخن سید احمدالحسن؛ هیچ عضوی جای نقش عضو دیگر را پر نمی‌کند.</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «پرتو‌هایی از نور عارف» نوشتهٔ سید حسن حمامی، گزیده‌هایی از خطبه‌های جمعه‌های مبارک سید حسن حمامی، تهیه و تنظیم جمعی از مؤمنان، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (عج)، نوبت اول ۱۴۰۴، کد کتاب ۲۳۱، ۷۰ صفحه؛ صفحات این درس: ۱ تا ۳۸.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پاورقی‌های مهم کتاب در متن گنجانده شده است.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script>
+<script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>

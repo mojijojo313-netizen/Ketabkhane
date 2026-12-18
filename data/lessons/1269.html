@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>عواملی که باعث پیدایش زبان بشری و تمایز دانش بشری شدند — بخش 3: پینکر، تکامل بیولوژیکی و نئاندرتال</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">عواملی که باعث پیدایش زبان بشری و تمایز دانش بشری شدند · عباس کاظم طاهر الغرابی</span><h1>عواملی که باعث پیدایش زبان بشری و تمایز دانش بشری شدند — بخش 3: پینکر، تکامل بیولوژیکی و نئاندرتال</h1><p class="bookline">تدریس کتاب <b>«عواملی که باعث پیدایش زبان بشری و تمایز دانش بشری شدند»</b> نوشتهٔ <b>عباس کاظم طاهر الغرابی</b>، پایان‌نامهٔ دکتری علوم دینی و زبان‌شناسی، دانشکدهٔ عالی پژوهش‌های دینی و زبان‌شناسی نجف اشرف، زیر نظر دکتر زکی سعدون عبید الصبیح، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، نوبت اول ۱۴۰۰، کتاب اصلی ۲۰۱۹/۱۴۴۰، پایان‌نامهٔ علمی شمارهٔ ۱۴</p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>دیدگاه دوم زبان را غریزهٔ تکامل‌یافته با انتخاب طبیعی می‌داند و بدن انسان با مغز بزرگ، مراکز زبان، تنفس کنترل‌شده و حنجرهٔ پایین‌آمده آمادهٔ سخن شد، اما ساختار بیولوژیکی به‌تنهایی برای زبان کافی نیست <span class="pg">ص ۶۷–۹۴</span>.</b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>1. استیون پینکر زبان را غریزه‌ای در ساختار ژنتیکی مغز می‌داند که با انتخاب طبیعی داروینی تکامل یافته است <span class="pg">ص ۵۰ و ۶۷–۷۲</span></p><p>2. افزایش حجم مغز تا ۱۴۰۰ میلی‌لیتر و تشکیل مراکز بروکا و ورنیکه و تخصص دو نیمکره، ابزار هوشمندی را ساخت <span class="pg">ص ۷۴–۸۲</span></p><p>3. نئاندرتال با مغز بزرگ‌تر و دستگاه صوتی، سخنگوی چون ما نشد؛ پس بدن شرط لازم است، نه کافی <span class="pg">ص ۹۲–۹۴</span></p></div><div class="meta"><span class="chip">صفحات درس: <b>۶۷ تا ۹۴</b></span><span class="chip">تعداد بخش‌ها: <b>6</b></span><span class="chip">کتاب: <b>عواملی که باعث پیدایش زبان بشری و تمایز دانش بشری شدند</b></span><span class="chip">نویسنده: <b>عباس کاظم طاهر الغرابی</b></span></div></header><nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">1) دیدگاه دوم: پینکر و انتخاب طبیعی</a><a href="#t2">2) افزایش حجم مغز و مراکز زبان</a><a href="#t3">3) دو نیمکره، تنفس و حنجره</a><a href="#t4">4) دستگاه عصبی و دستگاه گفتار</a><a href="#t5">5) آیا نئاندرتال‌ها سخن می‌گفتند؟</a><a href="#t6">6) مدل‌های فسیلی و حدود دانسته‌های بدن</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش 1</span><h2 class="sec-title">دیدگاه دوم: پینکر و انتخاب طبیعی</h2><span class="pages">ص ۶۷–۷۲</span></div><p class="lede">غریزه‌ای در چهارچوب داروین</p><p>دیدگاه دوم در غریزی‌بودن زبان انسانی با دیدگاه اول تفاوت چندانی ندارد، اما در چگونگی ارتباط این غریزه با انتخاب طبیعی از آن جدا می‌شود و در رأس آن استیون پینکر، استاد زبان‌شناسی دانشگاه هاروارد، قرار دارد <span class="pg">ص ۶۷</span>. به نظر پینکر زبان و شناخت انسانی غریزه‌ای است که انسان به‌واسطهٔ ساختاری ژنتیکی در مغز، که در ضمن سازوکار انتخاب طبیعی داروینی تکامل یافته، با آن سخن می‌گوید <span class="pg">ص ۵۰</span>. کتاب از زبان منتقدان می‌پرسد اگر برای گونه‌های زیستی دیگر با شرایط فیزیکی متفاوت نتوان جایگزینی حدس زد، سخن‌گفتن از تکامل توانایی زبانی بیرون از موضوع قرار می‌گیرد <span class="pg">ص ۶۸</span>. پینکر تلاش می‌کند انتخاب طبیعی را یگانه مسئول به‌وجودآمدن ما معرفی کند، بی‌آن‌که مقدمات و توضیحی ارائه دهد <span class="pg">ص ۶۹</span>.</p><p>نویسنده با مثال چشم استدلال می‌کند: اگر هدف دیدن در ذهن آفریننده نبوده، در ذهن چه کسی بوده و مادهٔ حیاتی چشم چگونه با هدف دیدن روی هم سوار شده است <span class="pg">ص ۷۰</span>. او یادآور می‌شود دیدگاه چامسکی تازه نیست و آلفرد والاس نیز گفته بود انتخاب طبیعی زبان و ماهیت فکری و اخلاقی انسان را توضیح نمی‌دهد <span class="pg">ص ۷۱</span>. در جمع‌بندی فصل دوم، استعداد زبان انسانی بدون مسیر تکاملی در دیگر پیشینیان ما غیر از هوموساپینس در ما پدیدار شد و باورمندان به انتخاب طبیعی از این اصل ثابت شروع می‌کنند که انتخاب طبیعی مسئول تکامل ساختار بیولوژیکی ماست <span class="pg">ص ۷۲</span>. کتاب این اختلاف را باز می‌گذارد تا فصل سوم خود بدن را بررسی کند: کدام عناصر بیولوژیکی برای زبان لازم بود و آیا همان‌ها کافی هم بود؟</p><blockquote>«زبان و شناخت انسانی، غریزه‌ای است که انسان به‌واسطهٔ ساختاری ژنتیکی در مغز انسانی»<span class="src">ص ۵۰</span></blockquote></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش 2</span><h2 class="sec-title">افزایش حجم مغز و مراکز زبان</h2><span class="pages">ص ۷۳–۷۹</span></div><p class="lede">ابزار هوشمندی و بروکا و ورنیکه</p><p>فصل سوم تکامل بیولوژیکی بدن و اندام‌های گفتاری را بررسی می‌کند و می‌گوید تکامل زبان به جنبه‌های بیولوژیکی، غریزی و روانی بازمی‌گردد و این فصل فقط جنبهٔ بیولوژیکی را می‌کاود <span class="pg">ص ۷۳</span>. افزایش حجم مغز مهم‌ترین حلقهٔ تکامل توانایی شناختی و ساختن بدنی است که بتواند زبان داشته باشد و برای بزرگ‌شدن حجم مغز تا ۱۴۰۰ میلی‌لیتر جهش‌های ژنتیکی بسیاری رخ داده است <span class="pg">ص ۷۴</span>. مغز با آن‌که ۲ درصد وزن بدن است، ۲۰ تا ۳۰ درصد قند و اکسیژن روزانهٔ بدن را مصرف می‌کند؛ پس انسان باید توانایی فراهم‌کردن غذای کافی و باکیفیت برای چنین مغزی را داشته باشد <span class="pg">ص ۷۵</span>. اگر مغز جنین در رحم تا حجم مناسب بزرگ می‌شد، زایمان طبیعی به‌سبب بزرگی سر ناممکن بود؛ جهشی که ادامهٔ رشد مغز را به پس از تولد موکول کرد، ولادت را آسان و دورهٔ بارداری را کوتاه‌تر کرد <span class="pg">ص ۷۶</span>.</p><p>مراکز زبان در قشر مخ، مناطق بروکا و ورنیکه‌اند که با ارتباطات عصبی به هم پیوسته‌اند؛ ناحیهٔ بروکا مسئول زبان و ناحیهٔ ورنیکه به فهم اختصاص دارد <span class="pg">ص ۷۷</span>. مایکل کوربالیس در فرضیهٔ «در ابتدا حرکت بود» گفت نخست زبان اشاره وجود داشت و سپس با ایجاد مراکز گفتار در مغز به زبان تکامل یافت <span class="pg">ص ۷۸</span>. افتخار شناختن نواحی تخصصی گفتار از آن دو پزشک اروپایی است و کارل ورنیکه ده سال پس از کشف بروکا منطقهٔ دیگری در بخش پشتی لوب گیجگاهی چپ یافت که آسیبش سخن را بی‌معنی و بی‌ربط می‌کند، نه ناتوان از گفتار <span class="pg">ص ۷۹</span>. کتاب تأکید می‌کند مسئله فقط بزرگی مغز نیست؛ سازمان‌یافتگی مراکز و ارتباط آن‌ها زبان را ممکن کرد.</p><blockquote>«تکامل مغز، مهم‌ترین حلقه را در تکامل توانایی شناختی در انسان»<span class="src">ص ۷۴</span></blockquote></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش 3</span><h2 class="sec-title">دو نیمکره، تنفس و حنجره</h2><span class="pages">ص ۷۹–۸۷</span></div><p class="lede">ب‌هایی که بدن برای سخن گفتن پرداخت</p><p>تخصصی‌شدن عملکرد دو نیمهٔ مغز و تمرکز کنترل زبان در نیمهٔ چپ، گونهٔ ما را متمایز کرد؛ بدن‌های ما آن‌گونه که از بیرون به نظر می‌رسد متقارن نیست و ترکیب و وظیفهٔ دو نیمهٔ مغز متفاوت است و اگر این اختلاف نبود نمی‌توانستیم سخن بگوییم <span class="pg">ص ۸۰</span>. مایکل گازانیگا، استاد علوم اعصاب دارتموث، پنجاه سال روی افرادی پژوهش کرد که دو لوب مغزشان به‌سبب بیماری جدا شده بود و ارتباط دو نیمکره و نقش آن در زبان را نشان داد <span class="pg">ص ۸۱</span>. تخصص دو نیمکره و مراکز زبان و اتصال عصبی آن‌ها هوموساپینس را قادر به سخن‌گفتن کرد، هرچند مشکلاتی نیز به همراه آورد <span class="pg">ص ۸۲</span>. در کنار مغز، کنترل تنفس لازم بود: سرعت تنفس با کار و خواب و سن تغییر می‌کند و ریه‌ها هنگام دم هوا را ذخیره می‌کنند تا در تبادل اکسیژن با خون به کار رود <span class="pg">ص ۸۳</span>.</p><p>کنترل پیچیدهٔ تنفس برای گفتار، علاوه بر عضلات دستگاه تنفسی به عضلات سینه و شکم نیاز دارد و نقش دستگاه تنفسی در سخن‌گفتن در فشار هم‌زمان دیافراگم و قفسهٔ سینه بر هر دو ریه نمود دارد <span class="pg">ص ۸۴</span>. پس از راست‌قامت‌شدن، سوراخ بزرگ پس‌سری به پایین جمجمه منتقل شد و جمجمه متمایل گشت و مسیر حنجره و حفرهٔ حلقی دگرگون شد <span class="pg">ص ۸۵</span>. پایین‌آمدن حنجره جهشی ژنتیکی است که برای بقا مناسب نبود، زیرا انسان را در معرض خفگی از ورود غذا یا آب به مجرای تنفسی و مرگ ناگهانی قرار می‌دهد؛ کتاب در این‌جا سخن امام علی بن ابی‌طالب (ع) دربارهٔ آسیب‌پذیری انسان را می‌آورد <span class="pg">ص ۸۶</span>. دهان و فک ما در مقایسه با دیگر پستانداران کوتاه‌تر است و مساحت دندان‌ها در ما از نئاندرتال بسیار کمتر است و همین کمبود جا برای دندان عقل را در گونهٔ ما پدید آورد <span class="pg">ص ۸۷</span>.</p><blockquote>«ناحیهٔ بروکا مسئول زبان است و ناحیهٔ ورنیکه، به فهم اختصاص دارد»<span class="src">ص ۷۷</span></blockquote></section><section id="t4"><div class="sec-head"><span class="sec-num">بخش 4</span><h2 class="sec-title">دستگاه عصبی و دستگاه گفتار</h2><span class="pages">ص ۸۸–۹۰</span></div><p class="lede">هماهنگی مغز، دست، صورت و لحن</p><p>تکامل مغز، فراهم‌آمدن توانایی استفاده از مغز توسعه‌یافته در بدن را لازم می‌گرداند و این خود به دستگاه ارتباطی میان مغز و اندام‌های جسم نیاز دارد؛ همان دستگاه عصبی که دستور‌های مغز را به هرجا از بدن که لازم باشد می‌رساند <span class="pg">ص ۸۸</span>. حرکت هم‌زمان دست‌ها با گفتار معنی کلام را روشن و فهمیدن را هماهنگ با خروج لفظ‌ها و عضلات صورت و واکنش‌هایی که معنای عمیق‌تری به واژه‌ها می‌دهد آسان می‌کند و لحن صدا نیز معنای مشخصی را القا می‌کند؛ مدیریت این فرایند‌ها برای درک و فهم لازم است <span class="pg">ص ۸۹</span>. کتاب می‌گوید اشکالی ندارد این اعضا را اندام‌های دستگاه گفتار بنامیم، هرچند کارکردشان منحصر به گفتار نیست؛ از جملهٔ آن‌ها حنجره، دستگاه تنفسی، مغز و دستگاه عصبی و حفرهٔ دهانی است <span class="pg">ص ۹۰</span>.</p><p>پرسش بعدی فصل این است که آیا انسان به‌محض کامل‌شدن ساختار بیولوژیکی‌اش سخن گفت <span class="pg">ص ۹۰</span>. هیچ اثری وجود ندارد که از روی آن بتوان مستقیم بر تکامل ساختار ارگانیک گونهٔ خودمان استدلال کرد و پژوهشگران مدل‌های ترکیبی ساخته‌اند تا شکل دستگاه صوتی انسان باستان را از بقایای فسیل‌ها شبیه‌سازی کنند؛ از حجم جمجمه و جایگاه مغز به حجم مغز می‌رسند و از شکل سطح داخلی جمجمه سازمان مغز را حدس می‌زنند <span class="pg">ص ۹۱</span>. پس تاریخ آماده‌شدن بدن تقریبی است و از فسیل، صدا و زبان مستقیم به دست نمی‌آید. همین خلأ، نمونهٔ نئاندرتال را به آزمون اصلی فصل بدل می‌کند: بدنی تقریباً آماده، اما آیا زبان هم بود؟</p><blockquote>«حرکتِ هم‌زمان دست‌ها با گفتار، معنی کلام را روشن»<span class="src">ص ۸۹</span></blockquote></section><section id="t5"><div class="sec-head"><span class="sec-num">بخش 5</span><h2 class="sec-title">آیا نئاندرتال‌ها سخن می‌گفتند؟</h2><span class="pages">ص ۹۲–۹۴</span></div><p class="lede">بدن آماده، نفس غایب</p><p>تحقیقات روی فسیل‌های نئاندرتال‌ها ثابت کرده است آنان مغزی بزرگ‌تر از مغز فعلی انسان داشتند و میانگین حجم مغزشان تقریباً ۱۵۰۰ میلی‌لیتر بود، در حالی که حجم مغز انسان فعلی ۱۴۰۰ میلی‌لیتر است، و از دستگاه صوتی برخوردار بودند <span class="pg">ص ۹۲</span>. با این همه، نکتهٔ مهم در بررسی پیدایش زبان این است که نئاندرتال‌ها از نظر بیولوژیکی تا حد بسیار زیادی با هوموساپینس مطابقت داشتند، ولی تفاوت ریشه‌ای میان گونهٔ ما و نئاندرتال وجود داشت: همان نفس انسانی که گونهٔ ما با آن منحصربه‌فرد و نامیده می‌شود <span class="pg">ص ۹۳</span>. یعنی اگر زبان فقط محصول حجم مغز و حنجره بود، نئاندرتال باید سخنگوتر از ما می‌بود، حال آن‌که دانشمندان زبان‌شناس از توانایی زبان او اطمینان ندارند.</p><p>کتاب نتیجه می‌گیرد نئاندرتال زمانی کافی برای داشتن زبان برخوردار بوده، با این حال ساختار بیولوژیکی، با این‌که عامل اساسی است، به‌تنهایی برای این‌که انسان زبان داشته باشد کافی نیست <span class="pg">ص ۹۴</span>. این نتیجه پل فصل سوم به چهارم است: بدن ظرف و ابزار است، اما عامل تمایز شناختی و زبانی بیرون از صرف بدن قرار دارد. از این‌جا کتاب به غریزهٔ انسانی، کودک، زبان‌های تازه و سرانجام نفس انسانی می‌پردازد تا نشان دهد آن عامل گمشده چیست و چگونه در جامعه و تاریخ اثر گذاشته است.</p><blockquote>«آن‌ها مغزی بزرگ‌تر از مغز فعلی انسان داشته‌اند»<span class="src">ص ۹۲</span></blockquote></section><section id="t6"><div class="sec-head"><span class="sec-num">بخش 6</span><h2 class="sec-title">مدل‌های فسیلی و حدود دانسته‌های بدن</h2><span class="pages">ص ۹۰–۹۲</span></div><p class="lede">از جمجمه تا دستگاه صوتی بازسازی‌شده</p><p>پرسش «آیا انسان به‌محض کامل‌شدن ساختار بیولوژیکی‌اش سخن گفت» پاسخ مستقیم فسیلی ندارد، زیرا هیچ اثری وجود ندارد که از روی آن بتوان بر تکامل ساختار ارگانیک گونهٔ خودمان استدلال کرد و پژوهشگران مدل‌های ترکیبی ساخته‌اند تا شکل دستگاه صوتی انسان باستان را از بقایای فسیل‌ها شبیه‌سازی کنند <span class="pg">ص ۹۰–۹۱</span>. از حجم جمجمه و جایگاه مغز در آن می‌توان به حجم مغز رسید و از شکل سطح داخلی جمجمه سازمان و تخصص نواحی مغز را حدس زد، اما صدا، واژه و دستور در سنگ نمی‌ماند <span class="pg">ص ۹۱</span>. ازاین‌رو تاریخ آماده‌شدن بدن، تاریخ امکان سخن است نه تاریخ خود سخن و میان این دو می‌تواند فاصله‌ای طولانی باشد که فقط با عامل دیگری پر می‌شود.</p><p>همین احتیاط روش‌شناختی ارزش نمونهٔ نئاندرتال را بالا می‌برد: مغز تقریباً ۱۵۰۰ میلی‌لیتری و دستگاه صوتی او ثابت است، اما زبانش ثابت نیست <span class="pg">ص ۹۲</span>. اگر بدن کافی بود، دست‌کم نشانه‌های فرهنگ نمادین و دانش انباشته چون هوموساپینس می‌ماند. کتاب از این سکوت فسیلی نتیجهٔ قطعی تاریخی نمی‌گیرد، بلکه آن را شاهدی بر ناکافی‌بودن بدن می‌شمارد و در کنار نمونه‌های زندهٔ کودک و زبان تازه و جامعه‌های منزوی می‌نشاند <span class="pg">ص ۹۳–۹۴</span>. قوت استدلال کتاب در هم‌نشینی همین سه دسته شاهد است: بدن آماده، غریزهٔ کودک و تاریخ تمدن.</p><blockquote>«هیچ اثری وجود ندارد»<span class="src">ص ۹۱</span></blockquote></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیز‌هایی که باید بماند</h3><ol><li>پینکر زبان را غریزهٔ ژنتیکی تکامل‌یافته با انتخاب طبیعی می‌داند <span class="pg">ص ۵۰ و ۶۷</span>.</li><li>مغز ۱۴۰۰ میلی‌لیتری و مراکز بروکا و ورنیکه ابزار هوشمندی را ساخت <span class="pg">ص ۷۴–۷۷</span>.</li><li>تخصص دو نیمکره، کنترل تنفس و حنجرهٔ پایین‌آمده سخن را ممکن و بدن را آسیب‌پذیر کرد <span class="pg">ص ۸۰–۸۷</span>.</li><li>دستگاه عصبی و هماهنگی دست و صورت و لحن، دستگاه گفتار را کامل می‌کند <span class="pg">ص ۸۸–۹۰</span>.</li><li>نئاندرتال با مغز ۱۵۰۰ میلی‌لیتری سخنگوی چون ما نشد؛ بدن لازم است، کافی نیست <span class="pg">ص ۹۲–۹۴</span>.</li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p><div class="quiz" id="quizBox"><div class="q" data-right="1"><p class="qt">1. در رأس دیدگاه دوم چه کسی است؟</p><div class="opts"><button type="button" class="opt">چامسکی</button><button type="button" class="opt">استیون پینکر</button><button type="button" class="opt">بیکرتون</button><button type="button" class="opt">مولر</button></div><p class="fb"></p></div><div class="q" data-right="2"><p class="qt">2. حجم مغز انسان فعلی در کتاب چقدر است؟</p><div class="opts"><button type="button" class="opt">۹۰۰ میلی‌لیتر</button><button type="button" class="opt">۱۲۰۰ میلی‌لیتر</button><button type="button" class="opt">۱۴۰۰ میلی‌لیتر</button><button type="button" class="opt">۱۸۰۰ میلی‌لیتر</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">3. ناحیهٔ ورنیکه به چه اختصاص دارد؟</p><div class="opts"><button type="button" class="opt">فهم</button><button type="button" class="opt">تنفس</button><button type="button" class="opt">بینایی</button><button type="button" class="opt">حرکت دست</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">4. پایین‌آمدن حنجره چه خطری آورد؟</p><div class="opts"><button type="button" class="opt">نابینایی</button><button type="button" class="opt">خفگی از ورود غذا یا آب به مجرای تنفسی</button><button type="button" class="opt">از دست‌دادن شنوایی</button><button type="button" class="opt">کوتاهی عمر دندان</button></div><p class="fb"></p></div><div class="q" data-right="2"><p class="qt">5. نتیجهٔ فصل دربارهٔ نئاندرتال چیست؟</p><div class="opts"><button type="button" class="opt">مغز نداشت</button><button type="button" class="opt">حتماً شاعر بود</button><button type="button" class="opt">بدن آماده به‌تنهایی برای زبان کافی نیست</button><button type="button" class="opt">زبان اشارهٔ کامل داشت</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۷۷</span><b>بروکا</b><p>ناحیهٔ مغز مسئول زبان</p></div><div class="term"><span class="p">ص ۷۷</span><b>ورنیکه</b><p>ناحیهٔ مغز اختصاص‌یافته به فهم</p></div><div class="term"><span class="p">ص ۷۴</span><b>ابزار هوشمندی</b><p>مغز توسعه‌یافته و دستگاه عصبی انسان</p></div><div class="term"><span class="p">ص ۸۵</span><b>حنجره</b><p>اندام صوتی پایین‌آمده در انسان برای تولید صدا</p></div><div class="term"><span class="p">ص ۸۵</span><b>فورامن مگنوم</b><p>سوراخ بزرگ پس‌سری جمجمه</p></div><div class="term"><span class="p">ص ۹۲</span><b>نئاندرتال</b><p>گونهٔ پیشین با مغز تقریباً ۱۵۰۰ میلی‌لیتر</p></div><div class="term"><span class="p">ص ۹۳</span><b>هوموساپینس</b><p>گونهٔ انسانی ما با نفس انسانی</p></div><div class="term"><span class="p">ص ۹۰</span><b>دستگاه گفتار</b><p>مغز، اعصاب، تنفس، حنجره و حفرهٔ دهانی</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «عواملی که باعث پیدایش زبان بشری و تمایز دانش بشری شدند» نوشتهٔ عباس کاظم طاهر الغرابی، پایان‌نامهٔ دکتری علوم دینی و زبان‌شناسی، دانشکدهٔ عالی پژوهش‌های دینی و زبان‌شناسی نجف اشرف، زیر نظر دکتر زکی سعدون عبید الصبیح، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، نوبت اول ۱۴۰۰، کتاب اصلی ۲۰۱۹/۱۴۴۰، پایان‌نامهٔ علمی شمارهٔ ۱۴، ۱۸۹ صفحه؛ صفحات این درس: ۶۷ تا ۹۴.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پاورقی‌های مهم کتاب در متن گنجانده شده است.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script>
+<script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>

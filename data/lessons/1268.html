@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>عواملی که باعث پیدایش زبان بشری و تمایز دانش بشری شدند — بخش 2: از دینگ‌دانگ تا چامسکی و بیکرتون</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">عواملی که باعث پیدایش زبان بشری و تمایز دانش بشری شدند · عباس کاظم طاهر الغرابی</span><h1>عواملی که باعث پیدایش زبان بشری و تمایز دانش بشری شدند — بخش 2: از دینگ‌دانگ تا چامسکی و بیکرتون</h1><p class="bookline">تدریس کتاب <b>«عواملی که باعث پیدایش زبان بشری و تمایز دانش بشری شدند»</b> نوشتهٔ <b>عباس کاظم طاهر الغرابی</b>، پایان‌نامهٔ دکتری علوم دینی و زبان‌شناسی، دانشکدهٔ عالی پژوهش‌های دینی و زبان‌شناسی نجف اشرف، زیر نظر دکتر زکی سعدون عبید الصبیح، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، نوبت اول ۱۴۰۰، کتاب اصلی ۲۰۱۹/۱۴۴۰، پایان‌نامهٔ علمی شمارهٔ ۱۴</p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>نظریه‌های اخیر از تقلید صدا و آواز فردی آغاز شد، رفتارگرایان زبان را آموختهٔ محیط دانستند، اما چامسکی و بیکرتون نشان دادند کودک با استعداد ذاتی و برنامهٔ بیولوژیکی زبان می‌سازد <span class="pg">ص ۳۴–۶۶</span>.</b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>1. ماکس مولر و اتو یسپرسن خاستگاه زبان را در صدا و عبارت‌های آوازی جستند، اما به رشد توانایی شناختی و اندام‌های بدن نپرداختند <span class="pg">ص ۳۴–۳۷</span></p><p>2. مکتب رفتارگرا شناخت زبانی را به احساس، محیط، تکرار و پاداش فروکاست <span class="pg">ص ۳۷–۴۲</span></p><p>3. چامسکی دستور زبان تولیدی و استعداد ذاتی را مطرح کرد و بیکرتون از کریول هاوایی «برنامهٔ بیولوژیکی» را نتیجه گرفت <span class="pg">ص ۴۲–۶۶</span></p></div><div class="meta"><span class="chip">صفحات درس: <b>۳۴ تا ۶۶</b></span><span class="chip">تعداد بخش‌ها: <b>6</b></span><span class="chip">کتاب: <b>عواملی که باعث پیدایش زبان بشری و تمایز دانش بشری شدند</b></span><span class="chip">نویسنده: <b>عباس کاظم طاهر الغرابی</b></span></div></header><nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">1) ماکس مولر و اتو یسپرسن</a><a href="#t2">2) روان‌شناسی و مکتب رفتارگرا</a><a href="#t3">3) چامسکی و دستور زبان تولیدی</a><a href="#t4">4) دو دیدگاه غالب و چامسکیِ یکباره</a><a href="#t5">5) بیکرتون و برنامهٔ بیولوژیکی</a><a href="#t6">6) عوامل سه‌گانهٔ چامسکی و منتقدانش</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش 1</span><h2 class="sec-title">ماکس مولر و اتو یسپرسن</h2><span class="pages">ص ۳۴–۳۷</span></div><p class="lede">نظریه‌های صدا و آواز، بدون بدن و شناخت</p><p>نظریه‌های زبان‌شناختی چند قرن گذشته از امکانات علمی و فناوری امروز برخوردار نبود و برخی پژوهشگران کوشیدند با ایجاد حلقهٔ ارتباطی میان زبان‌های موجود جهان به اصل و خاستگاه زبان برسند <span class="pg">ص ۳۴</span>. ماکس مولر در نظریهٔ «دینگ دانگ» به معانی مشترک صدا‌ها در میان زبان‌های جهان و ریشه‌های کلمات پرداخت تا به نخستین زبان گونهٔ انسانی برسد؛ کتاب می‌گوید پژوهش‌های او دستاوردی علمی در خصوص پیدایش و تکامل زبان به بار نیاورد <span class="pg">ص ۳۴–۳۵</span>. اتو یسپرسن زبان را سرچشمه‌گرفته از عبارت‌های آواز‌های فردی دانست؛ در این نگاه، تعامل نسل‌ها با حادثه‌های جدید از آن عبارت‌ها عبارت‌های تازه می‌سازد و نام مناسبت یا رویداد از آن‌ها اشتقاق می‌یابد، بدون توافق عمدی یا مبنای سازمانی برای به‌کاربردن نام‌ها <span class="pg">ص ۳۵–۳۶</span>.</p><p>نقد کتاب بر این نظریه‌ها آن است که فقط دربارهٔ اصل و ریشهٔ اشتقاق لفظ‌ها نظریه‌پردازی کردند و برای رشد توانایی شناختی یا زبانی گونهٔ انسانی اهمیتی قائل نشدند؛ همچنین نقش عملکرد اندام‌های بیولوژیکی و چگونگی تکامل و متفاوت‌شدن این ساختمان از اصل و ریشه‌ای که از آن منشعب شده‌ایم تا از دیگر گونه‌ها متمایز شویم، در آن‌ها جایی نداشت <span class="pg">ص ۳۷</span>. از این‌جا رویکرد معاصر آغاز می‌شود: تحقیقات زبان‌شناسی دهه‌های اخیر، با سیر تکاملی انسان و بررسی بقایای انسان‌های باستانی و پژوهش روی کودکان و زبان‌های تازه، مسیر دیگری گشود <span class="pg">ص ۳۷–۳۸</span>. یعنی پرسش از «نخستین واژه چه بود» به «بدن و ذهن انسان چگونه آمادهٔ زبان شد» منتقل شد.</p><blockquote>«نظریه‌های زبان‌شناختی که طی چند قرن گذشته طرح شده‌اند از امکانات علمی و فناوری که در زمان حاضر داریم برخوردار نبودند»<span class="src">ص ۳۴</span></blockquote></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش 2</span><h2 class="sec-title">روان‌شناسی و مکتب رفتارگرا</h2><span class="pages">ص ۳۷–۴۲</span></div><p class="lede">زبان به‌مثابه پاسخ آموخته به محیط</p><p>رویکرد معاصر نخست در روان‌شناسی و رفتارگرایی شکل گرفت. «مکتب رفتارگرا» علیه روان‌شناسی سنتی جبهه گرفت و بازگرداندن شناخت زبانی به غریزه یا ذهن یا درون را رد کرد و شناخت را به احساس، محیط و صرفاً تأثیرگذاری بر اساس رویکرد تجربی مرتبط نمود؛ اصطلاح‌هایی چون غریزه، ذهن و روان در این مکتب کنار گذاشته شد <span class="pg">ص ۳۹</span>. در نظریهٔ رفتارگرا، رفتار مجموعه‌ای از پاسخ‌های حسی قابل مشاهده است، محیط تأثیر قوی در شکل‌گیری پاسخ‌ها دارد، و نقش مربی زبان آموزش کودکان، تکرار فعالیت‌ها برای به‌خاطر سپردن و پاداش‌دادن به کودک برای فعالیتش است <span class="pg">ص ۴۰</span>. کودک در محیط خود گفت‌وگو می‌کند و خانواده عملکرد زبانی او را مشاهده و ارزیابی می‌کند <span class="pg">ص ۴۱</span>.</p><p>رفتارگرایان تفاوت‌های میان انسان‌ها را در چارچوب تجربه و محیط می‌دیدند و ذهن را چون قابل مشاهده یا اندازه‌گیری نیست کنار می‌گذاشتند <span class="pg">ص ۴۱–۴۲</span>. کتاب می‌گوید رویکرد رفتارگرا در طول قرن گذشته برای دورانی طولانی بر تحقیقات معرفت‌شناسی سیطره داشت و در زمان خود راهی قابل‌قبول برای تفسیر شناخت انسانی و منحصربه‌فرد شدن انسان با توانایی گفتاری ارائه می‌داد <span class="pg">ص ۴۲</span>. اما همین فروکاستن زبان به تکرار و پاداش، پرسش اصلی را بی‌پاسخ می‌گذاشت: کودک چگونه جمله‌هایی می‌سازد که هرگز نشنیده است و چرا همهٔ کودکان، در هر محیطی، با سرعت و نظم مشابه زبان مادری را به دست می‌آورند؟ پاسخ چامسکی به همین بن‌بست، مسیر پژوهش را عوض کرد.</p><blockquote>«مکتب رفتار‌گرا علیه روان‌شناسی سنتی جبهه گرفت»<span class="src">ص ۳۹</span></blockquote></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش 3</span><h2 class="sec-title">چامسکی و دستور زبان تولیدی</h2><span class="pages">ص ۴۲–۴۸</span></div><p class="lede">تقابل استعداد ذاتی با رفتارگرایی</p><p>نظریهٔ «دستور زبان تولیدی» چامسکی موضوع پایان‌نامهٔ دکتری او در سال ۱۹۵۵ بود که به دانشگاه پنسیلوانیا ارائه کرد و با همهٔ طرح‌های فکری شایع در تحقیقات زبان‌شناسی مخالف بود و طرحی کاملاً جدید پیشنهاد می‌کرد <span class="pg">ص ۴۲–۴۳</span>. به نظر چامسکی کودک با تلاشی کم می‌تواند زبان مادر خود را به دست آورد؛ فرایند اکتساب زبان مادری ناگزیر باید منظم، سریع و ساده باشد و همین را در عمل در کودکان می‌بینیم، پس فرایند اکتساب زبان فرایندی غریزی است <span class="pg">ص ۴۴</span>. اگر چنین نبود، کودکان نمی‌توانستند هیچ زبان طبیعی را بر اساس تجربه و آزمون یا تمرین‌های یادگیری فرا بگیرند؛ سخن‌گفتن با زبانی خاص مقدمه‌ای بر اصول دستور زبان جامعی است که بخشی موروثی را در استعداد زبانی کودک شکل می‌دهد <span class="pg">ص ۵۵</span>.</p><p>در برابر، کواین در کتاب «در جست‌وجوی حقیقت» می‌گوید در پژوهش‌های زبان‌شناسی تکیه بر رفتار ظاهری الزامی است و فقط بر رفتار صریح ظاهری تمرکز می‌کنیم <span class="pg">ص ۴۵</span>. نقد چامسکی بر رفتارگرایان و زبان‌روان‌شناسان مشکل بزرگی برای آنان ساخت و دشمنانی جدی برای چامسکی پدید آورد؛ استیون پینکر در این باره می‌گوید چامسکی به یکی از اصول فراگیر حیات فکری کنونی در قرن بیستم حمله کرد <span class="pg">ص ۴۶</span>. کتاب نتیجه می‌گیرد پژوهش‌های گذشته که به تکامل بیولوژیکی گونهٔ انسانی توجهی نداشتند امروز کاملاً کنار گذاشته شده‌اند و تحقیقات زبان‌شناسی از نیمهٔ قرن گذشته پیشرفت بزرگی در مطالعهٔ ساختار بیولوژیکی و تأثیر تکامل در به‌دست‌آوردن اصول شناختی و زبانی داشته است <span class="pg">ص ۴۷–۴۸</span>.</p><blockquote>«فرایند اکتساب زبان، فرایندی غریزی است»<span class="src">ص ۴۴</span></blockquote></section><section id="t4"><div class="sec-head"><span class="sec-num">بخش 4</span><h2 class="sec-title">دو دیدگاه غالب و چامسکیِ یکباره</h2><span class="pages">ص ۴۹–۶۲</span></div><p class="lede">غریزه‌ای که انتخاب طبیعی توضیحش نمی‌دهد</p><p>فصل دوم دو دیدگاه متفاوت امروز را روبه‌روی هم می‌گذارد: دیدگاه اول استعداد زبان را غریزه یا فطرت انسانی می‌داند که انتخاب طبیعی آن را توضیح نمی‌دهد و چامسکی و پیروانش نمایندهٔ آن‌اند <span class="pg">ص ۴۹</span>. نظریهٔ دستور زبان تولیدی از دههٔ پنجاه قرن گذشته در کانون بحث مراکز علمی و بزرگ‌ترین دانشگاه‌های جهان بوده و از «ساختار دستوری» سال ۱۹۵۷ تا برنامهٔ «حد پایین نظریهٔ زبان‌شناسی» در سال ۱۹۹۵ تحول یافته است؛ چامسکی برخلاف رفتارگرایان ذهن انسان را ابزار شناخت و معرفت می‌داند <span class="pg">ص ۵۱–۵۲</span>. از نظر او سه عامل نخستین در طراحی و توسعهٔ زبان یک نفر نقش دارد که عامل ژنتیکی در صدر آن‌هاست و افراد گونهٔ انسانی از این نظر برابرند و این موهبت وراثتی مسیر دشوار ناخودآگاه کودکان را هموار می‌کند <span class="pg">ص ۵۳</span>.</p><p>چامسکی ادعا می‌کند به‌دست‌آوردن زبان غیرارادی انجام می‌شود؛ والدین به کودکان یاد نمی‌دهند چگونه سخن بگویند و خطا‌های گفتاری آنان را تصحیح نمی‌کنند و همین از ذاتی‌بودن توانایی زبان حمایت می‌کند <span class="pg">ص ۵۴</span>. او در دیدار منتشرشده‌ای توضیح داده است که زبان انسانی بسیار پیچیده است و استعداد زبان به‌یکباره حاصل شد؛ یعنی جهشی رخ داد که ساختار مفهومی کلی و محتوای معرفتی انسان را دگرگون کرد <span class="pg">ص ۵۶–۵۸</span>. کتاب یادآور می‌شود آلفرد والاس، از بنیان‌گذاران نظریهٔ تکامل، بیش از یک قرن و ربع پیش گفته بود انتخاب طبیعی برای استعداد فکری و اخلاقی انسان مستندات کافی ندارد و باید عناصر دیگری در کار باشد <span class="pg">ص ۵۹</span>. الیزابت بیتس، بزرگ‌ترین منتقد چامسکی، نیز در نقد خود پرسید زبان در ابتدا در گونهٔ ما چگونه ارتقا یافت و اگر اصول ساختاری زبان آموختنی نباشد، یا از آفریننده با دستور زبان کلی گرامی داشته شده‌ایم یا باید تحلیل دیگری آورد <span class="pg">ص ۶۱–۶۲</span>.</p><blockquote>«استعداد زبان، یک غریزه یا فطرت انسانی است که انتخاب طبیعی آن را توضیح نمی‌دهد»<span class="src">ص ۴۹</span></blockquote></section><section id="t5"><div class="sec-head"><span class="sec-num">بخش 5</span><h2 class="sec-title">بیکرتون و برنامهٔ بیولوژیکی</h2><span class="pages">ص ۶۳–۶۶</span></div><p class="lede">از پیجین هاوایی تا کریول کودکان</p><p>درک بیکرتون، زبان‌شناس انگلیسی و پروفسور افتخاری دانشگاه هاوایی، در کتاب «زبان و رفتار انسانی» می‌گوید نظریهٔ رفتارگرا نمی‌تواند اعتبار حقیقی برای طبیعت انسانی قائل شود و همین دلیلی برای بطلان آن نظریه است <span class="pg">ص ۶۳</span>. نمونهٔ او هاوایی است: مهاجرانی از ژاپن، چین، فیلیپین و کره و نیز اسپانیایی و پرتغالی‌زبان‌ها در کنار بومیان جزیره گرد آمدند و زبان رسمی انگلیسی، زبان استثمارگران، بود؛ میان صاحبان زبان‌های گوناگون نیاز به ارتباط، زبانی ساده و ترکیبی ساخت <span class="pg">ص ۶۴</span>. این حالت فقط در هاوایی نبود و در چندین قسمت جهان زبان‌های سادهٔ جدید از زبان‌های ترکیبی توسعه یافته و گروه‌های جهانی بیش از هفتاد منطقهٔ جغرافیایی چنین زبان‌هایی را ثبت کرده‌اند <span class="pg">ص ۶۵</span>.</p><p>نکتهٔ کلیدی بیکرتون کودکان‌اند: زبان ترکیبی نخست «پیجین» بی‌دستور است، اما کودکانی که کریول را تولید می‌کنند ناگزیر قواعد جدید زبان را برای خودشان می‌سازند؛ پس باید نوعی ابزار فطری، ابزار غریزی انسانی، وجود داشته باشد که ماهیت این قوانین دستوری را تعیین کند و این سازوکار «بیوپروگرام» یا برنامهٔ بیولوژیکی نام گرفت <span class="pg">ص ۶۶</span>. به زبان کتاب، کودک فقط واژه از محیط نمی‌گیرد؛ دستور زبان را از درون می‌سازد. همین نمونه بعد‌ها در زبان اشارهٔ نیکاراگوئه و کودک سایمون نیز تکرار می‌شود و پایهٔ استدلال فصل چهارم است که زبان غریزه است، نه محصول صرف آموزش.</p><blockquote>«باید نوعی ابزار فطری (ابزار غریزیِ انسانی) وجود داشته باشد که ماهیت این قوانین دستوری را تعیین می‌کند»<span class="src">ص ۶۶</span></blockquote></section><section id="t6"><div class="sec-head"><span class="sec-num">بخش 6</span><h2 class="sec-title">عوامل سه‌گانهٔ چامسکی و منتقدانش</h2><span class="pages">ص ۵۳–۶۲</span></div><p class="lede">ژنتیک، تجربه و اصول پردازش داده</p><p>چامسکی سه عامل را نخستین عوامل طراحی و توسعهٔ زبان برای یک نفر می‌داند: عامل ژنتیکی که افراد گونهٔ انسانی در آن برابرند و موهبت وراثتی مسیر دشوار ناخودآگاه کودکان را هموار می‌کند، تجربهٔ زبانی محیط، و عوامل تأثیرگذار دیگری که مختص استعداد زبان نیست، مانند عوامل تحلیل داده‌ها که لازمهٔ به‌دست‌آوردن زبان است <span class="pg">ص ۵۳ و ۵۶</span>. او می‌گوید اگر استعداد ذاتی نبود کودکان نمی‌توانستند زبان طبیعی را از تجربه و تمرین بیاموزند و سخن‌گفتن با زبانی خاص مقدمهٔ اصول دستور زبان جامعی است که بخشی موروثی در استعداد زبانی کودک می‌سازد <span class="pg">ص ۵۵</span>. در دیدار منتشرشده‌اش نیز زبان انسانی را چنان پیچیده دانست که پیدایشش را به جهشی یکباره نسبت داد و گفت فرد در ساختار مفهومی کلی و محتوای معرفتی حاصل از تجربه‌های پراکنده و محدود نقش بسیار دارد <span class="pg">ص ۵۶–۵۷</span>.</p><p>کتاب این جهش را با والاس پیوند می‌زند که در کتاب «داروینیسم» فصلی کامل به ناتوانی انتخاب طبیعی در توضیح استعداد فکری و اخلاقی انسان اختصاص داد <span class="pg">ص ۵۹</span>. سیستم زبانی مشترک همهٔ انسان‌ها را نمی‌توان چون خصوصیات ژنتیکی دستگاه عصبی اثبات کرد، حتی با نگاه به ناحیهٔ بروکا <span class="pg">ص ۶۰</span>. کودکان جمله‌هایی به زبان می‌آورند که پیش‌تر برابرشان مطرح نشده و این نشان می‌دهد ورای استعداد شناختی مسئله‌ای بزرگ‌تر از ژن‌ها وجود دارد، هرچند چامسکی آن را در طرح خود عنوان نکرده باشد <span class="pg">ص ۶۱</span>. بیتس نیز پرسید اگر اصول ساختاری زبان از جزئیات به کلیات آموختنی نباشد و از کلیات به جزئیات مشتق نشود، فقط دو تحلیل منطقی می‌ماند که یکی گرامی‌داشته‌شدن از طرف آفریننده با دستور زبان کلی است <span class="pg">ص ۶۲</span>. کتاب همین درِ باز را در فصل چهارم با نفس انسانی می‌بندد.</p><blockquote>«مسئله‌ای بزرگ‌تر از ژن‌ها وجود دارد»<span class="src">ص ۶۱</span></blockquote></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیز‌هایی که باید بماند</h3><ol><li>مولر و یسپرسن زبان را از صدا و آواز فردی دانستند و به شناخت و بدن نپرداختند <span class="pg">ص ۳۴–۳۷</span>.</li><li>رفتارگرایان زبان را پاسخ آموخته به محیط، تکرار و پاداش فروکاستند <span class="pg">ص ۳۹–۴۲</span>.</li><li>چامسکی اکتساب زبان را غریزی، منظم، سریع و ساده دانست <span class="pg">ص ۴۳–۴۴</span>.</li><li>دیدگاه اول فصل دوم، زبان را غریزه‌ای می‌داند که انتخاب طبیعی توضیحش نمی‌دهد <span class="pg">ص ۴۹</span>.</li><li>بیکرتون از کریول کودکان هاوایی برنامهٔ بیولوژیکی زبان را نتیجه گرفت <span class="pg">ص ۶۳–۶۶</span>.</li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p><div class="quiz" id="quizBox"><div class="q" data-right="1"><p class="qt">1. نظریهٔ دینگ دانگ از کیست؟</p><div class="opts"><button type="button" class="opt">اتو یسپرسن</button><button type="button" class="opt">ماکس مولر</button><button type="button" class="opt">چامسکی</button><button type="button" class="opt">بیکرتون</button></div><p class="fb"></p></div><div class="q" data-right="2"><p class="qt">2. رفتارگرایان شناخت زبانی را به چه مرتبط می‌کردند؟</p><div class="opts"><button type="button" class="opt">غریزه و ذهن</button><button type="button" class="opt">نفس انسانی</button><button type="button" class="opt">احساس، محیط و تجربه</button><button type="button" class="opt">دستور زبان جامع</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">3. پایان‌نامهٔ دکتری چامسکی در چه سالی ارائه شد؟</p><div class="opts"><button type="button" class="opt">۱۹۵۵</button><button type="button" class="opt">۱۹۵۷</button><button type="button" class="opt">۱۹۹۵</button><button type="button" class="opt">۱۹۲۸</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">4. از نظر چامسکی اکتساب زبان مادری چگونه است؟</p><div class="opts"><button type="button" class="opt">کند و نامنظم</button><button type="button" class="opt">منظم، سریع و ساده و غریزی</button><button type="button" class="opt">فقط با تصحیح والدین</button><button type="button" class="opt">پس از بلوغ</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">5. «بیوپروگرام» نتیجهٔ مطالعهٔ چه پدیده‌ای است؟</p><div class="opts"><button type="button" class="opt">زبان کلیکی</button><button type="button" class="opt">کریول کودکان هاوایی</button><button type="button" class="opt">خط میخی</button><button type="button" class="opt">آواز پرندگان</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۳۴</span><b>دینگ دانگ</b><p>نظریهٔ ماکس مولر دربارهٔ خاستگاه صدایی زبان</p></div><div class="term"><span class="p">ص ۳۹</span><b>رفتارگرایی</b><p>مکتب فروکاستن شناخت به احساس، محیط و پاسخ</p></div><div class="term"><span class="p">ص ۴۲</span><b>دستور زبان تولیدی</b><p>نظریهٔ چامسکی دربارهٔ ساخت جمله‌های تازه</p></div><div class="term"><span class="p">ص ۵۵</span><b>دستور زبان جامع</b><p>اصول موروثی مشترک استعداد زبانی کودک</p></div><div class="term"><span class="p">ص ۶۶</span><b>پیجین</b><p>زبان ترکیبی ساده و بی‌دستور نسل نخست مهاجران</p></div><div class="term"><span class="p">ص ۶۶</span><b>کریول</b><p>زبان کامل کودکان با قواعد دستوری ساختهٔ خودشان</p></div><div class="term"><span class="p">ص ۶۶</span><b>بیوپروگرام</b><p>برنامهٔ بیولوژیکی فطری تعیین‌کنندهٔ قوانین دستور</p></div><div class="term"><span class="p">ص ۴۹</span><b>انتخاب طبیعی</b><p>سازوکار داروینی که دیدگاه اول آن را برای زبان کافی نمی‌داند</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «عواملی که باعث پیدایش زبان بشری و تمایز دانش بشری شدند» نوشتهٔ عباس کاظم طاهر الغرابی، پایان‌نامهٔ دکتری علوم دینی و زبان‌شناسی، دانشکدهٔ عالی پژوهش‌های دینی و زبان‌شناسی نجف اشرف، زیر نظر دکتر زکی سعدون عبید الصبیح، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، نوبت اول ۱۴۰۰، کتاب اصلی ۲۰۱۹/۱۴۴۰، پایان‌نامهٔ علمی شمارهٔ ۱۴، ۱۸۹ صفحه؛ صفحات این درس: ۳۴ تا ۶۶.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پاورقی‌های مهم کتاب در متن گنجانده شده است.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script>
+<script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>

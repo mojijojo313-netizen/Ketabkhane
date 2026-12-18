@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>شورای نیقیه، نخستین شورای جهانی — بخش 2: الکساندروس و آتاناسیوس</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">شورای نیقیه، نخستین شورای جهانی · حسین منصوری</span><h1>شورای نیقیه، نخستین شورای جهانی — بخش 2: الکساندروس و آتاناسیوس</h1><p class="bookline">تدریس کتاب <b>«شورای نیقیه، نخستین شورای جهانی»</b> نوشتهٔ <b>حسین منصوری</b>، نام کتاب اصلی «مجمع نیقیة، المجمع المسکونی الأول»، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، نوبت انتشار اول ۱۴۰۱، تاریخ انتشار کتاب اصلی ۲۰۱۱ / ۱۴۳۲، کد کتاب ۱۱۷</p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>الکساندروس از نظر علمی ضعیف و زیر هدایت شماسش آتاناسیوس بود و مکاشفهٔ منسوب به پاپ پطرس علیه آریوس نزد نویسنده دروغی آشکار است؛ آتاناسیوس نیز دانش و اخلاقی شایستهٔ مقابله با آریوس نداشت <span class="pg">ص ۳۳–۶۳</span>.</b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>1. اسد رستم می‌گوید آتاناسیوس پشت سراسقف خود کار می‌کرد و تصمیم‌ها را برای الکساندروس تهیه و اشتباه‌های او را اصلاح می‌کرد <span class="pg">ص ۳۳ و ۴۴</span></p><p>2. سیزده نکتهٔ نویسنده مکاشفهٔ پاپ پطرس، کرسی طلایی الکساندروس و ادعای ریاست او بر شورا را رد می‌کند <span class="pg">ص ۳۶–۴۵</span></p><p>3. آتاناسیوس در منطقه‌ای بت‌پرست بزرگ شد، از فلسفهٔ افلاطونی تأثیر پذیرفت و در نامه‌هایش به دشنام و ناسزاگویی روی آورد <span class="pg">ص ۴۹–۶۲</span></p></div><div class="meta"><span class="chip">صفحات درس: <b>۳۳ تا ۶۴</b></span><span class="chip">تعداد بخش‌ها: <b>5</b></span><span class="chip">کتاب: <b>شورای نیقیه، نخستین شورای جهانی</b></span><span class="chip">نویسنده: <b>حسین منصوری</b></span></div></header><nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">1) الکساندروس و دروغ آشکار</a><a href="#t2">2) نکته‌های سوم تا هشتم</a><a href="#t3">3) نکته‌های نهم تا سیزدهم</a><a href="#t4">4) آتاناسیوس؛ زندگی و دانش</a><a href="#t5">5) سطح علمی، تبعید‌ها و نامه‌های آتاناسیوس</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش 1</span><h2 class="sec-title">الکساندروس و دروغ آشکار</h2><span class="pages">ص ۳۳–۳۷</span></div><p class="lede">مکاشفهٔ پاپ پطرس و پیراهن پاره</p><p>الکساندروس مردی از نظر علمی ضعیف است و همان‌طور که از نوشته‌های دکتر اسد رستم در کتاب «تاریخ کلیسا» متوجه می‌شویم، شماس کلیسا آتاناسیوس او را هدایت می‌کرد <span class="pg">ص ۳۳</span>. اسد رستم گفته است پاپ‌ها تحقیق دربارهٔ بدعت آریوس را شروع کردند و به قسمتی از مطالب کتاب او «تالیا» گوش کردند و با نفرت گوش‌های خود را گرفتند؛ آریوس ایمان خود را بر اساس فلسفهٔ فلوطین و تفسیر خود از آیه‌ها با روشی قانع‌کننده و رسا شرح داد، ولی به‌فضل وجود الکساندروس و خدمتگزارش آتاناسیوس سخنان او به سرانجام نرسید <span class="pg">ص ۳۳</span>. آتاناسیوس به‌صورت غیرمستقیم فعالیت می‌کرد، زیرا حق نداشت در نزاع‌ها شرکت کند و حتی اظهارنظر کند؛ به همین دلیل پشت سراسقف خود کار می‌کرد و تصمیم‌گیری‌ها را برایش تهیه می‌کرد <span class="pg">ص ۳۳</span>. آریوس از پشت صحنه بیست اسقف را پشتیبانی می‌کرد که معروف‌ترین آن‌ها افسابیوس اسقف نیکومدیا، افسابیوس اسقف قیصریهٔ فلسطین، تئودوتوس اسقف لاذقیه، آتاناسیوس اسقف عین زربه و گریگوریس اسقف بیروت بودند و همه اعتراف داشتند پسر خدا همان پروردگار راستین است، ولی در تفسیر و جزئیات این سخن اختلاف داشتند <span class="pg">ص ۳۴</span>.</p><p>نویسنده می‌گوید شکی نیست ایمان و دروغ با هم یکجا جمع نمی‌شود و اگر تاریخ را با دقت مطالعه کنیم خواهیم دید الکساندروس در نسبت‌دادن یک مکاشفه به پاپ پطرس دروغ می‌گفته است؛ زیرا دوست او در آن ماجرا، آرشلاوس، بعد از به‌دست‌آوردن مقام پاپ، آریوس را تکفیر نکرد، بلکه او را به مقام کشیشی ارتقا داد <span class="pg">ص ۳۴</span>. روایت مکاشفه چنین است که پاپ پطرس در زندان دید سید مسیح با پیراهن پاره‌ای ایستاده است و پرسید چه‌کسی پیراهن شما را پاره کرده است و پاسخ شنید: «آریوس»؛ پس پاپ پطرس از طریق خبر آسمانی متوجه شد حتی اگر آریوس تظاهر به توبه کند، فریبکار خواهد بود و در آینده شکافی در کلیسا ایجاد خواهد کرد و دو شاگردش ارشلاوس و الکساندروس را احضار کرد و آن‌ها را از آریوس برحذر داشت <span class="pg">ص ۳۵</span>. نکتهٔ اول نویسنده این است که در زمان مکاشفهٔ مورد ادعا، پاپ پطرس زندانی بود و برای تأیید این دروغ داستانی جعل کرده‌اند که پاپ پطرس، الکساندروس و آرشلاوس را با استفاده از روح نبوت به زندان احضار کرده است <span class="pg">ص ۳۶</span>.</p><p>در روایت دیگر آمده است پاپ پطرس به آن دو وصیت کرد مواظب باشند آریوس بدعت‌گذار را در گروه مؤمنان راه ندهند و رؤیای جوانی را که پیراهن کتان پاره‌پاره‌ای پوشیده بود برایشان توضیح داد و گفت این جوان کسی نبود جز عیسی مسیح؛ سپس پطرس را مخفیانه بردند و سرش را از بدن جدا کردند و او جام شهادت را نوشید <span class="pg">ص ۳۷</span>. نکتهٔ دوم این است که با وجود این‌که این رؤیا به‌روشنی دروغ بوده است، الکساندروس دروغ دیگری را هم به هم می‌بافد <span class="pg">ص ۳۷</span>. نویسنده در ادامه نکته‌های سوم تا سیزدهم را برای نشان‌دادن ناسازگاری این روایت‌ها با رفتار آرشلاوس، الکساندروس و خود شورا می‌آورد <span class="pg">ص ۳۸–۴۵</span>.</p><blockquote>«الکساندروس مردی است از نظر علمی ضعیف»<span class="src">ص ۳۳</span></blockquote></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش 2</span><h2 class="sec-title">نکته‌های سوم تا هشتم</h2><span class="pages">ص ۳۸–۴۰</span></div><p class="lede">وصیت اجراشده و هواداران آریوس</p><p>نکتهٔ سوم: اگر پاپ پطرس واقعاً ارشلاوس و الکساندروس را از راه معجزه به زندان فراخوانده و آن رؤیا را به آن‌ها گفته و آن‌ها را از آریوس برحذر داشته باشد، ممکن نیست باور کنیم ارشلاوس وصیت استاد خود را اجرا نکرده باشد، چرا که آریوس او را فریب داده است؛ نویسنده می‌پرسد چگونه ممکن است آریوس، پاپ ارشلاوس معصوم و حمایت‌شده با روح‌القدس را فریب داده باشد <span class="pg">ص ۳۸</span>. نکتهٔ چهارم: آریوس از شاگردان لوسیانوس بوده است؛ پس چگونه پاپ پطرس او را به‌عنوان خدمتگزار و سپس کشیش منصوب می‌کند، با وجود این‌که اعتقاد لوسیانوس معروف و شناخته‌شده و یکتایی خدا و بندگی خدا توسط عیسی بود؟ و چگونه جانشین او ارشلاوس او را به مقام کشیشی می‌رساند <span class="pg">ص ۳۸</span>. در نکتهٔ پنجم و ششم، نویسنده از این‌که پاپ سعی کرد اشتباه آریوس را برایش توضیح دهد ولی او با توجه به طرفداران زیادش نپذیرفت و پاپ مجبور شد شورایی در اسکندریه تشکیل دهد و او را محروم کند، می‌پرسد چگونه ممکن است یک خدمتگزار کوچک پاپ پطرس را وادار به چنین کاری کند و این همه هوادار گرد آورد و چرا پاپ در تمام این دوران هیچ کاری به کار آریوس نداشت و اسم آن شورا چه بود و چه‌وقت تشکیل شد و چه کسانی در آن حاضر شدند <span class="pg">ص ۳۸–۳۹</span>.</p><p></p><blockquote>«چگونه ممکن است آریوس، پاپ ارشیلاوس معصوم و حمایت‌شده با روح‌القدس را فریب داده باشد؟»<span class="src">ص ۳۸</span></blockquote></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش 3</span><h2 class="sec-title">نکته‌های نهم تا سیزدهم</h2><span class="pages">ص ۴۰–۴۵</span></div><p class="lede">کرسی طلایی و ریاست شورا</p><p>نکتهٔ نهم: به شیوهٔ معتقدان به تثلیث، برای عوام‌فریبی الکساندروس را بر کرسی طلایی نشاندند، در حالی که سعی داشتند توخالی‌بودن او را با زرق‌وبرق طلا بپوشانند؛ نویسنده می‌پرسد آیا عیسی (ع) نیز سعی به انجام چنین کاری داشت و آیا پیامبری را دیده‌ایم که با نشستن بر مسند طلایی فخر بفروشد و آن را نشانهٔ ایمان و حقانیت خود بداند <span class="pg">ص ۴۰</span>. گفته‌اند پاپ الکساندروس به ریاست شورا منصوب شد و کرسی بزرگی از طلا برایش مهیا کردند تا بر آن جلوس کند، اما او نپذیرفت و در پایان مجلس نشست، ولی هنگامی که همگان بر آن پافشاری کردند او بر آن کرسی تکیه زد <span class="pg">ص ۴۰–۴۱</span>. نکتهٔ دهم این است که در آن متن دو دروغ دیگر نیز دیده می‌شود: تلاشی ناموفق برای تقدیس الکساندروس و اولویت‌بخشیدن به وی برای ریاست شورا و اعطای استحقاق و شایستگی به او <span class="pg">ص ۴۱</span>. اسد رستم می‌گوید دربارهٔ این‌که چه‌کسی رئیس شورا شد روایت‌های مختلفی وجود دارد: طبق نظر نویسنده‌ای که فصل‌های کتاب افسابیوس را مرتب کرد، خود افسابیوس ریاست شورا را بر عهده داشت و به نظر می‌رسد آتاناسیوس خواسته است بگوید هوسیوس اسقف قرطبه مقام ریاست را از آن خود کرد، اما تئودوریتوس تاریخ‌دان ریاست را به افستاتیوس، اسقف انطاکیه، نسبت می‌دهد و این سخن به حقیقت نزدیک‌تر است، چون اسقف روم از حضور عذرخواهی کرد و اسقف اسکندریه یکی از دو طرف دعوا بود <span class="pg">ص ۴۱</span>.</p><p>نکتهٔ یازدهم: خیره‌کردن چشم‌ها با درخشش طلا برای دور نگه‌داشتن آن‌ها از دیدن حقیقت، دروغ دیگری است که هیچ بهره‌ای از واقعیت ندارد؛ در پایان کار شورا، دو اسقف به نام‌های سیکوندوس و تئوناس که به‌تنهایی آریوس را تأیید می‌کردند و از نوشتن تأییدیه برای سوگندنامهٔ شورا خودداری می‌ورزیدند، طرد شدند؛ پاپ الکساندروس در سال ۳۱۸ میلادی شورایی محلی تشکیل داده بود که آریوس و تعالیمش را تحریم و او را از درجهٔ کشیشی خلع کرد و آریوس مصر را به مقصد فلسطین و آسیای صغیر ترک گفت و به‌سوی دوستش یوسبیوس، اسقف نیکومدیا، رهسپار شد و آموزه‌هایش را در قالب قطعه‌های شعری در کتاب «تالیا» به‌معنای ضیافت ترویج کرد <span class="pg">ص ۴۳</span>. نکتهٔ دوازدهم: قلم مخالفان آریوس بدون این‌که خودشان متوجه باشند او را یاری می‌کند، زیرا اسد رستم دربارهٔ آریوس می‌گوید «با روشی قانع‌کننده و رسا» و دربارهٔ الکساندروس می‌گوید آتاناسیوس پشت سراسقف خود کار می‌کرد و تصمیم‌گیری‌ها را برایش تهیه و اشتباه‌ها را با فروتنی تصحیح می‌کرد <span class="pg">ص ۴۴</span>. نکتهٔ سیزدهم با روایت فراخواندن ۳۱۸ اسقف از تمام عالم مسیحیت به نیقیه در ایالت بیتینیا پایان می‌یابد و الکساندروس تنها پاپ موجود میان آن‌ها و علیه آریوس بود <span class="pg">ص ۴۴–۴۵</span>.</p><blockquote>«تلاشی ناموفق برای تقدیس الکساندروس و اولویت‌بخشیدن به وی برای ریاست شورا»<span class="src">ص ۴۱</span></blockquote></section><section id="t4"><div class="sec-head"><span class="sec-num">بخش 4</span><h2 class="sec-title">آتاناسیوس؛ زندگی و دانش</h2><span class="pages">ص ۴۷–۵۲</span></div><p class="lede">از تعمید کودکان تا فلسفهٔ افلاطونی</p><p>دربارهٔ زندگی‌نامهٔ آتاناسیوس در سایت جهانی مسیحیان «حکمت‌نت» آمده است: قدیس آتاناسیوس بزرگ، معلم جهانی، حدود سال ۲۹۵ میلادی متولد شد و به‌طور کامل نمی‌دانیم کی و کجا متولد شده است؛ شواهدی وجود دارد که شاید حوالی شهر اسکندریه متولد شده باشد و جملهٔ ضرب‌المثل‌وار «آتاناسیوس، ضد جهان» دربارهٔ او در روزگاری که تقریباً آریانیسم در حال بلعیدن عالم بود جاری بوده است <span class="pg">ص ۴۷</span>. دربارهٔ دانش و فرهنگ او چیز زیادی نمی‌دانیم و به نظر می‌رسد همچون قدیسان بزرگی مثل پاسیلیوس کبیر، ذهبی‌الفم و گریگوریوس لاهوتی از تحصیلات فرهنگی یونانی‌ها برخوردار نبود <span class="pg">ص ۴۷ و ۴۹</span>. نکتهٔ اول و دوم نویسنده این است که هر دو روایت اتفاق‌نظر دارند آتاناسیوس در منطقه‌ای بت‌پرست و مشرک بزرگ شده و یک مشرک بود و در نتیجه فهم نادرست او از لاهوت جای شگفتی ندارد <span class="pg">ص ۴۸–۴۹</span>.</p><p>نکتهٔ سوم: در متن بالا میزان دانش آتاناسیوس به‌طور دقیق مشخص نشده و عبارت «چیز زیادی نمی‌دانیم» به‌طور ضمنی نشان می‌دهد او بهرهٔ چندانی از فرهیختگی نداشت، ولی آریوس افتخار می‌کرد دانش خود را از پیشینیان قبل از خودش گرفته است <span class="pg">ص ۴۹</span>. نکتهٔ چهارم: آتاناسیوس تحت تأثیر فیلسوفان قرار داشت و این همان اتهامی است که همواره سعی می‌کردند به آریوس نسبت دهند؛ آتاناسیوس در کار‌های اداری موفق نبود، بلکه بیشتر روی مطالعات علمی و فلسفی و ادبی و حقوقی متمرکز بود و طبق گفته‌های گریگوریس لاهوتی، مدت زیادی را در تحصیل علوم دنیوی سپری نکرد، اما از فلسفهٔ باستان، به‌ویژه افلاطونی جدید، شناخت کافی داشت <span class="pg">ص ۵۰</span>. اسقف در سال ۳۱۹ او را به‌عنوان خدمتگزار کلیسا منصوب و امین اسرار خود نمود و به‌همراه او به اداره‌کردن امور کلیسا پرداخت، اما آریوس با رواج اعتقاد به دور از ایمان حقیقی، خلوص فضا را تیره و تار کرده بود و جملات فصیح و شیوایی به کار می‌برد و دلیلی از کتاب ارائه می‌داد تا ثابت کند پسر مخلوق است <span class="pg">ص ۵۱</span>. عبدالمسیح می‌گوید آریوس تحت تأثیر فلسفهٔ یونان که در مدرسهٔ لوسیان آموخته بود و تفکر مشرکانه قرار گرفته بود و قدیس گیروم گفته است آریانیسم جداول استدلال‌های خود را از منابع ارسطو وام گرفته است؛ نویسنده این اتهام را در برابر تأثیرپذیری خود آتاناسیوس از فلسفهٔ افلاطونی می‌نشاند <span class="pg">ص ۵۱–۵۲</span>.</p><blockquote>«آتاناسیوس در منطقه‌ای بت‌پرست و مشرک بزرگ شده و یک مشرک بود»<span class="src">ص ۴۹</span></blockquote></section><section id="t5"><div class="sec-head"><span class="sec-num">بخش 5</span><h2 class="sec-title">سطح علمی، تبعید‌ها و نامه‌های آتاناسیوس</h2><span class="pages">ص ۵۳–۶۳</span></div><p class="lede">از تجسد کلمه تا دشنام به آریوس</p><p>الفغالی در آغاز فصل دهم می‌گوید مقالهٔ «دربارهٔ تجسد پروردگار ما و دربارهٔ ثالوث» به زبان سریانی از آتاناز به ما رسیده، اما به نظر عده‌ای از محققان رئیس اسقف‌های اسکندریه این مقاله را ننوشته است، زیرا او دربارهٔ تثلیث گفته «خدایی در سه اقنوم» است و «اقنوم» را هم‌معنای «جوهر» تلقی کرده است، به‌طوری که به سه جوهر و در نتیجه به سه خدا می‌رسیم <span class="pg">ص ۵۴</span>. نکته‌ای که باعث شک و تردید دربارهٔ آتاناسیوس می‌شود، فرار او پس از نیقیه از بحث و مناظره با آریانیسم بود که در برابر طغیان کنستانتین مقاومت می‌کردند <span class="pg">ص ۵۴</span>. </p><p>دربارهٔ عامل‌های تبعید او، نویسنده می‌گوید آتاناسیوس از زندگی مسالمت‌آمیز و گوش‌دادن به نظر دیگران بسیار دور بود و نه‌تنها خودش، بلکه مردم را هم از شنیدن نظر دیگران منع می‌کرد و تهمت‌های وحشتناکی برای هتک ناموس باکره‌ای که خود را وقف خدمت به پروردگار کرده بود به او وارد شده بود؛ کنستانتین پاسخ داد عاقلانه نیست تعداد زیادی از اسقف‌های نورانی حکیم، شخص بی‌گناهی را محکوم کرده باشند و آتاناسیوس از نظر او بی‌ادب و متکبر و آشوبگر بود <span class="pg">ص ۵۶</span>. امپراتور دربارهٔ او می‌گوید آتاناسیوس فردی نافرمان، متمرد و متکبر است و باعث‌وبانی همهٔ این نزاع‌ها و ناآرامی‌هاست و به همه بدون استثنا اهانت کرده است <span class="pg">ص ۵۸</span>.</p><p>اخلاق آتاناسیوس در نامه‌هایش نیز نزد نویسنده آشکار است: او ابتدای کتاب تالیای آریوس را سخنانی زشت و توخالی می‌خواند و می‌گوید آریوس اسلوبی زنانه در پیش گرفته است و او را به زن رقاصه تشبیه می‌کند و می‌گوید سرود‌های رقص‌انگیز، چرندیات نفرت‌انگیز و هیاهو‌های کینه‌توزانه‌اش نشان از کفر و الحادش بود <span class="pg">ص ۵۹–۶۰</span>. نویسنده می‌گوید مشخص است همهٔ این‌ها به‌دلیل حسادت آتاناسیوس و الکساندروس به آریوس به‌سبب قابلیت‌های علمی و عملی و اسلوب عالی او در نوشتن تالیا بوده است و مقدمهٔ کامل نامهٔ آتاناسیوس را می‌آورد تا خواننده خود مشاهده کند آیا این مقدمه‌ای علمی است یا فقط حمله‌ای کور و ابراز احساساتی خالی از هر نوع مضمون علمی است و او مادرمان حوا را نیز از تیغ توهین‌هایش در امان نگذاشته است <span class="pg">ص ۶۰–۶۱</span>. آتاناسیوس در آن نامه می‌گوید بدعت‌ها از حقیقت دور شدند و کفر و یاوه‌گویی‌های این جماعت از همان ابتدا برای همگان واضح و روشن شد و شیطان تظاهر به پوشیدن سخنان کتاب مقدس کرد تا بار دیگر به بهشت کلیسا وارد شود و خود را به‌عنوان مسیحیت جلوه‌گر کند <span class="pg">ص ۶۱–۶۲</span>. شورای دیگری در سال ۳۴۳ در سردیقیه حقوق شرعی آتاناسیوس را به او بازگرداند، اما تصمیم‌های این شورا جز با زور، یعنی با دخالت امپراتور‌ها، اجرا نشد و او در رومیه باقی ماند تا مرگ گریگوریس در سال ۳۴۶ فرارسید و توانست با پیروزی وارد اسکندریه شود <span class="pg">ص ۶۳</span>. نویسنده نتیجه می‌گیرد اگر کسی با دیدهٔ انصاف به مطالب گفته‌شده نگاه کند، در آتاناسیوس چیزی مشاهده نمی‌کند که به او شایستگی دهد از نظر علمی یا اخلاقی با آریوس مقابله کند، گذشته از این‌که از نظر قانونی نیز چنین حقی نداشته است <span class="pg">ص ۶۳</span>.</p><blockquote>«در آتاناسیوس چیزی مشاهده نمی‌کند که به او این شایستگی را بدهد که از نظر علمی یا اخلاقی با آریوس به مقابله برخیزد»<span class="src">ص ۶۳</span></blockquote></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیز‌هایی که باید بماند</h3><ol><li>الکساندروس از نظر علمی ضعیف بود و شماسش آتاناسیوس او را هدایت می‌کرد <span class="pg">ص ۳۳</span>.</li><li>مکاشفهٔ پاپ پطرس دربارهٔ پیراهن پاره و «آریوس» نزد نویسنده دروغی آشکار است <span class="pg">ص ۳۴–۳۷</span>.</li><li>کرسی طلایی و ادعای ریاست الکساندروس بر شورا با روایت‌های اسد رستم ناسازگار دانسته شده است <span class="pg">ص ۴۰–۴۲</span>.</li><li>آتاناسیوس در منطقه‌ای بت‌پرست بزرگ شد و از فلسفهٔ افلاطونی جدید تأثیر پذیرفت <span class="pg">ص ۴۹–۵۰</span>.</li><li>نامه‌های آتاناسیوس به‌جای بحث علمی، دشنام و تشبیه آریوس به زن رقاصه است و نویسنده او را شایستهٔ مقابلهٔ علمی و اخلاقی با آریوس نمی‌داند <span class="pg">ص ۵۹–۶۳</span>.</li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p><div class="quiz" id="quizBox"><div class="q" data-right="1"><p class="qt">1. به گفتهٔ اسد رستم، چه کسی الکساندروس را هدایت می‌کرد؟</p><div class="opts"><button type="button" class="opt">کنستانتین</button><button type="button" class="opt">شماس او آتاناسیوس</button><button type="button" class="opt">افسابیوس</button><button type="button" class="opt">پاپ پطرس</button></div><p class="fb"></p></div><div class="q" data-right="2"><p class="qt">2. در مکاشفهٔ منسوب به پاپ پطرس، پیراهن مسیح را چه کسی پاره کرده بود؟</p><div class="opts"><button type="button" class="opt">آرشلاوس</button><button type="button" class="opt">الکساندروس</button><button type="button" class="opt">آریوس</button><button type="button" class="opt">لوسیانوس</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">3. اسد رستم ریاست شورا را به چه کسی نزدیک‌تر به حقیقت می‌داند؟</p><div class="opts"><button type="button" class="opt">الکساندروس</button><button type="button" class="opt">افستاتیوس اسقف انطاکیه</button><button type="button" class="opt">کنستانتین</button><button type="button" class="opt">آتاناسیوس</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">4. آتاناسیوس در چه سالی خدمتگزار کلیسا و امین اسرار اسقف شد؟</p><div class="opts"><button type="button" class="opt">۳۲۵</button><button type="button" class="opt">۳۱۹</button><button type="button" class="opt">۳۴۳</button><button type="button" class="opt">۲۹۵</button></div><p class="fb"></p></div><div class="q" data-right="2"><p class="qt">5. شورای سردیقیه در چه سالی حقوق آتاناسیوس را بازگرداند؟</p><div class="opts"><button type="button" class="opt">۳۱۸</button><button type="button" class="opt">۳۲۷</button><button type="button" class="opt">۳۴۳</button><button type="button" class="opt">۳۸۱</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۳۳ و ۴۳</span><b>تالیا</b><p>کتاب آریوس به‌معنای ضیافت که آموزه‌هایش را در قالب قطعه‌های شعری ترویج می‌کرد.</p></div><div class="term"><span class="p">ص ۳۴–۳۷</span><b>مکاشفهٔ پاپ پطرس</b><p>رؤیای پیراهن پاره و پاسخ «آریوس» که نویسنده آن را دروغ آشکار می‌داند.</p></div><div class="term"><span class="p">ص ۳۴</span><b>آرشلاوس</b><p>جانشین پاپ پطرس که آریوس را به مقام کشیشی ارتقا داد.</p></div><div class="term"><span class="p">ص ۴۰</span><b>کرسی طلایی</b><p>کرسی بزرگی از طلا که برای الکساندروس مهیا کردند و نویسنده آن را عوام‌فریبی می‌داند.</p></div><div class="term"><span class="p">ص ۴۳</span><b>سیکوندوس و تئوناس</b><p>دو اسقفی که در پایان شورا آریوس را تأیید کردند و طرد شدند.</p></div><div class="term"><span class="p">ص ۴۷</span><b>حکمت‌نت</b><p>سایت جهانی مسیحیان که زندگی‌نامهٔ آتاناسیوس از آن نقل شده است.</p></div><div class="term"><span class="p">ص ۵۴</span><b>اقنوم</b><p>در مقالهٔ منسوب به آتاناز هم‌معنای جوهر تلقی شده و به سه خدا می‌رسد.</p></div><div class="term"><span class="p">ص ۶۳</span><b>سردیقیه</b><p>شورایی در سال ۳۴۳ که حقوق شرعی آتاناسیوس را بازگرداند.</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «شورای نیقیه، نخستین شورای جهانی» نوشتهٔ حسین منصوری، نام کتاب اصلی «مجمع نیقیة، المجمع المسکونی الأول»، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، نوبت انتشار اول ۱۴۰۱، تاریخ انتشار کتاب اصلی ۲۰۱۱ / ۱۴۳۲، کد کتاب ۱۱۷، ۱۱۸ صفحه؛ صفحات این درس: ۳۳ تا ۶۴.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پاورقی‌های مهم کتاب در متن گنجانده شده است.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script>
+<script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>

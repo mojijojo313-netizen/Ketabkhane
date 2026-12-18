@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>گوساله (جلد ۲) — بخش ۲: تحریف در قرآن؛ نقصان یا تغییر برخی کلمات</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">گوساله (جلد ۲) · سید احمدالحسن</span><h1>گوساله (جلد ۲) — بخش ۲: تحریف در قرآن؛ نقصان یا تغییر برخی کلمات</h1><p class="bookline">تدریس کتاب <b>«گوساله (جلد ۲)»</b> نوشتهٔ <b>سید احمدالحسن (ع)</b>، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، کد کتاب ۱۰۴/۲/2، چاپ دوم ۱۳۹۵</p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>منظور از تحریف این است که قرآنی که هم‌اکنون در دستان ما است کامل نیست و برخی از کلمات آن تغییر یافته‌اند؛ اما این نقصان یا تغییر، در اعتبار قرآن موجود و اعجاز و حجیت آن در عقاید و احکام خللی ایجاد نمی‌کند. <span class="pg">ص ۲۵ و ۴۰</span></b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>1. روایات بسیاری از اهل‌بیت (ع) و از صحابه از طریق اهل‌سنت بر واقع‌شدن تحریف دلالت می‌کنند <span class="pg">ص ۲۵</span></p><p>2. قرآن کامل نزد علی (ع) بود، قوم آن را نپذیرفتند و هم‌اکنون نزد امام دوازدهم (ع) است و تا قیام قائم باید همان‌گونه خواند که مردم می‌خوانند <span class="pg">ص ۳۰ و ۳۵</span></p><p>3. اعجاز قرآن باطنی و نفسانی است و باقی ماندن یک آیه یا حتی بخشی از آن برای برقرار بودن اعجازش کافی است <span class="pg">ص ۳۹</span></p></div><div class="meta"><span class="chip">صفحات درس: <b>۲۵ تا ۴۰</b></span><span class="chip">تعداد بخش‌ها: <b>8</b></span><span class="chip">کتاب: <b>گوساله، جلد ۲</b></span><span class="chip">نویسنده: <b>سید احمدالحسن (ع)</b></span></div></header><nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">1) معنای تحریف</a><a href="#t2">2) دلایل مخالفان تحریف</a><a href="#t3">3) ابن‌مسعود و مصحف عثمان</a><a href="#t4">4) آیهٔ رجم و روایات اهل‌سنت</a><a href="#t5">5) روایات اهل‌بیت و مفید</a><a href="#t6">6) سنت گذشتگان و آیهٔ حفظ</a><a href="#t7">7) جمع‌آوری قرآن و نبوت</a><a href="#t8">8) اعجاز باطنی و خلاصه</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش 1</span><h2 class="sec-title">چرا باید موارد اختلاف را شناخت؟ معنای تحریف</h2><span class="pages">ص ۲۵</span></div><p class="lede">تا شکار سامری‌های پیشوای گمراهی نشویم</p><p>ضروری است مواردی را که در آن‌ها بین علمای مسلمین اختلافی واقع شده است، هرچند به‌طور خلاصه و مختصر، بشناسیم تا هنگام ظهور امام مهدی (ع) شکار سهل و آسان یکی از سامری‌های پیشوای گمراهی نشویم و جهل ما از حقایق، ما را به دشمنی با امام مهدی (ع) نکشاند در حالی‌که خود بر این گمان باشیم که بر صراط مستقیم هستیم. نخستین محور انحراف، تحریف در قرآن است <span class="pg">ص ۲۵</span>.</p><p>روایات بسیاری از اهل‌بیت پیامبر (ع) دال بر تحریف قرآن وارد شده است، همان‌طور که از صحابهٔ پیامبر (ص) از طریق اهل‌سنت روایاتی در کتاب‌های‌شان مبنی بر واقع‌شدن تحریف روایت شده است. منظور از تحریف این است که قرآنی که هم‌اکنون در دستان ما است کامل نیست و برخی از کلمات آن تغییر یافته یا به عمد تغییر داده شده‌اند؛ برخی از علمای مسلمین واقع‌شدن تحریف را تأیید و برخی دیگر رد کرده‌اند <span class="pg">ص ۲۵</span>:</p><blockquote>«منظور از تحریف: این‌که قرآنی که هم اکنون در دستان ما است کامل نیست»<span class="src">ص ۲۵</span></blockquote></section>
+<section id="t2"><div class="sec-head"><span class="sec-num">بخش 2</span><h2 class="sec-title">هشت دلیل معتقدان به عدم تحریف</h2><span class="pages">ص ۲۵–۲۷</span></div><p class="lede">از آیهٔ حفظ تا بی‌فایده شدن قرآن موجود</p><p>کسانی که معتقد به عدم تحریف‌اند به آیهٔ حفظ استدلال می‌کنند که ما قرآن را نازل کرده‌ایم و قطعاً خود نگهبانش هستیم و این آیه را به حفظ قرآن از کم و زیاد شدن و تغییر نزد امت تفسیر می‌کنند؛ و به آیه‌ای که باطل نه از پیش رو و نه از پشت سر به قرآن راه نمی‌یابد. برخی روایات تحریف را به تحریف معنوی، یعنی تحریف در تأویل و نه در تنزیل، برمی‌گردانند و سند برخی دیگر را ضعیف می‌دانند و روایات ناسازگار با قرآن را باید به دیوار کوبید <span class="pg">ص ۲۵–۲۶</span>:</p><blockquote>«إِنا نَحنُ نَزَّلْنَا الذِّكْرَ وَإِنَّا لَهُ لَحَافِظُونَ»<span class="src">ص ۲۵ — حجر: ۹</span></blockquote><p>می‌گویند قرآن گردآوری‌شده در زمان پیامبر (ص) همان است که هم‌اکنون در دستان ما است، چرا که به دور از عقل است رسول خدا (ص) در زمان حیاتش به نوشتن و جمع‌آوری قرآن اهتمام نورزیده باشد؛ امروزه سخن گفتن دربارهٔ تحریف ویران‌کردن اثبات نبوت محمد (ص) است چرا که قرآن معجزهٔ اوست؛ و با معتقدشدن به تحریف، قرآن موجود هیچ فایده‌ای نخواهد داشت و نمی‌توان در عقاید و احکام به آن تکیه نمود <span class="pg">ص ۲۶–۲۷</span>.</p></section>
+<section id="t3"><div class="sec-head"><span class="sec-num">بخش 3</span><h2 class="sec-title">دلایل معتقدان به تحریف؛ ابن‌مسعود و قرائت او</h2><span class="pages">ص ۲۷–۲۸</span></div><p class="lede">هفتاد سوره از دهان رسول خدا گرفته‌ام</p><p>در برابر، دلایل معتقدان به تحریف با فراوانی روایات شیعه و سنی آغاز می‌شود. از طریق اهل‌سنت نقل شده است که رسول خدا (ص) فرمود هر کس دوست دارد قرآن را تر و تازه، همان‌طور که نازل شده است، قرائت کند آن را مطابق قرائت ابن ام عبد، عبدالله بن مسعود، بخواند و بر این اساس ابن‌مسعود در جایگاه برترین صحابه‌هایی قرار می‌گیرد که قرآن را حفظ کرده‌اند <span class="pg">ص ۲۷</span>:</p><blockquote>«مَنْ سَرَّهُ أَنْ يَقْرَأَ الْقُرْآنَ رَطِبًا كَمَا أُنْزِلَ فَلْيَقْرَأْ قِرَاءَةَ ابْنِ أُمِّ عَبْدٍ»<span class="src">ص ۲۷</span></blockquote><p>ابن‌مسعود گفت از دهان رسول خدا (ص) هفتاد سوره قرائت کرده‌ام، آیا آن‌چه را که از دهان رسول خدا گرفته‌ام ترک گویم؟ معنای حدیث روشن است: ابن‌مسعود معتقد بود قرآنی که عثمان نوشته ناقص یا حداقل در آن برخی تغییرات روی داده است و بر رأی خود مصر بود تا عثمان مصحف‌ها و مصحف او را به آتش کشید و او را آن‌قدر تازیانه زد تا مرد <span class="pg">ص ۲۷–۲۸</span>.</p></section>
+<section id="t4"><div class="sec-head"><span class="sec-num">بخش 4</span><h2 class="sec-title">آیهٔ رجم و سوره‌های فراموش‌شده در منابع اهل‌سنت</h2><span class="pages">ص ۲۸–۳۰</span></div><p class="lede">عمر و اعتراف به نقصان قرآن موجود</p><p>روایات واردشده در کتاب‌های اهل‌سنت مبنی بر نقص در قرآن بسیارند. عمر در خطبه‌اش گفت از جملهٔ آن‌چه بر پیامبر نازل نمود آیهٔ رجم است، آن را خواندیم و تدبر کردیم و رسول خدا رجم نمود و ما نیز پس از او چنین کردیم و می‌ترسم کسی بگوید ما آیهٔ رجم را در کتاب خدا نیافتیم؛ و گفت اگر مردم نمی‌گفتند عمر به کتاب خدا چیزی اضافه کرد، آیهٔ رجم را با دستانم می‌نوشتم. کتاب نتیجه می‌گیرد عمر به ناقص بودن قرآن اعتراف می‌نماید چرا که آیهٔ رجم در آن نیست <span class="pg">ص ۲۸–۲۹</span>.</p><p>ابوموسی اشعری به قاریان بصره گفت سوره‌ای را که در طولانی‌بودن و شدت داشتن به سورهٔ برائت شبیه می‌دانستیم قرائت می‌کردیم ولی شما آن را به فراموشی سپردید و سوره‌ای شبیه یکی از مسبحات را نیز فراموش کرده‌اید؛ عایشه آیهٔ نماز وسطی را با «و صلاة العصر» املا کرد و گفت من این‌گونه از رسول خدا (ص) شنیدم؛ ابی بن کعب گفت سورهٔ احزاب به‌اندازهٔ سورهٔ بقره بود و آیهٔ رجم پیرمرد و پیرزن در آن بود؛ و حذیفه گفت آن‌چه از سورهٔ برائت قرائت می‌کنید یک چهارم آن چیزی است که ما می‌خواندیم <span class="pg">ص ۲۹–۳۰</span>.</p></section>
+<section id="t5"><div class="sec-head"><span class="sec-num">بخش 5</span><h2 class="sec-title">قرآن را همان‌گونه بخوانید که مردم می‌خوانند تا قائم بیاید</h2><span class="pages">ص ۳۰–۳۲</span></div><p class="lede">باقی قرآن نزد امام مهدی است و چیزی از آن گم نشده</p><p>روایات واردشده از اهل‌بیت در این زمینه بسیارند، ولی آن‌ها (ع) امر فرموده‌اند قرآن را همان‌طور که مردمان می‌خوانند بخوانیم تا آن هنگام که قائم آن‌ها قیام کند. امام صادق (ع) به قاری‌ای که حروفی برخلاف عموم مردم می‌خواند فرمود باز ایست، آن گونه بخوان که مردم قرائت می‌کنند تا آن‌که قائم بیاید؛ وقتی او قیام کند کتاب را به‌صورت واقعی‌اش خواهد خواند و مصحفی را که امام علی (ع) نوشت بیرون خواهد آورد <span class="pg">ص ۳۰–۳۱</span>:</p><blockquote>«آن گونه بخوان که مردم قرائت می‌کنند تا آن‌که قائم بیاید»<span class="src">ص ۳۱ — از امام صادق (ع)</span></blockquote><p>شیخ مفید در «مسایل سروریه» پاسخ داده است که تمامی مطالب همین قرآن مکتوب کلام خداوند و نازل‌شده از جانب او است و در آن هیچ کلام بشری وجود ندارد؛ باقی آن‌چه خداوند نازل فرموده نزد حافظ شریعت، امام مهدی (ع)، است و چیزی از آن گم نشده است و قرآن موجود همهٔ آن چیزی نیست که گردآوری شد. امیرالمؤمنین (ع) قرآن نازل‌شده را از ابتدا تا انتها گردآوری نمود، مکی را بر مدنی و منسوخ را بر ناسخ مقدم داشت و همه چیز را در جایگاه واقعی‌اش قرار داد <span class="pg">ص ۳۱</span>.</p></section>
+<section id="t6"><div class="sec-head"><span class="sec-num">بخش 6</span><h2 class="sec-title">پیروی از سنت‌های گذشتگان و متشابه بودن آیهٔ حفظ</h2><span class="pages">ص ۳۲–۳۴</span></div><p class="lede">متشابه به محکم برگردانیده می‌شود، نه برعکس</p><p>دلیل دیگر پیروی از سنت‌های گذشتگان است: یهود تورات را و مسیح انجیل را تحریف کردند و حدیث دنباله‌روی از سنت‌های گذشتگان از پیامبر (ص) و اهل‌بیت روایت شده و معنای آن به واقع اتفاق افتاده است. آیهٔ حفظ از آیات متشابه است و وجوه تفسیر و تأویل متعددی را در بر دارد، از جمله این‌که قرآن نزد معصوم (ع) محفوظ است و روایاتی از معصومین (ع) بر این تفسیر دلالت دارد؛ وضعیت آیهٔ «باطل به او راه نیابد» نیز همین‌گونه است <span class="pg">ص ۳۳–۳۴</span>:</p><blockquote>«لتر كَبُنَّ طَبَقاً عَنْ طَبَقٍ»<span class="src">ص ۳۳ — انشقاق: ۱۹</span></blockquote><p>کتاب می‌پرسد محکم به متشابه برگردانیده می‌شود یا متشابه به محکم؟ راهی برای رد کردن روایات صحیح وجود ندارد چرا که برخی از آن‌ها که بر تحریف و وجود نقصان دلالت می‌کنند بسیار محکم‌اند و آیات ارائه‌شده متشابه‌اند و این متشابه است که به محکم برگردانیده می‌شود. پذیرفتن قرائت معصوم برتر از قرائت غیر آن‌ها است و دلیلی برای محدود کردن قرائت‌ها به قرائت‌های هفت‌گانه وجود ندارد <span class="pg">ص ۳۴</span>.</p></section>
+<section id="t7"><div class="sec-head"><span class="sec-num">بخش 7</span><h2 class="sec-title">قرآن پیامبر نزد علی بود؛ اثبات نبوت به قرآن تنها نیست</h2><span class="pages">ص ۳۴–۳۸</span></div><p class="lede">مصحف عثمانی و معجزات بسیار محمد (ص)</p><p>قرآنی که امروزه در اختیار ما است در زمان ابوبکر و عمر جمع‌آوری شده و چندین مصحف وجود داشت که عثمان همگی آن‌ها را سوزانید و مردم را بر یک مصحف گرد آورد؛ اما قرآنی که پیامبر (ص) جمع کرد نزد علی (ع) بود که او آن را بر قوم عرضه داشت ولی آنان نپذیرفتند و هم‌اکنون نزد امام دوازدهم (ع) می‌باشد. علی (ع) فرمود این کتاب خدا است آن گونه که خداوند بر محمد (ص) نازل فرمود و من آن را بین دو جلد جمع کرده‌ام؛ گفتند ما مصحفی داریم که جامع قرآن است و به مصحف تو نیاز نداریم؛ فرمود به‌خدا سوگند دیگر بعد از امروز هیچ گاه آن را نخواهید دید <span class="pg">ص ۳۴–۳۶</span>.</p><p>اثبات نبوت حضرت محمد (ص) با اخلاق، امانت‌داری، راستگویی و سیره‌اش پیش از بعثت و معجزات بسیاری که یکی از آن‌ها قرآن است صورت می‌پذیرد: شکافته‌شدن ایوان کسری، خاموش شدن آتشکدهٔ فارس، شکافتن ماه، تسبیح گفتن سنگریزه‌ها، جاری‌شدن آب از انگشتان و خوردن مردم بسیار با غذای اندک. معتقدان به تحریف بر این باورند قرآنی که هم‌اکنون وجود دارد از جانب خداوند است اما تمام آن نیست و به‌همین جهت بر اعجاز خود باقی است و می‌توان در عقاید و احکام به آن اعتماد نمود <span class="pg">ص ۳۶–۳۸</span>.</p></section>
+<section id="t8"><div class="sec-head"><span class="sec-num">بخش 8</span><h2 class="sec-title">اعجاز نفسانی قرآن و خلاصهٔ بحث تحریف</h2><span class="pages">ص ۳۸–۴۰</span></div><p class="lede">حقایقی ورای الفاظ، نه بلاغت و اسلوب تنها</p><p>در چگونگی معجزه‌بودن قرآن اختلاف است: بلاغت، اسلوب، حکمت و موعظه‌ها، اخبار غیبی، سالم‌بودن از تناقض یا تشریع عدالت؛ و چه بسا اعجاز قرآن نفسانی و باطنی باشد. آرامش درونی مؤمن هنگام خواندن قرآن، شفای سینه‌ها بودن آن و تأثیر آیاتش بر موجودات ملکوتی و جسم انسان این نظر را تأیید می‌کند و از معصومین (ع) روایت شده است اگر سورهٔ فاتحه هفتاد بار بر مرده‌ای خوانده شود اگر زنده شد تعجب نکنید. تحدی قرآن شامل همگان است، چه عرب و چه غیر عرب، انسان و جن؛ پس اگر اعجاز باطنی باشد باقی ماندن یک آیه و حتی قسمتی از یک آیه برای اثبات معجزه بودنش کفایت می‌نمود <span class="pg">ص ۳۸–۳۹</span>.</p><p>علت ایمان آوردن علمای کشیش و راهبان ربانی بلاغت یا اسلوب قرآن نبود، بلکه حقایقی بود که ورای این الفاظ نهفته است و چشم‌های آنان را پر از اشک نمود. خلاصه این‌که بحث دربارهٔ تحریف از وجود نقصان یا تغییر برخی کلمات فراتر نمی‌رود و هر دوی این موارد در اعتبار قرآن موجود خللی ایجاد نمی‌کند؛ تغییر کلماتی مانند «امة» به‌جای «ائمة» شبیه پایبندبودن به قرائت‌های هفت‌گانه یا ده‌گانه‌ای است که مورد قبول همهٔ مسلمانان امروزی است <span class="pg">ص ۴۰</span>:</p><p>کتاب در پایان این محور حمد و سپاس خداوندی را می‌گوید که ذکرش را روزی ما فرمود و با کتاب کریم و قرآن عظیم بر ما منت نهاد؛ و همین پایان نشان می‌دهد مقصود از بحث تحریف نه کاستن از شأن قرآن موجود، بلکه شناختن حد و اندازهٔ آن و بازگشت به صاحب قرآن کامل، امام مهدی (ع)، در هنگام قیام اوست تا قرآن را همان‌گونه که نازل شده است بخواند و مصحف علی (ع) را بیرون آورد <span class="pg">ص ۳۱ و ۴۰</span>.</p><blockquote>«بحث و گفت‌وگو دربارهٔ تحریف، از وجود نقصان و یا تغییر برخی از کلمات آن»<span class="src">ص ۴۰</span></blockquote></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ol><li>شناخت موارد اختلاف، ما را از شکار شدن به دست سامری‌های پیشوای گمراهی نگه می‌دارد <span class="pg">ص ۲۵</span></li><li>تحریف یعنی قرآن موجود کامل نیست و برخی کلماتش تغییر یافته‌اند <span class="pg">ص ۲۵</span></li><li>مخالفان تحریف به آیهٔ حفظ و راه نیافتن باطل به قرآن استدلال می‌کنند <span class="pg">ص ۲۵–۲۶</span></li><li>ابن‌مسعود قرائت خود را از دهان رسول خدا (ص) گرفته بود و مصحف عثمان را نپذیرفت <span class="pg">ص ۲۷–۲۸</span></li><li>روایات اهل‌سنت از آیهٔ رجم و سوره‌های فراموش‌شده سخن می‌گویند <span class="pg">ص ۲۸–۳۰</span></li><li>تا قیام قائم باید قرآن را همان‌گونه خواند که مردم می‌خوانند <span class="pg">ص ۳۰–۳۱</span></li><li>قرآن کامل نزد علی (ع) بود و هم‌اکنون نزد امام دوازدهم (ع) است <span class="pg">ص ۳۵</span></li><li>نقصان یا تغییر برخی کلمات در اعتبار و اعجاز قرآن موجود خللی ایجاد نمی‌کند <span class="pg">ص ۴۰</span></li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p><div class="quiz" id="quizBox"><div class="q" data-right="1"><p class="qt">1. منظور از تحریف در کتاب چیست؟</p><div class="opts"><button type="button" class="opt">تحریف معنای همهٔ آیات</button><button type="button" class="opt">قرآن موجود کامل نیست و برخی کلماتش تغییر یافته‌اند</button><button type="button" class="opt">نابودی کامل قرآن</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">2. ابن‌مسعود چند سوره از دهان رسول خدا (ص) قرائت کرده بود؟</p><div class="opts"><button type="button" class="opt">هفتاد سوره</button><button type="button" class="opt">هفت سوره</button><button type="button" class="opt">صد و چهارده سوره</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">3. شیخ مفید باقی قرآن نازل‌شده را نزد چه کسی می‌داند؟</p><div class="opts"><button type="button" class="opt">عثمان</button><button type="button" class="opt">امام مهدی (ع)</button><button type="button" class="opt">ابن‌مسعود</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">4. آیهٔ حفظ از نظر کتاب چه نوع آیه‌ای است؟</p><div class="opts"><button type="button" class="opt">محکم و بی‌نیاز از تأویل</button><button type="button" class="opt">متشابه با وجوه تفسیر متعدد</button><button type="button" class="opt">منسوخ</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">5. اعجاز قرآن به بیان کتاب عمدتاً چیست؟</p><div class="opts"><button type="button" class="opt">فقط بلاغت عربی</button><button type="button" class="opt">باطنی و نفسانی، ورای الفاظ</button><button type="button" class="opt">فقط اخبار غیبی</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۲۵</span><b>تحریف</b><p>کامل نبودن قرآن موجود و تغییر یافتن برخی از کلمات آن</p></div><div class="term"><span class="p">ص ۲۵</span><b>آیهٔ حفظ</b><p>آیهٔ حجر ۹ که مخالفان تحریف به آن استدلال می‌کنند</p></div><div class="term"><span class="p">ص ۲۶</span><b>تحریف معنوی</b><p>تحریف در تأویل و نه در تنزیل، که همهٔ مسلمانان به آن معترف‌اند</p></div><div class="term"><span class="p">ص ۲۷</span><b>ابن ام عبد</b><p>عبدالله بن مسعود که قرائتش قرائت تر و تازهٔ قرآن خوانده شد</p></div><div class="term"><span class="p">ص ۲۸</span><b>آیهٔ رجم</b><p>آیه‌ای که عمر گفت خواندیم و در قرآن موجود نیست</p></div><div class="term"><span class="p">ص ۲۷</span><b>مصحف عثمانی</b><p>قرآنی که عثمان مردم را بر آن متحد نمود و بقیه را آتش زد</p></div><div class="term"><span class="p">ص ۳۳</span><b>متشابه</b><p>آیه‌ای با وجوه تفسیر متعدد که به محکم برگردانیده می‌شود</p></div><div class="term"><span class="p">ص ۳۸</span><b>اعجاز نفسانی</b><p>اعجاز باطنی قرآن که حقایقی ورای الفاظ آن نهفته است</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «گوساله (جلد ۲)» نوشتهٔ سید احمدالحسن (ع)، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، کد کتاب ۱۰۴/۲/2، چاپ دوم ۱۳۹۵، ۱۴۳ صفحه؛ صفحات این درس: ۲۵ تا ۴۰.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پاورقی‌های مهم کتاب در متن گنجانده شده است.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script><script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>

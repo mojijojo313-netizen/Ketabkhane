@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>علم رجال شیعی؛ از نظریه‌پردازی تا کاربست‌پذیری — بخش 5: شهادت صاحبان اصول حدیثی اربعه</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">علم رجال شیعی؛ از نظریه‌پردازی تا کاربست‌پذیری · احمد کاظم علیوی آل‌بوشیخ عبدالله</span><h1>علم رجال شیعی؛ از نظریه‌پردازی تا کاربست‌پذیری — بخش 5: شهادت صاحبان اصول حدیثی اربعه</h1><p class="bookline">تدریس کتاب <b>«علم رجال شیعی؛ از نظریه‌پردازی تا کاربست‌پذیری»</b> نوشتهٔ <b>احمد کاظم علیوی آل‌بوشیخ عبدالله</b>، پژوهشی انتقادی، پایان‌نامهٔ دکتری مؤسسهٔ آموزش عالی مطالعات دینی و زبان‌شناسی نجف اشرف، زیر نظر دکتر علاء حسن عبید سالم، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، نوبت اول ۱۴۰۱، کد کتاب پایان‌نامهٔ شمارهٔ ۸</p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>شهادت کلینی و صدوق و طوسی بر صحت کتاب‌هایشان از سوی اخباری‌ها دلیل صحت همهٔ روایت‌ها شمرده شده، اما رجالی‌ها آن را کافی ندانسته‌اند و نویسنده روش اخباری‌ها را به حقیقت نزدیک‌تر می‌داند <span class="pg">ص ۱۲۸–۱۵۶</span>.</b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>1. کافی در دوران غیبت صغری و نزدیک به نخستین فقهای شیعه تألیف شد <span class="pg">ص ۱۳۹</span></p><p>2. صدوق در من لا یحضره الفقیه ۵۷۶۳ خبر جمع‌آوری کرده است <span class="pg">ص ۱۴۱</span></p><p>3. طوسی در تهذیب و استبصار تقسیم‌بندی خبر و حجت آن را بیان کرده و خبر عامی و واقفی و فطحی را می‌پذیرد <span class="pg">ص ۱۵۱–۱۵۳</span></p></div><div class="meta"><span class="chip">صفحات درس: <b>۱۲۸ تا ۱۵۶</b></span><span class="chip">تعداد بخش‌ها: <b>5</b></span><span class="chip">کتاب: <b>علم رجال شیعی؛ از نظریه‌پردازی تا کاربست‌پذیری</b></span><span class="chip">نویسنده: <b>احمد کاظم علیوی آل‌بوشیخ عبدالله</b></span></div></header><nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">1) شهادت صاحبان اصول و کافی</a><a href="#t2">2) پاسخ و ردیه‌ها بر کافی</a><a href="#t3">3) من لا یحضره الفقیه صدوق</a><a href="#t4">4) تهذیب و استبصار طوسی</a><a href="#t5">5) نتیجه‌ای کوتاه</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش 1</span><h2 class="sec-title">شهادت صاحبان اصول و کافی</h2><span class="pages">ص ۱۲۸–۱۳۴</span></div><p class="lede">حیرت پرسشگر و صحت کافی</p><p>دلیل سوم نفی‌کنندگان شهادت صاحبان اصول حدیثی است و نخست کتاب کافی شیخ کلینی بررسی می‌شود <span class="pg">ص ۱۲۸–۱۳۱</span>. گفته شده است سخن کلینی در مقدمه به‌صراحت بیان می‌دارد وی با این تألیف قصد داشته است حیرت و سرگردانی پرسشگر را از بین ببرد و بدیهی است اگر وی این کتاب خود را با اخباری که واردشدن‌شان از صاحبان عصمت (علیهم السلام) ثابت شده و نیز با اخباری که ثابت نشده است پر کرده باشد حیرت از بین نمی‌رود <span class="pg">ص ۱۲۹</span>. این گفته به صحت آن‌چه در کتاب کافی و دیگر کتاب‌های حدیثی آمده است، به دلیل اعتماد به مطالب واردشده در مقدمه‌های کتاب‌هایشان، صراحت دارد و حر عاملی نیز در این باب سخن گفته است <span class="pg">ص ۱۳۰</span>. بیشتر می‌شد، در نتیجه می‌توان فهمید تمام احادیث او ثابت‌شده هستند و در ادامه به این کتاب‌ها و مطالبی که بر زبان صاحبانشان جاری شده است خواهیم پرداخت تا به میزان صحت تمام مطالب واردشده در آن‌ها پی ببریم <span class="pg">ص ۱۳۱</span>.</p><p>همهٔ تألیف‌ها و روایت‌های شیخ امام سعید حافظ محدث ثقه، جامع احادیث اهل‌بیت (علیهم السلام) ابوجعفر محمد بن یعقوب کلینی، صاحب کتاب بزرگی در حدیث است که کافی نامیده می‌شود، کتابی که هیچ‌کس همانندش را تهیه نکرده است و او این کتاب را از احادیث شرعی و اسرار ربانی جمع‌آوری کرده است که در غیر آن موجود نیست <span class="pg">ص ۱۳۲</span>. از عبارت مقدمهٔ کافی چند نکته نتیجه گرفته می‌شود که اخباری‌ها آن‌ها را به‌عنوان دلیلی برای حجیت نظرشان مبنی بر این‌که همهٔ آن‌چه در این کتاب آمده است صحیح است برشمرده‌اند <span class="pg">ص ۱۳۳</span>. دورهٔ تألیف کتاب دشوار بوده است، دورانی که شاهد پیدایش فرقه‌ها و شبهات و بدعت‌ها و حرکت‌های انحرافی میان مسلمانان به‌طور کلی و شیعیان به‌طور خاص بوده است و تمامی این شرایط اجازه نمی‌دهد کتابی منتشر شود که در درون خود روایت‌های جعلی نسبت‌داده‌شده به امامان (علیهم السلام) را در بر داشته باشد <span class="pg">ص ۱۳۴</span>.</p><blockquote>«کتابی که هیچ‌کس همانندش را تهیه نکرده است»<span class="src">ص ۱۳۲</span></blockquote></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش 2</span><h2 class="sec-title">پاسخ و ردیه‌ها بر کافی</h2><span class="pages">ص ۱۳۵–۱۴۰</span></div><p class="lede">قرائن و شهادت کلینی</p><p>قرار دادن بسیاری از روایت‌های کافی ضمن دستهٔ احادیث ضعیف از میزان اجحافی که آنان در حق این کتاب و مؤلفش داشته‌اند پرده برمی‌دارد و توخالی‌بودن قواعد رجالی‌شان را می‌رساند، همان‌طور که در نقل سخن محقق همدانی و فضلی و دیگران روشن شد و وضعیت وقتی روشن‌تر می‌شود که متوجه شویم تناقض‌های روشنی در روش رجالی‌ها در برخورد با اخبار وجود دارد <span class="pg">ص ۱۳۵</span>. وحید بهبهانی در پاسخ به حر عاملی گفته است چگونه قطعیت این اخبار ادعا می‌شود، با وجود اختلاف آن‌ها در زمان صدورشان و پرسشگری راویان پس از سرگردانی‌شان دربارهٔ حقیقت که عدم قطعیت آنان را نیز اقتضا می‌کند <span class="pg">ص ۱۳۶</span>. قرینه چیزی است که از خبر جدا می‌شود و در ثبوت خبر دخالت دارد، اما آن‌چه از خبر جدا نمی‌شود قرینه نیست، مثل این‌که خبر‌دهنده یک انسان یا ناطق باشد و قرائن معتبر انواعی دارند، برخی به ثبوت خبر از ایشان (علیهم السلام) دلالت دارند و برخی به صحت مضمون و معنای خبر دلالت می‌کنند، هرچند احتمال جعل آن وجود داشته باشد <span class="pg">ص ۱۳۷</span>.</p><p>گفته شده است اگر بپذیریم محمد بن یعقوب به صحت همهٔ روایت‌های کافی شهادت داده است این شهادتی است که اعتنایی به آن نمی‌شود، زیرا اگر منظورش این است که روایت‌های کتابش به‌خودی‌خود شرایط حجیت را دارند این قطعاً پذیرفته نیست <span class="pg">ص ۱۳۸</span>. در سند‌های بسیاری از اخبار کسانی آمده‌اند که طبق اصطلاح‌های رجالی‌ها مجهول‌الحال بوده‌اند، اما می‌دانیم دورهٔ تألیف کتاب کافی هم‌زمان با غیبت صغری و دوران سفیران و نزدیک به نخستین فقهای شیعه‌ای بوده است که از جایگاه خاصی نزد متأخران برخوردارند، مثل شیخ مفید و سید مرتضی و شیخ طوسی و همهٔ آنان از این کتاب بهره برده‌اند <span class="pg">ص ۱۳۹</span>. وثاقت و منزلت مشایخ سه‌گانه، کلینی و صدوق و طوسی، که عمر و تلاش خود را در جمع‌آوری روایت‌هایی که به نظرشان صحیح می‌رسید صرف کردند، همان‌طور که در مقدمه‌های کتاب‌هایشان خبر داده‌اند، روشن است <span class="pg">ص ۱۴۰</span>.</p><blockquote>«دورهٔ تألیف کتاب کافی هم‌زمان با غیبت صغرا»<span class="src">ص ۱۳۹</span></blockquote></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش 3</span><h2 class="sec-title">من لا یحضره الفقیه صدوق</h2><span class="pages">ص ۱۴۱–۱۴۷</span></div><p class="lede">۵۷۶۳ خبر و مرسل‌های صدوق</p><p>دومین کتاب اصل از اصول چهارگانه کتاب «من لا یحضره الفقیه» شیخ صدوق است که وی ۵۷۶۳ خبر را در این کتاب جمع‌آوری کرده است و اخباری‌ها با همان سخنان پیش‌گفته دربارهٔ کتاب کافی به صحت همهٔ مطالب این کتاب استدلال کرده‌اند و شیخ حر عاملی پس از آن به این کتاب پرداخته است <span class="pg">ص ۱۴۱</span>. صدوق گفته است تألیف‌هایی که راه‌های دستیابی‌ام به آن‌ها در فهرست کتاب‌هایی که آن‌ها را از مشایخ و گذشتگانم روایت کرده‌ام معروف و شناخته‌شده است و در این کار نهایت تلاشم را به خرج دادم، با یاری خدا و توکل بر او و با عذر تقصیر بابت کوتاهی‌هایم <span class="pg">ص ۱۴۲</span>. نویسنده می‌گوید شیخ صدوق از نظر علم و دانش و جلالت یکی از بزرگ‌ترین فقهاست و بیش‌ترین تألیف‌ها را در علوم مختلف عقیدتی و متنوع فقهی دارد و این از وسعت علم و آگاهی و وثاقت وی سرچشمه می‌گیرد و او یکی از بزرگ‌ترین افرادی شمرده می‌شود که عهده‌دار دفاع از دین بوده است <span class="pg">ص ۱۴۳</span>.</p><p>مؤلف کتاب الفقیه تصریح کرده است به این کتاب در فقه اعتماد می‌شود، اما دربارهٔ زیاد بودن روایت‌های مرسل در آن شیخ صدوق علت آن را شرح داده و کتاب‌های اصولی را که از آن‌ها نقل کرده ذکر کرده و به صحت همهٔ آن‌چه در کتاب خود نقل کرده حکم کرده است، ولی به‌رغم این تصریح برخی از رجالی‌ها آن را نپذیرفته‌اند <span class="pg">ص ۱۴۴</span>. گفته شده است مرسل‌های صدوق در الفقیه از نظر حجیت و اعتبار هم‌چون مرسل‌های ابن ابی‌عمیر هستند و این مزیت از مشخصه‌های خاص این کتاب است که در دیگر کتاب‌های اصحاب یافت نمی‌شود <span class="pg">ص ۱۴۵</span>. علمای رجال دربارهٔ حکم شیخ صدوق به صحت تمامی آن‌چه در کتابش نقل کرده است بسیار سخن گفته‌اند و برخی از آنان به آن اعتماد کرده‌اند <span class="pg">ص ۱۴۵</span>. کار شیخ صدوق در کتاب فقیه و همین‌طور دیگر صاحبان اصول چهارصدگانه یا چهارگانه بر اساس جمع‌آوری اخبار به روشی بوده که نزدشان مشهور بوده است و کسی را ندیدیم که با آنان در این شیوه مخالفت کرده یا به شیوهٔ عملکرد آنان اشکالی وارد کرده باشد <span class="pg">ص ۱۴۶</span>. صدوق در شهر قم ساکن بود و از بزرگانش می‌شنید و سبحانی گفته است وی در قم از پدرش می‌شنید و او شیخ و فقیه قمی‌ها در دوران خود بود و هم‌چنین از محمد بن حسن بن احمد بن ولید و احمد بن علی بن ابراهیم بن هاشم قمی و احمد بن محمد بن یحیی عطار اشعری و دیگران نیز می‌شنید <span class="pg">ص ۱۴۷</span>.</p><blockquote>«وی ۵۷۶۳ خبر را در این کتاب جمع‌آوری کرده است»<span class="src">ص ۱۴۱</span></blockquote></section><section id="t4"><div class="sec-head"><span class="sec-num">بخش 4</span><h2 class="sec-title">تهذیب و استبصار طوسی</h2><span class="pages">ص ۱۴۸–۱۵۴</span></div><p class="lede">تقسیم‌بندی خبر نزد طوسی</p><p>سومین و چهارمین کتاب‌های اصلی که اخباری‌ها اعتقاد دارند اخباری که در آن‌ها آمده صحیح است کتاب‌های «تهذیب» و «استبصار» هستند که نگارنده‌شان شیخ طوسی به درستی‌شان گواهی داده است و رجالی‌ها در مقابل اعتقاد دارند این شهادت وی کفایت نمی‌کند <span class="pg">ص ۱۴۸</span>. شیخ طوسی در تهذیب می‌گوید در ابتدای این کتاب شرط کردیم به ایراد شرح آن‌چه رسالهٔ «المقنعه» در بر دارد بسنده و آن را مسئله به مسئله بیان کنیم و در آن استدلال به ظواهر و دلایلی را که به علم و یقین می‌رساند بیان کنیم، البته به همراه بیان برخی از اخباری که مخالفین ما روایتشان می‌کنند <span class="pg">ص ۱۴۹</span>. شیخ در پایان هر دو کتاب خود با توجه به تقسیم‌بندی خبر‌ها که ذکر کرده است، این‌که خبر‌ها یا متواترند یا با قرائن همراه‌اند یا خبر دیگری مخالف آن‌ها هست، به صحت آن‌ها گواهی داده است <span class="pg">ص ۱۵۰–۱۵۱</span>. در استبصار نیز گواهی داده است حدیث به پنج دسته تقسیم می‌شود، زیرا یا متواتر است یا نیست و اگر متواتر نباشد یا با قرائنی همراه است که مفید قطع و یقین است یا خیر و اگر نباشد یا خبر دیگری مخالف آن نیست یا خبر دیگری هست که با آن مخالفت دارد <span class="pg">ص ۱۵۱</span>.</p><p>علامه حلی دربارهٔ طوسی گفته است محمد بن حسن بن علی طوسی ابوجعفر شیخ امامیه، رئیس طائفه و جلیل‌القدر و دارای منزلتی بزرگ، ثقه و راستگو و درستکار و آشنا به اخبار و رجال و فقه و اصول و کلام و ادب بود و همهٔ فضایل به وی نسبت داده می‌شود و او در همهٔ فنون اسلام تألیف کرده است <span class="pg">ص ۱۵۲</span>. شیخ در سخن پیش‌گفته‌اش چگونگی تقسیم‌بندی خودش برای خبر و حجت آن را بیان کرده است، ولی در عین حال خبر فرد عامی و واقفی و فطحی و دیگران را می‌پذیرد و شهید ثانی گفته است جای شگفتی است که شیخ در کتاب‌های اصول نیز عمل به خبر صحیح را شرط دانسته، ولی در احادیث و کتاب‌های فروع کار‌های عجیبی انجام داده است <span class="pg">ص ۱۵۳</span>. رساله‌ای در مشیخه و الفهرست تألیف شده و همهٔ شیوخ ذکرشده در مشیخه و الفهرست بیان شده و طریق‌های ضعیف یا مجهول در حاشیهٔ آن آورده شده است، البته با اشاره به طریق‌های صحیح یا معتبر که به دست آورده شده است <span class="pg">ص ۱۵۴</span>.</p><blockquote>«حدیث به پنج دسته تقسیم می‌شود»<span class="src">ص ۱۵۱</span></blockquote></section><section id="t5"><div class="sec-head"><span class="sec-num">بخش 5</span><h2 class="sec-title">نتیجه‌ای کوتاه</h2><span class="pages">ص ۱۵۵–۱۵۶</span></div><p class="lede">روش اخباری‌ها نزدیک‌تر به حقیقت</p><p>نسبت‌داشتن این کتاب‌ها به صاحبانشان ثابت‌شده است و نیاز به تحصیل سند ندارد و مشیخه به خاطر تبرک و تیمن ذکر شده است، همان‌طور که در آن زمان‌ها مرسوم بوده برای اتصال سند انجام شده است، چرا که آنان دربارهٔ استفاده از این کتاب‌های چهارگانه از مشایخ اجازه می‌گرفتند <span class="pg">ص ۱۵۵</span>. نویسنده می‌گوید بله ما می‌توانیم بگوییم روش اخباری‌ها نسبت به روش رجالی‌ها و اصولی‌ها به حقیقت نزدیک‌تر است و میرزای نوری می‌گوید آنان سخنانی طولانی در تحقیق و تفحص و مدح و اشکال‌گیری از احوال ذکرشده در مشیخه و نیز دربارهٔ صحت راه‌ها از دیدگاه خودشان و هم‌چنین قرائن دیگر بیان کرده‌اند <span class="pg">ص ۱۵۶</span>. بخش دوم کتاب منابع رجالی و راه‌های توثیق است که شامل سه فصل و یک پیوست و خاتمه است <span class="pg">ص ۱۵۷</span>.</p><p>این نتیجه پایان بخش اول است که در آن دلیل ثابت‌کنندگان و ردکنندگان علم رجال بررسی شد و از قرآن و روایت و اجماع و سیره و جاعلان تا قطعیت صدور و عدالت راوی و شهادت صاحبان اصول چهارگانه سخن رفت <span class="pg">ص ۴۳–۱۵۶</span>.</p><blockquote>«روش اخباری‌ها نسبت به روش رجالیون و اصولی‌ها، به حقیقت نزدیک‌تر است»<span class="src">ص ۱۵۶</span></blockquote></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیز‌هایی که باید بماند</h3><ol><li>شهادت کلینی و صدوق و طوسی بر صحت کتاب‌هایشان دلیل اخباری‌ها بر صحت همهٔ روایت‌هاست <span class="pg">ص ۱۲۸–۱۳۳</span>.</li><li>کافی هم‌زمان با غیبت صغری و نزدیک به نخستین فقهای شیعه تألیف شد <span class="pg">ص ۱۳۹</span>.</li><li>صدوق در الفقیه ۵۷۶۳ خبر جمع‌آوری و به صحت همهٔ آن‌چه نقل کرده حکم کرده است <span class="pg">ص ۱۴۱–۱۴۴</span>.</li><li>طوسی حدیث را به پنج دسته تقسیم کرده و خبر عامی و واقفی و فطحی را می‌پذیرد <span class="pg">ص ۱۵۱–۱۵۳</span>.</li><li>نویسنده روش اخباری‌ها را نسبت به روش رجالی‌ها و اصولی‌ها به حقیقت نزدیک‌تر می‌داند <span class="pg">ص ۱۵۶</span>.</li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p><div class="quiz" id="quizBox"><div class="q" data-right="1"><p class="qt">1. کتاب کافی از کیست؟</p><div class="opts"><button type="button" class="opt">شیخ صدوق</button><button type="button" class="opt">محمد بن یعقوب کلینی</button><button type="button" class="opt">شیخ طوسی</button><button type="button" class="opt">علامه حلی</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">2. صدوق در من لا یحضره الفقیه چند خبر جمع‌آوری کرده است؟</p><div class="opts"><button type="button" class="opt">۵۲۰</button><button type="button" class="opt">۵۷۶۳</button><button type="button" class="opt">۶۴۲۹</button><button type="button" class="opt">۱۸۱۸۹</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">3. طوسی در استبصار حدیث را به چند دسته تقسیم کرده است؟</p><div class="opts"><button type="button" class="opt">چهار دسته</button><button type="button" class="opt">پنج دسته</button><button type="button" class="opt">سه دسته</button><button type="button" class="opt">دو دسته</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">4. کافی هم‌زمان با چه دوره‌ای تألیف شد؟</p><div class="opts"><button type="button" class="opt">غیبت کبری</button><button type="button" class="opt">غیبت صغری و دوران سفیران</button><button type="button" class="opt">قرن هشتم</button><button type="button" class="opt">دورهٔ ما</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">5. نتیجهٔ نویسنده دربارهٔ روش اخباری‌ها چیست؟</p><div class="opts"><button type="button" class="opt">از حقیقت دورتر است</button><button type="button" class="opt">نسبت به روش رجالی‌ها و اصولی‌ها به حقیقت نزدیک‌تر است</button><button type="button" class="opt">همان روش رجالی‌هاست</button><button type="button" class="opt">بدون دلیل است</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۱۴۸</span><b>اصول اربعه</b><p>کتاب‌های کافی و من لا یحضره الفقیه و تهذیب و استبصار که اخباری‌ها اخبارشان را صحیح می‌دانند.</p></div><div class="term"><span class="p">ص ۱۳۷</span><b>قرینه</b><p>چیزی که از خبر جدا می‌شود و در ثبوت خبر دخالت دارد.</p></div><div class="term"><span class="p">ص ۱۴۵</span><b>مرسل‌های صدوق</b><p>روایت‌های مرسل الفقیه که هم‌چون مرسل‌های ابن ابی‌عمیر حجت دانسته شده‌اند.</p></div><div class="term"><span class="p">ص ۱۵۵</span><b>مشیخه</b><p>طریق‌های شیوخ که برای تبرک و اتصال سند ذکر شده است.</p></div><div class="term"><span class="p">ص ۱۳۹</span><b>غیبت صغری</b><p>دورهٔ تألیف کافی و دوران سفیران و نزدیک به نخستین فقهای شیعه.</p></div><div class="term"><span class="p">ص ۱۵۳</span><b>خبر عامی و واقفی و فطحی</b><p>خبر‌هایی که شیخ طوسی با وجود تقسیم‌بندی خودش آن‌ها را می‌پذیرد.</p></div><div class="term"><span class="p">ص ۱۲۸ و ۱۴۸</span><b>شهادت صاحبان اصول</b><p>گواهی کلینی و صدوق و طوسی بر درستی کتاب‌هایشان که رجالی‌ها کافی ندانسته‌اند.</p></div><div class="term"><span class="p">ص ۱۵۶</span><b>اخباری‌ها</b><p>کسانی که به صحت اخبار کتاب‌های چهارگانه قائل‌اند و روششان نزدیک‌تر به حقیقت دانسته شده است.</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «علم رجال شیعی؛ از نظریه‌پردازی تا کاربست‌پذیری» نوشتهٔ احمد کاظم علیوی آل‌بوشیخ عبدالله، پژوهشی انتقادی، پایان‌نامهٔ دکتری مؤسسهٔ آموزش عالی مطالعات دینی و زبان‌شناسی نجف اشرف، زیر نظر دکتر علاء حسن عبید سالم، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، نوبت اول ۱۴۰۱، کد کتاب پایان‌نامهٔ شمارهٔ ۸، ۳۶۱ صفحه؛ صفحات این درس: ۱۲۸ تا ۱۵۶.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پاورقی‌های مهم کتاب در متن گنجانده شده است.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script>
+<script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>
