@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>هندوئیسم در ترازوی سنجش — بخش 7: پیوست متون، فهرست اصطلاحات، شکل‌ها و منابع</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">هندوئیسم در ترازوی سنجش · استاد جواد تقی الزعابی</span><h1>هندوئیسم در ترازوی سنجش — بخش 7: پیوست متون، فهرست اصطلاحات، شکل‌ها و منابع</h1><p class="bookline">تدریس کتاب <b>«هندوئیسم در ترازوی سنجش»</b> نوشتهٔ <b>استاد جواد تقی الزعابی</b>، انتشارات انصار امام مهدی (ع)، شمارهٔ ۲۱۹، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، نوبت انتشار اول ۱۴۰۴، کتاب اصلی «الهندوسیة فی المیزان» (۱۴۴۵ق/۲۰۲۴م)</p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>پیوست، متن‌های اصلی انگلیسی و ترجمهٔ شرح‌های شانکارا و براهماناندا و بهاکتی‌ویدانتا سوامی را می‌آورد و فهرست اصطلاحات و جدول شکل‌ها و منابع کتاب‌های مقدس و سید احمد الحسن (ع) و منابع عربی و خارجی کتاب را کامل می‌کند <span class="pg">ص ۲۱۵–۲۵۰</span>.</b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>1. پیوست شرح کنا اوپانیشاد و تری‌مورتی و کالیوگا را با متن اصلی می‌آورد <span class="pg">ص ۲۱۵–۲۲۷</span></p><p>2. فهرست اصطلاحات معنای آداما و اوپانیشاد و شمبهالا و هنوتئیسم را می‌دهد <span class="pg">ص ۲۲۹–۲۳۱</span></p><p>3. منابع از قرآن و تورات و انجیل تا کتاب‌های سید احمد الحسن (ع) و منابع خارجی است <span class="pg">ص ۲۳۵–۲۵۰</span></p></div><div class="meta"><span class="chip">صفحات درس: <b>۲۱۵ تا ۲۵۰</b></span><span class="chip">تعداد بخش‌ها: <b>4</b></span><span class="chip">کتاب: <b>هندوئیسم در ترازوی سنجش</b></span><span class="chip">نویسنده: <b>استاد جواد تقی الزعابی</b></span></div></header><nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">1) پیوست متون؛ شرح‌های کنا اوپانیشاد</a><a href="#t2">2) پیوست؛ تری‌مورتی و عصر کالی و ساتیا</a><a href="#t3">3) فهرست اصطلاحات و جدول شکل‌ها</a><a href="#t4">4) منابع کتاب</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش 1</span><h2 class="sec-title">پیوست متون؛ شرح‌های کنا اوپانیشاد</h2><span class="pages">ص ۲۱۵–۲۲۱</span></div><p class="lede">متن اصلی انگلیسی و ترجمهٔ فارسی</p><p>پیوست با توضیح ادی شانکارا برای آیهٔ ۳ کنا اوپانیشاد ۱ آغاز می‌شود که شیء با حواس و ذهن شناخته می‌شود و برهمن چون موضوع ادراک نیست شناخته نمی‌شود <span class="pg">ص ۲۱۵</span>. متن‌های بعدی شرح براهمانانداست که برهمن برای طبیعت محدود انسان ناشناختنی است اما با طبیعت خدایی او شناخته می‌شود و چشم جسمانی ذات لطیف را درک نمی‌کند و زبان محدود آن را بیان نمی‌کند <span class="pg">ص ۲۱۶–۲۱۷</span>.</p><p>دانای حقیقی فروتن است و می‌گوید چگونه تو را بشناسم که نامتناهی و فراتر از ذهن و گفتاری و نتیجهٔ اوپانیشاد این است که هر که گوید برهمن را می‌شناسم او را نمی‌شناسد و شناخت از سنت استاد می‌آید <span class="pg">ص ۲۱۸–۲۲۰</span>. تفسیر براهماناندا از آیات ۱ تا ۳ کنا اوپانیشاد ۱ نیز در پیوست آمده است <span class="pg">ص ۲۲۱</span>.</p></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش 2</span><h2 class="sec-title">پیوست؛ تری‌مورتی و عصر کالی و ساتیا</h2><span class="pages">ص ۲۲۲–۲۲۷</span></div><p class="lede">شرح‌های سوامی و متن‌های بهاگاواتا</p><p>متن تری‌مورتی تجلی خدای متعال در سه شکل براهما و ویشنو و شیوا را توضیح می‌دهد و می‌گوید تلاش کاملاً موفق نبوده، زیرا براهما هرگز به برتری شیوا و ویشنو نرسید و فرقه‌ها تری‌مورتی را متفاوت فهمیدند <span class="pg">ص ۲۲۲</span>. شرح سوامی بر کالیوگا می‌گوید مردم فقط بر اساس وضعیت مالی به طبقهٔ بالا و متوسط و پایین تعلق می‌گیرند و عدالت فقط برای توانگران و قدرتمندان است <span class="pg">ص ۲۲۳</span>.</p><p>براهمن‌ها در کالی تحصیلات بالا می‌یابند اما خدمت حتی پست‌ترین را می‌پذیرند و پوشیدن نخ برای رهبر دینی شمرده‌شدن کافی است، حتی اگر از خدا بی‌خبر باشد <span class="pg">ص ۲۲۴–۲۲۵</span>. شرح بهاگاواتا پورانا ۱۲.۲.۹ و متن کریتا یوگا می‌گوید در آن عصر فقط یک دین بود و همه قدیس بودند و نه خدایی بود نه شیطانی و خرید و فروش و فقیر و ثروتمند نبود <span class="pg">ص ۲۲۵–۲۲۷</span>.</p></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش 3</span><h2 class="sec-title">فهرست اصطلاحات و جدول شکل‌ها</h2><span class="pages">ص ۲۲۹–۲۳۴</span></div><p class="lede">معنای اصطلاحات و شمارهٔ شکل‌ها</p><p>فهرست اصطلاحات آداما را شخصیتی هم‌خوان با آدم (ع)، اوپانیشاد را مجموعهٔ کتاب‌های مقدس دربارهٔ عقیده و مراقبه و فلسفه، آتمان را احساس درونی خود یا نفس و روح و میمامسا را مکتب تفکر و دقت و هاراپا را تمدن سند حدود ۲۷۰۰ پیش از میلاد و هنوتئیسم را عقیده‌ای میان توحید و چندخدایی تعریف می‌کند <span class="pg">ص ۲۲۹–۲۳۰</span>. شمبهالا بهشت خدا بر روی زمین و شهر آرامش و سکون و خوشبختی و شیوا یا رودرا خدای نابودگر و عصر تریتا یوگا عصر خوبی و عدالت کمتر از ساتیاست <span class="pg">ص ۲۳۱</span>.</p><blockquote>«بهشت خدا بر روی زمین که به‌عنوان شهر آرامش و سکون و خوشبختی توصیف می‌شود»<span class="src">ص ۲۳۱</span></blockquote><p>جدول شکل‌ها مهر تمدن سندی با خدای شاخدار، مهاجرت هندو-آریایی‌ها، نمودار مهاجرت ساحلی هوموساپینس و نقشهٔ پراکندگی هاپلوگروپ‌های M و N را با شمارهٔ صفحه می‌آورد <span class="pg">ص ۲۳۳</span>.</p></section><section id="t4"><div class="sec-head"><span class="sec-num">بخش 4</span><h2 class="sec-title">منابع کتاب</h2><span class="pages">ص ۲۳۵–۲۵۰</span></div><p class="lede">کتاب‌های مقدس و سید احمد الحسن (ع) و منابع عربی و خارجی</p><p>منابع با کتاب‌های مقدس قرآن کریم و عهد قدیم تورات و عهد جدید انجیل آغاز می‌شود و کتاب‌های سید احمد الحسن (ع) چون توحید، توهم بی‌خدایی، عقاید الاسلام، توقفگاه‌هایی از سومر و اکد، متشابهات، گوساله و پاسخ‌های روشنگر و صفحهٔ فیسبوک او را می‌آورد <span class="pg">ص ۲۳۵–۲۳۸</span>. منابع عربی چون عقد الدرر، کفایة الأثر، تفسیر قمی، تحف العقول، الملاحم والفتن، کافی کلینی، غیبت نعمانی و کنز العمال و منتخب الأنوار المضیئة است <span class="pg">ص ۲۳۸–۲۴۱</span>.</p><p>ترتیب منابع خود نقشهٔ استدلال کتاب است: نخست کتاب‌های مقدس و کتاب‌های سید احمد الحسن (ع) که چارچوب اعتقادی پژوهش را می‌سازند، سپس منابع عربی روایی که نشانه‌های آخرالزمان و قانون شناخت حجت از آن‌ها گرفته شده و در پایان منابع خارجی که داده‌های تاریخی و ژنتیکی و ترجمه‌های متون هندویی و شرح‌های علمای هندو را فراهم کرده‌اند؛ خواننده با همین فهرست می‌تواند هر نقل‌قول فصل‌ها را به منبع اصلی‌اش برگرداند و متن انگلیسی پیوست را با ترجمهٔ فارسی آن بسنجد <span class="pg">ص ۲۳۵–۲۵۰</span>.</p><p>منابع خارجی از آمار پیو و فرهنگ سانسکریت مونیر ویلیامز تا کتاب باشام دربارهٔ پیدایش هندوئیسم کلاسیک، پژوهش‌های ژنتیک مهاجرت ساحلی، اوپانیشادها با شرح شانکارا و نظرسنجی جاستین بارت و بهاگاواتا پورانا را در بر می‌گیرد <span class="pg">ص ۲۴۱–۲۵۰</span>.</p></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ol><li>پیوست شرح‌های شانکارا و براهماناندا بر کنا اوپانیشاد را با متن اصلی می‌آورد <span class="pg">ص ۲۱۵–۲۲۱</span>.</li><li>شرح تری‌مورتی و کالیوگا و کریتا یوگا در پیوست آمده است <span class="pg">ص ۲۲۲–۲۲۷</span>.</li><li>فهرست اصطلاحات آداما و اوپانیشاد و شمبهالا و هنوتئیسم را تعریف می‌کند <span class="pg">ص ۲۲۹–۲۳۱</span>.</li><li>جدول شکل‌ها مهر سند و نقشه‌های مهاجرت را فهرست می‌کند <span class="pg">ص ۲۳۳</span>.</li><li>منابع قرآن و تورات و انجیل و کتاب‌های سید احمد الحسن (ع) و منابع عربی و خارجی است <span class="pg">ص ۲۳۵–۲۵۰</span>.</li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p><div class="quiz" id="quizBox"><div class="q" data-right="1"><p class="qt">1. پیوست با شرح چه کسی بر کنا اوپانیشاد آغاز می‌شود؟</p><div class="opts"><button type="button" class="opt">ماکس مولر</button><button type="button" class="opt">ادی شانکارا</button><button type="button" class="opt">باشام</button><button type="button" class="opt">بارت</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">2. در کریتا یوگا در متن پیوست چه نبود؟</p><div class="opts"><button type="button" class="opt">دین</button><button type="button" class="opt">خرید و فروش و فقیر و ثروتمند</button><button type="button" class="opt">قدیس</button><button type="button" class="opt">انسان</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">3. شمبهالا در فهرست اصطلاحات چیست؟</p><div class="opts"><button type="button" class="opt">شهر جنگ</button><button type="button" class="opt">بهشت خدا بر زمین و شهر آرامش و خوشبختی</button><button type="button" class="opt">رود سند</button><button type="button" class="opt">مکتب فلسفی</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">4. نخستین منابع کتاب چیست؟</p><div class="opts"><button type="button" class="opt">منابع خارجی</button><button type="button" class="opt">قرآن و تورات و انجیل</button><button type="button" class="opt">نظرسنجی بارت</button><button type="button" class="opt">فرهنگ سانسکریت</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">5. جدول شکل‌ها چه نقشه‌هایی دارد؟</p><div class="opts"><button type="button" class="opt">نقشهٔ عراق</button><button type="button" class="opt">مهاجرت هندو-آریایی‌ها و مهاجرت ساحلی و هاپلوگروپ‌ها</button><button type="button" class="opt">نقشهٔ بغداد</button><button type="button" class="opt">نقشهٔ شمبهالا</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۲۲۹</span><b>اوپانیشاد</b><p>مجموعهٔ کتاب‌های مقدس هندو دربارهٔ عقیده و مراقبه و فلسفه.</p></div><div class="term"><span class="p">ص ۲۳۰</span><b>میمامسا</b><p>مکتب هندویی به معنای تفکر و دقت کردن.</p></div><div class="term"><span class="p">ص ۲۳۰</span><b>هنوتئیسم</b><p>عقیده‌ای میان توحید و ایمان به چندخدایی در فهرست اصطلاحات.</p></div><div class="term"><span class="p">ص ۲۳۱</span><b>شمبهالا</b><p>بهشت خدا بر زمین و شهر آرامش و سکون و خوشبختی.</p></div><div class="term"><span class="p">ص ۲۳۱</span><b>شیوا</b><p>یا رودرا، خدای نابودگر یا قهار.</p></div><div class="term"><span class="p">ص ۲۳۱</span><b>تریتا یوگا</b><p>عصر خوبی و عدالت در سطحی کمتر از ساتیا یوگا.</p></div><div class="term"><span class="p">ص ۲۱۵</span><b>پیوست متون</b><p>متن‌های اصلی و شرح‌های شانکارا و براهماناندا و سوامی.</p></div><div class="term"><span class="p">ص ۲۴۱</span><b>منابع خارجی</b><p>از آمار پیو و فرهنگ مونیر ویلیامز تا باشام و بارت.</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «هندوئیسم در ترازوی سنجش» نوشتهٔ استاد جواد تقی الزعابی، انتشارات انصار امام مهدی (ع)، شمارهٔ ۲۱۹، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، نوبت انتشار اول ۱۴۰۴، کتاب اصلی «الهندوسیة فی المیزان» (۱۴۴۵ق/۲۰۲۴م)، ۲۵۰ صفحه؛ صفحات این درس: ۲۱۵ تا ۲۵۰.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پاورقی‌های مهم کتاب در متن گنجانده شده است.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script>
+<script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>
