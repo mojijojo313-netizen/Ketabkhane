@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>نامهٔ هدایت — بخش ۶: بابل عظیم و ویرانی بغداد</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero">
+<span class="kicker">نامهٔ هدایت · سید احمدالحسن</span>
+<h1>نامهٔ هدایت — بخش ۶: بابل عظیم و ویرانی بغداد</h1>
+<p class="bookline">تدریس کتاب <b>«نامهٔ هدایت»</b> نوشتهٔ <b>سید احمدالحسن</b>، وصی و رسول امام مهدی (ع) — انتشارات انصار امام مهدی (ع)، عدد ۵۰، چاپ دوم ۱۴۳۱ ق / ۲۰۱۰ م</p>
+<div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>بابل اشاره‌ای است به عراق، زیرا پایتخت عراق در آن زمان بود. پس همه‌ی جنگ‌ها و فتنه‌ها در عراق و روی سرزمین عراق اتفاق می‌افتند.</b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>۱. <b>در اصحاح هجدهم:</b> بابل پرعظمت سقوط کرد، سقوط کرد، و مسکنی برای شیاطین شد <span class="pg">ص ۱۵</span>.</p><p>۲. <b>بابل اشاره‌ای است به عراق:</b> و ویرانی بغداد را یاد کردند (ع) به‌وسیلهٔ پرچم‌هایی که از دولت‌های جهان می‌آید و همراه با فتنه‌انگیزی <span class="pg">ص ۱۷</span>.</p><p>۳. <b>امام صادق (ع) درباره‌ی بغداد گفت:</b> [بغداد] مورد لعنت خدا و خشم اوست، فتنه‌ها آن را خراب می‌کنند و بسیاری آن را ترک می‌کنند <span class="pg">ص ۱۷</span>.</p></div>
+<div class="meta"><span class="chip">صفحات درس: <b>۱۵ تا ۱۸</b></span><span class="chip">تعداد بخش‌ها: <b>3</b></span><span class="chip">کتاب: <b>نامهٔ هدایت</b></span><span class="chip">نویسنده: <b>سید احمدالحسن</b></span></div>
+</header><nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#ch18">۱) در اصحاح هجدهم</a><a href="#babylon">۲) بابل اشاره‌ای است به عراق</a><a href="#baghdad">۳) امام صادق (ع) درباره‌ی بغداد</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون کوتاه</a><a href="#glossary">واژه‌نامه</a></div></nav><section id="ch18"><div class="sec-head"><span class="sec-num">بخش ۱</span><h2 class="sec-title">در اصحاح هجدهم</h2><span class="pages">ص ۱۵–۱۷</span></div><p class="lede">بابل پرعظمت سقوط کرد و مسکنی برای شیاطین شد.</p>
+<p>در اصحاح هجدهم، پادشاه دیگری از آسمان نازل می‌شود که قدرت عظیمی دارد و زمین از نورانیت و بهاء او نورانی می‌شود و با صدای بسیار شدیدی فریاد می‌زند: بابل پرعظمت سقوط کرد، سقوط کرد، و مسکنی برای شیاطین شد و از هر روح نجسی و هر پرندهٔ نجسی و بدطینت ــ یعنی هواپیمان‌های جنگی آمریکایی ــ پاسداری می‌کند؛ زیرا از شراب غضب زنا کرده و تمام امت‌ها از آن نوشیدند و پادشاهان زمین با آن زنا کردند و تاجران زمین از وفور نعمتش مستغنی شدند <span class="pg">ص ۱۵–۱۶</span>.</p>
+<p>صدای دیگری از آسمان می‌گوید: ای امت من از آن خارج شوید تا در گناهانش شریک نشوید؛ گناهانش به آسمان رسید. خداوند به گناهانش تذکر داد؛ به آن بچشانید همان‌طوری که آن به شما چشانیده است و در جام شرابی که می‌نوشد شراب آن را چند برابر کنید. به اندازه‌ای که نفس خود را تمجید کرد و نعمتش، عذاب و حزن به آن بدهید؛ چرا که در قلبش می‌گوید نشسته‌ام و یک پادشاه هستم، بیوه نیستم و غم و اندوهی نمی‌بینم. پس در یک روز ضربه‌های مرگ و خون و گرسنگی می‌رسد و در آتش می‌سوزد <span class="pg">ص ۱۶</span>.</p>
+<p>پادشاهان زمین که با آن زنا کردند و به‌وسیلهٔ آن به نعمت رسیدند، هنگام دیدن آتش و دود سوختن آن گریه و زاری می‌کنند و از ترس عذاب‌های آن می‌گویند: وای، وای، شهر عظیم بابل، شهر قدرتمند، چرا در یک ساعت نابودی‌ات آمد؟ تاجران زمین نیز گریه می‌کنند، زیرا از این به بعد کسی وسایل‌شان را نمی‌خرد؛ وسایل و کالاهای گران‌بهای آنان ــ از طلا و نقره و سنگ‌های قیمتی تا پارچه و عطر و شراب و گندم و چهارپایان و حتی اجساد و روح انسان‌ها <span class="pg">ص ۱۶</span>.</p>
+<p>تاجران از ترس عذاب آن دور می‌ایستند و بر شهر عظیمی که به طلا و سنگ‌های قیمتی زینت یافته بود و در یک ساعت تمام ثروتش از بین رفت، وای وای می‌گویند؛ ناخدایان و ملوانان می‌گویند کدام شهر می‌تواند مثل این شهر عظیم باشد؛ و کسانی که در آن شهر عظیم ثروتمند شدند و صاحب کشتی در دریا، خاک بر سر خود می‌ریزند و می‌گویند وای، وای، چرا که در یک ساعت تمام آن‌ها از بین رفت <span class="pg">ص ۱۶–۱۷</span>.</p>
+<p>در پایان، ای آسمان‌ها و رسولان مقدس و پیامبران بر آن شاد باشید، زیرا که خداوند آن چیزی که برای آن تلاش کرده‌اید نزدیک کرده است و فرشته‌ای سنگی مانند سنگ آسیاب به دریا می‌اندازد: این‌چنین بابل عظیم هدف قرار می‌گیرد و دیگر پیدا نمی‌شود؛ صدای چنگ و آواز و آسیاب و داماد و عروس در آن شنیده نمی‌شود و نورش روشنایی نمی‌دهد؛ زیرا تاجرانش بزرگان زمین بودند و با سحرش امت‌ها گمراه شدند و خون پیامبران و قدیسان و تمام کسانی که روی زمین کشته شدند در آن یافت شد <span class="pg">ص ۱۷</span>.</p>
+</section>
+<section id="babylon"><div class="sec-head"><span class="sec-num">بخش ۲</span><h2 class="sec-title">بابل اشاره‌ای است به عراق</h2><span class="pages">ص ۱۷</span></div><p class="lede">همهٔ جنگ‌ها و فتنه‌ها در عراق و روی سرزمین عراق اتفاق می‌افتند.</p>
+<p><blockquote>بابل اشاره‌ای است به عراق، زیرا پایتخت عراق در آن زمان بود. پس همه‌ی جنگ‌ها و فتنه‌ها در عراق و روی سرزمین عراق اتفاق می‌افتند.<span class="src">ص ۱۷</span></blockquote></p>
+<p>کتاب سپس ویرانی بغداد را یاد کردند (ع) که به‌وسیلهٔ پرچم‌هایی از دولت‌های جهان و همراه با فتنه‌انگیزی خواهد بود و سخن امام صادق (ع) دربارهٔ بغداد را می‌آورد <span class="pg">ص ۱۷</span>.</p>
+</section>
+<section id="baghdad"><div class="sec-head"><span class="sec-num">بخش ۳</span><h2 class="sec-title">امام صادق (ع) دربارهٔ بغداد</h2><span class="pages">ص ۱۷–۱۸</span></div><p class="lede">فتنه‌ها آن را خراب می‌کنند و بسیاری آن را ترک می‌کنند.</p>
+<p>امام صادق (ع) دربارهٔ بغداد گفت: بغداد مورد لعنت خدا و خشم اوست؛ فتنه‌ها آن را خراب می‌کنند و بسیاری آن را ترک می‌کنند؛ پس وای بر آن و بر کسانی که در آن‌اند؛ همهٔ ویل‌ها از پرچم‌های زرد، پرچم‌های مغرب و پرچم‌هایی که از الجزیره و از دور و نزدیک به سمت آن می‌آیند. به خدا قسم از انواع عذاب‌ها در آن نازل می‌شود، همچون سایر امت‌های متمرد از اول روزگار تا آخر آن نازل می‌شود، عذابی بر آن نازل می‌شود که نه چشمی تا به حال آن را دیده و نه گوشی مانند آن شنیده باشد و طوفانی اهلش را بر می‌گیرد که جزء شمشیر نیست؛ پس وای بر کسی که در آن مسکن بگیرد <span class="pg">ص ۱۷</span>.</p>
+<p>اقامت در آن بیچارگی و خروج از آن رحمت خداست. اهلش آن را دنیا و قصرهایش را بهشت و دخترانش را حورالعین می‌پندارند و گمان می‌کنند که خداوند روزی و رزق بندگان را تقسیم نمی‌کند مگر به‌وسیلهٔ آن؛ و در آن افتراء بر خدا و رسولش، حکم به غیر کتاب او، شهادت زور، مشروب، ظلم، مال حرام و خونریزی بی‌مانند در دنیا هست <span class="pg">ص ۱۸</span>.</p>
+<p>سپس خداوند به‌وسیلهٔ همان فتنه‌ها و آن پرچم‌ها بغداد را ویران می‌کند، تا اینکه عابر بر آن عبور می‌کند و می‌گوید: این‌جاست که قبلاً بغداد بوده است. در پاورقی کتاب آمده است: بحار الانوار ج ۹۳ ص ۷ <span class="pg">ص ۱۸</span>.</p>
+</section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div>
+<div class="conclusion"><h3>چیزهایی که از این بخش باید بماند</h3><ol><li><b>بابل پرعظمت سقوط کرد، سقوط کرد، و مسکنی برای شیاطین شد</b> <span class="pg">ص ۱۵</span>.</li><li><b>ای امت من از آن خارج شوید</b> تا در گناه‌های آن شریک نشوند و تا از طرف آن به شما ضربه‌ای نرسد <span class="pg">ص ۱۶</span>.</li><li><b>بابل اشاره‌ای است به عراق،</b> زیرا پایتخت عراق در آن زمان بود <span class="pg">ص ۱۷</span>.</li><li><b>پس همه‌ی جنگ‌ها و فتنه‌ها در عراق و روی سرزمین عراق اتفاق می‌افتند</b> <span class="pg">ص ۱۷</span>.</li><li><b>سپس خداوند به‌وسیلهٔ همان فتنه‌ها و آن پرچم‌ها [بغداد را] ویران می‌کند،</b> تا اینکه عابر بر آن عبور می‌کند، پس می‌گوید: این‌جاست که قبلاً بغداد بوده است <span class="pg">ص ۱۸</span>.</li></ol></div>
+<p class="final-quote">«بابل اشاره‌ای است به عراق، زیرا پایتخت عراق در آن زمان بود. پس همه‌ی جنگ‌ها و فتنه‌ها در عراق و روی سرزمین عراق اتفاق می‌افتند.»<br><span style="color:var(--muted);font-size:.9rem;font-weight:500">— بخش ۶، ص ۱۷</span></p></section><section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">خودت را بسنج: ۵ پرسش از این بخش</h2></div>
+<p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p>
+<div class="quiz" id="quizBox"><div class="q" data-right="0"><p class="qt">1. در اصحاح هجدهم، بابل پرعظمت چه شد؟</p><div class="opts"><button type="button" class="opt">سقوط کرد، سقوط کرد، و مسکنی برای شیاطین شد</button><button type="button" class="opt">آبادتر شد</button><button type="button" class="opt">پایتخت همه‌ی امت‌ها ماند</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">2. بابل اشاره‌ای است به کجا؟</p><div class="opts"><button type="button" class="opt">عراق</button><button type="button" class="opt">مغرب</button><button type="button" class="opt">الجزیره</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">3. چرا بابل اشاره‌ای است به عراق؟</p><div class="opts"><button type="button" class="opt">زیرا پایتخت عراق در آن زمان بود</button><button type="button" class="opt">زیرا تاجرانش از بزرگان زمین بودند</button><button type="button" class="opt">زیرا در آن خون پیامبران پیدا شد</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">4. امام صادق (ع) درباره‌ی بغداد چه گفت؟</p><div class="opts"><button type="button" class="opt">مورد لعنت خدا و خشم اوست، فتنه‌ها آن را خراب می‌کنند</button><button type="button" class="opt">قصرهایش همان بهشت است و همین بس</button><button type="button" class="opt">در آن هیچ فتنه‌ای نیست</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">5. عابر بر بغداد ویران‌شده چه می‌گوید؟</p><div class="opts"><button type="button" class="opt">این‌جاست که قبلاً بغداد بوده است</button><button type="button" class="opt">این همان دنیاست</button><button type="button" class="opt">صدای داماد و عروس شنیده می‌شود</button></div><p class="fb"></p></div>
+<p class="score" id="quizScore" aria-live="polite"></p></div></section><section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div>
+<input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه">
+<div class="gloss" id="glossList"><div class="term"><span class="p">ص ۱۵</span><b>بابل پرعظمت</b><p>بابل پرعظمت سقوط کرد، سقوط کرد، و مسکنی برای شیاطین شد.</p></div><div class="term"><span class="p">ص ۱۵</span><b>پرنده‌ی نجسی و بدطینت</b><p>یعنی هواپیمان‌های جنگی آمریکایی.</p></div><div class="term"><span class="p">ص ۱۶</span><b>شهر عظیم بابل</b><p>وای، وای، شهر عظیم بابل، شهر قدرتمند، چرا در یک ساعت نابودی‌ات آمد.</p></div><div class="term"><span class="p">ص ۱۷</span><b>بابل اشاره‌ای است به عراق</b><p>زیرا پایتخت عراق در آن زمان بود؛ پس همه‌ی جنگ‌ها و فتنه‌ها در عراق اتفاق می‌افتند.</p></div><div class="term"><span class="p">ص ۱۷</span><b>پرچم‌های زرد</b><p>همه‌ی ویل‌ها از پرچم‌های زرد، پرچم‌های مغرب، و پرچم‌هایی که از الجزیره می‌آیند.</p></div><div class="term"><span class="p">ص ۱۸</span><b>حورالعین</b><p>دخترانش همان حورالعین‌اند، و اطفالش همان اطفال‌اند.</p></div><div class="term"><span class="p">ص ۱۸</span><b>شهادت‌های زوری</b><p>در آن افتراء بر خداوند و رسولش آشکار می‌شود، و به غیر از کتاب او حکم می‌کنند، و شهادت‌های زوری.</p></div><div class="term"><span class="p">ص ۱۸</span><b>قبلاً بغداد بوده است</b><p>عابر بر آن عبور می‌کند، پس می‌گوید: این‌جاست که قبلاً بغداد بوده است.</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section><footer>
+<p><b>منبع:</b> خلاصهٔ تدریسی کتاب «نامهٔ هدایت» نوشتهٔ سید احمدالحسن، انتشارات انصار امام مهدی (ع)، عدد ۵۰، چاپ دوم ۱۴۳۱ ق / ۲۰۱۰ م؛ نسخهٔ رسمی PDF.</p>
+<p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ تدریسی کتاب است: نکات مهم کتاب با همان ترتیب و با شمارهٔ صفحه آورده شده و نقل‌قول‌های کلیدی عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پاورقی‌های کتاب در متن گنجانده شده است.</p>
+</footer>
+</div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script>
+<script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body>
+</html>

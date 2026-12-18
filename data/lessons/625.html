@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>دفاع از قرآن — بخش 1: روش بررسی شک‌ها و اشکال ۱: اعجاز قرآن افسانه نیست</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">دفاع از قرآن · دکتر علاء سالم</span><h1>دفاع از قرآن — بخش ۱: روش بررسی شک‌ها و اشکال ۱: اعجاز قرآن افسانه نیست</h1><p class="bookline">تدریس کتاب <b>«دفاع از قرآن»</b>، مطالعاتی در اشکالات واردشده به قرآن کریم و پاسخ به آن‌ها، نوشتهٔ <b>دکتر علاء سالم</b>، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، انتشار اول ۱۴۰۱</p><div class="thesis"><h2>حرف اصلی درس</h2><p><b>پاسخ کتاب به اشکال «اعجاز قرآن افسانه است» این است که خودِ فرض اشکال نادرست است: اعجاز قرآن اساساً لفظی و لغوی نیست تا تحدی آن بازیِ بی‌داورِ تقلید و شباهت باشد؛ پس با فروپاشی ایدهٔ اعجاز لغوی، اشکال ساخته‌شده بر آن نیز فرو می‌ریزد.</b> <span class="pg">ص ۲۶ و ۴۴</span></p><p>این بخش سه پایه دارد: ۱. شک همیشه مذموم نیست و علل و روش بررسی دارد؛ ۲. اشکالات قرآن در یازده دسته مرتب شده‌اند؛ ۳. پنج نکته نشان می‌دهد اعجاز لغوی نه دلیل قطعی دارد، نه معیار عینی، نه با وحی و عدالت خدا سازگار است.</p></div><div class="meta"><span class="chip">صفحات کتاب <b>۱ تا ۵۶۷</b></span><span class="chip">این بخش <b>ص ۱ تا ۴۴</b></span><span class="chip">اشکال‌ها <b>اشکال ۱</b></span><span class="chip">دسته <b>اشکالات زبانی</b></span></div><nav class="toc"><div class="row"><a href="#map">نقشه</a><a href="#t1">شناسنامهٔ کتاب و نقشهٔ یازده دستهٔ اشکال</a><a href="#t2">پیش‌درآمد و نکتهٔ ۱: اسباب و عوامل بروز شک</a><a href="#t3">نکتهٔ ۲: چرا در اعتقادات شک پدید می‌آید؟</a><a href="#t4">نکتهٔ ۳: روش بررسی شک‌ها بر حسب پس‌زمینهٔ </a><a href="#t5">اشکال ۱: طرح اشکال و سه نکتهٔ نخست پاسخ</a><a href="#t6">اشکال ۱: نکتهٔ چهارم و پنجم و نتیجه</a><a href="#conclusion">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav></header>
+<section id="t1"><div class="sec-head"><span class="sec-num">۱</span><h2 class="sec-title">شناسنامهٔ کتاب و نقشهٔ یازده دستهٔ اشکال</h2><span class="pages">صفحهٔ ۱ تا ۱۰ و ۲۳ تا ۲۴</span></div><p>کتاب «دفاع از قرآن» با زیرعنوان «مطالعاتی در اشکالات واردشده به قرآن کریم و پاسخ به آن‌ها» نوشتهٔ دکتر علاء سالم است؛ اصل عربی آن «دفاع عن القرآن» در ۱۴۴۲ قمری / ۲۰۲۱ میلادی منتشر شده و ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع) نخستین بار در ۱۴۰۱ انتشار یافته است. <span class="pg">ص ۱ تا ۴</span> فهرست کتاب از پیش‌درآمد و سه نکتهٔ کلی آغاز می‌شود و سپس نود و سه اشکال شماره‌دار را در بر می‌گیرد و با منابع در صفحهٔ ۵۵۱ پایان می‌یابد. <span class="pg">ص ۷ تا ۱۰</span></p><p>نویسنده در آغاز بحث اشکالات می‌گوید جدال‌ها و حمله‌های شک و اشکال به قرآن، در گذشته و حال، اندک نیست و تفاوت امروز فقط در شدت و سازماندهی آن‌هاست. او آن‌ها را در یازده دسته مرتب می‌کند: زبانی؛ جمع‌آوری و تعدد قرائت‌ها؛ انسان‌ساخت‌بودن؛ مخالفت با علم؛ تاریخی؛ تعلق ارادهٔ خدا به کارهای انسان؛ داستان‌های قرآن؛ اخلاقی و انسانی؛ سیاسی؛ قانونی؛ و منطقی و محتوایی، و تصریح می‌کند که به نکات مهم این اشکالات و پاسخ آن‌ها می‌پردازد. <span class="pg">ص ۲۳ تا ۲۴</span> همین ترتیب، نقشهٔ کل کتاب و همین دورهٔ آموزشی است.</p></section><section id="t2"><div class="sec-head"><span class="sec-num">۲</span><h2 class="sec-title">پیش‌درآمد و نکتهٔ ۱: اسباب و عوامل بروز شک</h2><span class="pages">صفحهٔ ۱۱ تا ۱۳</span></div><p>پیش‌درآمد کتاب با تمثیل مادر و وطن حقیقی آغاز می‌شود: مادر و وطن حقیقی انسان فقط زاینده نیست و رحم او موطن اصلی‌اش نیست، بلکه اصل و ریشه‌ای است که انسانیت و پیشرفت و تکامل و اخلاق را به او بخشیده است؛ و عاق‌شدن در ژرف‌ترین معنا بیگانه‌شدن با همین اصل و مقابله با فضل اوست. آموزه‌های آسمانی، به گفتهٔ نویسنده، به‌تنهایی برای تفسیر راز جهش اخلاقی و فرهنگی انسان و پیدایش نخستین تمدن‌ها کفایت می‌کند و بدون اولیای شایستهٔ خدا امکان وجود نمی‌یافت؛ پس رویارویی با رسالت‌های آسمان با اشکال‌تراشی و تشکیک و بی‌احترامی، ناپسندترین شکل عاق‌شدن است. <span class="pg">ص ۱۱ تا ۱۲</span></p><p>نکتهٔ اول علل شک را برمی‌شمرد: جنبهٔ علمی و تحقیقاتی برای رسیدن به حقیقت؛ شبهه و ناآگاهی؛ ضربه و صدمه‌ای که اعتماد فرد را به اعتقاداتش متزلزل کرده؛ و بیماری‌ها و عقده‌های روانی نیازمند درمان. نویسنده تأکید می‌کند شک همیشه نکوهیده نیست و چه بسا پل محقق به حقیقت باشد؛ مذموم و ویرانگر وقتی می‌شود که شک‌کننده از بی‌طرفی دور شود و با روش غیرعلمی، شیطنت عامدانه، بی‌انصافی و فحاشی، حقیقت ثابت را هدف بگیرد؛ چنین کسی غالباً به حقیقت نمی‌رسد و چه بسا از اساس جویندهٔ آن نبوده است. <span class="pg">ص ۱۲ تا ۱۳</span></p><blockquote>شک و تردید همیشه مذموم و نکوهیده نیست<span class="src">— کتاب، ص ۱۲</span></blockquote></section><section id="t3"><div class="sec-head"><span class="sec-num">۳</span><h2 class="sec-title">نکتهٔ ۲: چرا در اعتقادات شک پدید می‌آید؟</h2><span class="pages">صفحهٔ ۱۳ تا ۱۷</span></div><p>نویسنده می‌گوید حمله‌های تشکیکی به اعتقادات تازه نیست؛ تشکیک در خدا و صفات و کارهای او و کتاب‌ها و فرستادگانش از سرآغاز رسالت‌های الهی برقرار بوده و تفاوت امروز در حجم و شدت حمله‌های نظام‌مند به دین الهی است که مراکز عمدهٔ تصمیم‌گیری سیاسی جهانی و نظریه‌پردازان بی‌خدا از آن حمایت می‌کنند و برخی پیروان ظاهری دین نیز یاری‌شان می‌دهند. جدا از فرد بیمار و کینه‌توز، دو علت اصلی شک در باور دینی را <b>جهل و ناآگاهی</b> و <b>اشتباه در تشخیص سخن‌گوی واقعی و رسمی دین</b> می‌داند. جهل گاه ناآگاهی از حقیقت باور است ـ مانند ندانستن معنای صحیح آیات یا راز اعجاز و عصمت ـ و گاه رویکرد نادرست در تحقیق. <span class="pg">ص ۱۳ تا ۱۴</span></p><p>در رویکرد درست، متشابه به محکم بازگردانده می‌شود نه برعکس؛ امر یقینی با شک رد نمی‌شود؛ و وقتی اصل به‌طور یقینی ثابت شد، فرعِ به‌ظاهر مخالف باید چنان تحلیل شود که با اصل متناسب گردد، وگرنه عنصری بیگانه است نه فرع واقعی. تشکیک‌کنندگان، به گفتهٔ او، فروع را با اصول و قطعیت‌ها را با شکیات و اوهام مخلوط می‌کنند. علت دوم نیز روشن است: داوری دربارهٔ هر حقیقت فقط پس از شناختن آن از گوینده و صاحب واقعی‌اش درست است، نه از توضیح بیگانگان خودسر؛ حقی بدیهی برای هر نهاد و حتی هر فرد. در دین الهی، به گفتهٔ نویسنده، این سخن‌گوی رسمی فقط خلیفهٔ خداست که خدا تعیینش کرده و هیچ زمانی از او خالی نیست؛ پس دین به‌سبب تفسیرها و اشتباهات علمای ادیان مؤاخذه نمی‌شود. <span class="pg">ص ۱۴ تا ۱۷</span></p><blockquote>متشابه به محکم بازگردانده می‌شود، نه بر‌عکس<span class="src">— کتاب، ص ۱۴</span></blockquote></section><section id="t4"><div class="sec-head"><span class="sec-num">۴</span><h2 class="sec-title">نکتهٔ ۳: روش بررسی شک‌ها بر حسب پس‌زمینهٔ شک‌کننده</h2><span class="pages">صفحهٔ ۱۷ تا ۲۳</span></div><p>در بررسی شک نباید از پس‌زمینهٔ شک‌کننده غافل بود. نویسنده چهار گرایش را جدا می‌کند: خداناباور که وجود خدا را انکار می‌کند؛ ندانم‌گرا که نه انکار می‌کند نه اثبات؛ خداگرا که فقط به وجود خدا باور دارد و هرچه را غیر اوست انکار می‌کند؛ و دین‌مدار پیرو یکی از ادیان که در برخی اعتقادات شک دارد. بحث با خداناباور باید بر توانایی هر طرف در اثبات موضع خود با دلایل قطعی محدود شود و مادهٔ استدلال، امور عقلی بدیهی یا ثابت‌شده با دلایل علمی و عقلی و تجربی باشد؛ کشاندن بحث به قرآن و اسلام پیش از اثبات اصل وجود خدا، فشار را از او برمی‌دارد. او در این زمینه به کتاب «توهم بی‌خدایی» سید احمدالحسن ارجاع می‌دهد. <span class="pg">ص ۱۷ تا ۱۹</span></p><p>با خداگرا باید از ضرورت بعثت و نبوت عام با دلایل عقلی قطعی سخن گفت، و با دین‌مدار ـ مانند مسلمانِ دچار تشکیک ـ از قانون شناخت حجت‌های خدا و عصمت آنان؛ زیرا ادعای ایمان به نبوت و خلافت اوصیا با نسبت‌دادن ظلم و دروغ و گناه به آنان سازگار نیست. نویسنده هشدار می‌دهد بسیاری از مسلمانان نمی‌دانند نبوت پیامبرشان را چگونه درست اثبات کنند و پاسخ علما ـ که بزرگ‌ترین معجزه قرآن و وجه آن فصاحت است ـ با پرسش‌هایی روبه‌روست: قرآن در حدود ۲۳ سال نازل شد، مقدار کافی برای تحدی چقدر و از چه زمانی بوده، و آیا پیامبر اعراب را به مبارزهٔ زبانی طلبیده است؟ معجزه‌های مادی انبیا نیز پایهٔ شناخت خلفای خدا نیستند، چون گاه رخ می‌دهند و گاه نه و آوردنشان منوط به اذن خداست؛ دلیل حقانیت فرستادگان همیشه فراهم بوده است. نویسنده این وضعیت ــ ناآشنایی بیشتر علما و مسلمانان با استدلال درست اثبات نبوت و وجه اعجاز ــ را زمینهٔ هجمه‌های شک می‌داند و دفاع از دین خدا را بر مؤمنان لازم می‌شمارد؛ برای روش صحیح اثبات خلافت رسول خدا (ص) نیز به کتاب «عقاید اسلام» سید احمدالحسن ارجاع می‌دهد. <span class="pg">ص ۱۹ تا ۲۳</span></p></section><section id="t5"><div class="sec-head"><span class="sec-num">۵</span><h2 class="sec-title">اشکال ۱: طرح اشکال و سه نکتهٔ نخست پاسخ</h2><span class="pages">صفحهٔ ۲۵ تا ۳۶</span></div><p>اشکالات زبانی سه سرفصل دارد: افسانه‌بودن اعجاز، مخالفت با قواعد نحو، و اشتباهات املایی. در اشکال اول تشکیک‌کنندگان فرض می‌کنند اعجاز قرآن زبانی است و تحدی آن محال و از پیش محکوم به شکست است: اگر همانند بیاوری می‌گویند تقلید کرده‌ای و اگر دور شوی می‌گویند همانند نیاورده‌ای، و داور بی‌طرف صلاحیت‌دار نیز معلوم نیست؛ حتی تحدی به یک آیه و حروف مقطعه‌ای مانند «الم» را آسان می‌شمارند و گفتهٔ ابن‌زکریا رازی را تکرار می‌کنند که می‌توان هزاران سخن شیواتر و رساتر از قرآن از بلیغان و شاعران آورد. پاسخ کتاب این است که اشکال بر ایدهٔ اعجاز لغوی بنا شده و برای سقوطش کافی است همان ایده باطل شود؛ و این کار در پنج نکته انجام می‌شود. <span class="pg">ص ۲۵ تا ۲۶</span></p><p>نکتهٔ اول: اصرار علمای مسلمان بر فهم اعجاز از منظر زبانی، خود در پیدایش اشکال سهم بزرگی داشته است؛ نظرات آنان ـ فصاحت و نظم، بلاغت تنها، حسن نظم و خبر از غیب و مانند آن ـ فهرست می‌شود، ولی برای هیچ‌یک دلیل قطعی قرآنی یا روایی یا عقلی نیست و برداشت‌ها ظنی‌اند؛ از همین رو در مقدار لازم برای معجزه نیز اختلاف است: سه آیه، هر سوره، سورهٔ کوتاه و جز آن. نکتهٔ دوم: خود آیات تحدی تصریح نکرده‌اند که تحدی لغوی و مقابله در فصاحت و بلاغت باشد، و سیرهٔ پیامبر (ص) نیز نشان نمی‌دهد که ایشان فصیحان عرب را به مبارزهٔ زبانی طلبیده باشد تا ناتوانی آنان دلیل نبوتش شود؛ سخن ولید بن مغیره هم حجت اعجاز لغوی نیست. نکتهٔ سوم: بلاغت و فصاحت نسبی و ذوقی است و معیار علمی عینی دقیقی برای تمایز فصیح از فصیح‌تر، چه رسد به فصاحت معجزه‌آسا، وجود ندارد؛ حتی شرط‌های چهارگانهٔ فصاحت نزد خود زبان‌شناسان با نمونه‌هایی ــ از جمله نمونه‌های قرآنی و شعر پیچیدهٔ متنبی ــ نقض می‌شود و سپس از آن‌ها عقب‌نشینی می‌کنند. <span class="pg">ص ۲۷ تا ۳۶</span></p><blockquote>بلاغت و فصاحت مسئله‌ای نسبی و ذوقی است<span class="src">— کتاب، ص ۳۳</span></blockquote></section><section id="t6"><div class="sec-head"><span class="sec-num">۶</span><h2 class="sec-title">اشکال ۱: نکتهٔ چهارم و پنجم و نتیجه</h2><span class="pages">صفحهٔ ۳۷ تا ۴۴</span></div><p>نکتهٔ چهارم از ماهیت وحی و زبان سخن می‌گوید: قرآن از عوالم بالا وحی شده و وحی اساساً با زبان زمینی ارتباط ندارد؛ در عوالم بالا زبان زمینی وجود ندارد و ابزار آموزش و ارتباط متناسب با پیشرفت آن عوالم است، حال آن‌که زبان به عالم جسمانی اختصاص دارد و همیشه هم نبوده است. زبان محصولی تکاملی و زمینی است، هم در آماده‌سازی زیستی قالب زبانی در انسان و هم در واژگان، و مانند زبان کودک از سادگی به پیچیدگی می‌رود؛ پژوهش‌های زبان‌شناسی نیز همین تکامل را نشان می‌دهد. نتیجه‌اش این است که هیچ زبانی ـ از جمله عربی ـ بر زبان‌های دیگر برتری ذاتی ندارد؛ قرآن به عربی آمد چون زبان قوم پیامبر بود، و خود عربی نیز در گذر زمان تغییر کرده است؛ نویسنده به پیشرفته و عظیم‌بودن زبان قرآن اعتراف دارد، ولی آن را یک چیز و لغوی‌بودن اعجاز را چیز دیگری می‌داند. <span class="pg">ص ۳۷ تا ۴۳</span></p><p>نکتهٔ پنجم عدالت و شمول تحدی است: اگر اعجاز لغوی باشد، غیرعرب ـ اکثریت قریب‌به‌اتفاق مردم ـ مشمول تحدی و مخاطب اصلی قرآن نمی‌شود و لازمه‌اش این است که اسلام فقط دین اعراب باشد؛ حال آن‌که آیات تحدی انس و جن را با هم فرامی‌خوانند و خداوند عادل‌تر و حکیم‌تر و مهربان‌تر از آن است که وجه اعجاز کتابش را چیزی قرار دهد که فقط اعراب فصیح درک کنند. نتیجهٔ بخش روشن است: اعجاز و تحدی قرآن خیال و افسانه نیست، چون اساساً لفظی نبوده است؛ تشکیک‌کنندگان و علمای مسلمان هر دو در این تصور اشتباه کرده‌اند و وجه درست اعجاز باید با عدالت و حکمت و رحمت خدا نسبت به همهٔ بندگان، بی‌تمایز عرب و غیرعرب، هم‌خوان باشد؛ تحدی قرآن برای عرب و غیرعرب تا واپسین روز انسانیت پابرجاست و وجه درست آن همان است که خود قرآن و سیرهٔ رسول خدا (ص) در آغاز دعوت به آن گواهی می‌دهند و شرحش در مبحث «اعجاز قرآن» آمده است. <span class="pg">ص ۴۳ تا ۴۴</span></p><blockquote>این اعجاز، اساساً لفظی نبوده است<span class="src">— کتاب، ص ۴۴</span></blockquote></section>
+<section id="conclusion"><div class="sec-head"><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2><span class="pages">صفحهٔ ۱ تا ۴۴</span></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ul><li>شک علل گوناگون دارد و همیشه مذموم نیست؛ شک ویرانگر، شکِ غیرعلمی و جانبدارانه است. <span class="pg">ص ۱۲ تا ۱۳</span></li><li>دو علت اصلی شک در اعتقادات: جهل و ناآگاهی، و نشناختن سخن‌گوی واقعی دین. <span class="pg">ص ۱۳ تا ۱۷</span></li><li>روش بررسی با پس‌زمینهٔ شک‌کننده فرق می‌کند: چهار گرایش خداناباور، ندانم‌گرا، خداگرا و دین‌مدار از هم جدا می‌شوند و برای خداناباور، خداگرا و دین‌مدار روش بحث جداگانه‌ای بیان می‌شود. <span class="pg">ص ۱۷ تا ۲۳</span></li><li>اشکال افسانه‌بودن اعجاز بر فرض اعجاز لغوی بنا شده است؛ با بطلان آن فرض، اشکال فرو می‌ریزد. <span class="pg">ص ۲۵ تا ۲۶</span></li><li>اعجاز لغوی دلیل قطعی و معیار عینی ندارد، با ماهیت وحی ناسازگار است و غیرعرب را از تحدی بیرون می‌گذارد. <span class="pg">ص ۲۷ تا ۴۴</span></li></ul></div></section>
+<section id="quiz"><div class="sec-head"><h2 class="sec-title">آزمون — ۵ پرسش</h2><span class="pages">صفحهٔ ۱ تا ۴۴</span></div><div class="quiz" id="quizBox"><div class="q" data-right="1"><p class="qt">۱. به گفتهٔ کتاب، شک چه زمانی مذموم و ویرانگر می‌شود؟</p><div class="opts"><button class="opt" type="button">همیشه و در هر حال</button><button class="opt" type="button">وقتی غیرعلمی و جانبدارانه حقیقت ثابت را هدف بگیرد</button><button class="opt" type="button">وقتی برای تحقیق باشد</button><button class="opt" type="button">وقتی پل رسیدن به حقیقت شود</button></div><div class="fb"></div></div><div class="q" data-right="1"><p class="qt">۲. دو علت اصلی شک در اعتقادات کدام است؟</p><div class="opts"><button class="opt" type="button">فقر و بیماری</button><button class="opt" type="button">جهل و ناآگاهی، و اشتباه در تشخیص سخن‌گوی واقعی دین</button><button class="opt" type="button">سفر و دوری از وطن</button><button class="opt" type="button">اختلاف قرائت‌ها</button></div><div class="fb"></div></div><div class="q" data-right="2"><p class="qt">۳. در رویکرد درست تحقیق، متشابه به چه بازگردانده می‌شود؟</p><div class="opts"><button class="opt" type="button">به اوهام</button><button class="opt" type="button">به فرع</button><button class="opt" type="button">به محکم</button><button class="opt" type="button">به نظر بیگانگان</button></div><div class="fb"></div></div><div class="q" data-right="2"><p class="qt">۴. اشکالات کتاب در چند دسته مرتب شده‌اند؟</p><div class="opts"><button class="opt" type="button">سه دسته</button><button class="opt" type="button">پنج دسته</button><button class="opt" type="button">یازده دسته</button><button class="opt" type="button">نود و سه دسته</button></div><div class="fb"></div></div><div class="q" data-right="1"><p class="qt">۵. نتیجهٔ پاسخ به اشکال اول چیست؟</p><div class="opts"><button class="opt" type="button">اعجاز قرآن لفظی است</button><button class="opt" type="button">اعجاز اساساً لفظی نبوده و اشکال بر فرض نادرست بنا شده است</button><button class="opt" type="button">تحدی فقط برای اعراب است</button><button class="opt" type="button">فصاحت معیار عینی دارد</button></div><div class="fb"></div></div><div class="score" id="quizScore"></div></div></section>
+<section id="glossary"><div class="sec-head"><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۱۷</span><b>تشکیک‌کننده</b><p>کسی که با شک و اشکال‌تراشی به اعتقادات رویارو می‌شود</p></div><div class="term"><span class="p">ص ۱۴</span><b>محکم و متشابه</b><p>متشابه باید به محکم بازگردانده شود، نه برعکس</p></div><div class="term"><span class="p">ص ۱۵</span><b>سخن‌گوی واقعی دین</b><p>صاحب و گویندهٔ حقیقی باور که داوری باید از بیان او باشد</p></div><div class="term"><span class="p">ص ۱۷</span><b>ندانم‌گرا</b><p>کسی که وجود خدا را نه انکار می‌کند و نه اثبات</p></div><div class="term"><span class="p">ص ۲۵</span><b>تحدی</b><p>به مبارزه طلبیدن برای آوردن همانند قرآن</p></div><div class="term"><span class="p">ص ۲۶</span><b>اعجاز لغوی</b><p>تصور این‌که وجه اعجاز قرآن زبان و فصاحت آن است؛ کتاب آن را رد می‌کند</p></div><div class="term"><span class="p">ص ۲۶</span><b>حروف مقطعه</b><p>حروف آغاز برخی سوره‌ها مانند «الم»</p></div><div class="term"><span class="p">ص ۳۳</span><b>فصاحت</b><p>شیوایی سخن که به گفتهٔ کتاب نسبی و ذوقی و بی‌معیار عینی است</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «دفاع از قرآن» نوشتهٔ دکتر علاء سالم، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، انتشار اول ۱۴۰۱، ۵۶۷ صفحه؛ صفحات این درس: ۱ تا ۴۴.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script><script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>

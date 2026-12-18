@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>دفاع از قرآن — بخش 2: اشکال‌های ۲ تا ۵: نحو، املا، جمع‌آوری و قرائت‌ها</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">دفاع از قرآن · دکتر علاء سالم</span><h1>دفاع از قرآن — بخش ۲: اشکال‌های ۲ تا ۵: نحو، املا، جمع‌آوری و قرائت‌ها</h1><p class="bookline">تدریس کتاب <b>«دفاع از قرآن»</b>، مطالعاتی در اشکالات واردشده به قرآن کریم و پاسخ به آن‌ها، نوشتهٔ <b>دکتر علاء سالم</b>، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، انتشار اول ۱۴۰۱</p><div class="thesis"><h2>حرف اصلی درس</h2><p><b>قواعد نحو و املای قیاسی معیار داوری دربارهٔ الهی‌بودن قرآن نیستند، زیرا پس از نزول پدید آمده و قواعد نحو بر پایهٔ استقرای ناقص بشر ساخته شده‌اند؛ و خطا یا اختلاف در روش جمع‌آوری و قرائت‌ها نیز به انجام‌دهندگان و دریافت‌کنندگان بازمی‌گردد، نه به وحی‌کننده و آورندهٔ قرآن.</b> <span class="pg">ص ۵۸ تا ۵۹، ۶۶ تا ۶۷، ۷۴ تا ۷۵ و ۸۵</span></p><p>الهی‌بودن قرآن، در روش کتاب، با اثبات صدق رسول خدا (ص) و خلافت الهی او ثابت می‌شود؛ و در هر زمان حجتی از آل‌محمد، هم‌تراز قرآن، بیان مقصود آن را بر عهده دارد. <span class="pg">ص ۵۸ و ۷۴ تا ۷۵</span></p></div><div class="meta"><span class="chip">این بخش <b>ص ۴۵ تا ۸۶</b></span><span class="chip">اشکال‌ها <b>۲ تا ۵</b></span><span class="chip">دسته‌ها <b>زبانی؛ جمع‌آوری و قرائت‌ها</b></span></div><nav class="toc"><div class="row"><a href="#map">نقشه</a><a href="#t1">اشکال ۲: مخالفت قرآن با قواعد نحو و توجیه‌</a><a href="#t2">اشکال ۲: چرا نحو معیار داوری نیست؟</a><a href="#t3">اشکال ۳: اشتباهات املایی در قرآن</a><a href="#t4">اشکال ۴: روش جمع‌آوری قرآن در روایت‌های مس</a><a href="#t5">اشکال ۴: پاسخ</a><a href="#t6">اشکال ۵: تعدد قرائت‌های قرآن</a><a href="#conclusion">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav></header>
+<section id="t1"><div class="sec-head"><span class="sec-num">۱</span><h2 class="sec-title">اشکال ۲: مخالفت قرآن با قواعد نحو و توجیه‌های علما</h2><span class="pages">صفحهٔ ۴۵ تا ۴۹</span></div><p>تشکیک‌کنندگان می‌گویند بسیاری از آیات قرآن به‌وضوح به قواعد نحوی شناخته‌شده توجه نکرده‌اند و می‌پرسند کتاب الهی چگونه می‌تواند مغایرت‌های روشن دستوری داشته باشد؛ نمونهٔ کتاب «الصَّابِئُونَ» به‌صورت مرفوع در آیهٔ ۶۹ سورهٔ مائده است، در حالی که در سیاق همانند در بقره و حج منصوب آمده است. پاسخ کتاب از اصل پرسش آغاز می‌شود: اشکال وقتی درست است که قواعد نحوی عربی واقعاً صلاحیت داشته باشند ملاک داوری دربارهٔ قرآن شمرده شوند؛ اگر چنین نباشد، اساساً اشکال سودی نخواهد داشت. <span class="pg">ص ۴۵ تا ۴۶</span></p><p>نکتهٔ اول پاسخ، رفتار خود دانشمندان مسلمان است: زبان‌شناسان و مفسران برای توجیه مخالفت آیات با قواعدی که می‌شناسند خود را به سختی انداخته و وجوه بسیاری ـ مانند تقدیم و تأخیر ـ برای «الصَّابِئُونَ» بیان کرده‌اند؛ گویی قرآن گناهی مرتکب شده و باید لکه را از دامنش دفع کرد، هرچند با تکلف و توجیه‌های غامض. اما این توجیه‌ها نمی‌گویند چرا همان کلمه در بقره و حج با سیاق یکسان منصوب است، و بیشترشان برای خروج از مخالفت، قواعد شاذ و نامتعارف به کار برده‌اند؛ در حالی که خودشان مخالفت با قواعد مشهور نحو را ساقط‌کنندهٔ فصاحت می‌دانند. نویسنده این را دو اشتباه می‌شمارد: پنداشتن قواعد نحو قانون آسمانی مقدس یا نظریهٔ علمی قطعی، و وصله‌کاری جاهای ناسازگار که به تقویت داوری قرآن با نحو و اشکال‌تراشی انجامیده است. <span class="pg">ص ۴۶ تا ۴۹</span></p><blockquote>اشکال مطرح‌شده وقتی درست خواهد بود که قواعد نحوی عربی، واقعاً صلاحیت داشته باشند ملکی برای داوری دربارهٔ قرآن شمرده شوند<span class="src">— کتاب، ص ۴۶</span></blockquote></section><section id="t2"><div class="sec-head"><span class="sec-num">۲</span><h2 class="sec-title">اشکال ۲: چرا نحو معیار داوری نیست؟</h2><span class="pages">صفحهٔ ۴۹ تا ۵۹</span></div><p>برای داوری درست و نادرست باید معیار روشنی باشد؛ چنان‌که راننده را با آیین‌نامه و جمع ریاضی را با قانون بدیهی می‌سنجند. اما قواعد نحوی چنین صلاحیتی ندارند: زبان محصولی زمینی و در تغییر و تکامل است و امر بی‌ثبات میزان اثبات حقانیت نمی‌شود؛ قواعد نحو عربی دهه‌ها پس از نزول قرآن تدوین شده‌اند و اعراب پیش از آن بر اساس سلیقه و روش خود سخن می‌گفتند، بی‌آن‌که «قواعد نحو» در کار باشد؛ و نحوی‌دان‌ها اصطلاح «لغات شاذ و نامتعارف» را ساختند. پس ناسازگاری سخن ادوار گذشته ـ مانند قرآن ـ با قواعد متأخر، اشکال قرآن نیست، بلکه ناتوانی واضعان قواعد را آشکار می‌کند. <span class="pg">ص ۴۹ تا ۵۰</span></p><p>نویسنده از سید خویی نقل می‌کند که قواعد عربی پس از قرآن و از استقرای سخنان اعراب بلیغ گرفته شد؛ اگر قرآن وحی هم نباشد گفتار عربی رسایی و از منابع قواعد است، پس مخالفت قواعد جدید با قرآن نقض قواعد است نه قرآن. از شهید محمد صدر نیز نقل می‌کند که قواعد نحو در زمان نزول وجود نداشت و اعراب بر اساس خلق‌وخوی خود سخن می‌گفتند. مرجع‌های قاعده‌سازی قرآن و شعر فصیح و گفتار برخی قبایل بود و استقرا شهرنشینان و بسیاری از قبایل را دربر نگرفت. نتیجه این است که قواعد نحوی تلاشی بشری و ناقص، بر پایهٔ گمان‌ها و استقرای ناقص‌اند، نه برهان‌های قطعی؛ از همین رو نظر نحویان و مدارس بزرگ نحوی متفاوت است. و چون زبان در سیطرهٔ تکامل حتمی است، محصورکردن مرجع اعراب در مقطعی زمانی و اقلیتی زبانی و قضاوت زبان‌های پیش و پس بر اساس آن، کاری عبث است. در هر زمان نیز مردی از آل‌محمد وظیفهٔ بیان مقصود قرآن را بر عهده دارد. <span class="pg">ص ۵۰ تا ۵۹</span></p><blockquote>قرآن هنگامی نازل شد که در آن هیچ اثری و هیچ نمودی از قواعد عربی وجود نداشت<span class="src">— نقل از سید خویی در کتاب، ص ۵۰</span></blockquote></section><section id="t3"><div class="sec-head"><span class="sec-num">۳</span><h2 class="sec-title">اشکال ۳: اشتباهات املایی در قرآن</h2><span class="pages">صفحهٔ ۵۹ تا ۶۷</span></div><p>اشکال سوم وجود اشتباهات املایی را نفی‌کنندهٔ الهی و مقدس‌بودن قرآن می‌داند. نویسنده می‌پذیرد رسم‌الخط عثمانی مصحف در موارد بسیار با رسم‌الخط قیاسی عربی مخالف است ـ مانند «رحمن، صلوة، حیوة، سموات» در برابر «رحمان، صلة، حیاة، سماوات» ـ اما می‌پرسد آیا این در حقانیت و منبع الهی قرآن تأثیری دارد؟ پاسخ: قطعاً خیر. قرآن وحی‌شده از عوالم بالاست و در عوالم بالا نه گفتاری و نه نوشتاری، الفاظ و حروف وجود ندارد؛ لفظ ابزار فهم در عالم جسمانی ماست. حتی نظریهٔ علمی ثابت‌شده با اشتباه املایی در نگارش متهم نمی‌شود، و رسول خدا (ص) خود قرآن را ننوشته و کاتب وحی داشته است. <span class="pg">ص ۵۹ تا ۶۱</span></p><p>حتی بر فرض غیرواقعی که آن حضرت خود نوشته و گاه با رسم قیاسی مخالفت کرده باشد، حقیقت قرآن و عصمت او آسیب نمی‌بیند؛ زیرا عصمت یعنی اعتصام به خدا از محارم و خارج‌نکردن پیروان از هدایت و واردنکردنشان به باطل، و عدم مخالفت رسم‌الخط یک کلمه جزو عصمت نیست. آن حضرت همهٔ قرآن را به زبان آورد و پس از خود هم‌ترازی جدانشدنی ـ امامی از آل‌محمد ـ معین فرمود؛ و خواندن و نوشتن نیز جزو علم واجب خلفای الهی نیست. از سوی دیگر تثبیت رسم‌الخط عربی سیر تکاملی طولانی داشته: از خط میخی بین‌النهرین تا خط‌های گوناگون، و نقطه‌گذاری و تقسیم به جزء و حزب پس از نزول، به نظر بیشتر محققان در دورهٔ اموی به دست برخی نحوی‌دان‌ها و قاریان انجام شد و اعراب‌گذاری را بعدها خلیل بن احمد پدید آورد. و اگر در رسم برخی کلمات اشتباهی باشد، به حساب تدوین‌کنندگان مصحف عثمانی و پیشینیان آنان است، نه قرآن و نه الفاظی که رسول خدا (ص) بر زبان راند. <span class="pg">ص ۶۳</span> پس داوری قرآن با قواعد املاییِ کامل‌شده پس از نزول، بیشتر به بازی نزدیک است تا نقد علمی؛ و ادعای اسرار الهی رسم عثمانی ـ مانند گفتهٔ زرقانی ـ استحسان و گمان بی‌دلیل نقلی و عقلی است. <span class="pg">ص ۶۱ تا ۶۷</span></p><blockquote>داوری دربارهٔ قرآن با توجه به قواعد املیی که در زمانی پس از نزول قرآن کامل شده است<span class="src">— کتاب، ص ۶۶</span></blockquote></section><section id="t4"><div class="sec-head"><span class="sec-num">۴</span><h2 class="sec-title">اشکال ۴: روش جمع‌آوری قرآن در روایت‌های مسلمانان</h2><span class="pages">صفحهٔ ۶۹ تا ۷۴</span></div><p>دستهٔ دوم اشکالات دو اشکال دارد: روش جمع‌آوری و تعدد قرائت‌ها. تشکیک‌کنندگان روش جمع‌آوری را ـ طبق کتاب‌های مسلمانان ـ ناسازگار با مقدس و الهی‌بودن قرآن می‌دانند. نویسنده نخست روایت‌ها را خلاصه می‌کند: اعتقاد رسمی اهل‌سنت این است که رسول خدا (ص) رحلت کرد در حالی که قرآن جمع نشده و روی تکه‌های پوست و کتف و چوب نخل پراکنده بود؛ برخی جمع در زمان پیامبر را به حفظ در سینه‌ها یا املا به نویسندگان تفسیر کرده‌اند و از صحابه‌ای مانند ابی بن کعب و زید بن ثابت و عبدالله بن مسعود نام برده‌اند که در زندگی پیامبر قرآن جمع می‌کردند. نویسنده دلایل جمع‌نشدن در زمان پیامبر ـ نبود انگیزه، احتمال نسخ و نزول پراکنده ـ را اجتهاد ظنی بی‌دلیل قطعی می‌داند. <span class="pg">ص ۶۹ تا ۷۱</span></p><p>روایت‌ها در این‌که جمع‌کننده ابوبکر بوده یا عمر نیز اختلاف دارند و سه جمع تصویر شده است: نوشتن روی استخوان و پوست در زمان رسول خدا (ص)؛ جمع تکه‌ها در صحیفه‌ها در زمان ابوبکر به دست زید بن ثابت با شهادت دو شاهد؛ و نسخه‌برداری در زمان عثمان در مصحف‌ها و سوزاندن مصحف‌های دیگر. جزئیات دیگری نیز هست: روش دو شاهد نزد عمر، آیاتی روایت‌شده که در مصحف امروز نیست، هیئت عثمان با شرط روایت‌شدهٔ دو شاهد و اعتماد به صحیفه‌های حفصه، دستور نوشتن به زبان قریش هنگام اختلاف، فرستادن نسخه‌ها به سرزمین‌ها، و مصحف‌های جداگانهٔ عایشه و ابی و ابن‌مسعود و دیگران. نویسنده این جزئیات را فقط برای روشن‌شدن علت اشکال تشکیک‌کنندگان می‌آورد. <span class="pg">ص ۷۱ تا ۷۴</span></p></section><section id="t5"><div class="sec-head"><span class="sec-num">۵</span><h2 class="sec-title">اشکال ۴: پاسخ؛ خطای جمع‌کنندگان به حساب قرآن نیست</h2><span class="pages">صفحهٔ ۷۴ تا ۷۷</span></div><p>پاسخ اول: حوادث جمع‌آوری هرچه بوده باشند بر الهی‌بودن قرآن اثری ندارند؛ زیرا جمع‌آوری کار عده‌ای از مسلمانان بوده و اگر اشتباه یا سوءعملکردی رخ داده، به حساب انجام‌دهندگان است نه خود قرآن. اختلاف علما در جزئیات جمع نیز نظر خود آنان است و رویکرد علمی نیست که عواقبش متوجه قرآن و سخن‌گویش شود. الهی‌بودن قرآن با حقانیت آورنده‌اش، رسول خدا محمد (ص)، ثابت می‌شود؛ پس شک‌کننده باید در صداقت خلافت الهی و فرستاده‌شدن او تحقیق کند و با اثبات آن، حقانیت قرآن ثابت می‌شود؛ و برای روش درست به «عقاید اسلام» سید احمدالحسن ارجاع داده می‌شود. <span class="pg">ص ۷۴ تا ۷۵</span></p><p>پاسخ دوم: خدا قرآن را به‌عنوان حقیقتی الهی به قلب رسول خدا (ص) کامل وحی کرد و او همهٔ آن را در این جهان به زبان آورد؛ جمع‌آوری به‌صورت نسخه‌های آشکار نیز در حدود امکانات زمان او انجام شد، وگرنه صحابه مصحف‌های خود و حفصه صحیفه‌هایی که عثمان بر آن‌ها تکیه کرد نمی‌داشتند. قرآن تلاوت‌شده رسید و آنچه پس از رحلت و امروز در دست مسلمانان است قرآن است و حجت‌های الهیِ هم‌تراز آن، آن را کافی دانسته‌اند. پاسخ سوم: تشکیک‌کنندگان روش جمع‌آوریِ متناسب با کتاب الهی را با دلیل قطعی نشان نداده‌اند و فرضشان ـ که احتمال ازبین‌رفتن بخشی با الهی‌بودن منافات دارد ـ نقلی و عقلی باطل است: کتاب‌های آسمانی پیشین اکنون وجود ندارند و الهی‌بودنشان نفی نمی‌شود؛ و این دنیا دنیای امتحان است و قطعیت در مسائل دینی امتحان را ملغی می‌کند و نقض غرض است. <span class="pg">ص ۷۵ تا ۷۷</span></p><blockquote>این دنیا، دنیای امتحان است، و هیچ معنایی برای قطعیت در آن وجود ندارد<span class="src">— کتاب، ص ۷۷</span></blockquote></section><section id="t6"><div class="sec-head"><span class="sec-num">۶</span><h2 class="sec-title">اشکال ۵: تعدد قرائت‌های قرآن</h2><span class="pages">صفحهٔ ۷۸ تا ۸۶</span></div><p>تشکیک‌کنندگان قرائت‌های متعدد را نشانهٔ اضطراب و اختلاف در متن و دخالت بشری می‌دانند. نویسنده نخست واقعیت اختلاف را گزارش می‌کند: ابوعمرو دانی وجوه اختلاف را هجده وجه شمرده ـ زیادت و نقصان، تبدیل لفظ، تقدیم و تأخیر، مفرد و جمع، تشدید و تخفیف، تغییر اعراب و مانند آن ـ و برخی صحابه قرائت‌های خاص خود داشتند و اختلاف گاه به نزاع انجامید. قرائت‌های مشهور هفت‌گانه‌اند، اما منشأ اختلاف را باید جست: نتیجهٔ دانی اجتهاد و گمان خود اوست، و اختلاف اجتهاد قاریان ـ وقتی قرآن بی‌نقطه و بی‌اعراب بود ـ نظریه‌ای درست است؛ چنان‌که پیشوایان و زبان‌شناسان برخی قرائت‌های هفت‌گانه را ناپسند و بدعت و غلط و قبیح خوانده‌اند و حتی ابن‌مجاهد بر قرائت‌های هفت‌گانه اشکال گرفته است. تواتر قرائت‌ها از پیامبر (ص) نیز ثابت نیست و ابن‌جزری ناچار قانونی برای پذیرش قرائت وضع کرد. توجیه با «حروف هفت‌گانه» هم نادرست است، چون قرائت‌ها پس از نزول پدید آمده‌اند و در معنای حروف هفت‌گانه اختلاف است؛ و امام باقر (ع) فرموده قرآن بر یک حرف نازل شده و اختلاف از راویان آمده است. <span class="pg">ص ۷۸ تا ۸۳</span></p><p>پاسخ کتاب چند لایه دارد: اثبات الهی‌بودن قرآن با اثبات صدق رسول خدا (ص) است؛ گفتن و به‌زبان‌آوردن چیزی جزء استوارکنندهٔ حقیقت آن نیست و حقانیت از چگونگی گویش اثر نمی‌پذیرد ـ چنان‌که لکنت موسی (ع) و ناتوانی هاوکینگ از گفتن و نوشتن، به صدق رسالت و صحت نظریه‌ها آسیب نزد. اختلاف مؤثر، تعارض مضامین و اشتباهِ بازگشت‌کننده به وحی‌کننده و اظهارکننده است، نه اختلاف ناشی از دریافت‌کننده که در دنیای امتحان رخ می‌دهد. برنامهٔ الهی نیز ضمیمه‌کردن عدل و هم‌تراز تفسیرکننده به قرآن بود ـ کتاب خدا و عترت که از هم جدا نمی‌شوند ـ و وجود قرآن در هر زمان حجتی الهی می‌طلبد که آن را توضیح دهد. قرائت امروز مسلمانان نیز نه به دلیل قطعی مانند تواتر یا سند صحیح، بلکه چون حجت‌های الهی دستور داده‌اند «همان طور که مردم می‌خوانند بخوان، تا قائم قیام کند» پذیرفته شده است. <span class="pg">ص ۸۳ تا ۸۶</span></p><blockquote>قرآن فقط بر یک حرف، از سوی [خدای] یگانه نازل شده، ولی این اختلافات از سوی راویان آمده است<span class="src">— نقل از امام باقر (ع) در کتاب، ص ۸۳</span></blockquote></section>
+<section id="conclusion"><div class="sec-head"><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2><span class="pages">صفحهٔ ۴۵ تا ۸۶</span></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ul><li>قواعد نحو پس از نزول و بر استقرای ناقص ساخته شده‌اند و معیار داوری قرآن نیستند. <span class="pg">ص ۴۹ تا ۵۹</span></li><li>رسم‌الخط و نقطه و اعراب پس از نزول تثبیت شد؛ مخالفت با املای قیاسی به حقانیت قرآن آسیب نمی‌زند. <span class="pg">ص ۵۹ تا ۶۷</span></li><li>خطا یا اختلاف در جمع‌آوری به حساب جمع‌کنندگان و علما است، نه قرآن. <span class="pg">ص ۷۴ تا ۷۵</span></li><li>این دنیا دنیای امتحان است و قطعیتِ نفی‌کنندهٔ احتمال، امتحان را ملغی می‌کند. <span class="pg">ص ۷۶ تا ۷۷</span></li><li>اختلاف قرائت‌ها از اجتهاد قاریان و راویان است؛ قرآن بر یک حرف نازل شده و حجت هر زمان بیانگر آن است. <span class="pg">ص ۸۳ تا ۸۶</span></li></ul></div></section>
+<section id="quiz"><div class="sec-head"><h2 class="sec-title">آزمون — ۵ پرسش</h2><span class="pages">صفحهٔ ۴۵ تا ۸۶</span></div><div class="quiz" id="quizBox"><div class="q" data-right="1"><p class="qt">۱. چرا قواعد نحو معیار داوری قرآن نیستند؟</p><div class="opts"><button class="opt" type="button">چون عربی نیستند</button><button class="opt" type="button">چون پس از نزول و بر استقرای ناقص بشر ساخته شده‌اند</button><button class="opt" type="button">چون هیچ‌کس آن‌ها را نمی‌داند</button><button class="opt" type="button">چون فقط در شعر به کار می‌روند</button></div><div class="fb"></div></div><div class="q" data-right="1"><p class="qt">۲. مخالفت رسم عثمانی با رسم قیاسی چه اثری بر حقانیت قرآن دارد؟</p><div class="opts"><button class="opt" type="button">آن را نفی می‌کند</button><button class="opt" type="button">قطعاً هیچ اثری ندارد</button><button class="opt" type="button">عصمت پیامبر را نفی می‌کند</button><button class="opt" type="button">قرائت را باطل می‌کند</button></div><div class="fb"></div></div><div class="q" data-right="2"><p class="qt">۳. خطای احتمالی در جمع‌آوری قرآن به حساب کیست؟</p><div class="opts"><button class="opt" type="button">خود قرآن</button><button class="opt" type="button">وحی‌کننده</button><button class="opt" type="button">انجام‌دهندگان جمع‌آوری</button><button class="opt" type="button">قاریان هفت‌گانه</button></div><div class="fb"></div></div><div class="q" data-right="1"><p class="qt">۴. چرا قطعیت کامل در مسائل دینی در این دنیا نیست؟</p><div class="opts"><button class="opt" type="button">چون علم ناقص است</button><button class="opt" type="button">چون دنیا دنیای امتحان است و قطعیت امتحان را ملغی می‌کند</button><button class="opt" type="button">چون زبان تکامل می‌یابد</button><button class="opt" type="button">چون مصحف‌ها سوخته‌اند</button></div><div class="fb"></div></div><div class="q" data-right="1"><p class="qt">۵. منشأ اختلاف قرائت‌ها به گفتهٔ کتاب چیست؟</p><div class="opts"><button class="opt" type="button">نزول بر هفت حرف</button><button class="opt" type="button">اجتهاد قاریان و اختلاف راویان</button><button class="opt" type="button">دستور پیامبر</button><button class="opt" type="button">قواعد نحو</button></div><div class="fb"></div></div><div class="score" id="quizScore"></div></div></section>
+<section id="glossary"><div class="sec-head"><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۵۰</span><b>قواعد نحو</b><p>قواعد دستوری عربی که دهه‌ها پس از نزول تدوین شد</p></div><div class="term"><span class="p">ص ۵۰</span><b>لغات شاذ</b><p>اصطلاح نحوی‌دان‌ها برای کاربردهای نامتعارف زبان</p></div><div class="term"><span class="p">ص ۵۹</span><b>رسم‌الخط عثمانی</b><p>نگارش مصحف که گاه با رسم قیاسی مخالف است</p></div><div class="term"><span class="p">ص ۶۵</span><b>رسم قیاسی</b><p>قواعد املایی تثبیت‌شده در دوره‌های پس از نزول</p></div><div class="term"><span class="p">ص ۶۳</span><b>کاتبان وحی</b><p>مسلمانانی که قرآن را از رسول خدا (ص) می‌نوشتند</p></div><div class="term"><span class="p">ص ۷۳</span><b>صحیفه‌های حفصه</b><p>صحیفه‌هایی که عثمان در جمع‌آوری بر آن‌ها تکیه کرد</p></div><div class="term"><span class="p">ص ۸۱</span><b>قرائت‌های هفت‌گانه</b><p>قرائت‌های مشهور که اجتهاد صاحبانشان شمرده شده‌اند</p></div><div class="term"><span class="p">ص ۸۳</span><b>حروف هفت‌گانه</b><p>روایتی که توجیه قرائت‌های هفت‌گانه با آن نادرست دانسته شده است</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «دفاع از قرآن» نوشتهٔ دکتر علاء سالم، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، انتشار اول ۱۴۰۱، ۵۶۷ صفحه؛ صفحات این درس: ۴۵ تا ۸۶.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script><script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>

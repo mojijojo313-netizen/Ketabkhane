@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>شرح شرایع اسلام (جلد ۱) — بخش ۶: کتاب روزه و اعتکاف</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">شرح شرایع اسلام · جلد ۱ · دکتر علاء سالم</span><h1>شرح شرایع اسلام (جلد ۱) — بخش ۶: کتاب روزه و اعتکاف</h1><p class="bookline">تدریس کتاب <b>«شرح شرایع اسلام»</b> نوشتهٔ <b>دکتر علاء سالم</b>، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)؛ جلد اول: کتاب طهارت، نماز، روزه و اعتکاف.</p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>روزه با ارکان و مفطرهایش شناخته می‌شود؛ سپس انواع روزه، ماه رمضان، کفاره و روزهٔ مستحبی و ملحقات آن و در پایان کتاب اعتکاف با شرط‌ها، انواع و احکامش می‌آید. <span class="pg">ص ۳۳۱–۴۰۴</span></b></p></div><div class="meta"><span class="chip">جلد: <b>جلد ۱</b></span><span class="chip">بخش: <b>۶</b></span><span class="chip">صفحات کتاب: <b>۳۳۱ تا ۴۰۴</b></span><span class="chip">نوع: <b>خلاصهٔ توضیحی فقهی</b></span></div><nav class="toc"><div class="row"><a href="#map">نقشه</a><a href="#s1">۱) کتاب روزه و ارکان آن</a><a href="#s2">۲) آنچه روزه‌دار از آن امساک می‌کند</a><a href="#s3">۳) مسائل امساک، مکروهات و صحت روزه</a><a href="#s4">۴) انواع روزه و روزهٔ ماه رمضان</a><a href="#s5">۵) روزه‌های کفاره و روزهٔ مستحبی</a><a href="#s6">۶) ملحقات روزه</a><a href="#s7">۷) کتاب اعتکاف</a><a href="#quotes">نقل‌قول‌ها</a><a href="#conclusion">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav></header>
+<section id="s1"><div class="sec-head"><span class="sec-num">بخش ۱</span><h2 class="sec-title">کتاب روزه و ارکان آن</h2><span class="pages">ص ۳۳۱–۳۳۵</span></div><p class="lede">چکیدهٔ محوری این مبحث از شرح ممزوج شارح؛ عبارت‌های داخل گیومهٔ دوتایی «» کلام متن شرایع و بیرون آن شرح دکتر علاء سالم است.</p><ul><li>«- و اقسام» چهارگانهٔ «آن» که عبارت‌اند از: واجب، مستحب، حرام و مکروه. <span class="pg">ص ۳۳۳</span></li><li>«و اگر شب آن را فراموش کند» یعنی نیت روزه را فراموش کند «در روز تا زوال [ظهر] نیتش را تجدید می‌کند»؛ به این معنا که پایان وقت نیت، ظهر است «و اگر زوال خورشید برسد» و نیت نکرده باشد «محل آن از دست رفته است» و در نتیجه نیت آن روز صحیح نخواهد بود و فرقی نمی‌کند «روزه واجب بوده باشد یا "ندب"» یعنی مستحب. <span class="pg">ص ۳۳۳</span></li><li>«و در [ماه] رمضان هیچ روزهٔ دیگری» از انواع روزه‌های واجب و مستحب «نمی‌توان گرفت، و اگر روزهٔ دیگری نیت کند ـ چه واجب و چه مستحب ـ به‌عنوان روزهٔ رمضان خواهد بود نه آنچه نیت کرده است». <span class="pg">ص ۳۳۴</span></li><li>«و اگر» آخرین روز شعبان «به این صورت روزه بگیرد که اگر رمضان باشد واجب، وگرنه مستحب محسوب شود» اگر مشخص شود آن روز جزو رمضان بوده است به‌عنوان روزهٔ رمضان کفایت نخواهد کرد؛ زیرا ـ همان‌طور که دانستیم ـ نیت با شک و تردید برای روزه جایز نیست «و تکرار [روزه] بر عهده‌اش خواهد بود» یعنی قضای آن روز بعد از ماه رمضان بر او واجب خواهد بود. <span class="pg">ص ۳۳۵</span></li></ul></section><section id="s2"><div class="sec-head"><span class="sec-num">بخش ۲</span><h2 class="sec-title">آنچه روزه‌دار از آن امساک می‌کند؛ مفطرها</h2><span class="pages">ص ۳۳۶–۳۴۰</span></div><p class="lede">چکیدهٔ محوری این مبحث از شرح ممزوج شارح؛ عبارت‌های داخل گیومهٔ دوتایی «» کلام متن شرایع و بیرون آن شرح دکتر علاء سالم است.</p><ul><li>«اول: اگر در روز ماه رمضان نیت افطار کرده باشد» یعنی روزهٔ آن روز را اصلاً نیت • نکرده باشد «و سپس تا قبل از ظهر» نیت را «تجدید کند روزه‌اش صحیح است»؛ البته اگر قبل از آن کاری که روزه را باطل می‌کند انجام نداده باشد. <span class="pg">ص ۳۳۶</span></li><li>چهارم: «و از دروغ بستن به خدا و رسولش و امامان و مهدیون (ع)» و انجام‌دهنده‌اش علاوه بر این‌که مرتکب حرام می‌شود و گناه می‌کند «روزه‌اش با این کار باطل می‌شود»؛ یعنی با دروغ بستن به یکی از افراد گفته‌شده؛ و دروغ یعنی سخن به‌دور از حقیقت با وجود آگاهی از آن. <span class="pg">ص ۳۳۷</span></li><li>ششم: «و رساندن غبار به حلق حرام است» یعنی اگر روزه‌دار چنین کند گناه کرده است «و روزه‌اش باطل می‌شود»؛ یعنی روزه‌اش را باطل می‌کند و با انجام آن قضا و کفاره واجب می‌شود. <span class="pg">ص ۳۳۸</span></li><li>«و اگر استمنا کند» یعنی اگر خودش کاری انجام دهد که منی بیرون بیاید «یا زنی را لمس کند و منی خارج شود» یعنی منی از او بیرون بیاید «روزه‌اش باطل می‌شود» و قضا و کفاره بر او واجب خواهد شد. <span class="pg">ص ۳۳۹</span></li></ul></section><section id="s3"><div class="sec-head"><span class="sec-num">بخش ۳</span><h2 class="sec-title">مسائل امساک، مکروهات و صحت روزه</h2><span class="pages">ص ۳۴۱–۳۵۹</span></div><p class="lede">چکیدهٔ محوری این مبحث از شرح ممزوج شارح؛ عبارت‌های داخل گیومهٔ دوتایی «» کلام متن شرایع و بیرون آن شرح دکتر علاء سالم است.</p><ul><li>«دو مسئله»: «- اول: تمامی آنچه ذکر کردیم که روزه را باطل می‌کنند فقط وقتی روزه را باطل می‌کنند که» روزه‌دار «عمداً انجام داده باشد، و فرقی نمی‌کند» از حکم «آگاه بوده باشد یا آگاه نبوده باشد»؛ مثلاً اگر در طول روزه‌داری عمداً بخورد یا بنوشد روزه‌اش را باطل می‌کند، چه بداند خوردن و نوشیدن باطل‌کنندهٔ روزه است و چه این حکم را نداند؛ «ولی اگر» مفطر (باطل‌کننده) «سهواً» از او «سر بزند» روزه‌اش «باطل نمی‌شود، چه روزهٔ واجب بوده باشد» مثل روزهٔ ماه رمضان «یا ندب بوده باشد» یعنی مستحب بوده باشد؛ «و همچنین اگر وادار به افطار شده باشد» یعنی او را مجبور کنند «یا در حلقش بریزند» یعنی غذا و نوشیدنی بدون اراده و اختیار او در حلقش ریخته شود روزه‌اش باطل نمی‌شود و در هر دو حالت روزه‌اش صحیح است، چه روزهٔ واجب باشد و چه مستحب. <span class="pg">ص ۳۴۰</span></li><li>«و در» روزه‌های «غیر از این‌ها» اگر به‌عمد افطار کند «کفاره واجب نیست»؛ چه افطار وی قبل از ظهر بوده باشد و چه بعد از ظهر «مانند روزهٔ کفاره‌ها، نذر غیرمعین، و مندوب» یعنی مستحب «، هرچند خود روزه باطل می‌شود»؛ به این معنی که افطار عمدی در این‌ها هرچند باعث باطل شدن خود روزه می‌شود ولی کفاره در آن‌ها واجب نمی‌شود. <span class="pg">ص ۳۴۳</span></li><li>«دوم: باقیمانده‌های غذا که از الی دندان‌ها بیرون می‌آید» چه خود به خود بیرون بیاید و چه به‌واسطهٔ چیزی به‌خصوص «بلعیدنش برای روزه‌دار حرام است؛ و اگر عمداً آن را ببلعد قضا و کفاره بر او واجب است، ولی در حالت سهوی» یعنی در صورت بلعیدن سهوی آن «چیزی بر عهده‌اش نیست»؛ یعنی روزه‌اش صحیح است و قضا بر او واجب نیست، و طبیعتاً کفاره هم ندارد. <span class="pg">ص ۳۴۸</span></li><li>«و اگر» مرد روزه‌دار «زنی بیگانه را مجبور کند ـ یعنی به وی تجاوز کند ـ روزهٔ زن صحیح است و کفاره و قضایی بر گردنش نیست»؛ زیرا آن زن مجبور شده و با مرد همکاری نکرده است؛ «و کفاره و قضای» آن روز فقط «برای مرد» واجب خواهد بود. <span class="pg">ص ۳۵۲</span></li></ul></section><section id="s4"><div class="sec-head"><span class="sec-num">بخش ۴</span><h2 class="sec-title">انواع روزه و روزهٔ ماه رمضان</h2><span class="pages">ص ۳۶۰–۳۷۸</span></div><p class="lede">چکیدهٔ محوری این مبحث از شرح ممزوج شارح؛ عبارت‌های داخل گیومهٔ دوتایی «» کلام متن شرایع و بیرون آن شرح دکتر علاء سالم است.</p><ul><li>«که چهار نوع است: واجب، ندب» یعنی مستحب «و مکروه، و منع‌شده» یعنی حرام. <span class="pg">ص ۳۶۰</span></li><li>رؤیت هلال «با شهادت زن‌ها [نیز] ثابت می‌شود». اگر یک مرد و دو زن به رؤیت هلال شهادت دهند رؤیت آن ثابت می‌شود؛ «و با شهادت یک نفر ثابت نمی‌شود» حتی اگر شهادت وی باعث علم یا اطمینان شود؛ بلکه حتماً باید [دست‌کم] دو نفر شهادت بدهند. تعیین اول ماه با امور زیر «اعتبار ندارد» یعنی صحیح نیست: ۱. «با جدول»؛ یعنی تقویم، که همان محاسبات حرکت ماه است، و ستاره‌شناس‌ها به آن تکیه می‌کنند. ۲. «یا با شمارش»؛ یعنی این‌که ماه شعبان همیشه ناقص شمرده، و ماه رمضان همیشه کامل محسوب شود. <span class="pg">ص ۳۶۴</span></li><li>«دوم: شروط روزه» یعنی: شرط‌های واجب شدن روزه در ماه رمضان. <span class="pg">ص ۳۶۸</span></li><li>به‌طور کلی روزهٔ ماه رمضان «بر مسافر واجب نیست و روزهٔ او صحیح نیست» یعنی به‌عنوان روزه برایش محسوب نمی‌شود «، بلکه» در روز‌هایی که در وطن است «باید قضا کند» یعنی بر او واجب است قضا کند. <span class="pg">ص ۳۷۰</span></li><li>«اگر» مسافر، ماه رمضان را «روزه بگیرد، در صورت آگاه بودن از حکم» روزه‌اش به‌عنوان روزهٔ ماه رمضان «برایش کفایت نمی‌کند» یعنی اطلاع داشتن از باطل بودن روزهٔ ماه رمضان در مسافرت «و در صورت عدم اطلاع» از حکم «روزه‌اش برایش کفایت می‌کند»؛ به این معنا که اگر از حکم اطلاع نداشته باشد و ماه رمضان را در مسافرت روزه بگیرد روزه‌اش صحیح خواهد بود. <span class="pg">ص ۳۷۰</span></li></ul></section><section id="s5"><div class="sec-head"><span class="sec-num">بخش ۵</span><h2 class="sec-title">روزه‌های کفاره و روزهٔ مستحبی</h2><span class="pages">ص ۳۷۹–۳۸۸</span></div><p class="lede">چکیدهٔ محوری این مبحث از شرح ممزوج شارح؛ عبارت‌های داخل گیومهٔ دوتایی «» کلام متن شرایع و بیرون آن شرح دکتر علاء سالم است.</p><ul><li>«روزه‌های کفاره» «که به چهار مبحث تقسیم می‌شود» و عبارت‌اند از: • «اول: کفاره‌ای در آن علاوه بر روزه چیز دیگری هم واجب می‌شود» که شامل دو حالت می‌شود: ۱. «کفارهٔ قتل عمد، که در آن هر سه کفاره با هم جمع می‌شوند» یعنی آزاد کردن یک برده و غذا دادن به شصت مسکین و دو ماه پیاپی روزه گرفتن. ۲. «کسی که در ماه رمضان روزهٔ خود را عمداً با کار حرام» مثل زنا و شرب خمر «افطار کند نیز شامل این حکم می‌شود»؛ یعنی هر سه کفاره با هم بر وی واجب می‌شود. <span class="pg">ص ۳۷۹</span></li><li>«و کفارهٔ تراشیدن موی سر در مصیبت توسط زن نیز به این حکم ضمیمه می‌شود» و کفارهٔ آن مانند کفارهٔ افطار عمدی در ماه رمضان است؛ یعنی مخیر بودن بین یکی از کفاره‌های سه‌گانه. <span class="pg">ص ۳۸۱</span></li><li>این‌که می‌فرماید: «با اجازهٔ خودش محرم شده است» اشاره دارد به این‌که اگر بدون اجازهٔ او محرم شده باشد اساساً احرامش حرام و باطل بوده است و در نتیجه انجام این کار کفاره‌ای به‌دنبال نخواهد داشت. <span class="pg">ص ۳۸۱</span></li><li>«روزهٔ نافله» یعنی روزهٔ مستحبی «در صورت وارد شدن به آن» یعنی شروع کردن آن «واجب نخواهد بود، و می‌تواند» یعنی برایش جایز است «هر زمانی که بخواهد افطار کند»، چه پیش از ظهر بوده باشد و چه پس از آن «، و» ولی اگر «بعد از ظهر» افطار کند «کراهت دارد». <span class="pg">ص ۳۸۷</span></li></ul></section><section id="s6"><div class="sec-head"><span class="sec-num">بخش ۶</span><h2 class="sec-title">ملحقات روزه</h2><span class="pages">ص ۳۸۹–۳۹۲</span></div><p class="lede">چکیدهٔ محوری این مبحث از شرح ممزوج شارح؛ عبارت‌های داخل گیومهٔ دوتایی «» کلام متن شرایع و بیرون آن شرح دکتر علاء سالم است.</p><ul><li>نکته: با وجود اطلاع داشتن مسافر از حکم شرعی "حرام بودن روزهٔ واجب در سفر" در صورتی که روزه بگیرد علاوه بر باطل بودن روزه‌اش، گناه نیز کرده است؛ زیرا عامدانه، یا به‌دلیل سبک‌شمردن شرع خدا یا سبک‌شمردن و تکذیب نقل‌کنندهٔ شرع ـ که همان خلیفهٔ خداست ـ با حکم خدا مخالفت کرده است. <span class="pg">ص ۳۹۰</span></li><li>«و» به‌طور کلی «اگر» بیمار «با وجود محقق شدن آسیب، روزه بگیرد» چه با وجود آگاهی از طرف خودش یا با نظر پزشکی که وی را به گمان شدید شدن بیماری‌اش می‌رساند «و خود را به سختی بیندازد» یعنی سختی و مشقت فراوانی تحمل کند «، آن را» بعدا «قضا می‌کند»؛ زیرا این روزه‌ای است که از آن منع شده است و در نتیجه به‌عنوان واجب کفایت نمی‌کند. <span class="pg">ص ۳۹۰</span></li><li>«نهم: کسی که می‌تواند در ماه رمضان افطار کند» یعنی برایش جایز باشد، مثل مسافر و بیمار و مانند آن‌ها «پر کردن شکم» یعنی پرخوری «غذا و نوشیدنی برایش کراهت دارد، و نزدیکی» نیز برایش کراهت دارد. <span class="pg">ص ۳۹۲</span></li></ul></section><section id="s7"><div class="sec-head"><span class="sec-num">بخش ۷</span><h2 class="sec-title">کتاب اعتکاف؛ شرط‌ها، انواع و احکام</h2><span class="pages">ص ۳۹۳–۴۰۴</span></div><p class="lede">چکیدهٔ محوری این مبحث از شرح ممزوج شارح؛ عبارت‌های داخل گیومهٔ دوتایی «» کلام متن شرایع و بیرون آن شرح دکتر علاء سالم است.</p><ul><li>«و در این خصوص» یعنی شرط مکان در اعتکاف «مرد و زن» به یک اندازه «برابر هستند». <span class="pg">ص ۳۹۶</span></li><li>«انواع اعتکاف» «که» یعنی: اعتکاف «به» دو دسته «تقسیم می‌شود: واجب و ندب» یعنی مستحب. <span class="pg">ص ۴۰۰</span></li><li>• «سوم: اگر نذر کند چهار روز معتکف شود» و پشت‌سر هم بودن در آن شرط نباشد «و به یک روز اشکال وارد کند» یعنی سه روز اعتکاف کند و روز چهارم را معتکف نشود «آن را» بعداً «قضا می‌کند ولی نیاز دارد» یعنی لازم است «دو روز دیگر را به آن ضمیمه کند» و سه روز بشود «تا» ـ همان‌طور که توضیح داده شد ـ «انجام آن صحیح باشد». <span class="pg">ص ۴۰۰</span></li><li>«واجب چیزی است که با نذر و مشابه آن» از جمله عهد و سوگند «واجب می‌شود، و مستحب چیزی است که داوطلبانه آن را به جا می‌آورد». <span class="pg">ص ۴۰۰</span></li><li>«دوم: ارتداد» از اسلام «موجب خروج از مسجد می‌شود»؛ یعنی شخص مرتد واجب است از مسجد خارج شود و ماندنش در مسجد صحیح نیست و در این صورت «اعتکاف باطل می‌شود». <span class="pg">ص ۴۰۳</span></li></ul></section>
+<section id="quotes"><div class="sec-head"><span class="sec-num">نقل‌قول</span><h2 class="sec-title">عبارت‌های کلیدی این بخش</h2><span class="pages">ص ۳۳۱–۴۰۴</span></div><blockquote>«ششم: «و رساندن غبار به حلق حرام است» یعنی اگر روزه‌دار چنین کند گناه کرده است «و روزه‌اش باطل می‌شود»؛ یعنی روزه‌اش را باطل می‌کند و با انجام آن قضا و کفاره واجب می‌شود.»<span class="src">شرح شرایع اسلام، جلد ۱، ص ۳۳۸</span></blockquote><blockquote>««چهارم: کسانی که روزه‌شان صحیح است» «یعنی عاقل مؤمن باشد» و بلوغ شرط نیست.»<span class="src">شرح شرایع اسلام، جلد ۱، ص ۳۵۵</span></blockquote><blockquote>««که چهار نوع است: واجب، ندب» یعنی مستحب «و مکروه، و منع‌شده» یعنی حرام.»<span class="src">شرح شرایع اسلام، جلد ۱، ص ۳۶۰</span></blockquote><blockquote>«به‌طور کلی روزهٔ ماه رمضان «بر مسافر واجب نیست و روزهٔ او صحیح نیست» یعنی به‌عنوان روزه برایش محسوب نمی‌شود «، بلکه» در روز‌هایی که در وطن است «باید قضا کند» یعنی بر او واجب است قضا کند.»<span class="src">شرح شرایع اسلام، جلد ۱، ص ۳۷۰</span></blockquote><blockquote>««انواع اعتکاف» «که» یعنی: اعتکاف «به» دو دسته «تقسیم می‌شود: واجب و ندب» یعنی مستحب.»<span class="src">شرح شرایع اسلام، جلد ۱، ص ۴۰۰</span></blockquote></section>
+<section id="conclusion"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><p>روزه با ارکان و مفطرهایش شناخته می‌شود؛ سپس انواع روزه، ماه رمضان، کفاره و روزهٔ مستحبی و ملحقات آن و در پایان کتاب اعتکاف با شرط‌ها، انواع و احکامش می‌آید.</p><ul><li>کتاب روزه و ارکان آن <span class="pg">ص ۳۳۱–۳۳۵</span></li><li>آنچه روزه‌دار از آن امساک می‌کند؛ مفطرها <span class="pg">ص ۳۳۶–۳۴۰</span></li><li>مسائل امساک، مکروهات و صحت روزه <span class="pg">ص ۳۴۱–۳۵۹</span></li><li>انواع روزه و روزهٔ ماه رمضان <span class="pg">ص ۳۶۰–۳۷۸</span></li><li>روزه‌های کفاره و روزهٔ مستحبی <span class="pg">ص ۳۷۹–۳۸۸</span></li><li>ملحقات روزه <span class="pg">ص ۳۸۹–۳۹۲</span></li><li>کتاب اعتکاف؛ شرط‌ها، انواع و احکام <span class="pg">ص ۳۹۳–۴۰۴</span></li></ul><p>برای حکم دقیق هر مسئله، متن کامل همین صفحات در کتاب ملاک است؛ این درس چکیدهٔ آموزشی شرح است، نه جایگزین متن فقهی.</p></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p><div class="quiz" id="quizBox"><div class="q" data-right="0"><p class="qt">۱. دربارهٔ «روزه» کدام عبارت از متن این بخش است؟</p><div class="opts"><button type="button" class="opt">روزه ـ از نظر لغوی ـ یعنی: امساک، بازداشتن، و سکوت. «و» ـ از نظر شرعی یعنی ـ «خودداری» یعنی امتناع «از مفطرات با نیت [روزه‌داری]».</button><button type="button" class="opt">«اعتکاف یعنی ماندن» یعنی باقی ماندن برای مدتی «به‌طور مستمر برای عبادت».</button><button type="button" class="opt">«مبحث سوم: مکروهات روزه‌دار» «که شامل نه چیز می‌شود» و عبارت‌اند از: ۱. «معاشقه با زنان چه بوسیدن باشد، چه لمس کردن، و چه ملاعبه». ۲. «سرمه کشیدن با سرمه‌ای که در آن صبر»… «یا مشک»… «باشد».</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">۲. دربارهٔ «مفطر» کدام عبارت از متن این بخش است؟</p><div class="opts"><button type="button" class="opt">«روزهٔ ماه رمضان» «که شامل نشانه‌ها» ـ یعنی چگونگی شناختن ماه ـ «و شرایط و احکام آن می‌شود»… حلول «ماه با رؤیت (دیدن) هلال دانسته می‌شود».</button><button type="button" class="opt">«دوم: آنچه روزه‌دار از آن امساک می‌کند»… مبحث «اول» توضیح مفطر‌ها که شامل نه بند است: اول: «امساک از تمام خوردنی‌ها واجب است…».</button><button type="button" class="opt">«روزه‌های کفاره» «که به چهار مبحث تقسیم می‌شود»… «اول: کفاره‌ای در آن علاوه بر روزه چیز دیگری هم واجب می‌شود».</button></div><p class="fb"></p></div><div class="q" data-right="2"><p class="qt">۳. دربارهٔ «امساک» کدام عبارت از متن این بخش است؟</p><div class="opts"><button type="button" class="opt">«روزهٔ مستحبی» که بر دو نوع است: اول: «گاهی به زمان خاصی اختصاص ندارد، مثل روزهٔ روز‌های سال که»… «سپری در برابر آتش است». دوم: «گاهی به وقتی» مشخص «اختصاص دارد»…</button><button type="button" class="opt">«مبحث سوم: مکروهات روزه‌دار» «که شامل نه چیز می‌شود» و عبارت‌اند از: ۱. «معاشقه با زنان چه بوسیدن باشد، چه لمس کردن، و چه ملاعبه». ۲. «سرمه کشیدن با سرمه‌ای که در آن صبر»… «یا مشک»… «باشد».</button><button type="button" class="opt">امساک: یعنی امتناع و خودداری.</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">۴. مبحث «انواع روزه و روزهٔ ماه رمضان» در این جلد از کدام صفحه آغاز می‌شود؟</p><div class="opts"><button type="button" class="opt">ص ۳۶۰</button><button type="button" class="opt">ص ۳۴۸</button><button type="button" class="opt">ص ۳۷۵</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">۵. کدام مبحث در این بخش (ص ۳۳۱ تا ۴۰۴ جلد ۱) بررسی می‌شود؟</p><div class="opts"><button type="button" class="opt">آنچه روزه‌دار از آن امساک می‌کند؛ مفطرها</button><button type="button" class="opt">شناسنامهٔ جلد اول و مقدمهٔ شارح</button><button type="button" class="opt">غسل و فصل جنابت</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۳۳۳</span><b>روزه</b><p>روزه ـ از نظر لغوی ـ یعنی: امساک، بازداشتن، و سکوت. «و» ـ از نظر شرعی یعنی ـ «خودداری» یعنی امتناع «از مفطرات با نیت [روزه‌داری]».</p></div><div class="term"><span class="p">ص ۳۳۶</span><b>مفطر</b><p>«دوم: آنچه روزه‌دار از آن امساک می‌کند»… مبحث «اول» توضیح مفطر‌ها که شامل نه بند است: اول: «امساک از تمام خوردنی‌ها واجب است…».</p></div><div class="term"><span class="p">ص ۳۳۶</span><b>امساک</b><p>امساک: یعنی امتناع و خودداری.</p></div><div class="term"><span class="p">ص ۳۶۱</span><b>ماه رمضان</b><p>«روزهٔ ماه رمضان» «که شامل نشانه‌ها» ـ یعنی چگونگی شناختن ماه ـ «و شرایط و احکام آن می‌شود»… حلول «ماه با رؤیت (دیدن) هلال دانسته می‌شود».</p></div><div class="term"><span class="p">ص ۳۷۹</span><b>کفاره</b><p>«روزه‌های کفاره» «که به چهار مبحث تقسیم می‌شود»… «اول: کفاره‌ای در آن علاوه بر روزه چیز دیگری هم واجب می‌شود».</p></div><div class="term"><span class="p">ص ۳۹۳</span><b>اعتکاف</b><p>«اعتکاف یعنی ماندن» یعنی باقی ماندن برای مدتی «به‌طور مستمر برای عبادت».</p></div><div class="term"><span class="p">ص ۳۸۵</span><b>روزهٔ مستحبی</b><p>«روزهٔ مستحبی» که بر دو نوع است: اول: «گاهی به زمان خاصی اختصاص ندارد، مثل روزهٔ روز‌های سال که»… «سپری در برابر آتش است». دوم: «گاهی به وقتی» مشخص «اختصاص دارد»…</p></div><div class="term"><span class="p">ص ۳۵۳</span><b>مکروهات</b><p>«مبحث سوم: مکروهات روزه‌دار» «که شامل نه چیز می‌شود» و عبارت‌اند از: ۱. «معاشقه با زنان چه بوسیدن باشد، چه لمس کردن، و چه ملاعبه». ۲. «سرمه کشیدن با سرمه‌ای که در آن صبر»… «یا مشک»… «باشد».</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «شرح شرایع اسلام» دکتر علاء سالم، جلد اول: کتاب طهارت، نماز، روزه و اعتکاف، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)؛ صفحات این درس: ۳۳۱ تا ۴۰۴.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی بر پایهٔ فهرست کامل و چکیدهٔ صفحه‌به‌صفحهٔ متن کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script><script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>
