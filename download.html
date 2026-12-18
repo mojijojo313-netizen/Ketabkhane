@@ -1,0 +1,16 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>دانلود کتابخانه</title>
+<style>body{font-family:Tahoma,sans-serif;background:#f7f2e7;color:#241d12;text-align:center;padding:40px 18px;line-height:2}
+a.btn{display:inline-block;background:#0e3d2f;color:#f3d98b;border:2px solid #c9a227;border-radius:14px;padding:14px 34px;font-size:20px;font-weight:700;text-decoration:none}</style></head>
+<body><h1>کتابخانه</h1><p>نسخهٔ سبک اندروید — فقط ۲۵۷ کیلوبایت<br>۴۹ قفسه، ۲۰۵ کتاب، تدریس همهٔ کتاب‌ها؛ کتاب‌ها با اینترنت باز می‌شوند.</p>
+<p><a class="btn" href="#" id="dl">دانلود برنامهٔ کتابخانه</a></p><p id="st"></p>
+<p>بعد از دانلود، فایل را باز کنید و نصب را تأیید کنید. اگر گوشی اجازهٔ نصب از مرورگر خواست، همان‌جا اجازه بدهید.</p>
+<script>
+document.getElementById('dl').onclick=function(e){e.preventDefault();var st=document.getElementById('st');st.textContent='در حال آماده‌سازی…';
+fetch('download/ketabkhaneh-light.apk.b64').then(function(r){return r.text()}).then(function(t){
+var bin=atob(t.replace(/\s+/g,'')),bytes=new Uint8Array(bin.length);
+for(var i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
+var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([bytes],{type:'application/vnd.android.package-archive'}));
+a.download='ketabkhaneh-light.apk';document.body.appendChild(a);a.click();a.remove();st.textContent='دانلود شروع شد.';
+}).catch(function(){st.textContent='خطا؛ اینترنت را بررسی کنید و دوباره بزنید.'});};
+</script></body></html>
