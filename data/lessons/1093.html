@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>وضو و نماز یمانیون در ثقلین — بخش 4: نماز؛ نیت، تکبیر، قیام و قرائت</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">وضو و نماز یمانیون در ثقلین · حسین طاهر</span><h1>وضو و نماز یمانیون در ثقلین — بخش 4: نماز؛ نیت، تکبیر، قیام و قرائت</h1><p class="bookline">تدریس کتاب <b>«وضو و نماز یمانیون در ثقلین»</b> نوشتهٔ <b>حسین طاهر</b>، گردآورنده حسین طاهر عبوده، انتشارات انصار امام مهدی (ع)، نوبت انتشار اول، شعبان ۱۴۳۹ق / اردیبهشت ۱۳۹۷ش</p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>نماز هشت واجب دارد و نیت و تکبیرة الإحرام و قیام ارکان آن‌اند و قرائت حمد در دو رکعت اول واجب است و گفتن آمین بعد از حمد جایز نیست <span class="pg">ص ۶۹ و ۷۲ و ۸۲ و ۹۱ و ۹۳</span>.</b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>1. نیت رکن نماز است و خلل عمدی یا سهوی در آن نماز را منعقد نمی‌کند <span class="pg">ص ۶۹</span></p><p>2. تکبیرة الإحرام رکن است و با شش تکبیر دیگر هفت تکبیر افتتاح می‌شود <span class="pg">ص ۷۲</span></p><p>3. تکتف، دست روی دست گذاشتن، تشبه به مجوس و کفر ورزیدن خوانده شده است <span class="pg">ص ۹۰</span></p></div><div class="meta"><span class="chip">صفحات درس: <b>۶۹ تا ۹۸</b></span><span class="chip">تعداد بخش‌ها: <b>4</b></span><span class="chip">کتاب: <b>وضو و نماز یمانیون در ثقلین</b></span><span class="chip">نویسنده: <b>حسین طاهر</b></span></div></header><nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">1) اول: نیت نماز</a><a href="#t2">2) دوم: تکبیرة الإحرام و هفت تکبیر</a><a href="#t3">3) سوم: قیام و تکتف</a><a href="#t4">4) چهارم: قرائت و پیوند سوره‌ها و آمین</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش 1</span><h2 class="sec-title">اول: نیت نماز</h2><span class="pages">ص ۶۹–۷۱</span></div><p class="lede">رکن نماز و قصد چهار امر</p><p>اعمال نماز واجب و مستحب دارد و واجبات هشت مورد است؛ اول نیت است و سید احمدالحسن (ع) فرمود نیت در نماز از ارکان است و اگر نمازگزار عمداً یا سهواً در نیت خللی ایجاد کند نماز منعقد نمی‌شود؛ حقیقت نیت حضور صفت نماز در ذهن است و قصد از آن چهار امر است: واجب یا مستحب بودن، قصد قربت، تعیین نماز و ادا یا قضا بودن آن؛ و تأکیدی بر تلفظ زبانی آن نیست و وقت نیت هنگام اولین جزء تکبیر است و استمرار حکم آن تا آخر نماز واجب است <span class="pg">ص ۶۹</span>.</p><p>نزد اهل شیعه حر عاملی در وسائل الشیعه بابی به نام واجب بودن نیت در نماز و دیگر عبادت‌ها زده است: رسول خدا (ص) فرمود همانا کردارها با نیت‌هاست و امام رضا (ع) فرمود عملی نباشد مگر با نیت و امیرالمؤمنین (ع) از رسول خدا (ص) نقل کرد هیچ گفتار و کرداری جز با نیت و هیچ گفتار و کردار و نیتی جز با موافقت سنت ارزش ندارد <span class="pg">ص ۷۰</span>. نزد اهل سنت حنفی‌ها کیفیت نیت را گفته‌اند و شافعی‌ها برای نیت نماز فرض سه شرط دانسته‌اند: نیت فریضه و قصد فعل نماز و تعیین نمازی که می‌خواند مقارن هر جزء از تکبیرة الإحرام، و اگر شرطی نباشد نیت و نماز باطل می‌شود؛ و حنبلی‌ها تعیین را لازم دانسته‌اند، این‌که نیت نماز ظهر یا عصر یا مغرب یا جمعه کند <span class="pg">ص ۷۰–۷۱</span>.</p><blockquote>«همانا کردار‌ها با نیّتهاست»<span class="src">ص ۷۰</span></blockquote></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش 2</span><h2 class="sec-title">دوم: تکبیرة الإحرام و هفت تکبیر</h2><span class="pages">ص ۷۲–۸۱</span></div><p class="lede">مفتاح نماز</p><p>دوم تکبیرة الإحرام است و سید احمدالحسن (ع) فرمود آن رکن است و نماز بدون آن صحیح نیست، حتی اگر سهواً خلل یابد؛ صورت آن گفتن الله اکبر است و با معنای آن منعقد نمی‌شود و اگر حرفی از آن خلل یابد نماز منعقد نمی‌شود؛ کسی که نمی‌تواند تلفظ کند باید یاد بگیرد و اگر وقت تنگ باشد با ترجمهٔ آن احرام می‌بندد و گنگ به قدر امکان نطق می‌کند و اگر عاجز باشد قلبش را با معنای آن و اشاره عقد می‌کند؛ و واجب است شش تکبیر بعد از تکبیرة الإحرام بگوید تا تکبیرها هفت شود و اولین آن‌ها تکبیرة الافتتاح است و اگر تکبیر گفت و نیت افتتاح کرد و دوباره تکبیر گفت و نیت افتتاح کرد نمازش باطل می‌شود و اگر سومین بار نیت افتتاح کرد نماز منعقد می‌شود و بعد از آن شش تکبیر می‌گوید؛ و واجب است ایستاده تکبیر بگوید و دست‌ها را چنان بالا ببرد که انگشت وسطی تا زیر لالهٔ گوش و انگشت شست تا جلوی گلو برسد <span class="pg">ص ۷۲–۷۳</span>.</p><p>نزد اهل شیعه امام صادق (ع) فرمود همانا آغاز نماز تکبیرة الإحرام است و زراره پرسید اگر مردی تکبیرة الإحرام را فراموش کند حکمش چیست؟ فرمود از نو تکرار کند؛ و صفوان بن مهران دید ابوعبدالله (ع) موقعی که تکبیر می‌کند دست‌هایش را بالا می‌برد به‌گونه‌ای که به گوش‌هایش می‌رسد؛ و در تفسیر ﴿فَصَلِّ لِرَبِّكَ وَانْحَرْ﴾ فرمود بالا بردن دست‌ها برابر صورت است <span class="pg">ص ۷۴</span>. علت هفت تکبیر افتتاح در روایات چنین آمده که خداوند آسمان‌ها و زمین‌ها را هفت آفرید و پیامبر (ص) در معراج از هفت حجاب گذشت و هفت تکبیر گفت و نیز امام حسین (ع) که دیر زبان گشود در نماز پیامبر (ص) تکبیر گفت و پیامبر (ص) با شنیدن تکبیر او تکبیرش را تکرار کرد تا هفت بار و سنت جاری شد <span class="pg">ص ۷۵–۷۶</span>.</p><p>فضل بن شاذان از امام رضا (ع) علت دیگری نقل می‌کند: اصل نماز دو رکعت است و استفتاح آن‌ها با هفت تکبیر است، تکبیرة الافتتاح و تکبیر رکوع و دو تکبیر دو سجده و تکبیر رکوع در رکعت دوم و دو تکبیر دو سجده؛ پس اگر انسان در اول نماز هفت تکبیر بگوید و بعد چیزی از تکبیرهای افتتاح را فراموش کند نقصی در نمازش وارد نمی‌شود <span class="pg">ص ۷۷</span>. نزد اهل سنت عبدالله بن عمر دید پیامبر (ص) با تکبیرة الإحرام نماز را افتتاح کرد و هنگام تکبیر دستانش را به نزدیکی شانه‌هایش بالا برد و عایشه گفت رسول الله (ص) نماز را با تکبیر افتتاح می‌کرد و در حدیث مردی که نمازش نقص داشت پیامبر (ص) فرمود موقعی که جهت نماز برمی‌خیزی ابتدا وضو بگیر و رو به قبله قرار بگیر سپس تکبیر کن سپس آنچه از قرآن برایت میسر است قرائت کن <span class="pg">ص ۷۸–۷۹</span>. نووی می‌گوید تکبیرة الإحرام رکنی از ارکان نماز است و نماز بدون آن قبول نمی‌گردد و این مذهب ما و مالک و احمد و جمهور سلف و خلف است و شافعی بالا بردن دست‌ها را در رکعت اول سه مرتبه و در دیگر رکعت‌ها دو مرتبه می‌داند <span class="pg">ص ۸۰–۸۱</span>.</p></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش 3</span><h2 class="sec-title">سوم: قیام و تکتف</h2><span class="pages">ص ۸۲–۹۰</span></div><p class="lede">ایستادن به قدر توان و دست روی دست نگذاشتن</p><p>سوم قیام است و سید احمدالحسن (ع) فرمود قیام با قدرت رکن است و هرکه عمداً یا سهواً در آن خلل کند نمازش باطل است؛ اگر بتواند مستقل بایستد واجب است وگرنه بر آنچه با آن می‌تواند بایستد تکیه کند و تکیه بر دیوار با قدرت جایز است و اگر در بعض نماز قدرت قیام داشته باشد به قدر توانش بایستد وگرنه نشسته نماز بخواند و نشسته اگر بتواند برای رکوع بایستد واجب است وگرنه نشسته رکوع کند و اگر از نشستن عاجز باشد به پهلو و اگر عاجز باشد به پشت بخوابد و این دو برای رکوع و سجودشان اشاره می‌کنند و هرکه در اثنای نماز از حالتی عاجز شود به پایین‌تر از آن منتقل شود و بالعکس <span class="pg">ص ۸۲</span>.</p><p>نزد اهل شیعه امام صادق (ع) فرمود فرد بیمار ایستاده نماز گزارد و اگر قادر نبود نشسته و اگر نمی‌توانست نشسته بر پشت بخوابد و تکبیر کرده و قرائت کند و هنگام رکوع چشمانش را بسته و تسبیح بگوید و باز کردن چشمانش به منزلت برخاستن از رکوع باشد و هنگام سجده نیز چنین کند <span class="pg">ص ۸۳</span>. محمد بن مسلم از امام صادق (ع) دربارهٔ مرد یا زنی پرسید که طبیبان گویند لازم است یک ماه یا چهل روز بر پشت درازکشیده بماند؛ حضرت اجازه صادر کرد و فرمود هرکه ناچار شود و از حد لازم تجاوز نکند گناهی بر او نیست <span class="pg">ص ۸۴</span>. پیرمردی که قادر به برخاستن و رکوع و سجود نیست با سرش اشاره کند و اگر ممکن باشد خمره را به بلندی گذارد و سجده کند وگرنه با سر به سمت قبله اشاره نماید <span class="pg">ص ۸۵</span>.</p><p>نزد اهل سنت پیامبر (ص) فرمود ایستاده نماز بخوان و اگر نتوانستی نشسته و شافعی می‌گوید اگر بیماری کمر دارد به‌طوری که می‌تواند بایستد ولی قادر به رکوع نیست نماز نشسته برای او قبول نمی‌گردد و باید ایستاده نماز گزارد و هنگام رکوع به مقدار توانش خم شود و اگر با امام نماز بخواند و در بعضی قادر به قیام و در بعضی نباشد به قدر توان ایستاده و نشسته بخواند و اعاده بر او نیست <span class="pg">ص ۸۵–۸۶</span>. ابن تیمیه می‌گوید مسلمانان توافق کرده‌اند نمازگزار اگر بر ادای بعضی واجبات نماز عاجز باشد، مثل ایستادن یا قرائت یا رکوع یا سجود یا پوشش عورت یا استقبال قبله، هر عملی که بر انجام آن عاجز باشد بر او واجب نیست و ساقط است <span class="pg">ص ۸۷</span>.</p><p>تکتف، قرار دادن دست‌ها بر روی یکدیگر، در کتاب چنین بررسی شده است: شیخ جواهری از علمای شیعه آورده وقتی اسیران عجم را نزد عمر بن خطاب آوردند آنان را دست‌بسته دید و علت را پرسید؛ گفتند ما با این عمل در برابر پادشاهانمان خضوع می‌کنیم؛ عمر از این عمل خوشش آمد و از آن پس به همین شیوه مقابل خداوند می‌ایستاد و از تشبیه شدن به حالت تعبد مجوس غافل شد <span class="pg">ص ۸۸</span>. اهل سنت با این روش نماز می‌خوانند و قیام به این شیوه را مستحب می‌دانند، البته امام مالک در نماز فرض لزومی برای آن نمی‌بیند ولی در نوافل اگر قیام طول بکشد اشکالی نمی‌داند و مذاهب اهل سنت در محل قرار دادن دست‌ها اختلاف کرده‌اند، بالای ناف یا زیر ناف یا برای زنان روی سینه، و این اختلاف از آن روست که روایت معتبر و محکمی که روشنگر این روش توسط رسول خدا (ص) باشد وجود ندارد <span class="pg">ص ۸۸–۸۹</span>.</p><p>امیرالمؤمنین علی (ع) می‌فرماید یک فرد مسلمان هنگام نماز دست‌های خود را در حالی که در برابر خدا ایستاده است روی هم قرار ندهد که با این عمل شیوهٔ مجوسیان کافر را حکایت می‌کند؛ و محمد بن مسلم از امام (ع) دربارهٔ تکتف پرسید و دست راست را بر چپ نهاد، حضرت فرمود این عمل کفر ورزیدن است پس انجام نده؛ و علی بن الحسین (ع) فرمود قرار دادن یکی از دست‌ها بر دیگری در نماز عمل است و در نماز عملی نیست <span class="pg">ص ۹۰</span>.</p><blockquote>«این عمل کفر ورزیدن است پس انجام نده»<span class="src">ص ۹۰</span></blockquote></section><section id="t4"><div class="sec-head"><span class="sec-num">بخش 4</span><h2 class="sec-title">چهارم: قرائت و پیوند سوره‌ها و آمین</h2><span class="pages">ص ۹۱–۹۸</span></div><p class="lede">حمد واجب و آمین جایز نیست</p><p>چهارم قرائت است و سید احمدالحسن (ع) فرمود قرائت واجب است و مهم‌ترین بخش آن خواندن سورهٔ حمد در هر نماز دو رکعتی و در دو رکعت اول از هر نماز سه رکعتی و چهار رکعتی است و خواندن همهٔ سوره واجب است و در صورت خواندن یک حرف به شکل نادرست حتی تشدید حروف به صورت عمدی نماز باطل می‌شود، همچنین خواندن نادرست اعراب سورهٔ حمد نماز را باطل می‌کند و بسم الله الرحمن الرحیم آیه‌ای از سورهٔ حمد است و قرائت آن واجب است و ترجمهٔ آن کفایت نمی‌کند و رعایت ترتیب کلمات و آیات واجب است و کسی که آن را خوب نمی‌خواند باید یاد بگیرد و اگر وقت تنگ باشد آنچه میسر است یا ده بار بسمله بخواند و گنگ زبانش را به قرائت حرکت دهد و قلبش را به آن عقد کند <span class="pg">ص ۹۱–۹۲</span>.</p><p>در این مبحث هفت مسأله وجود دارد و اول آن این است که گفتن آمین در آخر حمد جایز نیست <span class="pg">ص ۹۳</span>. سنت‌های قرائت نیز آمده است: خواندن سورهٔ جمعه و اعلی در مغرب و عشای شب جمعه و در صبح جمعه همان سوره‌ها و قل هو الله احد و در ظهر و عصر جمعه با منافقین و در نوافل روز سوره‌های کوتاه و در نوافل شب سوره‌های طولانی با اجهار و در دو رکعت اول نماز شب سی بار قل هو الله احد و در نماز جماعت امام به‌گونه‌ای بخواند که نمازگزاران پشت سرش بشنوند ولی بلند نخواند <span class="pg">ص ۹۳</span>. معوذتان از قرآن است و خواندن آن‌ها در نماز فرض و نفل جایز است <span class="pg">ص ۹۲</span>.</p><p>پیوند سوره‌های الم نشرح و الضحی و الفیل و لایلاف قریش نزد اهل شیعه چنین است که مفضل بن صالح شنید ابوعبدالله (ع) می‌فرمود هیچ‌گاه در یک رکعت بعد از حمد دو سوره خوانده نمی‌شود مگر سورهٔ ضحی و الم نشرح و سورهٔ فیل و لایلاف قریش و ألم تر کیف و لایلاف قریش یک سوره‌اند و امام صادق (ع) نماز صبح را با ضحی و الم نشرح در یک رکعت خواند <span class="pg">ص ۹۴</span>. نزد اهل سنت عمرو بن میمون می‌گوید نماز مغرب را به عمر بن خطاب اقتدا کردیم و او در رکعت اول والتین و الزیتون و در رکعت دوم ألم تر کیف و لایلاف قریش را قرائت کرد و قرطبی از فراء نقل می‌کند سورهٔ قریش به سورهٔ فیل متصل است، زیرا خداوند در سورهٔ فیل نعمت بزرگ خود را بر قریش یادآوری کرده و سپس فرموده لایلاف قریش، یعنی این کار را با اصحاب فیل به نعمت ما بر قریش کردیم <span class="pg">ص ۹۵</span>.</p><p>قول آمین بعد از سورهٔ حمد و اختلاف علمای سنت در کیفیت بجا آوردن آن در پایان این بخش بررسی شده است: در کتب اهل سنت چند روایت موجود است و نووی در المجموع دیگر روایات را ذکر می‌کند و برخی را ضعیف می‌شمارد و این مسأله با بررسی راویان حدیث تفکیک نخواهد شد، پس پاسخ عقلی و اجمالی ارائه می‌شود که این مورد مستحبی است که علمای اهل سنت آن را از سنت رسول الله (ص) قلمداد می‌کنند و در آن اختلاف نظر دارند، بعضی آن را واجب و جمهور آن را مستحب می‌دانند و ظاهریه آن را بر همهٔ نمازگزاران واجب و بعضی فقط بر مأموم واجب دانسته‌اند <span class="pg">ص ۹۶–۹۷</span>. کتاب نتیجه می‌گیرد اصرار ورزیدن بر انجام امر مستحبی که علما در کیفیت انجام آن اختلاف نظر دارند و اخباری بر پرهیز از آن وارد شده است بی‌مورد است و برای احتیاط صلاح این است که از انجام آن اجتناب شود و به آیهٔ حجرات استناد می‌کند که اگر فاسقی برایتان خبری آورد تحقیق کنید مباد از روی نادانی به مردمی آسیب برسانید <span class="pg">ص ۹۸</span>.</p></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ol><li>نیت رکن نماز است و قصد واجب یا مستحب و قربت و تعیین و ادا یا قضا در آن لازم است <span class="pg">ص ۶۹</span>.</li><li>تکبیرة الإحرام رکن و مفتاح نماز است و با شش تکبیر دیگر هفت تکبیر افتتاح می‌شود <span class="pg">ص ۷۲ و ۷۴</span>.</li><li>قیام با قدرت رکن است و عاجز به قدر توانش نشسته یا خوابیده نماز می‌خواند و تکتف تشبه به مجوس است <span class="pg">ص ۸۲ و ۹۰</span>.</li><li>قرائت حمد در دو رکعت اول واجب و بسمله آیه‌ای از آن است و ترتیب کلمات آن باید رعایت شود <span class="pg">ص ۹۱–۹۲</span>.</li><li>گفتن آمین بعد از حمد جایز نیست و پیوند ضحی و شرح و فیل و قریش در یک رکعت سنت است <span class="pg">ص ۹۳–۹۴</span>.</li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p><div class="quiz" id="quizBox"><div class="q" data-right="1"><p class="qt">1. نیت نماز چه حکمی دارد؟</p><div class="opts"><button type="button" class="opt">مستحب</button><button type="button" class="opt">رکن نماز است و خلل در آن نماز را منعقد نمی‌کند</button><button type="button" class="opt">فقط تلفظ لازم است</button><button type="button" class="opt">در نماز لازم نیست</button></div><p class="fb"></p></div><div class="q" data-right="2"><p class="qt">2. تکبیرهای افتتاح نماز چند تاست؟</p><div class="opts"><button type="button" class="opt">یک</button><button type="button" class="opt">سه</button><button type="button" class="opt">هفت، اولین آن تکبیرة الإحرام</button><button type="button" class="opt">چهار</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">3. تکتف در روایت امام (ع) چه خوانده شده است؟</p><div class="opts"><button type="button" class="opt">سنت</button><button type="button" class="opt">کفر ورزیدن، انجام نده</button><button type="button" class="opt">مستحب</button><button type="button" class="opt">واجب</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">4. بسمله در سورهٔ حمد چیست؟</p><div class="opts"><button type="button" class="opt">آیه‌ای از سورهٔ حمد و قرائتش واجب است</button><button type="button" class="opt">جدا از سوره است</button><button type="button" class="opt">مستحب است</button><button type="button" class="opt">ترجمه‌اش کافی است</button></div><p class="fb"></p></div><div class="q" data-right="2"><p class="qt">5. گفتن آمین بعد از حمد در کتاب چه حکمی دارد؟</p><div class="opts"><button type="button" class="opt">واجب</button><button type="button" class="opt">مستحب</button><button type="button" class="opt">جایز نیست</button><button type="button" class="opt">فقط بر مأموم واجب</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۷۲</span><b>تکبیرة الإحرام</b><p>الله اکبر آغاز نماز که رکن و مفتاح نماز است.</p></div><div class="term"><span class="p">ص ۷۲</span><b>هفت تکبیر</b><p>تکبیرة الافتتاح و شش تکبیر بعد از آن.</p></div><div class="term"><span class="p">ص ۸۲</span><b>قیام</b><p>ایستادن در نماز که با قدرت رکن است.</p></div><div class="term"><span class="p">ص ۸۸</span><b>تکتف</b><p>قرار دادن دست‌ها بر روی یکدیگر در قیام نماز.</p></div><div class="term"><span class="p">ص ۸۵</span><b>خمره</b><p>حصیر کوچک که پیرمرد عاجز آن را بلند می‌کند و سجده می‌کند.</p></div><div class="term"><span class="p">ص ۹۱</span><b>قرائت</b><p>خواندن حمد و سوره در نماز که واجب است.</p></div><div class="term"><span class="p">ص ۹۲</span><b>معوذتان</b><p>دو سورهٔ فلق و ناس که از قرآن‌اند و خواندنشان در نماز جایز است.</p></div><div class="term"><span class="p">ص ۹۳</span><b>آمین</b><p>گفتن آن بعد از حمد که در کتاب جایز نیست.</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «وضو و نماز یمانیون در ثقلین» نوشتهٔ حسین طاهر، گردآورنده حسین طاهر عبوده، انتشارات انصار امام مهدی (ع)، نوبت انتشار اول، شعبان ۱۴۳۹ق / اردیبهشت ۱۳۹۷ش، ۱۵۲ صفحه؛ صفحات این درس: ۶۹ تا ۹۸.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پاورقی‌های مهم کتاب در متن گنجانده شده است.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script>
+<script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>

@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>سرگردانی یا مسیر به سوی خدا — بخش ۲: سرگردانی بنی‌اسرائیل</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">سرگردانی یا مسیر به سوی خدا · سید احمدالحسن</span><h1>سرگردانی یا مسیر به سوی خدا — بخش ۲: سرگردانی بنی‌اسرائیل</h1><p class="bookline">تدریس کتاب <b>«سرگردانی یا مسیر به سوی خدا»</b> نوشتهٔ <b>سید احمدالحسن</b>، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، کد کتاب ۱۱۶/۲، چاپ دوم ۱۳۹۴</p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>چهل سال سرگردانی بنی‌اسرائیل در صحرای سینا هم کیفر سرپیچی از فرمان ورود به سرزمین مقدس بود و هم تحولی اصلاحی برای پاک‌سازی دل‌ها و پرورش نسلی مؤمن و نیرومند که شایستهٔ به دوش کشیدن رسالت الهی باشد. ص ۱۷ و ۲۴–۲۵</b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>1. بنی‌اسرائیل پس از خروج از مصر و دیدن آیات و شکافته شدن دریا، از ورود به سرزمین مقدس سرپیچی کردند و گفتند تو و پروردگارت بروید و نبرد کنید، ما اینجا می‌نشینیم <span class="pg">ص ۱۷–۱۸ و ۲۲</span></p><p>2. مهم‌ترین عوامل نافرمانی آنان ضعف ایمان به نبوت موسی (ع)، سستی در تقوی، ترس از استبدادگران، دوستی دنیا و خودپسندی و تکبر بود <span class="pg">ص ۲۲–۲۴</span></p><p>3. در چهل سال سرگردانی نسلی جدید در آزادی پرورش یافت و همهٔ خارج‌شدگان با موسی (ع) مردند جز کالب و یوشع (ع) که نسل بعد را به سرزمین مقدس هدایت کرد <span class="pg">ص ۲۴–۲۵</span></p></div><div class="meta"><span class="chip">صفحات درس: <b>۱۷ تا ۲۷</b></span><span class="chip">تعداد بخش‌ها: <b>8</b></span><span class="chip">کتاب: <b>سرگردانی یا مسیر به سوی خدا</b></span><span class="chip">نویسنده: <b>سید احمدالحسن</b></span></div></header><nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">1) فرمان ورود و سرپیچی</a><a href="#t2">2) بنی‌اسرائیل در مصر</a><a href="#t3">3) دعوت و شکنجهٔ فرعون</a><a href="#t4">4) هجرت و شکافته شدن دریا</a><a href="#t5">5) پنج عامل نافرمانی</a><a href="#t6">6) تکبر و حسد</a><a href="#t7">7) نسل جدید در صحرا</a><a href="#t8">8) موسی (ع) برگزیدهٔ خدا</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش 1</span><h2 class="sec-title">فرمان ورود به سرزمین مقدس و سرپیچی قوم</h2><span class="pages">ص ۱۷–۱۸</span></div><p class="lede">چهل سال در صحرای سینا گم و سرگردان شدند</p><p>فصل با این جمله آغاز می‌شود که بنی‌اسرائیل پس از آن‌که از مصر به همراه حضرت موسی و هارون (ع) خارج شدند، چهل سال در صحرای سینا گم و سرگردان شدند و این سرگردانی نتیجهٔ سرپیچی آنان از حضرت موسی (ع) و فرمان الهی در ورود به سرزمین مقدس، یعنی فلسطین، بود و همین‌طور برای اصلاح و خالص شدن‌شان از مفسده‌هایی که در اثر سلطهٔ فرعون و حزبش در مصر در وجودشان رسوخ پیدا کرده بود <span class="pg">ص ۱۷</span>. داستان سرگردانی در قرآن کریم ذکر شده است و کتاب آیات ۲۰ تا ۲۶ سورهٔ مائده را می‌آورد <span class="pg">ص ۱۷</span>:</p><blockquote>«يَا قَوْمِ ادْخُلُوا الْأَرْضَ الْمُقَدَّسَةَ الَّتِي كَتَبَ اللَّهُ لَكُمْ وَلَا تَرْتَدُّوا عَلَىٰ أَدْبَارِكُمْ فَتَنْقَلِبُوا خَاسِرِينَ»<span class="src">ص ۱۷ — مائده: ۲۱</span></blockquote><p>قوم از جباران ترسیدند و از ورود سر باز زدند و دو مرد پرهیزگار آنان را به داخل شدن از دروازه و توکل بر خدا دعوت کردند، اما قوم گفتند تو و پروردگارت بروید و نبرد کنید، ما اینجا می‌نشینیم <span class="pg">ص ۱۸</span>. موسی (ع) گفت من تنها مالک نفس خویش و برادرم هستم و خداوند ورود به آن سرزمین را چهل سال بر آنان حرام کرد تا در بیابان سرگردان بمانند <span class="pg">ص ۱۸</span>.</p></section>
+<section id="t2"><div class="sec-head"><span class="sec-num">بخش 2</span><h2 class="sec-title">بنی‌اسرائیل در مصر: از یوسف (ع) تا شهرنشینی</h2><span class="pages">ص ۱۸–۱۹</span></div><p class="lede">نخستین ساکن بنی‌اسرائیل در مصر، یوسف پسر یعقوب (ع) بود</p><p>کتاب به پیش از سرگردانی بازمی‌گردد: بنی‌اسرائیل پیش از آن‌که سرگردان شوند در مصر زندگی می‌کردند و اولین کسی از بنی‌اسرائیل که در مصر ساکن شد حضرت یوسف پسر یعقوب (ع) بود؛ پس از آن‌که به اجبار و برخلاف میلش به فرمان یکی از فراعنهٔ مصر وزیر خزانه‌داری، یعنی بیت‌المال، شد، از پدر و برادرانش خواست تا به مصر نقل مکان کنند <span class="pg">ص ۱۸</span>. از آن زمان نوادگان یعقوب (ع) در مصر ساکن شدند و زندگی صحرانشینی و چوپانی را رها کردند و به شهرنشینی روی آوردند و مردم را علنی و پنهانی به توحید و روی‌گردانی از بت‌ها و خداانگاری فرعون دعوت کردند و بر تعدادشان افزوده می‌شد <span class="pg">ص ۱۸–۱۹</span>.</p></section>
+<section id="t3"><div class="sec-head"><span class="sec-num">بخش 3</span><h2 class="sec-title">دعوت به توحید، ترس حکام جور و شکنجهٔ بنی‌اسرائیل</h2><span class="pages">ص ۱۹–۲۰</span></div><p class="lede">باور انتظار، مؤمنان را گرد منجی جمع کرد</p><p>دعوت به حق‌پرستی رفته‌رفته اصطکاک‌هایی با منافع حکام جور ایجاد نمود و فکر از دست دادن سلطنت‌شان و افتادن حکومت دنیوی آنان به دست پیامبران عظیم‌الشأن بنی‌اسرائیل در دل آنان تخم رعب و وحشت کاشت؛ از این رو شدیدترین انواع شکنجه‌ها و تهدیدها را بر بنی‌اسرائیل آغاز کردند، آنان را خوار کردند و به استضعاف کشیدند، فرزندان‌شان را کشتند و از انجام عبادات و شعائر الهی ممانعت کردند <span class="pg">ص ۱۹</span>. کتاب می‌گوید اگر باور انتظار در میان بنی‌اسرائیل نبود هیچ مؤمنی باقی نمی‌ماند، اما پشتیبانی آنان از منجی تنها در حد گرد آمدن مستضعفان دور فرمانده‌ای برای نجات از طاغوت بود، غافل از این‌که او پیامبری عظیم‌الشأن برای تزکیه و تطهیر نفس‌ها و گستراندن دوبارهٔ توحید بود <span class="pg">ص ۱۹</span>.</p><h3>موسی (ع) با آیات روشن و تکبر فرعون و هامان و قارون</h3><p>حضرت موسی (ع) همراه با آیات و نشانه‌های روشن فرستاده شد، اما فرعون و هامان و سربازان توانمندش از بنی‌اسرائیل، همانند قارون، تکبر ورزیدند و بر گمراه نمودن و اذیت و آزار ایمان‌آورندگان به موسی (ع) ادامه دادند <span class="pg">ص ۱۹–۲۰</span>. کتاب آیات ۲۳ تا ۲۷ غافر را می‌آورد که فرعون و هامان و قارون موسی (ع) را جادوگر دروغ‌گو خواندند و به کشتن پسران مؤمنان و زنده گذاشتن زنان‌شان فرمان دادند و فرعون گفت بگذارید موسی را بکشم، که می‌ترسم دین شما را دگرگون کند یا در زمین فساد برپا شود و موسی (ع) به پروردگارش از هر متکبر بی‌ایمان به روز حساب پناه برد <span class="pg">ص ۲۰</span>.</p></section>
+<section id="t4"><div class="sec-head"><span class="sec-num">بخش 4</span><h2 class="sec-title">هجرت از مصر، امتحان بزرگ و شکافته شدن دریا</h2><span class="pages">ص ۲۰–۲۲</span></div><p class="lede">پروردگار من با من است و مرا راهنمایی خواهد کرد</p><p>بعد از این مرحله چاره‌ای جز هجرت در زمین پهناور خدا نبود و موسی (ع) به اتفاق بنی‌اسرائیل هجرت خود از مصر را در راه خداوند آغاز کردند، ولی فرعون نمی‌توانست این گروه مستضعف را آزاد و خارج از قبضه و قدرت خود ببیند، پس با سربازانش آنان را دنبال نمود <span class="pg">ص ۲۰</span>. زمان امتحان بزرگ الهی فرا رسید: رود نیل راه بر بنی‌اسرائیل بسته بود و از قفا سیاهی لشکریان فرعون نمایان شد؛ آنان ترسیدند و پنداشتند گرفتار شده‌اند و از یاد برده بودند کسی که آنان را به این مکان هدایت کرده پیامبر بزرگواری است که از جانب خداوند سبحان ارسال شده بود <span class="pg">ص ۲۰–۲۱</span>. موسی (ع) با این عبارت به آنان گوشزد نمود که آنان به سوی خدا هجرت می‌نمایند:</p><blockquote>«قَالَ كَلَّا ۖ إِنَّ مَعِيَ رَبِّي سَيَهْدِينِ»<span class="src">ص ۲۱ — شعراء: ۶۲</span></blockquote><p>خداوند به او وحی فرمود عصایش را به دریا بزند و دریا برایش به دو نیم شد؛ چرا که دریا بنده‌ای از بندگان خداوند است و هرگز سد راه این بندهٔ مخلص که تمام توکلش بر خداست نمی‌شود و آب دریا هرگز سد راه این موج عظیم ایمان نخواهد شد <span class="pg">ص ۲۱</span>. کتاب می‌گوید آب دریا هرگز سد راه حضرت موسی (ع) نمی‌شود، زیرا او یک انسان است و هر آنچه در زمین است در خدمت انسانی است که توانمندترینِ مخلوقات برای معرفت و شناخت خداوند می‌باشد؛ اما اگر به اطاعت از شیطان درآید، نادان‌تر و سخت‌تر از سنگ خارا می‌شود؛ چه‌بسا از دل سنگ‌های سخت، چشمه‌ها بجوشد و از ترس خداوند به خشوع درافتند <span class="pg">ص ۲۱</span>. این آخرین معجزه و نشانه‌ای بود که فرعون و سربازانش از موسی (ع) دیدند، اما دل‌هایشان از سنگ هم سخت‌تر بود؛ لحظه‌ای درنگ نکردند تا اندیشه کنند و میان دو کوه آب با دل‌هایی سرشار از تکبر و عناد به حرکت درآمدند و غرق و هلاک شدند <span class="pg">ص ۲۱</span>. بنی‌اسرائیل از میان دریا عبور کردند و نجات یافتند و خود را در میان صحرای بی‌آب‌وعلفی دیدند، آن هم بعد از زندگی‌شان در درهٔ حاصلخیز رود نیل؛ اما موسی (ع) بشارت و فرمان الهی برای وارد شدن به سرزمین مقدس را بر ایشان آورد و وعدهٔ نصرت از جانب خدا را به آنان نوید داد <span class="pg">ص ۲۱–۲۲</span>. با این همه آنان سرپیچی کردند و از ورود به سرزمین مقدس خودداری نمودند <span class="pg">ص ۲۲</span>.</p></section>
+<section id="t5"><div class="sec-head"><span class="sec-num">بخش 5</span><h2 class="sec-title">مهم‌ترین عوامل نافرمانی بنی‌اسرائیل</h2><span class="pages">ص ۲۲–۲۳</span></div><p class="lede">ضعف ایمان، سستی تقوی، ترس، دوستی دنیا و خودپسندی</p><p>کتاب می‌گوید شاید مهم‌ترین عوامل نافرمانی آنان عبارت است از پنج عامل <span class="pg">ص ۲۲</span>:</p><ol><li><b>ضعف ایمان به نبوت و رسالت موسی (ع):</b> بیشتر آنان او را به دید یک فرمانده نگاه می‌کردند تا یک پیامبر عظیم‌الشأن و حتی برخی از پذیرفتن فرمان او نیز سرپیچی می‌کردند <span class="pg">ص ۲۲</span>.</li><li><b>سستی در تقوی و ترس از خدا</b> که منجر به سرپیچی و ارتکاب گناه بی‌مهابا شد <span class="pg">ص ۲۲</span>.</li><li><b>ضعف نفس و ترس از استبدادگران</b> و تسلیم و خضوع در برابر آنان، خو گرفتن به ظلم و در نهایت ترک جهاد در راه خدا <span class="pg">ص ۲۲</span>.</li><li><b>توجه به زندگی دنیوی بیش از آخرت</b> که منجر به رخنه کردن دوستی دنیا در دل‌هایشان شد و تمسک جستن بیش از اندازه به دنیا، همانند بعضی از مسلمانان این زمانه <span class="pg">ص ۲۲</span>.</li><li><b>همه‌گیر شدن خودپسندی</b> در میان آنان، به طوری که بعضی از آنان خود را برتر از موسی و هارون (ع) می‌دیدند و زیر بار فرماندهی‌شان نمی‌رفتند <span class="pg">ص ۲۲</span>.</li></ol><p>برای عامل پنجم کتاب از تورات، سفر اعداد، اصحاح شانزدهم نقل می‌کند که قورح و داتان و ابیرام با دویست و پنجاه نفر از سروران جماعت به موسی و هارون گفتند چرا خویشتن را از جماعت خداوند برتر می‌دانید؛ و داتان و ابیرام چون خوانده شدند گفتند ما نمی‌آییم <span class="pg">ص ۲۳</span>.</p></section>
+<section id="t6"><div class="sec-head"><span class="sec-num">بخش 6</span><h2 class="sec-title">حب نفس و تکبر؛ آفت هلاک‌کننده و عامل روی‌گردانی از پیامبران</h2><span class="pages">ص ۲۳–۲۴</span></div><p class="lede">بیشتر تکبرورزان به پیامبران، ثروتمندان و بزرگان قوم‌اند</p><blockquote>«حب نفس و تکبر، آفتی اخلاقی است که بسیاری از انسان‌ها را هلاک و به هاویۀ جهنم سوق می‌دهد»<span class="src">ص ۲۳</span></blockquote><p>کتاب یادآور می‌شود چه بسیار شیطان وعده‌اش را برای گمراه نمودن بنی‌آدم از طریق تکبر عملی می‌سازد و در بسیاری موارد تکبر عامل اصلی روی‌گردانی مردم از اطاعت و تأیید پیامبران (ع) است و بیشتر کسانی که نسبت به پیامبران و اوصیا (ع) تکبر می‌ورزند ثروتمندان، توانمندان و بزرگان قوم‌اند <span class="pg">ص ۲۳</span>. خداوند می‌فرماید هیچ بیم‌دهنده‌ای به قریه‌ای نفرستادیم جز آن‌که توانگران خوش‌گذران‌شان گفتند ما به آنچه شما به آن فرستاده شده‌اید کافریم <span class="pg">ص ۲۳–۲۴</span>:</p><blockquote>«وَمَا أَرْسَلْنَا فِي قَرْيَةٍ مِنْ نَذِيرٍ إِلَّا قَالَ مُتْرَفُوهَا إِنَّا بِمَا أُرْسِلْتُمْ بِهِ كَافِرُونَ»<span class="src">ص ۲۳ — سبأ: ۳۴</span></blockquote><p>آنان خود را از پیامبران و اوصیا (ع) برتر می‌بینند و به فضل خدا بر آنان رشک می‌ورزند و کتاب آیات ۵۴ و ۵۵ نساء را می‌آورد <span class="pg">ص ۲۴</span>. نتیجه‌ای که کتاب می‌گیرد این است که دل‌های بنی‌اسرائیل که همراه موسی (ع) خارج شدند انحطاط‌های اخلاقی بسیاری پیدا کرد و سرگردانی، که کیفری بود که خداوند برای سرپیچی از ورود به سرزمین مقدس ایشان را به آن گرفتار کرد، جهت پاک‌سازی دل‌هایشان و بازگشت به اصل توحید و بهبودی ضروری و اجتناب‌ناپذیر بود <span class="pg">ص ۲۴</span>.</p></section>
+<section id="t7"><div class="sec-head"><span class="sec-num">بخش 7</span><h2 class="sec-title">نسل جدید در صحرا و پیامد اصلاحی سرگردانی</h2><span class="pages">ص ۲۴–۲۶</span></div><p class="lede">نسلی مؤمن، نیرومند و دلیر برای به دوش کشیدن رسالت الهی</p><p>در این چهل سال سرگردانی نسل جدیدی از فرزندان و نوادگان کسانی که با موسی (ع) خارج شدند در صحرا پرورش یافت؛ آنان هیچ جا و مکانی برای استقرار یا زرق‌وبرقی از دنیا که به آن دل ببندند نداشتند و از سوی دیگر تحت سلطهٔ هیچ ستمگری نیز واقع نشدند تا مورد آزار و اذیت شدید قرار گیرند و بذر رعب و وحشت در دل‌هایشان کاشته شود؛ آنان در کمال آزادی پرورش یافتند و دوستدار آزادی شدند <span class="pg">ص ۲۴–۲۵</span>. شاید معجزاتی که در دوران سرگردانی دیدند نقش مؤثری در تربیت روحی و اعتقاد و ایمان عالی‌شان داشته است و در دوران سرگردانی نسلی مؤمن، نیرومند، دلیر و شایسته برای به دوش کشیدن رسالت الهی و گسترش آن و آماده برای نبرد با ستمگران و جهاد در راه خدا و ورود به سرزمین مقدس پرورش یافت <span class="pg">ص ۲۵</span>. به این ترتیب علت توجه خداوند به پدران آنان و ارسال پیامبری بزرگ از پیامبران اولوالعزم، حضرت موسی (ع)، آشکار می‌شود، با این‌که بیشتر آنان فاسق بودند و صلاحیت به دوش کشیدن رسالت الهی را نداشتند <span class="pg">ص ۲۵</span>. کسانی که همراه موسی (ع) خارج شدند همگی در این سرگردانی مردند و از بین رفتند و جز کالب و یوشع (ع) کسی از بین آنان باقی نماند تا یوشع (ع) فرزندان و نوادگان آنان را برای ورود به سرزمین مقدس و پیروزی بر استبدادگران هدایت کند <span class="pg">ص ۲۵</span>.</p><h3>سرگردانی: کیفر و تحول اصلاحی با هم</h3><blockquote>«پیامد سرگردانی بنی اسرائیل، علاوه بر کیفر، تحولی اصلاحی نیز بود»<span class="src">ص ۲۵</span></blockquote><p>هدف اصلی آن اصلاح و تربیت بنی‌اسرائیل بر روی‌گردانی از ظلم و فساد و عدم اطاعت از سردمداران زور و طاغوت بود، آن هم پس از آن‌که تسلیم محض خواسته‌های آنان شدند و هیچ نهضتی برای تغییر وضع بد موجود در مصر ایجاد نکردند <span class="pg">ص ۲۵</span>.محل دورافتادهٔ سرگردانی انسان را به پناه بردن و توکل به خدا می‌کشاند و ذکر خدا اثر بزرگی در اصلاح بنی‌اسرائیل داشت <span class="pg">ص ۲۵–۲۶</span>.</p></section>
+<section id="t8"><div class="sec-head"><span class="sec-num">بخش 8</span><h2 class="sec-title">موسی (ع)، وجود ربانی برگزیدهٔ خدا برای یاری دینش</h2><span class="pages">ص ۲۶–۲۷</span></div><p class="lede">تو را برای خودم برگزیدم</p><p>کتاب موسی (ع) را وجودی ربانی می‌داند که خداوند او را برای خودش و یاری دینش انتخاب کرد، همان‌گونه که در قرآن خبر داده است <span class="pg">ص ۲۶</span>. در پاورقی، آیات ۴۱ تا ۴۳ سورهٔ طه آمده است:</p><blockquote>«وَاصْطَنَعْتُكَ لِنَفْسِي * اذْهَبْ أَنْتَ وَأَخُوكَ بِآيَاتِي وَلَا تَنِيَا فِي ذِكْرِي * اذْهَبَا إِلَىٰ فِرْعَوْنَ إِنَّهُ طَغَىٰ»<span class="src">ص ۲۶ — طه: ۴۱ تا ۴۳</span></blockquote><p>ترجمهٔ پاورقی: تو را برای خودم برگزیدم، تو و برادرت آیات مرا ببرید و در رسالت من سستی مکنید، به سوی فرعون بروید که او طغیان کرده است <span class="pg">ص ۲۶</span>. موسی (ع) یکه و تنها در راه خدا جهاد کرد و ستمدیدگان را یاری نمود و یکی از ستمگران را به هلاکت رسانید؛ کتاب آیهٔ ۱۵ قصص و سخن او «هَٰذَا مِنْ عَمَلِ الشَّيْطَانِ» را می‌آورد و می‌گوید چه‌بسا منظور عملی است که به خاطر آن قتل انجام گرفت و شاید منظور خود شخص مقتول باشد که فطرت توحیدی‌اش را شیطان آلوده بود <span class="pg">ص ۲۶–۲۷</span>.</p><p>پس از آن موسی (ع) از مصر خارج شد، درحالی‌که بر دینش نگران بود و چشم به رحمت خداوند داشت و با خدا عهد بسته بود که هرگز هیچ استبدادگری را، حتی با سکوت بر ستمگری‌اش، یاریگر نباشد؛ پس به سوی خداوند هجرت فرمود و دنیای پرزرق‌وبرق کاخ فرعون را ترک نمود و خداوند پیوستن به شعیب (ع) و ازدواج با یکی از دخترانش و ده سال چوپانی را روزی‌اش قرار داد، سپس او را پس از غیبتش به سوی قومش بازگرداند تا آنان را از تاریکی به نور و از بردگی به آزادی رهنمون سازد و همان‌طور که اشاره شد، از آن‌ها نسلی صالح، خداجو و شایستهٔ به دوش کشیدن رسالت الهی تربیت فرمود <span class="pg">ص ۲۷</span>. اگر رحمت خدا و این وجود مقدس برگزیده نبود، فرزندان آزاده از آن پدران سرکش خارج نمی‌شدند <span class="pg">ص ۲۷</span>.</p></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ol><li>بنی‌اسرائیل پس از خروج از مصر، به سبب سرپیچی از فرمان ورود به سرزمین مقدس، چهل سال در صحرای سینا سرگردان شدند تا از مفسده‌های سلطهٔ فرعون خالص شوند <span class="pg">ص ۱۷</span>.</li><li>قوم از جباران ترسیدند و گفتند تو و پروردگارت بروید و نبرد کنید، ما اینجا می‌نشینیم؛ و ورود به سرزمین مقدس چهل سال بر آنان حرام شد <span class="pg">ص ۱۸</span>.</li><li>دعوت به توحید در مصر با شکنجه و استضعاف پاسخ گرفت و باور انتظار مؤمنان را گرد منجی جمع کرد، هرچند او را بیشتر فرمانده می‌دیدند تا پیامبر <span class="pg">ص ۱۹</span>.</li><li>در هجرت، دریا برای موسی (ع) شکافته شد و فرعون و سربازانش با دل‌هایی سخت‌تر از سنگ غرق شدند <span class="pg">ص ۲۱</span>.</li><li>عوامل نافرمانی: ضعف ایمان به نبوت موسی (ع)، سستی تقوی، ترس از استبدادگران، دوستی دنیا و خودپسندی و تکبر <span class="pg">ص ۲۲–۲۳</span>.</li><li>سرگردانی هم کیفر بود و هم تحولی اصلاحی؛ نسلی مؤمن و نیرومند و دوستدار آزادی در صحرا پرورش یافت <span class="pg">ص ۲۴–۲۵</span>.</li><li>همهٔ خارج‌شدگان با موسی (ع) در سرگردانی مردند جز کالب و یوشع (ع) و یوشع (ع) نسل بعد را به سرزمین مقدس هدایت کرد <span class="pg">ص ۲۵</span>.</li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p><div class="quiz" id="quizBox"><div class="q" data-right="1"><p class="qt">1. سرگردانی بنی‌اسرائیل چند سال و کجا بود؟</p><div class="opts"><button type="button" class="opt">ده سال در مصر</button><button type="button" class="opt">چهل سال در صحرای سینا</button><button type="button" class="opt">چهل سال در سرزمین مقدس</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">2. قوم در پاسخ فرمان ورود به سرزمین مقدس چه گفتند؟</p><div class="opts"><button type="button" class="opt">تو و پروردگارت بروید و نبرد کنید، ما اینجا می‌نشینیم</button><button type="button" class="opt">از دروازه داخل می‌شویم و بر خدا توکل می‌کنیم</button><button type="button" class="opt">به مصر بازمی‌گردیم</button></div><p class="fb"></p></div><div class="q" data-right="2"><p class="qt">3. اولین کسی از بنی‌اسرائیل که در مصر ساکن شد چه کسی بود؟</p><div class="opts"><button type="button" class="opt">یعقوب (ع)</button><button type="button" class="opt">موسی (ع)</button><button type="button" class="opt">یوسف پسر یعقوب (ع)</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">4. کدام‌یک از عوامل نافرمانی بنی‌اسرائیل در کتاب آمده است؟</p><div class="opts"><button type="button" class="opt">خودپسندی و برتر دیدن خود از موسی و هارون (ع)</button><button type="button" class="opt">نداشتن سلاح</button><button type="button" class="opt">نبودن آب در صحرا</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">5. از خارج‌شدگان با موسی (ع) چه کسانی از سرگردانی باقی ماندند؟</p><div class="opts"><button type="button" class="opt">قورح و داتان</button><button type="button" class="opt">کالب و یوشع (ع)</button><button type="button" class="opt">فرعون و هامان</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۱۷</span><b>سرزمین مقدس</b><p>فلسطین؛ سرزمینی که خدا برای بنی‌اسرائیل مقرر کرده بود و فرمان ورود به آن داده شد</p></div><div class="term"><span class="p">ص ۱۹</span><b>استضعاف</b><p>خوار کردن و به ضعف کشیدن بنی‌اسرائیل به دست حکام جور مصر</p></div><div class="term"><span class="p">ص ۱۹</span><b>باور انتظار</b><p>نوید پیامبران در دل بنی‌اسرائیل که خلیفهٔ منتظر خواهد آمد و بر فرعون و هامان و سربازانش چیره می‌شود</p></div><div class="term"><span class="p">ص ۲۲</span><b>خودپسندی</b><p>عامل پنجم نافرمانی؛ برتر دیدن خود از موسی و هارون (ع) و نرفتن زیر بار فرماندهی‌شان</p></div><div class="term"><span class="p">ص ۲۳</span><b>مترفین</b><p>توانگران خوش‌گذران قریه‌ها که به بیم‌دهندگان گفتند به آنچه فرستاده شده‌اید کافریم</p></div><div class="term"><span class="p">ص ۲۴</span><b>انحطاط اخلاقی</b><p>فساد دل‌های خارج‌شدگان با موسی (ع) که سرگردانی برای پاک‌سازی آن ضروری بود</p></div><div class="term"><span class="p">ص ۲۵</span><b>تحول اصلاحی</b><p>پیامد سرگردانی علاوه بر کیفر؛ اصلاح و تربیت بر روی‌گردانی از ظلم و طاغوت</p></div><div class="term"><span class="p">ص ۲۶</span><b>وجود ربانی</b><p>موسی (ع) که خداوند او را برای خودش و یاری دینش انتخاب کرد</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «سرگردانی یا مسیر به سوی خدا» نوشتهٔ سید احمدالحسن، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، کد کتاب ۱۱۶/۲، چاپ دوم ۱۳۹۴؛ نسخهٔ رسمی PDF.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پاورقی‌های مهم کتاب در متن گنجانده شده است.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script>
+<script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>

@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>وضو و نماز یمانیون در ثقلین — بخش 2: اعمال وضو؛ نیت، صورت، دست‌ها، سر و پاها</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">وضو و نماز یمانیون در ثقلین · حسین طاهر</span><h1>وضو و نماز یمانیون در ثقلین — بخش 2: اعمال وضو؛ نیت، صورت، دست‌ها، سر و پاها</h1><p class="bookline">تدریس کتاب <b>«وضو و نماز یمانیون در ثقلین»</b> نوشتهٔ <b>حسین طاهر</b>، گردآورنده حسین طاهر عبوده، انتشارات انصار امام مهدی (ع)، نوبت انتشار اول، شعبان ۱۴۳۹ق / اردیبهشت ۱۳۹۷ش</p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>وضو پنج عمل واجب دارد: نیت قلبی برای قربت و پاکی باطن، شستن صورت از بالا به چانه، شستن دست‌ها از آرنج، مسح مقدم سر با رطوبت وضو و مسح روی پاها با کف دست <span class="pg">ص ۱۳ و ۱۷ و ۲۳ و ۳۰ و ۳۶</span>.</b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>1. عمل بدون نیت نیست و نیت مؤمن بهتر از عمل اوست <span class="pg">ص ۱۴</span></p><p>2. حد صورت از رستنگاه مو تا چانه و میان شست و انگشت میانه است و شستن برعکس جایز نیست <span class="pg">ص ۱۷</span></p><p>3. مسح حلقوی پا سنت نبوی یمانیون و نشانهٔ غر محجلین در آخرالزمان است <span class="pg">ص ۴۲–۴۵</span></p></div><div class="meta"><span class="chip">صفحات درس: <b>۱۳ تا ۴۵</b></span><span class="chip">تعداد بخش‌ها: <b>4</b></span><span class="chip">کتاب: <b>وضو و نماز یمانیون در ثقلین</b></span><span class="chip">نویسنده: <b>حسین طاهر</b></span></div></header><nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">1) اول: نیت وضو</a><a href="#t2">2) دوم و سوم: شستن صورت و دست‌ها</a><a href="#t3">3) چهارم و پنجم: مسح سر و پاها</a><a href="#t4">4) مسح حلقوی پا و غر محجلین</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش 1</span><h2 class="sec-title">اول: نیت وضو</h2><span class="pages">ص ۱۳–۱۶</span></div><p class="lede">اراده‌ای قلبی برای قربت و پاکی باطن</p><p>سید احمدالحسن (ع) فرمود فرض اول نیت است و آن اراده‌ای قلبی است؛ چگونگی آن این است که وضو را برای نزدیکی به خداوند تعالی و تقاضا جهت پاکی باطن نیت کند و نیت رفع حدث یا مباح شدن چیزی که در آن پاکی شرط است یا واجب یا مستحب بودن لازم نیست و برای پاکی لباس و رفع نجاست نیت لازم نیست و اگر به نیت تقرب ارادهٔ خنک شدن یا غیر آن را ضمیمه کند طهارتش کافی است؛ وقت نیت هنگام شستن کف‌هاست و هنگام شستن صورت تنگ می‌شود و استمرار حکم آن تا پایان واجب است؛ و اگر اسباب مختلف موجب وضو جمع شود یک وضو به نیت تقرب کافی است و تعیین حدثی که از آن تطهیر می‌کند لازم نیست <span class="pg">ص ۱۳</span>.</p><p>نزد اهل شیعه روایات نیت فراوان است: امام سجاد (ع) فرمود عملی نباشد مگر با نیت؛ رسول خدا (ص) فرمود نیت مؤمن بهتر از عمل اوست و نیت کافر بدتر از عملش باشد و هر کس طبق نیتش عمل می‌کند؛ و هیچ گفتاری جز با کردار و هیچ گفتار و کرداری جز با نیت و هیچ گفتار و کردار و نیتی جز با موافقت سنت ارزش ندارد؛ و امام صادق (ع) فرمود اگر اراده قوی باشد هیچ بدنی جهت انجام کاری ناتوان نخواهد بود و کسی که نیت درست داشته باشد دل سالم و پاک دارد <span class="pg">ص ۱۴</span>. اهل دوزخ از این رو در دوزخ جاودان باشند که نیت داشتند اگر در دنیا جاودان باشند همیشه نافرمانی خدا کنند و اهل بهشت از این رو جاودان باشند که نیت داشتند اگر بمانند همیشه اطاعت خدا کنند، پس هر دسته به سبب نیت خویش جاودانی شدند <span class="pg">ص ۱۵</span>.</p><blockquote>«عملی نباشد، مگر با نیت»<span class="src">ص ۱۴</span></blockquote><p>نزد اهل سنت نیز نیت اصل عمل است: هرکه هجرتش برای خدا و رسولش باشد هجرتش به سوی خدا و رسول است و هرکه هجرتش برای رسیدن به چیزی از دنیا یا ازدواج با زنی باشد هجرتش به سوی همان چیزی است که به نیت آن هجرت کرده است؛ و مردم بر طبق نیتشان مبعوث و محشور می‌شوند؛ و ابن عبدالبر در تفسیر آیهٔ وضو غرض از تطهیر این اعضا را یک بار شستن کامل همراه با نیت می‌داند <span class="pg">ص ۱۶</span>. ابن رشد قرطبی می‌گوید علما اختلاف کردند که نیت شرط صحت وضو هست یا نه، با آن‌که در شرط بودن نیت در عبادات توافق دارند؛ شافعی و مالک و احمد و ابوثور و داود نیت را شرط و ابوحنیفه و ثوری آن را شرط نمی‌دانند <span class="pg">ص ۱۶</span>.</p></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش 2</span><h2 class="sec-title">دوم و سوم: شستن صورت و دست‌ها</h2><span class="pages">ص ۱۷–۲۹</span></div><p class="lede">از بالا به چانه و از آرنج به انگشتان</p><p>فرض دوم شستن صورت است: در طول از محل رشد موی سر تا آخر چانه و در عرض آنچه میان انگشت شست و انگشت وسط کف دست واقع می‌شود و هر چه خارج آن باشد جزو صورت نیست؛ در تعیین حد صورت نباید فرد باریک‌صورت یا پهن‌صورت یا طاس یا کوتاه‌انگشت را قیاس قرار داد، بلکه هر کس به موجب خلقت خود عمل می‌کند؛ واجب است از بالای صورت تا چانه بشوید و شستن برعکس جایز نیست و شستن موی رها شدهٔ ریش و خلال کردن آن واجب نیست و ظاهر آن شسته می‌شود <span class="pg">ص ۱۷</span>. نزد اهل شیعه زراره وضوی رسول خدا (ص) را از امام باقر (ع) چنین نقل می‌کند که مشتی آب بر پیشانی گذاشت و بسم الله گفت و دست بر صورت و ظاهر پیشانی یک بار کشید و سپس دست‌ها را از آرنج شست و مقدم سر و روی پاها را با رطوبت دست مسح کرد و فرمود خدا وتر است و وتر را دوست دارد و سه مشت آب تو را کافی است: یکی برای صورت و دو تا برای ذراعین <span class="pg">ص ۱۸</span>.</p><p>حد صورت همان است که انگشت میانه و شست از رستنگاه مو تا چانه بر آن دور می‌زند و افزودن بر آن پاداشی ندارد و کاستن از آن گناه است؛ و آنچه با مو پوشیده شده واجب نیست شسته شود و کافی است آب بر ظاهر آن سرازیر شود؛ و خداوند وضو را یک مرتبه مقرر کرد و رسول الله (ص) دو مرتبه برای مردم قرار داد <span class="pg">ص ۱۹–۲۰</span>. نزد اهل سنت کیفیت شستن صورت اختلافات جزئی دارد و علمای آنان در نحوهٔ آن میان خود نیز اختلاف کرده‌اند: پیش از صورت غرغره و استنشاق می‌کنند و برخی آن را لازم و واجب و برخی سنت نبوی و مستحب می‌دانند و شستن دست و صورت را یک مرتبه و دو مرتبه و سه مرتبه جایز و بیش از آن را جایز نمی‌دانند <span class="pg">ص ۲۰</span>. و در سه موضع اختلاف دارند، شستن سفیدی میان شقیقه و گوش و شستن موی رها شدهٔ ریش و خلال کردن ریش؛ مالک سفیدی میان شقیقه و گوش را جزو صورت نمی‌داند و ابوحنیفه و شافعی آن را جزو صورت می‌شمارند و مالک سرازیر کردن آب بر موی رها شدهٔ ریش را واجب و ابوحنیفه و شافعی آن را واجب نمی‌دانند و خلال کردن ریش نزد مالک و ابوحنیفه و شافعی واجب نیست و ابن عبدالحکم از اصحاب مالک آن را واجب می‌شمارد <span class="pg">ص ۲۱–۲۲</span>.</p><p>فرض سوم شستن دست‌هاست: واجب شستن دو آرنج و دو ساعد است و آغاز شستن از آرنج است و شستن برعکس از پایین به بالا جایز نیست و واجب است از دست راست آغاز کند؛ اگر قسمتی از دست قطع شده و زیر آرنج باشد شستن باقی‌مانده واجب است و اگر از آرنج به بالا قطع شده باشد شستن ساقط است و اگر بعد از آرنج دو ساعد یا گوشت یا انگشت اضافه داشته باشد شستن همه واجب است و دست سوم نیز شسته می‌شود <span class="pg">ص ۲۳</span>. نزد اهل شیعه امام صادق (ع) به هیثم بن عروه فرمود تنزیل آیه این‌گونه نیست که از کف به سوی آرنج بشویی، بلکه «صورتتان را بشویید و دست‌هایتان را از آرنج» و سپس کف دستش را بر آرنج گذاشت و به سوی انگشتان کشید؛ و امام رضا (ع) فرمود خداوند مقرر ساخته که در وضو زن از درون دست ساعد خود را بشوید و مرد از پشت ذراع <span class="pg">ص ۲۴–۲۵</span>.</p><blockquote>«تنزیل آن این‌گونه نیست بلکه "صورتتان را بشویید و دست‌های‌تان را از آرنج"»<span class="src">ص ۲۴</span></blockquote><p>نزد اهل سنت شستن دست‌ها از فرایض وضو و بعد از صورت است، ولی شیوهٔ شستن آنان از نوک انگشتان به سوی آرنج است، چون «الی» را به معنای به سوی انتها می‌گیرند؛ کتاب تغییرات پدیدآمده در وضو را در زمان عثمان می‌داند و از ابومالک دمشقی می‌آورد که عثمان در زمان خلافتش در وضو اختلاف به وجود آورد <span class="pg">ص ۲۵</span> و ابودرداء گفت به خدا سوگند از سنت محمد (ص) در آنان چیزی نمی‌شناسم مگر آن‌که نماز می‌خوانند و ابن زبیر گفت تمام سنت‌های رسول خدا (ص) تغییر یافت، حتی نماز <span class="pg">ص ۲۶</span>؛ کتاب با بحث لغوی «ید» و «الی» نشان می‌دهد که در تیمم «دست» کف دست است و در وضو قسمت ذراع و آرنج نیز دست خوانده شده و آیه تصریح بر قسمت لازم به شستن و تعیین حدود آن است؛ ابن کثیر و بغوی «الی المرافق» را «مع المرافق» یعنی به همراه آرنج دانسته‌اند و بیشتر علما شستن آرنج‌ها را واجب می‌دانند و در داخل کردن آرنج در شستن اختلاف کرده‌اند <span class="pg">ص ۲۵–۲۸</span>. محمدجواد مغنیه جمع‌بندی می‌کند که مسلمانان توافق دارند شستن دست‌ها با آرنج‌ها یک مرتبه واجب است و امامیه شروع از آرنج و تقدیم دست راست را واجب و برعکس آن را باطل می‌دانند و بقیهٔ مذاهب شستن به هر صورت را واجب و تقدیم راست و شروع از انگشتان را افضل می‌دانند <span class="pg">ص ۲۹</span>.</p></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش 3</span><h2 class="sec-title">چهارم و پنجم: مسح سر و پاها</h2><span class="pages">ص ۳۰–۴۱</span></div><p class="lede">با رطوبت وضو، نه آب تازه</p><p>فرض چهارم مسح سر است: واجب آن است که مسح نامیده شود و مستحب مقدار عرض سه انگشت است و مخصوص قسمت جلوی سر می‌باشد و باید با رطوبت آب وضو صورت گیرد و تجدید آب برای مسح جایز نیست؛ اگر آب دست خشک شد از آب روی ریش و مژه‌ها می‌توان گرفت و اگر هیچ رطوبتی نماند باید دوباره وضو گرفت؛ بهتر است مسح رو به جلو باشد و مسح بر عمامه یا هر پوشانندهٔ موضع مسح جایز نیست و مسح بر موی مخصوص مقدم سر و بر پوست جایز است <span class="pg">ص ۳۰</span>. نزد اهل شیعه امام باقر (ع) به زراره فرمود از «بِرُءُوسِكُمْ» دانستیم مسح به بعض سر است به جهت «باء»، و پاها را به سر وصل کرد همان‌طور که دست‌ها را به صورت وصل کرد، پس مسح بر بعض پاها نیز دانسته شد و رسول خدا (ص) آن را برای مردم تفسیر کرد و آنان ضایعش کردند؛ و هر چه از سرت مسح نمودی مسحت صحیح است و اگر گفته بود سرتان را مسح کنید لازم بود تمام سر را مسح کنی؛ و دو گوش نه جزو صورت است و نه جزو سر <span class="pg">ص ۳۱–۳۲</span>.</p><p>نزد اهل سنت برخی گوش‌ها را جزو سر می‌دانند و با سر مسح می‌کنند و برخی مسح گوش را لازم نمی‌دانند؛ شافعی واجب مسح سر را اندک‌ترین چیزی می‌داند که مسح نامیده شود و مالک مسح تمام سر و ابوحنیفه مسح یک چهارم سر را واجب می‌داند و در «باء» آیه اختلاف است که زائده یا برای تبعیض یا الصاق است <span class="pg">ص ۳۳</span>. ابن عربی می‌گوید خداوند «بر سرتان» فرمود و ذکری از دو گوش نیاورد و اگر گوش‌ها در حکم سر داخل بودند آن‌ها را مهمل نمی‌گذاشت و ابن حزم مسح دو گوش را نه واجب و نه آن‌ها را جزو سر می‌داند و روایات آن را همگی ضعیف می‌شمارد <span class="pg">ص ۳۴</span>؛ و ترمذی روایت می‌کند پیامبر (ص) یک مرتبه بر سرش مسح می‌کرد و بیشتر اهل علم و جعفر بن محمد و شافعی و احمد و اسحاق مسح سر را یک مرتبه می‌دانند <span class="pg">ص ۳۴–۳۵</span>.</p><p>فرض پنجم مسح پاهاست: واجب مسح روی پاها از آغاز انگشتان تا برجستگی‌های مفصل یا قوزک پاست و مسح برعکس جایز است و ترتیب میان آن‌ها لازم نیست و اگر قسمتی از موضع مسح قطع شود باقی‌مانده مسح گردد و اگر پا از مفصل قطع شده باشد مسح ساقط است و نباید میان دست و پوست پا مانعی باشد و مسح بر کفش و جوراب جایز نیست و واجب است در حد امکان مسح با همهٔ کف دست باشد به‌گونه‌ای که کف دست بر تمام محل مسح پا بگذرد <span class="pg">ص ۳۶</span>. نزد اهل شیعه امام رضا (ع) کف دستشان را روی انگشتان پا قرار دادند و تا دو قوزک مسح نمودند و فرمودند اکتفا به دو انگشت جایز نیست، فقط با کف؛ و در مسح پاها امر موسع است، هرکه خواست رو به جلو و هرکه خواست برعکس مسح کند؛ امام صادق (ع) فرمود شخصی شصت یا هفتاد سال از عمرش می‌گذرد و هیچ‌یک از نمازهایش قبول نیست، زیرا آنچه را خداوند امر به مسح آن نموده می‌شوید و مردی چهل سال خدایش را می‌پرستد و در وضو فرمان‌بردار او نیست، زیرا آنچه را خدا امر به مسح آن کرده می‌شوید <span class="pg">ص ۳۷</span>؛ و حد وضو یک نوبت شستن صورت و دست‌ها و یک نوبت مسح سر و پاهاست و هرکه از حد مقرر تجاوز کند اجر و پاداشی نخواهد داشت <span class="pg">ص ۳۷–۳۸</span>.</p><blockquote>«الامر في مسح الرجلين موسع من شاء مسح مقبلا ومن شاء مسح مدبرا»<span class="src">ص ۳۷</span></blockquote><p>کتاب می‌گوید دین خدا با نحو و قیاس پابرجا نمی‌شود و حقیقت با بحث در نحو به دست نمی‌آید، بلکه فرستادهٔ خدا و خلیفهٔ الهی در هر زمان اصل دین است <span class="pg">ص ۳۸</span>. اهل سنت «ارجلکم» را با فتح و عطف بر «ایدیکم» می‌خوانند و حکم را بر شستن پا برمی‌گردانند، ولی قرائت صحیح عطف بر «رءوسکم» است و حکم پاها همان مسح سر می‌باشد؛ علی بن ابی‌طالب روی هر دو پایش را مسح نمود و فرمود اگر رسول الله (ص) را نمی‌دیدم که بر ظاهر آنان مسح می‌کرد گمان می‌بردم باطنشان سزاوارتر می‌بود <span class="pg">ص ۳۹</span>. قتاده گفت خداوند دو شستن و دو مسح را مقرر کرده و ابن عباس گفت وضو عبارت است از دو شستن و دو مسح کردن و عکرمه گفت وظیفه در هر دو پا شستن نیست، بلکه آنچه نازل شده مسح است و انس گفت قرآن به مسح دستور داده و در سنت شستن رواج شده و شعبی گفت فرمان مسح بر پاها توسط جبرئیل نازل شد <span class="pg">ص ۴۰–۴۱</span>.</p></section><section id="t4"><div class="sec-head"><span class="sec-num">بخش 4</span><h2 class="sec-title">مسح حلقوی پا و غر محجلین</h2><span class="pages">ص ۴۲–۴۵</span></div><p class="lede">نشانهٔ مؤمنان آخرالزمان</p><p>شیوهٔ مسح پای یمانیون با شیوهٔ مسح پای اهل شیعه فرقی ندارد، مگر از باب استحباب و سنت نبوی که یمانیون مسح پا را به شیوهٔ حلقوی انجام می‌دهند؛ مسح به شیوهٔ حلقوی یا خلخالی یا النگومانند در شرایع احدی غیر از سید احمدالحسن (ع) نیست و در کلام آل محمد (ع) آمده که مؤمنان در آخرالزمان به این شیوه عمل می‌کنند و منظور از مؤمنان در آخرالزمان انصار امام مهدی (ع) هستند <span class="pg">ص ۴۲</span>. پانویس روایت قائم آل محمد (ع) را با جماعتی می‌آورد که در نظر مردم از سرمه نرم‌ترند و خداوند از مشرق تا مغرب زمین را برای آن‌ها فتح می‌کند و مؤمنان واقعی آن‌ها هستند <span class="pg">ص ۴۲</span>.</p><p>شیخ علی کورانی در «عصر ظهور» روایت رسول خدا (ص) را می‌آورد که فرمود دوست داشتم برادرانمان را می‌دیدیم؛ صحابه عرض کردند آیا ما برادران شما نیستیم؟ فرمود شما یاران من هستید، برادران ما کسانی هستند که تاکنون نیامده‌اند؛ و آنان را به اسب‌هایی تشبیه کرد که پیشانی و دست و پایشان سفید است و آثار وضو بر رخسارشان سفید و پاهایشان خلخالی‌مانند خواهد بود <span class="pg">ص ۴۳</span>. امیرالمؤمنین (ع) نیز خود را پیشوای سپیدرویان و خلخالی‌پایان، غر محجلین، خوانده است <span class="pg">ص ۴۴</span>.</p><p>همانند این اخبار در کتب اهل سنت نیز آمده است: صحیح بخاری باب فضیلت وضو و غر محجلین از آثار وضو را دارد و ابوهریره از پیامبر (ص) نقل می‌کند امتم در روز قیامت از آثار وضو سپیدرو و پاهایشان خلخالی‌مانند فراخوانده می‌شوند، پس کسی که قادر باشد شستن روی خود را بیشتر کند انجام دهد؛ و صحیح مسلم باب استحباب بیشتر کردن شستن غره و تحجیل در وضو را دارد و روایت برادران نیامده را نیز آورده است <span class="pg">ص ۴۵</span>.</p></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ol><li>وضو پنج عمل واجب دارد و نیت آن ارادهٔ قلبی برای قربت و پاکی باطن است و عمل بدون نیت نیست <span class="pg">ص ۱۳–۱۴</span>.</li><li>حد صورت از رستنگاه مو تا چانه و میان شست و انگشت میانه است و شستن از بالا به چانه واجب است <span class="pg">ص ۱۷</span>.</li><li>شستن دست‌ها از آرنج آغاز می‌شود و برعکس آن جایز نیست و دست راست مقدم است <span class="pg">ص ۲۳–۲۴</span>.</li><li>مسح سر بر مقدم سر با رطوبت وضو و مسح پاها بر روی پا با کف دست است و قرآن دو شستن و دو مسح مقرر کرده است <span class="pg">ص ۳۰ و ۳۶ و ۴۰</span>.</li><li>مسح حلقوی پا سنت نبوی یمانیون و نشانهٔ غر محجلین، مؤمنان آخرالزمان، است <span class="pg">ص ۴۲–۴۵</span>.</li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p><div class="quiz" id="quizBox"><div class="q" data-right="1"><p class="qt">1. نیت وضو در سخن سید احمدالحسن (ع) چیست؟</p><div class="opts"><button type="button" class="opt">تلفظ زبانی</button><button type="button" class="opt">اراده‌ای قلبی برای قربت و پاکی باطن</button><button type="button" class="opt">نیت رفع حدث فقط</button><button type="button" class="opt">نیت خنک شدن</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">2. حد شستن صورت کجاست؟</p><div class="opts"><button type="button" class="opt">تمام سر</button><button type="button" class="opt">از رستنگاه مو تا چانه و میان شست و انگشت میانه</button><button type="button" class="opt">فقط پیشانی</button><button type="button" class="opt">تا گوش‌ها</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">3. شستن دست‌ها از کجا آغاز می‌شود؟</p><div class="opts"><button type="button" class="opt">از انگشتان</button><button type="button" class="opt">از آرنج</button><button type="button" class="opt">از کف دست</button><button type="button" class="opt">از شانه</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">4. مسح سر با چه آبی انجام می‌شود؟</p><div class="opts"><button type="button" class="opt">آب تازه</button><button type="button" class="opt">رطوبت آب وضو</button><button type="button" class="opt">آب گل‌آلود</button><button type="button" class="opt">بدون آب</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">5. مسح حلقوی پا نشانهٔ چه کسانی است؟</p><div class="opts"><button type="button" class="opt">صحابه</button><button type="button" class="opt">غر محجلین، مؤمنان آخرالزمان</button><button type="button" class="opt">اهل سنت</button><button type="button" class="opt">یهود</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۱۳</span><b>نیت وضو</b><p>ارادهٔ قلبی برای نزدیکی به خدا و پاکی باطن.</p></div><div class="term"><span class="p">ص ۱۷</span><b>حد صورت</b><p>از رستنگاه مو تا چانه و میان انگشت شست و میانه.</p></div><div class="term"><span class="p">ص ۲۰</span><b>استنشاق</b><p>کشیدن آب در بینی پیش از شستن صورت نزد اهل سنت.</p></div><div class="term"><span class="p">ص ۲۷</span><b>الی المرافق</b><p>«تا آرنج» که کتاب آن را تعیین حدود شستن و به همراه آرنج می‌داند.</p></div><div class="term"><span class="p">ص ۳۰</span><b>مسح مقدم سر</b><p>مسح قسمت جلوی سر با رطوبت وضو، مستحب به عرض سه انگشت.</p></div><div class="term"><span class="p">ص ۳۶</span><b>کعبین</b><p>دو برجستگی یا قوزک پا که مسح پا تا آن‌هاست.</p></div><div class="term"><span class="p">ص ۴۳</span><b>غر محجلین</b><p>سپیدرویان و خلخالی‌پایان از آثار وضو در روز قیامت.</p></div><div class="term"><span class="p">ص ۴۲</span><b>مسح حلقوی</b><p>مسح خلخالی یا النگومانند پا، سنت نبوی یمانیون.</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «وضو و نماز یمانیون در ثقلین» نوشتهٔ حسین طاهر، گردآورنده حسین طاهر عبوده، انتشارات انصار امام مهدی (ع)، نوبت انتشار اول، شعبان ۱۴۳۹ق / اردیبهشت ۱۳۹۷ش، ۱۵۲ صفحه؛ صفحات این درس: ۱۳ تا ۴۵.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پاورقی‌های مهم کتاب در متن گنجانده شده است.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script>
+<script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>

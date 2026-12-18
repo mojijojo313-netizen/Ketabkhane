@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>از زبانِ قراردادی تا زبانِ گویا به حق — بخش 1: درآمد؛ عربی معنایی و اشکال قصدی‌بودن نیلی</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">از زبانِ قراردادی تا زبانِ گویا به حق · زکی انصاری</span><h1>از زبانِ قراردادی تا زبانِ گویا به حق — بخش 1: درآمد؛ عربی معنایی و اشکال قصدی‌بودن نیلی</h1><p class="bookline">تدریس کتاب <b>«از زبانِ قراردادی تا زبانِ گویا به حق»</b> نوشتهٔ <b>زکی انصاری</b>، مطالعه‌ای در تحول درک زبانی، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، کد کتاب ۱۷۹، نوبت انتشار اول ۱۴۰۰، کتاب اصلی «من لسان الاعتباط إلى اللسان الناطق بالحق» (۱۴۳۴ق/۲۰۱۳م)</p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>قصدیت نگاه در معناست نه الفاظ؛ الفاظ نمادهایی برای به‌حرکت‌درآوردن تفکرند و نیلی با غفلت از گویندهٔ متن در همان تنگنای قراردادی‌بودن گرفتار شد <span class="pg">ص ۱۳ و ۲۹</span>.</b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>1. عربی وحی عربی معنایی شفاف و گویاست نه عربی لفظی <span class="pg">ص ۱۲</span></p><p>2. مستقر و مستودع دو نماد ایمان ثابت و ایمان سپرده‌شده‌اند <span class="pg">ص ۱۴–۱۶</span></p><p>3. زبان‌های مختلف با اجتماع بر زبان خلیفهٔ خدا در هر زمان یکپارچه می‌شوند <span class="pg">ص ۳۴</span></p></div><div class="meta"><span class="chip">صفحات درس: <b>۱ تا ۳۶</b></span><span class="chip">تعداد بخش‌ها: <b>4</b></span><span class="chip">کتاب: <b>از زبانِ قراردادی تا زبانِ گویا به حق</b></span><span class="chip">نویسنده: <b>زکی انصاری</b></span></div></header><nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">1) شناسنامه، فهرست و پیشگفتار کتاب</a><a href="#t2">2) درآمد؛ عربی معنایی، نه عربی لفظی</a><a href="#t3">3) نیلی چه کرده است؟</a><a href="#t4">4) اشکال قصدی‌بودن زبان</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش 1</span><h2 class="sec-title">شناسنامه، فهرست و پیشگفتار کتاب</h2><span class="pages">ص ۱–۱۰</span></div><p class="lede">مطالعه‌ای در تحول درک زبانی</p><p>کتاب «از زبان قراردادی تا زبان گویا به حق؛ مطالعه‌ای در تحول درک زبانی» نوشتهٔ زکی الانصاری و ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع) است؛ نام کتاب اصلی «من لسان الاعتباط إلى اللسان الناطق بالحق»، نوبت انتشار اول، تاریخ انتشار ۱۴۰۰، تاریخ انتشار کتاب اصلی ۱۴۳۴ق/۲۰۱۳ و کد کتاب ۱۷۹ است <span class="pg">ص ۱–۲</span>.</p><p>فهرست از «پیشگفتار» و «درآمد» و «نیلی چه کرده است؟» و «اشکال قصدی‌بودن زبان» به «تجزیه و تحلیل سیستم زبانی»، «قرائتی فراتر از دیدگاه قصدی‌بودن زبان نیلی»، «توضیحی برای کلمه»، «قرآن قانون دلالت را آشکار می‌کند»، «توضیحی برای قانون زبانی»، «کشمکش میان دو قطب کلمه: او ـ من» و «زبان معصوم، میزان و ترازوی زبان است» و «خلاصه» می‌رسد <span class="pg">ص ۵</span>.</p><p>پیشگفتار دکتر زکی صبیحاوی می‌گوید تلاش اندیشمند زبان‌شناس عراقی سبیط نیلی برای کشاندن درک زبانی از فضای مه‌آلود و قراردادی به فضای قصدی و هدفمند، در بازاندیشی زبان‌شناسی سودمند است؛ نیلی نظریه‌اش را بر «اصل قصدیت» بنا می‌کند تا قراردادی و تصادفی‌بودن را در همه‌چیز نقض کند و تفکر قراردادمحور و ابزار تفاوت و فتنه و جدال آن را ویران سازد و این کتاب یکی از پنج پروژهٔ هم‌سو برای درهم‌شکستن پایه‌های قراردادی‌بودن زبان است <span class="pg">ص ۷</span>. قصدیت در طرح نیلی یعنی زبان گفتاری سیستمی هدفمند است و هدفمندی‌اش در خود سیستم کلامی پنهان شده و حروف و واژه‌ها معنای معینی را می‌رسانند که غیر آن را نمی‌رسانند؛ اما همین‌جا اشکال پیش می‌آید که اگر حرف یا واژه فقط یک معنا داشته باشد نمادین‌بودن زبان فرومی‌ریزد و نیلی این تناقض را نادیده گرفته است. او در نقض قراردادی‌بودن موفق بود، ولی با تصور هدفمندی ذاتی نهفته در حروف و واژگان در همان معضل گرفتار شد و گفتار را «حاکم» نشان داد، حال آن‌که گفتار در واقع «محکوم» است <span class="pg">ص ۸</span>.</p><p>ساختارسازی قصدی‌بودن زبان به شیوهٔ نیلی، نظریه را به تنگنایی همانند تنگنای قراردادی‌بودن می‌رساند؛ حامیان قراردادی‌بودن به اصطلاحات گنگ و الفاظ به‌ظاهر مترادف چنگ می‌زنند و مطالعاتشان شاخص‌های عرضی و تولیدات فراوان با نتایج اندک و بی‌ارتباط دارد <span class="pg">ص ۹</span>. هر تحقیق قراردادی در فضایی مستقل سیر می‌کند، به تحقیقات پیشین تکیه ندارد و دری به تحقیقات بعدی نمی‌گشاید و بهرهٔ عملی آن فراتر از تصورات قراردادی پژوهشگر نیست؛ پیشگفتار با امضای دکتر زکی صبیحاوی، دوم صفر ۱۴۳۲ق مطابق ۲۰۱۱/۱/۷م، پایان می‌یابد <span class="pg">ص ۱۰</span>.</p></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش 2</span><h2 class="sec-title">درآمد؛ عربی معنایی، نه عربی لفظی</h2><span class="pages">ص ۱۱–۲۰</span></div><p class="lede">الفاظ نماد و معنا مقصود است</p><p>رسول خدا (ص) در فتح مکه فرمود خداوند تکبر و فخرفروشی جاهلیت و افتخار به پدران را برداشته است و شما از آدم هستید و آدم از گل است؛ بهترین بندهٔ خدا بنده‌ای است که از خدا بترسد و عرب‌بودن به پدر و نژاد نیست، بلکه عربی فقط یک زبان ناطق است و هرکس در عمل و وظیفه کوتاهی کند نسبش او را به جایگاهی نمی‌رساند. روایت دیگر می‌گوید خداوند هیچ وحی و کتابی را جز به عربی نازل نکرده، ولی در گوش هر پیامبری به زبان قوم او القا می‌شد و وحی در گوش پیامبر ما به عربی القا می‌شد <span class="pg">ص ۱۱</span>. این روایت روشن می‌کند زبان عربی‌ای که در گوش رسول خدا جای می‌گرفت «عربی معنایی» بود نه «عربی لفظی»، زیرا پیامبر وحی را در گوش‌های قومش با زبان خودشان جای می‌داد و اگر منظور الفاظ بود شنیدن و زبان آنان یکی بود؛ پس عربی مدنظر معنای شفاف و روشن و گویا و بی‌شک و ابهام است. امام صادق (ع) فرمود اگر معنای سخن ما را بفهمید داناترین مردم هستید و یک سخن می‌تواند به صورت‌های گوناگون بیان شود؛ آنچه در نظر و فهم بر آن تکیه می‌شود معناست، تغییر در واژگان است نه معنا، و معنا تصویر علم در جایگاه فهم است و هر وجه آن به لفظی منجر می‌شود <span class="pg">ص ۱۲</span>.</p><p>هدف و نیت دور مدار معنا می‌چرخد نه مدار لفظ و «قصدیت» نگاه در معناست نه الفاظ؛ الفاظ نمادهایی هستند که استعداد تفکر را تشویق می‌کنند تا بُعد مفهوم برای نماد را برنامه‌ریزی کند و به‌سوی معنایی که راه شناخت حقایق است پیش برود و این تحریک قابلیت تفکر را به عاملی متحرک در مواضع فهم تبدیل می‌کند <span class="pg">ص ۱۳</span>.</p><p>در آیهٔ «فمستقر و مستودع» مفسران به رأی مستقر و مستودع را رحم و صلب، یا زمین و قبر، یا رحم و زمین یا قبر، یا روح و بدن دانسته‌اند <span class="pg">ص ۱۳</span>؛ اما استقرار باقیماندن دائم است و رحم اقامتگاه دائمی نیست و الفاظ به‌خودی‌خود معنا را نمی‌رسانند، بلکه کارکردشان نشان‌دادن «زبان بیان» است که وظیفه‌اش رساندن به معنا و آشکارسازی حقایق آن است و بیان آل‌محمد (ع) حقیقت است. امام باقر (ع) فرمود مستقر ایمانی است که در قلب انسان جای می‌گیرد و هرگز جدا نمی‌شود و مستودع ایمانی است که زمانی به ودیعه نهاده و سپس دزدیده می‌شود <span class="pg">ص ۱۴</span>. معنای مستقر و مستودع «ایمان» است و آن را جز کسی که خداوند نام‌ها یعنی حقایق اشیا را به او یاد داده درک نمی‌کند؛ این تعلیم الهی فقط از آن خلفای خداست و با آن راسخان در علم شده‌اند. «انشاء» ایجاد به روشی غیر از منوال قبلی و ابداع است و نفس واحده ظرف اصلی‌ای است که مستقر و مستودع از آن شاخه گرفته‌اند؛ نفس ظرف ایمان و ایمان تصویر فیض الهی است و دو نماد بر ثبات و تغییر دلالت دارند: مستقر ثابت و مستودع متغیر <span class="pg">ص ۱۵–۱۶</span>.</p><p>«من نفس واحدة» می‌تواند بیان و توضیح یا تبعیض و تقسیم باشد؛ نفس کلّی وابسته به غنی مطلق و جزءجزءشده و مرتبط با فقر ذاتی است و «فاء» در «فمستقر و مستودع» فاء تفریع است، یعنی مستقر و مستودع شاخهٔ نفس واحده‌اند. مستقر ثمرهٔ تزکیه و مستودع ثمرهٔ دسیسه‌چینی است و نفس واحدِ محل امتحان، مستقر را برگزید و با «واحدة» توصیف شد <span class="pg">ص ۱۵–۱۶</span>. این نگارگری الهی است و پدیدآوردن نفس‌ها از آن نفس یگانهٔ پاک، برای روشن‌کردن حجت خداست بر مخلوقاتی که مستودع را انتخاب خواهند کرد؛ مستقر و مستودع هم جایگاهشان نفس است و هم وضعیت قرارگرفته در آن را نشان می‌دهند که ثمره‌اش تقوا یا فجور و ستمکاری است و آنچه در نفس قرار داده می‌شود را خدا روشن فرموده و در اقرار «الست بربکم» همه گفتند بلی <span class="pg">ص ۱۷</span>.</p><p>نفس میان دو حالت است: مستقر که ثمره‌اش تقواست یا مستودع که ثمره‌اش گناه و ستمکاری است و پایان آیه می‌گوید آیات را برای مردمی که می‌فهمند به‌روشنی بیان کرده‌ایم، یعنی آنان که توانایی تفکر خود را در جهت رضایت پروردگار به کار می‌گیرند و خداوند مؤمنان را با گفتار ثابت در دنیا و آخرت استوار می‌کند؛ «سخن استوار» همان «آیا من پروردگار شما نیستم؟» است و تفاوت دو دسته در این جهان از آنجاست که گروهی داوطلبانه و از روی اطاعت «بله» گفتند و گروهی با اکراه و نارضایتی، پس فرد خبیثِ ناراضی از فرد پاکیزهٔ مطیع متمایز شد <span class="pg">ص ۱۸</span>. مفسران به رأی از پنجرهٔ الفاظ به معانی نگریسته و برداشت عرفی الفاظ را راه شناخت معانی دانسته‌اند و خود و دیگران را گمراه کرده‌اند؛ خداوند کتابش را راه روشن عمل فرستاد نه عرصهٔ نظریه‌پردازی و آل‌محمد (ع) روشن کرده‌اند الفاظ تنها نامزدها و نمایندگانی برای بیان معانی و نمادهایی برای به‌حرکت‌درآوردن تفکر و تدبر و تذکرند و خوانندهٔ قرآن باید معانی آن را بخواند و در سطح واژگان نماند؛ آثار معانی برای حجت‌های خدا روشن است که به بیان کتاب و تعلیمش تکلیف شده‌اند و قراردادی‌بودن با پوشاندن «دلیل» یعنی زبان ناطق به حق شناخت را تباه می‌کند <span class="pg">ص ۱۹</span>. کمیل از حقیقت پرسید و امیرالمؤمنین (ع) با اصرار او فرمود حقیقت کشف سبحات جلال است بدون هیچ اشارتی، نفی موهوم با درستی معلوم، پرده‌دری سرّ به‌سبب غلبهٔ مستور، جذب احدیت با صفت توحید و نوری از صبح ازل که آثارش بر ساختارهای توحید نمایان می‌شود و سرانجام فرمود چراغ را خاموش کن که چراغ صبح روشن شده است <span class="pg">ص ۱۹–۲۰</span>.</p><blockquote>«اگر معنای سخن ما را بفهمید شما دانا‌ترین مردم هستید.»<span class="src">روایت امام صادق (ع) <span class="pg">ص ۱۲</span></span></blockquote></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش 3</span><h2 class="sec-title">نیلی چه کرده است؟</h2><span class="pages">ص ۲۱–۳۱</span></div><p class="lede">بازگرداندن اعتبار به متن و غفلت از گوینده</p><p>نیلی با تحلیل و نقد قراردادی‌بودن زبان تا بی‌اعتبارکردن سیستم آن پیش رفت و نقدش گاه به ناسزا رسید و با فرسایش متون و فاصله‌انداختن میان متن و دلالتش عقب‌گرد کرد؛ قراردادی‌بودن هیچ برتری قابل‌ذکری جز تکاثر کمی عرضی ندارد؛ نیلی گفت هیچ ارتباط سودمندی میان لفظ و معنا نیست و این نفی خواننده را به عرف قاموس‌ها می‌فرستد، حال آن‌که ادعای مقیدکردن ارتباط یا حفظ زبان در قاموس‌ها پوچ و حبس استعداد تفکر در گذشته است و فریاد «عربی زبانی مرده است» از همین‌جا برخاسته <span class="pg">ص ۲۱</span>. ادعای مرگ زبان فرهنگ‌های لغت دسیسه‌ای علیه زبان قرآن است نه زبان قاموس‌ها و لغت‌نویسان مدعی محافظت از زبان قرآن بوده‌اند، اما حبس زبان عربی در فرهنگ‌ها ترازوی مقایسهٔ سخن دو فرد و بهانهٔ بی‌ارتباط‌دانستن عربی با زندگی حاضر و آینده شد؛ حال آن‌که محافظت از قرآن وابسته به زبان گویای بیان‌کنندهٔ آن در هر زمان است و امت پس از رحلت پیامبر (ص) با روی‌گردانی از زبان ناطق قرآن در قراردادی‌بودن، روش میزان‌های منیت و «انا»، گرفتار شد و میزان‌ها متعدد گشت <span class="pg">ص ۲۲</span>. اگر امت به زبان عربی مبینی که خداوند برای حفظ کتاب و شریعتش بر پا داشته پایبند بودند از تلاش‌های بی‌نظام دانشمندان عرب‌شناس بی‌نیاز می‌شدند؛ حکمت می‌گوید فرستندهٔ نوشتار باید سخن‌گویی برای روشن‌کردن و نگهبانی و عمل به آن معین کند و خداوند در نحل ۴۳ و ۴۴ فرمود اگر نمی‌دانید از اهل ذکر بپرسید و ذکر را نازل کردیم تا آنچه را به‌سوی مردم نازل شده برایشان روشن کنی، و در نحل ۶۴ کتاب را برای روشن‌کردن اختلاف‌ها و رهنمود و رحمت مؤمنان دانست <span class="pg">ص ۲۳</span>.</p><p>چون مردم به فرمان اهل ذکر گردن ننهادند هرکس آوازه‌اش را بلند کرد بدون دلیل الهی گروهی را گرد خود آورد و امت وارد عرصهٔ قراردادی‌بودن در همهٔ جزئیات زندگی شد و مسلمانان امروز از عمل به قرآن ناتوان‌اند درحالی‌که قرآن پیش روی آنان و میانشان غریب و رهاشده است (فرقان ۳۰)؛ تلاششان بر دال متمرکز و از مدلول غافل است، حال آن‌که شناختی که تا هدف نهایی سیستم رشد نکند بهره‌ای ندارد <span class="pg">ص ۲۴</span>. مکتب قراردادی‌بودن از حیلهٔ فکر بشری برای پرش از ثابت‌هایی پرده برمی‌دارد که میزان عمل و حرکت‌اند و ارتباط سیستم واژگان و نمادهای آوایی را با سیستم غایب معنا قطع می‌کند تا نگاه را به ظاهر سیستم محدود و ماهیت آن را تحت کنترل نظرات شخصی پژوهشگر درآورد؛ مکتب محور طولی جامد و عرضی تکثیرشونده فقط نتایج کمی می‌دهد. توهم «انسان ابتدا و انتهاست» در برابر حقیقتِ کلمهٔ خالق (نور اول) به‌عنوان ابتدا و انتها تاب نمی‌آورد و انسان میان گرفتن نام اشیا از مردم و حقیقت وارونهٔ آن آزموده می‌شود <span class="pg">ص ۲۵</span>.</p><p>رویکرد دیگر به متن الهی تکیه دارد و خبر می‌دهد انسان نام‌ها را آموخته و تعلیم‌داده‌شده است؛ نیلی نوشت کسی که به چیزها نام می‌دهد همان غیبی است که آن‌ها را آفریده و نمادهای آوایی خصوصیت عینی محدود دارند و ارزش و سیستمشان در درون خودشان مخفی است و تعامل انسان کشف آن نظام است. تحقیق نیلی در ویران‌کردن بنیادین قراردادی‌بودن نادیده‌گرفتنی نیست، اما در بنیان‌نهادن قصدیت باز در سردرگمی کمتر فرو رفت: «من» پژوهشگر ماهیتی به نمادی تخصیص می‌دهد و ارزش مخفی هر آوا را با خواندنش می‌شناسد و توجه به متن به‌عنوان نمادهای ارزش‌مند بازمی‌گردد <span class="pg">ص ۲۶</span>. قراردادی‌بودن منطقهٔ خالی میان دال و مدلول را ناطق هرگونه بخواهد پر می‌کند و نیلی پرکردن آن را به ارزش‌های ذاتی نمادهای صوتی وابسته کرد که راهی به‌سوی معنا و عمل در جهت قصد تفکر ترسیم کنند؛ این پاسخ واکنشی علیه تفکر قراردادی بود که نمادها را از هر ارزشی خالی و ساختهٔ انسان تصویر می‌کند؛ اما هر دو در تفریط و افراط‌اند و باید به منطقهٔ میانی توجه کرد که هر دو نادیده‌اش گرفته‌اند <span class="pg">ص ۲۷</span>.</p><p>ارزش‌های مخفی نمادها محرک قابلیت تفکر به‌سوی عمل و جست‌وجوست، اما تعیین مفاد و بیان و روشن‌کردن معانی آن‌ها وابسته به ایجادکننده، حق سبحان، است که یکی از بندگانش را گمارد و جانشین ساخت و مسئولیت بیان را بر دوش او نهاد؛ لفظ نمادی اشاره‌کننده به معنا زنده می‌ماند، ولی معنا مخفی است تا خلیفهٔ مکلف به بیان آن را بیان کند و نه هیچ‌کس دیگر. احساسات بشر یکسان و ابرازشان متفاوت است و این به ارتباط «من» با نماد شنیداری بازمی‌گردد؛ همین اختلاف زبان‌ها را توضیح می‌دهد، با آن‌که همه به زبانی یکسان بازمی‌گردند و رسالت خاتمی با زبان گویا همهٔ بشریت را گرد هم می‌آورد <span class="pg">ص ۲۸</span>. تلاش نیلی بهرهٔ سودمند داشت و از لزوم نماینده‌ای از غیب مطلق بر زمین سرچشمه گرفت و این فهم در مجموع درست است، اما حلقهٔ مفقوده این است که نیلی توجهش را چنان به خود متن معطوف کرد که از هویت گویندهٔ متن غفلت ورزید؛ او با بازگرداندن اعتبار به متن به‌عنوان حاکم گامی به مسیر درست برداشت، ولی توقف در حد متن او را از راه خودش دور کرد، با تصور این‌که منیت پژوهشگر پراکندگی معنا را به مرتب‌شدگی (ترادف) جمع می‌کند؛ حال آن‌که تکلیفی برای این کار نداشت و کوتاهی‌اش قصور بود نه تقصیر تعمدی مدعیان قراردادی‌بودن <span class="pg">ص ۲۹</span>.</p><p>کسانی که شیئیت‌ها را از نام‌هایشان جدا و نام‌ها را بر اساس تصور خود توزیع کردند در تنگنای نام‌های متعدد بر یک چیز گرفتار شدند؛ نیلی بحث را به نقطهٔ شروع درست بازگرداند که هرچیز باید نامی مخصوص داشته باشد، اما نادیده گرفت چه‌کسی مسئول آشکارسازی نام‌های اشیا در طول زمان و مکان برای انسان‌هاست و بر اشاره به شخصیتِ حق‌دارِ منطبق‌کردن نام‌ها بر شیئیت‌ها تمرکز ندارد؛ گویی نماد الف یا باء به‌خودی‌خود ماهیتش را توضیح می‌دهد، حال آن‌که این را خود نیلی می‌گوید نه نماد <span class="pg">ص ۳۰</span>. برای پایداری قصدی‌بودن نیلی باید همواره موجود باشد تا هنگام ناآگاهی از شیئیت نماد به او مراجعه کنیم و نزدیک‌بودن نمادها شیئیت‌ها را در هم می‌تند تا جایی که نماد جز با همسایه‌اش شیئیتی ندارد؛ آیا نیلی سازوکار قانون‌مندی برای استقلال نمادها دارد؟ پاسخ رویکرد او، نهفته‌بودن سازوکار در خود نماد، در مجادله می‌ماند و کشفش به پژوهشگر وابسته است؛ این نشان می‌دهد ابزار قانون‌مند در «زبان گوینده» پنهان است و پرسش این است که کدام زبان گوینده: همهٔ زبان‌ها یا یک زبان ناطق مشخص به‌عنوان نمایندهٔ غیب؟ <span class="pg">ص ۳۱</span></p></section><section id="t4"><div class="sec-head"><span class="sec-num">بخش 4</span><h2 class="sec-title">اشکال قصدی‌بودن زبان</h2><span class="pages">ص ۳۲–۳۶</span></div><p class="lede">حد میانی و زبان خلیفه</p><p>نیلی در پی ایجاد راه‌حل برای مشکلی نیست که بشریت هزینه‌های گزافی چون قتل و ویرانی و تلاش برای ازبین‌بردن شناخت خالق برایش پرداخته است؛ هدف او مقابله و تضعیف قراردادی‌بودن بود و اگر تلاشش را فقط بر همین هدف خلاصه می‌کرد درست و ارزشمند و خلاقانه بود و کسی تلاش‌های برهانی او را در این جهت انکار نمی‌کند؛ ولی پس از رد قراردادی‌بودن روشی طبق رأی خود و بی‌دلیل قاطع وضع کرد و تمایز ارزش‌های نمادها ترادف را نفی می‌کند <span class="pg">ص ۳۲</span>. اما نماد به‌خودی‌خود توانایی جهت‌دهی به دقیقاً یک معنای مشخص را ندارد و فرض نیلی که ارزش پنهان نماد می‌تواند معنایش را بدون نیاز به چیز دیگری آشکار کند ما را به همان دایرهٔ اولی بازمی‌گرداند که او تلاش کرد نقضش کند. اعتباطیون برای نماد ارزشی تصوری و متغیر گرفتند و نیلی با کشف ارزش مخصوص مخفی نماد توهمشان را نقض کرد، ولی خودش آن ارزش صامت را جهت‌دهی کرد و وقتی خود را زبان گویای ارزش نماد معرفی می‌کند منحرف می‌شود؛ بیان ارزش دلیل می‌خواهد و او وظیفهٔ قانون‌گذاری در «زبان یگانه» نداشت <span class="pg">ص ۳۳</span>.</p><p>نیلی توجه نکرد خداوند اختلاف زبان‌ها را ثابت کرده و به زبان‌های مختلف فرمان داده به زبان واحدی بازگردند و آن زبان خلیفه و جانشین او در هر زمان است؛ زبان‌ها مختلف‌اند و زبان یگانه‌ای وجود ندارد، ولی یکپارچه‌کنندهٔ همه اجتماع آن‌ها بر زبان خلیفهٔ خداست و آیهٔ اختلاف زبان‌ها و رنگ‌ها همین را می‌گوید. آیهٔ روم ۲۲ اختلاف زبان‌ها و رنگ‌ها را از نشانه‌های او برای دانایان می‌شمارد. نقص نظریه در اصل خودش پنهان است، آنجا که قصدی‌بودن را نهفته در زبان و زبان را سیستم نمادین دانست؛ قصدی‌بودن واقعی فقط در زبان خلیفهٔ خدا، نماینده و معلم منصوب او که ارتباط دال و مدلول را روشن می‌کند، پنهان است <span class="pg">ص ۳۴</span>. رحمان قرآن را یاد داد و انسان را آفرید و به او بیان آموخت؛ معانی سخنان را جز خداوند و کسی که او تعلیم داده نمی‌داند و آنان اهل قرآن و هم‌سنگ قرآن‌اند <span class="pg">ص ۳۵</span>.</p><blockquote>«این کتاب صامت خداست و من آن را توضیح می‌دهم؛ پس کتاب ناطق خدا را بر‌گیرید و حکم به کتاب صامت خدا را رها کنید؛ زیرا تعبیر‌کنندۀ دیگری جز من ندارد.»<span class="src">سخن امیرالمؤمنین (ع) <span class="pg">ص ۳۴</span></span></blockquote></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ol><li>قصدیت در معناست و الفاظ نمادهای تحریک تفکرند <span class="pg">ص ۱۳</span>.</li><li>عربی وحی عربی معنایی گویاست <span class="pg">ص ۱۲</span>.</li><li>نیلی اعتبار متن را بازگرداند اما از گویندهٔ متن غفلت کرد <span class="pg">ص ۲۹</span>.</li><li>معنای نماد را خلیفهٔ مکلف به بیان آشکار می‌کند <span class="pg">ص ۲۸</span>.</li><li>زبان‌ها بر زبان خلیفهٔ خدا در هر زمان یکپارچه می‌شوند <span class="pg">ص ۳۴</span>.</li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p><div class="quiz" id="quizBox"><div class="q" data-right="1"><p class="qt">1. عربی وحی چیست؟</p><div class="opts"><button type="button" class="opt">عربی لفظی</button><button type="button" class="opt">عربی معنایی شفاف و گویا</button><button type="button" class="opt">گویش قبیله</button><button type="button" class="opt">زبان فرهنگ لغت</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">2. مستقر و مستودع چیست؟</p><div class="opts"><button type="button" class="opt">محل در رحم و سپرده</button><button type="button" class="opt">ایمان ثابت و ایمان سپرده‌شدهٔ دزدیده‌شونده</button><button type="button" class="opt">دو شهر</button><button type="button" class="opt">دو حرف</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">3. حلقهٔ مفقودهٔ نیلی چیست؟</p><div class="opts"><button type="button" class="opt">توجه به متن</button><button type="button" class="opt">غفلت از هویت گویندهٔ متن</button><button type="button" class="opt">نقد قراردادی‌بودن</button><button type="button" class="opt">توجه به صدا</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">4. معنای مخفی نماد را چه کسی بیان می‌کند؟</p><div class="opts"><button type="button" class="opt">هر خواننده</button><button type="button" class="opt">خلیفهٔ مکلف به بیان</button><button type="button" class="opt">لغت‌نویس</button><button type="button" class="opt">فیلسوف</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">5. یکپارچه‌کنندهٔ زبان‌های مختلف چیست؟</p><div class="opts"><button type="button" class="opt">اجتماع بر زبان خلیفهٔ خدا در هر زمان</button><button type="button" class="opt">فرهنگ لغت</button><button type="button" class="opt">نحو</button><button type="button" class="opt">تکاثر کمی</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۷</span><b>اعتباط</b><p>قراردادی، دل‌بخواه و مستبدانه.</p></div><div class="term"><span class="p">ص ۸</span><b>قصدیت</b><p>هدفمندی نهفته در سیستم کلامی در نظریهٔ نیلی.</p></div><div class="term"><span class="p">ص ۱۲</span><b>عربی معنایی</b><p>معنای شفاف و روشن و گویا و بی‌ابهام.</p></div><div class="term"><span class="p">ص ۱۴</span><b>مستقر</b><p>ایمان جای‌گرفته در قلب که هرگز جدا نمی‌شود.</p></div><div class="term"><span class="p">ص ۱۴</span><b>مستودع</b><p>ایمان به‌ودیعه‌نهاده‌شده که سپس دزدیده می‌شود.</p></div><div class="term"><span class="p">ص ۱۳</span><b>نماد</b><p>لفظ اشاره‌کننده به معنا و محرک تفکر.</p></div><div class="term"><span class="p">ص ۲۳</span><b>اهل ذکر</b><p>مردان وحی‌شده که باید از آنان پرسید و سخن‌گوی نوشتارند.</p></div><div class="term"><span class="p">ص ۳۴</span><b>کتاب ناطق</b><p>خلیفهٔ توضیح‌دهندهٔ کتاب صامت خدا.</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «از زبانِ قراردادی تا زبانِ گویا به حق» نوشتهٔ زکی انصاری، مطالعه‌ای در تحول درک زبانی، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، کد کتاب ۱۷۹، نوبت انتشار اول ۱۴۰۰، کتاب اصلی «من لسان الاعتباط إلى اللسان الناطق بالحق» (۱۴۳۴ق/۲۰۱۳م)، ۱۲۹ صفحه؛ صفحات این درس: ۱ تا ۳۶.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پاورقی‌های مهم کتاب در متن گنجانده شده است.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script>
+<script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>

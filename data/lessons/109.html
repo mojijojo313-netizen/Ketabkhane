@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>سرگردانی یا مسیر به سوی خدا — بخش ۱: تقدیم و پیشگفتار</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">سرگردانی یا مسیر به سوی خدا · سید احمدالحسن</span><h1>سرگردانی یا مسیر به سوی خدا — بخش ۱: تقدیم و پیشگفتار</h1><p class="bookline">تدریس کتاب <b>«سرگردانی یا مسیر به سوی خدا»</b> نوشتهٔ <b>سید احمدالحسن</b>، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، کد کتاب ۱۱۶/۲، چاپ دوم ۱۳۹۴</p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>این کتاب داستان دو ملت است: ملتی که در سرگردانی وارد شدند و از آن نجات یافتند و ملتی دیگر که در سرگردانی وارد شدند و همچنان در آن قرار دارند؛ و در این نوشته‌ها اشاره‌ای به راه نجات وجود دارد. ص ۱۲</b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>1. در گذشته پندهایی انکارناپذیر وجود دارد؛ سنت الهی تغییرناپذیر است و امت اسلام قدم‌به‌قدم دنباله‌روی سنت‌های پیش از خود، از جمله سنت‌های بنی‌اسرائیل، خواهد بود <span class="pg">ص ۱۲</span></p><p>2. نوشته‌ها اندکی از گذشته، اندکی از حال و مقدار زیادی از آینده را در بر دارند و فریاد مستضعفان به سوی بیدادگران و ندای مهدی این امت (ع) به سوی هر زن و مرد مؤمن است <span class="pg">ص ۱۲–۱۳</span></p><p>3. محمد و آل محمد (ع) کشتی روان در اقیانوس‌های ژرف‌اند؛ هر که بر آن سوار شود ایمنی یابد و هر که آن را رها کند غرق شود <span class="pg">ص ۱۶</span></p></div><div class="meta"><span class="chip">صفحات درس: <b>۹ تا ۱۶</b></span><span class="chip">تعداد بخش‌ها: <b>8</b></span><span class="chip">کتاب: <b>سرگردانی یا مسیر به سوی خدا</b></span><span class="chip">نویسنده: <b>سید احمدالحسن</b></span></div></header><nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">1) تقدیم به یوشع (ع)</a><a href="#t2">2) آیهٔ مائده ۲۳</a><a href="#t3">3) وعدهٔ تخلف‌ناپذیر</a><a href="#t4">4) دست به دندان گزیدن ظالم</a><a href="#t5">5) سنت تغییرناپذیر</a><a href="#t6">6) دو ملت و راه نجات</a><a href="#t7">7) قصیدهٔ سید حیدر حلی</a><a href="#t8">8) حمد و دعای کشتی</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش 1</span><h2 class="sec-title">تقدیم: به یوشع بن نون (ع)، رهبر خروج از سرگردانی</h2><span class="pages">ص ۹</span></div><p class="lede">کتاب به وصی موسی (ع) تقدیم شده است که بنی‌اسرائیل را از سرگردانی بیرون برد</p><p>کتاب با تقدیم آغاز می‌شود: «به نبی کریم و پیشوای نظامی بی نظیر و وصی موسی بن عمران (ع)»؛ همان کسی که «بنی اسرائیل را در خروج از سرگردانی رهبری نمود» <span class="pg">ص ۹</span>. نویسنده او را یکی از دو مردی می‌داند که خداوند بر ایشان منت نهاد و در آیهٔ ۲۳ سورهٔ مائده از آنان یاد کرده است؛ دو مردی که به قوم گفتند از دروازه بر آنان داخل شوند تا پیروز گردند و بر خدا توکل کنند اگر از مؤمنان‌اند <span class="pg">ص ۹</span>. سپس نام او را آشکار می‌آورد:</p><blockquote>«به سید یوشع بن نون (ع)»<span class="src">ص ۹</span></blockquote><p>در ادامهٔ تقدیم، نویسنده خود را «مسکین» می‌خواند و این کتاب را «بضاعت اندک» می‌شمارد که به او تقدیم می‌کند و از او می‌خواهد پیمانه را بر آنان تمام کند و بر آنان صدقه‌ای ببخشد؛ «که خداوند صدقه دهندگان را پاداش می‌دهد» <span class="pg">ص ۹</span>. </p><p>یوشع (ع) همان است که پس از چهل سال سرگردانی، نسل بعد بنی‌اسرائیل را به سرزمین مقدس هدایت کرد و جز او و کالب کسی از خارج‌شدگان با موسی (ع) باقی نماند <span class="pg">ص ۲۵</span>.</p></section>
+<section id="t2"><div class="sec-head"><span class="sec-num">بخش 2</span><h2 class="sec-title">آیهٔ مائده ۲۳: از دروازه داخل شوید تا پیروز شوید</h2><span class="pages">ص ۹</span></div><p class="lede">دو مرد پرهیزگار که خدا نعمت‌شان عطا کرده بود</p><blockquote>«قَالَ رَجُلَانِ مِنَ الَّذِينَ يَخَافُونَ أَنْعَمَ اللَّهُ عَلَيْهِمَا ادْخُلُوا عَلَيْهِمُ الْبَابَ فَإِذَا دَخَلْتُمُوهُ فَإِنَّكُمْ غَالِبُونَ ۚ وَعَلَى اللَّهِ فَتَوَكَّلُوا إِنْ كُنْتُمْ مُؤْمِنِينَ»<span class="src">ص ۹ — مائده: ۲۳</span></blockquote><p>ترجمهٔ کتاب از آیه چنین است: دو مرد از آنان که پرهیزگاری پیشه داشتند و خدا نعمت‌شان عطا کرده بود گفتند از این دروازه بر آنان داخل شوید و چون به شهر در آمدید شما پیروز خواهید شد و بر خدا توکل کنید اگر از مؤمنان هستید <span class="pg">ص ۹</span>. این آیه در داستان سرگردانی بنی‌اسرائیل نیز در میان آیات ۲۰ تا ۲۶ مائده آمده است <span class="pg">ص ۱۷–۱۸</span>.</p></section>
+<section id="t3"><div class="sec-head"><span class="sec-num">بخش 3</span><h2 class="sec-title">پیشگفتار: ستایش خدا و وعدهٔ تخلف‌ناپذیر او</h2><span class="pages">ص ۱۱–۱۲</span></div><p class="lede">پیامبر برای همهٔ مردم فرستاده شد و میعاد آن روز نه تأخیر می‌کند و نه پیش می‌افتد</p><p>پیشگفتار با ستایش خداوندی آغاز می‌شود که در آیات ۲۸ تا ۳۰ سورهٔ سبأ می‌فرماید پیامبر را جز برای همهٔ مردم نفرستاده است تا بشارت دهد و از عذاب بترساند، ولی بیشتر مردم نمی‌دانند؛ و می‌گویند اگر راست می‌گویید این وعده چه وقت فرا می‌رسد و پاسخ این است که آن روز که میعاد شماست نه ساعتی از آن تأخیر می‌کنید و نه ساعتی پیش می‌افتید <span class="pg">ص ۱۱</span>.</p><blockquote>«وَمَا أَرْسَلْنَاكَ إِلَّا كَافَّةً لِلنَّاسِ بَشِيرًا وَنَذِيرًا وَلَٰكِنَّ أَكْثَرَ النَّاسِ لَا يَعْلَمُونَ»<span class="src">ص ۱۱ — سبأ: ۲۸</span></blockquote><p>سپس نویسنده خدا را ستایش می‌کند که وعدهٔ تخلف‌ناپذیرش و شمشیر برنده‌اش و سنگ کوبنده‌اش و بنده‌ای را که برگزیده است به آنان شناساند: «شمشیر برنده ات، سنگ کوبنده ات، بنده‌ای را که خود خالص گردانیدی و برای یاری دینت از او راضی گشتی و با علمت او را انتخاب نمودی و از گناهان مصونش داشتی و از عیب‌ها به دور نگه داشتی و بر غیب آگاهش نمودی» <span class="pg">ص ۱۱</span>. این بنده کسی است که خدا بر او منت نهاد، از پلیدی طاهر و از آلودگی پاکش گردانید، اطاعت از او را اطاعت از خود و یاری‌اش را یاری خود قرار داد و او را با بیان رسول امی‌اش (ص) و انبیای گذشته‌اش (ع) به بندگانش شناساند؛ او را در تورات و انجیل و قرآن بیان نمود و بندگانش را از غافل شدن از او بر حذر داشت <span class="pg">ص ۱۱</span>. در ادامهٔ همین ستایش، آیات ۲۷ تا ۲۹ سورهٔ فرقان آمده است که در بخش بعد می‌آید <span class="pg">ص ۱۱–۱۲</span>.</p></section>
+<section id="t4"><div class="sec-head"><span class="sec-num">بخش 4</span><h2 class="sec-title">روزی که ظالم دستان خود را به دندان می‌گزد</h2><span class="pages">ص ۱۱–۱۲</span></div><p class="lede">ای کاش به همراه رسول، راهی برگزیده بودم</p><blockquote>«وَيَوْمَ يَعَضُّ الظَّالِمُ عَلَىٰ يَدَيْهِ يَقُولُ يَا لَيْتَنِي اتَّخَذْتُ مَعَ الرَّسُولِ سَبِيلًا»<span class="src">ص ۱۱ — فرقان: ۲۷</span></blockquote><p>ترجمهٔ کتاب چنین است: روزی که کافر دستان خود را به دندان بگزد و بگوید: ای کاش به همراه رسول، راهی برگزیده بودم؛ وای بر من! کاش فلانی را دوست نمی‌گرفتم؛ او مرا از یادآوری حق گمراه ساخت بعد از آن‌که یاد حق به سراغ من آمده بود؛ و شیطان همیشه خوارکنندهٔ انسان بوده است <span class="pg">ص ۱۲</span>.</p><p>نوشته‌ها اندکی از گذشته و حال و مقدار زیادی از آینده را در بر دارند <span class="pg">ص ۱۲</span>.</p></section>
+<section id="t5"><div class="sec-head"><span class="sec-num">بخش 5</span><h2 class="sec-title">سنت الهی تغییرناپذیر و حدیث پیروی قدم‌به‌قدم</h2><span class="pages">ص ۱۲</span></div><p class="lede">دنباله‌روی سنت‌های پیش از خود خواهید بود، بدون هیچ انحرافی</p><blockquote>«در گذشته، پندهایی انکارناپذیر وجود دارد؛ سنّت الهی که تغییرناپذیر است»<span class="src">ص ۱۲</span></blockquote><p>برای این سنت تغییرناپذیر، کتاب سخن خاتم انبیا (ص) را می‌آورد:</p><blockquote>«والذی نفسی بیده لترکبن سنن من کان قبلکم حذو النعل بالنعل و القذة بالقذة حتی لاتخطئون طریقهم ولا یخطئکم سنة بنی اسرائیل»<span class="src">ص ۱۲</span></blockquote><p>ترجمهٔ کتاب از حدیث چنین است: قسم به آن‌که جانم در دست اوست، دنباله‌روی سنت‌های پیش از خود خواهید بود؛ قدم به قدم و بدون هیچ انحرافی؛ از راه و روش آن‌ها جدا نمی‌شوید و سنت‌های بنی‌اسرائیل نیز از شما جدا نمی‌گردد <span class="pg">ص ۱۲</span>. در پاورقی کتاب، منابع این حدیث آمده است: تفسیر عیاشی، مسند احمد، سنن ترمذی و مجمع الزوائد هیثمی، با مقداری اختلاف در الفاظ ولی با مضمون یکسان <span class="pg">ص ۱۲</span>. همین حدیث در بخش سرگردانی در امت اسلام نیز دوباره نقل شده است؛ آنجا کتاب می‌گوید مسلمانان پس از آن‌که گام‌به‌گام در همان مسیر بنی‌اسرائیل شروع به حرکت نمودند، قدم در مسیر سرگردانی یا همان مسیر یهود نهادند <span class="pg">ص ۳۰</span>. پس پایهٔ استدلال کتاب از پیشگفتار گذاشته می‌شود: آنچه بر بنی‌اسرائیل گذشت، سنت الهی است و برای امت اسلام نیز تکرار می‌شود <span class="pg">ص ۱۲</span>.</p></section>
+<section id="t6"><div class="sec-head"><span class="sec-num">بخش 6</span><h2 class="sec-title">دو ملت در سرگردانی و اشاره به راه نجات</h2><span class="pages">ص ۱۲–۱۳</span></div><p class="lede">یکی نجات یافت و دیگری همچنان در سرگردانی است</p><blockquote>«این نوشته‌ها داستان ملتی است که در سرگردانی وارد شدند و از آن نجات یافتند و همچنین ملتی دیگر که در سرگردانی وارد شدند و همچنان در آن قرار دارند؛ در این نوشته‌ها، اشاره‌ای به راه نجات وجود دارد»<span class="src">ص ۱۲</span></blockquote><p>نویسنده خود را «بندهٔ مسکین کم عمل و پر لغزش» می‌خواند و می‌گوید می‌نویسد تا این نوشته‌ها فریاد تمام مستضعفان به سوی بیدادگران باشد و ندای سرور مستضعفین، حجت بر تمام خلق، مهدی این امت (ع)، به سوی هر زن و مرد مؤمنی باشد تا آنان را به این وسیله یاری نماید و حجتی بر روی‌گردانان از یاری‌اش باشد؛ چه امروز قبل از قیامش یا فردا پس از قیام ایشان (ع) <span class="pg">ص ۱۲–۱۳</span>. از خداوند عزیز رحیم کریم می‌خواهد آن را حجتی از حجت‌های خویش در صحرای محشر قرار دهد و سپاس خداوندی را می‌گوید که او را آفرید و سپس هدایتش فرمود <span class="pg">ص ۱۳</span>. دعای او این است: خداوندا من را به صالحین ملحق فرما و روز برانگیخته شدن سرافکنده مساز؛ روزی که مال و فرزند هیچ سودی ندارد، مگر کسی که با قلبی سلیم به درگاه خداوند بیاید؛ و این تحفهٔ ناچیز را از من بپذیر و دل صاحب‌الزمان را از من راضی بگردان <span class="pg">ص ۱۳</span>. سپس صاحب‌الزمان را خطاب می‌کند: «مولای من، ای صاحب الزمان! ای حجت خدا بر زمینش، ای وارث پیامبران و اوصیا، ای مظلومی که حقش غصب شده است» <span class="pg">ص ۱۳</span>.</p><p>در ادامهٔ همان خطاب می‌گوید: «ای عزیز! مصیبت به جان ما و اهل‌بیت ما افتاد و با توشه‌ای ناچیز نزد شما آمدیم؛ پس پیمانه را بر ما تمام کن و بر ما تصدقی فرما که خداوند صدقه‌دهندگان را اجر و ثواب عطا می‌فرماید» <span class="pg">ص ۱۳</span>.</p></section>
+<section id="t7"><div class="sec-head"><span class="sec-num">بخش 7</span><h2 class="sec-title">قصیدهٔ سید حیدر حلی در انتظار صاحب‌الزمان (ع)</h2><span class="pages">ص ۱۳–۱۵</span></div><p class="lede">آن‌که در انتظار تو صبور بود هلاک شد، ای احیاکنندهٔ شریعت</p><p>پیشگفتار با ابیاتی از قصیدهٔ مشهور شاعر اهل‌بیت سید حیدر حلی (رحمه‌الله) ادامه می‌یابد و ترجمهٔ فارسی ابیات در متن آمده و اصل عربی آن‌ها در پایین صفحهٔ ۱۴ و صفحهٔ ۱۵ آمده است <span class="pg">ص ۱۳–۱۵</span>. آغاز ترجمه چنین است:</p><blockquote>«آن‌که در انتظار تو صبور بود هلاک شد»<span class="src">ص ۱۳</span></blockquote><p>در ابیات، شاعر صاحب‌الزمان (ع) را «احیا‌کنندهٔ شریعت» می‌خواند و می‌گوید به پا خیز که تحملی نمانده است جز مقدار بسیار اندکی؛ زخم کهنه سرباز کرد و از جدایی وصل شکایت می‌کند و هم‌اکنون شمشیر شفاآور است برای قلب‌های شیعیان دردمندت <span class="pg">ص ۱۳</span>. از ویران شدن پایه‌های دین و حکم کردن به رأی خود به جای مخاطب سخن دین و فاجعهٔ کربلا و شهادت حسین (ع) تشنه‌لب کنار رودخانه یاد می‌کند و پایان ابیات دعوت لشکر خدا برای پر کردن زمین است <span class="pg">ص ۱۴</span>. در پاورقی به دیوان سید حیدر حلی، جلد ۱، صفحهٔ ۳۷ رجوع داده شده است <span class="pg">ص ۱۴</span>.</p></section>
+<section id="t8"><div class="sec-head"><span class="sec-num">بخش 8</span><h2 class="sec-title">حمد خدا و صلوات بر محمد و آل محمد (ع): کشتی نجات</h2><span class="pages">ص ۱۶</span></div><p class="lede">هر که بر آن سوار شود ایمنی یابد و هر که آن را رها کند غرق شود</p><p>صفحهٔ ۱۶ با «بسم الله الرحمن الرحیم» و حمد خدا آغاز می‌شود:</p><blockquote>«الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ، مَالِكِ الْمُلْكِ، مُجْرِي الْفُلْكِ، مُسَخِّرِ الرِّيَاحِ، فَالِقِ الْإِصْبَاحِ، دَيَّانِ الدِّينِ، رَبِّ الْعَالَمِينَ»<span class="src">ص ۱۶</span></blockquote><p>ترجمهٔ کتاب: حمد و ستایش مخصوص خداوند، پروردگار جهانیان است؛ کسی که مالک سلطنت، روان‌کنندهٔ کشتی وجود، مسخّرکنندهٔ بادها، شکافندهٔ سپیدهٔ صبح، حکم‌فرمای روز جزا و پروردگار جهانیان است <span class="pg">ص ۱۶</span>. سپس سپاس خدایی گفته می‌شود که از ترس و خشیت او آسمان و ساکنانش می‌غرّند و زمین و آبادکنندگانش می‌لرزند و دریاها و هر آنچه در اعماقش غوطه‌ور است موج می‌زنند <span class="pg">ص ۱۶</span>. پس از حمد، صلوات بر محمد و آل محمد (ع) آمده است:</p><blockquote>«اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَآلِ مُحَمَّدٍ، الْفُلْكِ الْجَارِيَةِ فِي اللُّجَجِ الْغَامِرَةِ، يَأْمَنُ مَنْ رَكِبَهَا وَيَغْرَقُ مَنْ تَرَكَهَا، الْمُتَقَدِّمُ لَهُمْ مَارِقٌ، وَالْمُتَأَخِّرُ عَنْهُمْ زَاهِقٌ، وَاللَّازِمُ لَهُمْ لَاحِقٌ»<span class="src">ص ۱۶</span></blockquote><p>ترجمهٔ کتاب چنین است: بار خدایا بر محمد و آل محمد درود فرست؛ کشتی روان در اقیانوس‌های ژرف؛ هر که بر آن سوار شود ایمنی یابد و هر که آن را رها کند غرق شود؛ کسی که از آن‌ها پیش افتد از دین خارج است و کسی که از آن‌ها عقب بماند نابود است و همراه با آن‌ها ملحق می‌شود <span class="pg">ص ۱۶</span>. پس از قصیده، این حمد و صلوات آمده است و فصل نخست کتاب، «سرگردانی بنی اسرائیل»، از صفحهٔ ۱۷ آغاز می‌شود <span class="pg">ص ۱۶–۱۷</span>.</p></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ol><li>کتاب به یوشع بن نون (ع)، نبی کریم و وصی موسی (ع) که بنی‌اسرائیل را در خروج از سرگردانی رهبری نمود، تقدیم شده است <span class="pg">ص ۹</span>.</li><li>آیهٔ مائده ۲۳ راه خروج را نشان می‌دهد: از دروازه داخل شوید تا پیروز شوید و بر خدا توکل کنید اگر از مؤمنان هستید <span class="pg">ص ۹</span>.</li><li>خدا وعدهٔ تخلف‌ناپذیرش و بندهٔ برگزیده‌اش را شناساند که اطاعت از او اطاعت از خدا و یاری‌اش یاری خداست و او را در تورات و انجیل و قرآن بیان نمود <span class="pg">ص ۱۱</span>.</li><li>ظالم در آن روز دستان خود را به دندان می‌گزد و می‌گوید ای کاش به همراه رسول راهی برگزیده بودم و فلانی را دوست نمی‌گرفتم <span class="pg">ص ۱۱–۱۲</span>.</li><li>سنت الهی تغییرناپذیر است و امت اسلام قدم‌به‌قدم دنباله‌روی سنت‌های پیشینیان و سنت‌های بنی‌اسرائیل خواهد بود <span class="pg">ص ۱۲</span>.</li><li>کتاب داستان دو ملت در سرگردانی است؛ یکی نجات یافت و دیگری همچنان در آن است و در نوشته‌ها اشاره‌ای به راه نجات وجود دارد <span class="pg">ص ۱۲</span>.</li><li>محمد و آل محمد (ع) کشتی روان در اقیانوس‌های ژرف‌اند؛ سوارشونده ایمن و رهاکننده غرق است و پیش‌افتنده از دین خارج و عقب‌مانده نابود است <span class="pg">ص ۱۶</span>.</li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p><div class="quiz" id="quizBox"><div class="q" data-right="1"><p class="qt">1. کتاب به چه کسی تقدیم شده است؟</p><div class="opts"><button type="button" class="opt">به موسی بن عمران (ع)</button><button type="button" class="opt">به سید یوشع بن نون (ع)، وصی موسی (ع)</button><button type="button" class="opt">به هارون (ع)</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">2. دو مرد در آیهٔ مائده ۲۳ به قوم چه گفتند؟</p><div class="opts"><button type="button" class="opt">از این دروازه بر آنان داخل شوید تا پیروز شوید و بر خدا توکل کنید</button><button type="button" class="opt">اینجا بنشینید تا جباران بیرون شوند</button><button type="button" class="opt">به مصر بازگردید</button></div><p class="fb"></p></div><div class="q" data-right="2"><p class="qt">3. در نوشته‌های کتاب، از گذشته و حال و آینده چه مقدار وجود دارد؟</p><div class="opts"><button type="button" class="opt">مقدار زیادی از گذشته و اندکی از آینده</button><button type="button" class="opt">فقط از حال</button><button type="button" class="opt">اندکی از گذشته، اندکی از حال و مقدار زیادی از آینده</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">4. حدیث خاتم انبیا (ص) در پیشگفتار چه می‌گوید؟</p><div class="opts"><button type="button" class="opt">قدم‌به‌قدم دنباله‌روی سنت‌های پیشینیان و سنت‌های بنی‌اسرائیل خواهید بود</button><button type="button" class="opt">سنت‌های بنی‌اسرائیل از شما جدا می‌گردد</button><button type="button" class="opt">از راه و روش پیشینیان جدا می‌شوید</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">5. در صلوات صفحهٔ ۱۶، محمد و آل محمد (ع) به چه تشبیه شده‌اند؟</p><div class="opts"><button type="button" class="opt">به سپیدهٔ صبح</button><button type="button" class="opt">به کشتی روان در اقیانوس‌های ژرف</button><button type="button" class="opt">به بادهای مسخّر</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۹</span><b>یوشع بن نون (ع)</b><p>نبی کریم، پیشوای نظامی بی‌نظیر و وصی موسی (ع) که بنی‌اسرائیل را در خروج از سرگردانی رهبری نمود</p></div><div class="term"><span class="p">ص ۹</span><b>بضاعت اندک</b><p>توشهٔ ناچیزی که نویسنده به یوشع (ع) تقدیم می‌کند و تمام کردن پیمانه و صدقه می‌خواهد</p></div><div class="term"><span class="p">ص ۱۱</span><b>وعدهٔ تخلف‌ناپذیر</b><p>وعدهٔ تخلف‌ناپذیر خدا، که شمشیر برنده و سنگ کوبنده و بندهٔ برگزیده‌اش را به آنان شناساند</p></div><div class="term"><span class="p">ص ۱۲</span><b>سنت الهی</b><p>سنت تغییرناپذیر خدا که در گذشته پندهای انکارناپذیر آن وجود دارد</p></div><div class="term"><span class="p">ص ۱۲</span><b>سرگردانی</b><p>حال دو ملت؛ یکی از آن نجات یافت و دیگری همچنان در آن قرار دارد</p></div><div class="term"><span class="p">ص ۱۳</span><b>سرور مستضعفین</b><p>حجت بر تمام خلق، مهدی این امت (ع)، که نوشته‌ها ندای او به هر زن و مرد مؤمن است</p></div><div class="term"><span class="p">ص ۱۳</span><b>قلب سلیم</b><p>آنچه در روز برانگیخته شدن سود می‌دهد؛ مال و فرزند در آن روز هیچ سودی ندارد</p></div><div class="term"><span class="p">ص ۱۶</span><b>کشتی روان</b><p>محمد و آل محمد (ع) در اقیانوس‌های ژرف؛ سوارشونده ایمن و رهاکننده غرق است</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «سرگردانی یا مسیر به سوی خدا» نوشتهٔ سید احمدالحسن، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، کد کتاب ۱۱۶/۲، چاپ دوم ۱۳۹۴؛ نسخهٔ رسمی PDF.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پاورقی‌های مهم کتاب در متن گنجانده شده است.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script>
+<script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>

@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>به راستی تأویلش رسید — بخش 5: چرا این شناخت؟ زبان اهل این زمان و خلاصه</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">به راستی تأویلش رسید · زکی انصاری</span><h1>به راستی تأویلش رسید — بخش 5: چرا این شناخت؟ زبان اهل این زمان و خلاصه</h1><p class="bookline">تدریس کتاب <b>«به راستی تأویلش رسید»</b> نوشتهٔ <b>زکی انصاری</b>، بازخوانی سؤال اول و دوم از جلد اول کتاب متشابهات، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، کد کتاب ۱۶۳، نوبت انتشار اول ۱۴۰۳، کتاب اصلی «قد جاء تأویله» (۱۴۳۳ق/۲۰۱۲م)</p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>روش معرفت ارتقایی از شهود به غیب و از ملک به ملکوت است و زبان قوم قائم زبان تأویل و معانی پاک است، نه الفاظ و نسب <span class="pg">ص ۱۲۳ و ۱۳۷–۱۴۰</span>.</b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>1. پیروی وجود متبوع، حجت خدا، را لازم می‌گرداند <span class="pg">ص ۱۲۵</span></p><p>2. معجزهٔ محمد قرآن و معجزه و رسالت قائم تأویل است <span class="pg">ص ۱۳۷</span></p><p>3. در زمان تأویل نیز شهر و دروازه و دروازه‌های دروازه هست <span class="pg">ص ۱۴۷</span></p></div><div class="meta"><span class="chip">صفحات درس: <b>۱۲۳ تا ۱۵۰</b></span><span class="chip">تعداد بخش‌ها: <b>3</b></span><span class="chip">کتاب: <b>به راستی تأویلش رسید</b></span><span class="chip">نویسنده: <b>زکی انصاری</b></span></div></header><nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">1) چرا این شناخت؟</a><a href="#t2">2) زبان اهل این زمان</a><a href="#t3">3) خلاصهٔ پژوهش</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش 1</span><h2 class="sec-title">چرا این شناخت؟</h2><span class="pages">ص ۱۲۳–۱۳۲</span></div><p class="lede">ارتقا از ملک به ملکوت</p><p>پرسیدن با چرا پرسیدن از حکمت ورای شناخت است؛ رسول در میان امی‌ها برانگیخته شد تا آیات را بخواند و آنان را پاک کند و کتاب و حکمت بیاموزد و روش الهی در معرفت روشی ارتقایی است که سیرکننده را از عالم شهود به غیب و از ملک به ملکوت ترقی می‌دهد و با هر درجه از عصیان دور و به اسلام و طاعت نزدیک‌تر می‌کند <span class="pg">ص ۱۲۳</span>. در عالم غیب و ملکوت عصیانی نیست و هرکه در آن است طاعت‌گذار است و طاعتش بر اساس معرفتش است و بالاترین مخلوق عوالم نور انسان و محمد (ص) است که بدون واسطه یکتاپرست است و نخستین پیروز به‌وسیلهٔ او علی (ع) و اولین مؤمنان و امیر آنان شد <span class="pg">ص ۱۲۴</span>.</p><p>پیروی وجود متبوع را لازم می‌گرداند و آیهٔ اگر خدا را دوست دارید از من پیروی کنید متبوع را حجت خدا بر خلق می‌داند که مسئول بیان آیات و آشکارسازی اسرار و حکمت آن‌هاست؛ خداوند پس از تلاوت آیات و تزکیه از ناپاکی آرا و نظرات، تعلیم کتاب، ریسمان کشیده‌شده میان خداوند و خلایق، و حکمت را قرار داده است <span class="pg">ص ۱۲۵</span>. محمد صاحب فتح مبین و شهر علم و تصویر شهر کمالات الهی است و امام قائم تجلی اسم خداوند و آینهٔ ذات الهی در خلق است تا حاکم همان خداوند در خلق باشد و سخن و حکم و سلطنت امام سخن و حکم و سلطنت خداوند شود و مصداق مالک یوم الدین و چشم و زبان گویا و دست خدا گردد <span class="pg">ص ۱۲۶–۱۲۷</span>.</p><p>محکم‌کردن خورشید به محمد و ماه به علی و ستاره به مهدی دلایل و راهنمایان تعیین‌شدهٔ راه خدا را نشان می‌دهد؛ ابراهیم (ع) به‌دنبال شناخت حقیقت بود نه معانی و اگر فقط معانی می‌خواست به دیدن ستاره و ماه و خورشید بسنده می‌کرد، اما جست‌وجوی حقیقت او را قادر ساخت بفهمد موجودات نورانی به‌خودی‌خود افول‌کننده‌اند و فقط با نور پروردگار درخشان می‌شوند <span class="pg">ص ۱۲۷–۱۲۸</span>.</p><p>فرستاده‌ای از جانب خداوند در آیهٔ بقره یعنی فرستاده‌ای از سوی امام مهدی (ع)، زیرا پس از بعثت انسان کامل محمد و آل‌محمد رسالت از جانب خداوند خاتمه یافت و دوران رسالت از جانب محمد و آل‌محمد آغاز شد و آل‌محمد فرستادگانی از جانب محمدند <span class="pg">ص ۱۲۹</span>. شیعه به قطع می‌داند مهدی حق است و با شمشیر قیام می‌کند و پیش از قیامش زمینه‌سازان حکومتش هستند و پس از او دوازده مهدی از نسلش می‌آیند و اگر زمین از امام خالی بماند اهلش را فرو می‌برد؛ پس پس از مهدی زمین به‌وسیلهٔ اوصیا از فرزندان او، مهدیون، آرام می‌گیرد <span class="pg">ص ۱۳۰</span>. گروهی کتاب خدا را پشت سر افکندند و آن کتاب قرآن و امام مهدی و روایت‌های اهل‌بیت و زمینه‌سازان و ارسال او برای آنان است و حق را تکذیب کردند و گفتند جادوگر یا مجنون است <span class="pg">ص ۱۳۱</span>.</p></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش 2</span><h2 class="sec-title">زبان اهل این زمان</h2><span class="pages">ص ۱۳۳–۱۴۶</span></div><p class="lede">زبان معانی پاک، نه الفاظ</p><p>خداوند هیچ رسولی را جز به زبان قوم خودش نفرستاد تا حقایق را برای آنان بیان کند؛ وحی و کتاب جز به عربی نازل نشده، ولی در گوش هر پیامبری به زبان قوم او القا می‌شد و وحی در گوش پیامبر ما به عربی القا و هنگام بیان برای قومش به عربی صحبت می‌کرد و وحی را در گوش‌های آنان با زبان خودشان جای می‌داد <span class="pg">ص ۱۳۳–۱۳۴</span>. برخی «به زبان قومش» را به گویش قومش تفسیر کردند و قوم را نژاد پنداشتند، حال آن‌که زبان ابزار تعبیر از درون و فکر انسان و زبان قومش زبان اهل زمانش در شرق و غرب زمین است و قوم او فقط عشیره و قبیله نیست <span class="pg">ص ۱۳۴ و ۱۳۷</span>.</p><p>ولید بن مغیره وقتی قرائت پیامبر را شنید دستپاچه و حیران شد و گفت به خدا قسم از محمد سخنی شنیدم که نه سخن انسان‌هاست و نه سخن جن‌هاست و این شهادت نشان داد تنزیل گفتاری نبود که بشر قادر به گفتنش باشد؛ هراکلیوس و نجاشی و مقوقس نیز از زبان و گفتار او فهمیدند رسول پروردگار جهانیان است <span class="pg">ص ۱۳۵–۱۳۶</span>. معجزهٔ محمد قرآن در زمانی بود که مردم شیفتهٔ کلام و بلاغت بودند و قائم به‌سوی اهل زمانی فرستاده می‌شود که شیفتهٔ تأویل شده‌اند، پس معجزه و رسالت او تأویل است و با این زبان شیفتگان تأویل را رسوا می‌کند <span class="pg">ص ۱۳۷</span>.</p><p>امام صادق (ع) فرمود قائم با جهالتی شدیدتر از جاهلیت رسول خدا (ص) مواجه می‌شود، زیرا همه کتاب خدا را علیه او تأویل و با قرآن علیه او استدلال می‌کنند و او عدالتش را به درون خانه‌هایشان می‌برد همان‌طور که گرما و سرما وارد می‌شود؛ این روایت زبان قوم محمد و زبان قوم قائم را بیان می‌کند <span class="pg">ص ۱۳۸</span>. معنای عربی پاکی است و قرآن عربی بدون کژی است و زبان در رؤیا زبان اهل بهشت و ملکوت، یعنی زبان معانی نه الفاظ، و همان زبان عربی مبین پاک و صادق و روشن است که ارتباط اهل ملکوت با آن نیاز به ترجمه ندارد، اما وقتی با الفاظ این جهان بیان شود به ترجمه نیاز خواهد داشت <span class="pg">ص ۱۳۹</span>.</p><p>عربیت قرآن عربیت معانی است نه الفاظ و قرآن برای همهٔ مردم با اختلاف زبان‌های لفظی حجت می‌شود؛ زبان‌ها از نظر واژگان متفاوت اما از نظر معانی انتقال‌دهندهٔ شناخت یک زبان واحدند و کتاب خدا کتاب معانی است نه الفاظ و تدبر در عرصهٔ معانی انجام می‌شود نه الفاظ <span class="pg">ص ۱۴۰</span>. کندی که می‌خواست تناقض‌های قرآن را گرد آورد با پرسش این‌که اگر گویندهٔ قرآن بیاید آیا ممکن است مرادش غیر از معانی گمان‌شدهٔ شما باشد، آتش طلبید و همهٔ گردآورده‌اش را سوزاند؛ نگاه از دریچهٔ الفاظ توهم اختلاف می‌سازد و نگاه از طریق معانی کتابی را نشان می‌دهد که با همهٔ خلایق سخن می‌گوید <span class="pg">ص ۱۴۱</span>.</p><p>جنیان الفاظ را نشنیدند بلکه معنا را شنیدند و وحی انتقال معانی است نه واژگان؛ امیرالمؤمنین (ع) فرمود صاحب پرچم محمدی و دولت احمدی قائم با شمشیر ظاهر می‌شود و خوشا به حال کسی که به ریسمان این کلام چنگ بزند و پشت سر این امام نماز بخواند، زیرا او بر معانی کتاب مسطور و رق منشور واقف می‌شود <span class="pg">ص ۱۴۲</span>. امیرالمؤمنین (ع) فرمود اگر می‌خواستم از تفسیر فاتحه هفتاد شتر بار می‌کردم و ابالعباس را امام مردم خواند؛ نویسنده می‌گوید هیچ‌کس قبل از امام احمدالحسن هویت ابالعباس را روشن نکرده و او همان مهدی اول و یمانی آل‌محمد است <span class="pg">ص ۱۴۳–۱۴۴</span>. ابزار تحریف‌کنندگان علوم مصطلح چون نحو و زبان‌شناسی فرهنگ‌ها و منطق است که مردم را به الفاظ مرتبط و معانی را کنار گذاشته‌اند <span class="pg">ص ۱۴۵</span>.</p></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش 3</span><h2 class="sec-title">خلاصهٔ پژوهش</h2><span class="pages">ص ۱۴۷–۱۵۰</span></div><p class="lede">شهر و دروازه در زمان تأویل</p><blockquote>«أشهد أن علیا والئمة من ولده حجج الله: شهادت می‌دهم علی و امامان از فرزندانش حجت‌های خدا هستند»<span class="src">اذان و اقامه <span class="pg">ص ۱۴۷</span></span></blockquote><p>خلاصه می‌گوید در زمان تنزیل برای حکمت و علم شهری و دروازه‌ای بود؛ شهر محمد (ص) و دروازه‌اش علی (ع) و مردم باید از دروازهٔ شهر علم تنزیل وارد شوند و آن دروازه علی و امامان از نسل او هستند که دروازه‌هایی برای علی محسوب می‌شوند و شهادت سوم همین را بیان می‌کند که علی و امامان از فرزندانش حجت‌های خدا هستند؛ آنان رسولان عالم و دروازه‌های شهر علم‌اند <span class="pg">ص ۱۴۷</span>.</p><p>در آخرالزمان و پس از غیبت کبرای امام مهدی (ع) زمان تأویل فرا رسیده و برای زمان تأویل نیز شهر و دروازه و دروازه‌هایی برای دروازه هست، همان‌گونه که محمد شهر علم و علی دروازهٔ آن بود <span class="pg">ص ۱۴۷</span>. آیهٔ انتظار تأویل در تفسیر قمی دربارهٔ قائم و روز قیامت است <span class="pg">ص ۱۴۸</span> و روایت عبایه نشان می‌دهد عمل در آغاز به علی نسبت داده شد اما انجام‌دهنده مردی از نسل اوست <span class="pg">ص ۱۴۹</span>.</p><p>پایان کتاب درود بر یمانی آل‌محمد (ع)، دروازهٔ تأویل، است که به‌وسیلهٔ او زمین روشن شد و تاریکی جهل و ظلم حاکمیت انسان‌ها رخت بربست و خورشید علم و عدالت حاکمیت خداوند درخشید و حق آمد و باطل محو شد، زیرا باطل رفتنی است <span class="pg">ص ۱۵۰</span>.</p></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ol><li>روش معرفت ارتقا از ملک به ملکوت است <span class="pg">ص ۱۲۳</span>.</li><li>زبان قوم، زبان اهل زمان و زبان معانی پاک است <span class="pg">ص ۱۳۷–۱۴۰</span>.</li><li>معجزه و رسالت قائم تأویل است <span class="pg">ص ۱۳۷</span>.</li><li>تدبر در معانی است نه الفاظ <span class="pg">ص ۱۴۰</span>.</li><li>زمان تأویل نیز شهر و دروازه دارد و یمانی دروازهٔ تأویل است <span class="pg">ص ۱۴۷ و ۱۵۰</span>.</li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p><div class="quiz" id="quizBox"><div class="q" data-right="0"><p class="qt">1. روش معرفت چگونه است؟</p><div class="opts"><button type="button" class="opt">ارتقایی از شهود به غیب و ملک به ملکوت</button><button type="button" class="opt">نزولی به ماده</button><button type="button" class="opt">لفظی و نحوی</button><button type="button" class="opt">فلسفی و کلامی</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">2. زبان قوم رسول چیست؟</p><div class="opts"><button type="button" class="opt">گویش قبیله</button><button type="button" class="opt">زبان اهل زمانش در شرق و غرب زمین</button><button type="button" class="opt">زبان نسب</button><button type="button" class="opt">زبان شعر</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">3. معجزه و رسالت قائم چیست؟</p><div class="opts"><button type="button" class="opt">تأویل</button><button type="button" class="opt">بلاغت لفظی</button><button type="button" class="opt">نحو</button><button type="button" class="opt">کهانت</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">4. عربیت قرآن چیست؟</p><div class="opts"><button type="button" class="opt">عربیت الفاظ</button><button type="button" class="opt">عربیت معانی پاک</button><button type="button" class="opt">عربیت نسب</button><button type="button" class="opt">عربیت قبیله</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">5. دروازهٔ تأویل در خلاصه کیست؟</p><div class="opts"><button type="button" class="opt">یمانی آل‌محمد (ع)</button><button type="button" class="opt">ولید بن مغیره</button><button type="button" class="opt">کندی</button><button type="button" class="opt">ابوحنیفه</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۱۲۳</span><b>ملک و ملکوت</b><p>عالم جسمانی و عالم غیب که معرفت از اولی به دومی ارتقا می‌یابد.</p></div><div class="term"><span class="p">ص ۱۲۵</span><b>متبوع</b><p>حجت خدا که پیروی از او لازم و مسئول بیان آیات است.</p></div><div class="term"><span class="p">ص ۱۲۶</span><b>فتح مبین</b><p>گشوده‌شدن چیزی چون سوراخ سوزن و کناررفتن گوشه‌ای از حجاب لاهوت برای محمد (ص).</p></div><div class="term"><span class="p">ص ۱۳۷</span><b>لسان قوم</b><p>زبان اهل زمان رسول در شرق و غرب زمین، نه گویش قبیله.</p></div><div class="term"><span class="p">ص ۱۳۹</span><b>عربی مبین</b><p>زبان پاک و صادق و روشن معانی ملکوت.</p></div><div class="term"><span class="p">ص ۱۴۰</span><b>کتاب معانی</b><p>قرآن از جهت معانی، نه الفاظ، و تدبر در معانی است.</p></div><div class="term"><span class="p">ص ۱۴۴</span><b>ابالعباس</b><p>امام مردم در کلام علی (ع) که نویسنده او را مهدی اول و یمانی می‌داند.</p></div><div class="term"><span class="p">ص ۱۵۰</span><b>دروازهٔ تأویل</b><p>یمانی آل‌محمد (ع) در زمان تأویل.</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «به راستی تأویلش رسید» نوشتهٔ زکی انصاری، بازخوانی سؤال اول و دوم از جلد اول کتاب متشابهات، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، کد کتاب ۱۶۳، نوبت انتشار اول ۱۴۰۳، کتاب اصلی «قد جاء تأویله» (۱۴۳۳ق/۲۰۱۲م)، ۱۵۰ صفحه؛ صفحات این درس: ۱۲۳ تا ۱۵۰.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پاورقی‌های مهم کتاب در متن گنجانده شده است.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script>
+<script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>

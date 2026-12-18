@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>مفهوم فصاحت از دیدگاه زبان‌شناسی و شریعت (پژوهشی استدلالی) — بخش 2: شرایط فصاحت کلام و نقد آن‌ها</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">مفهوم فصاحت از دیدگاه زبان‌شناسی و شریعت (پژوهشی استدلالی) · دکتر بشار باقر الفیصلی</span><h1>مفهوم فصاحت از دیدگاه زبان‌شناسی و شریعت (پژوهشی استدلالی) — بخش 2: شرایط فصاحت کلام و نقد آن‌ها</h1><p class="bookline">تدریس کتاب <b>«مفهوم فصاحت از دیدگاه زبان‌شناسی و شریعت (پژوهشی استدلالی)»</b> نوشتهٔ <b>دکتر بشار باقر الفیصلی</b>، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، سلسله‌پژوهش‌های تخصصی شمارهٔ ۲، نوبت انتشار اول ۱۴۰۴، کتاب اصلی «مفهوم الفصاحة بین اللغة والشریعة» ۱۴۳۸ق/۲۰۱۷م</p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>شرایط فصاحت کلام نیز معیار مشخصی ندارند و قرآن و روایات و قرائت‌ها و اشعار، قواعد مشهور نحوی را نقض کرده‌اند؛ پس یا باید قرآن و ائمه (ع) را غیرفصیح دانست یا این شرایط را باطل شمرد <span class="pg">ص ۳۳–۴۷</span>.</b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>1. سلامت از ناسازگاری کلمات، ضعف تألیف، تعقید و کثرت تکرار و اضافات متوالی، شرایط کلام‌اند <span class="pg">ص ۳۳–۴۶</span></p><p>2. هیچ معیار مشخص یا قواعد معتبری برای سنجش ناسازگاری کلمات وجود ندارد <span class="pg">ص ۳۶</span></p><p>3. ده‌ها نمونه در قرآن و روایات و قرائت‌ها قواعد مشهور نحوی را نقض کرده‌اند <span class="pg">ص ۴۱</span></p></div><div class="meta"><span class="chip">صفحات درس: <b>۳۳ تا ۴۸</b></span><span class="chip">تعداد بخش‌ها: <b>4</b></span><span class="chip">کتاب: <b>مفهوم فصاحت از دیدگاه زبان‌شناسی و شریعت (پژوهشی استدلالی)</b></span><span class="chip">نویسنده: <b>دکتر بشار باقر الفیصلی</b></span></div></header><nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">1) سلامت از ناسازگاری کلمات</a><a href="#t2">2) ضعف تألیف و تعقید</a><a href="#t3">3) مخالفت قرآن و روایات و قرائت‌ها با قواعد</a><a href="#t4">4) کثرت تکرار و اضافات متوالی و نتیجهٔ مبحث</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش 1</span><h2 class="sec-title">سلامت از ناسازگاری کلمات</h2><span class="pages">ص ۳۳–۳۶</span></div><p class="lede">تکرار حروف و ترکیب</p><p>پس از فصاحت واژگان کلام و خالی بودن آن از عیوب پیش‌گفته، شرایط دیگری نیز باید در کلام رعایت شود که نخستین آن سلامت سخن از ناسازگاری کلمات کنار یکدیگر است، یعنی کنار هم قرار گرفتن کلمات نباید منجر به سنگینی در زبان و دشواری در تلفظ شود، هرچند واژه‌ها به‌تنهایی فصیح باشند <span class="pg">ص ۳۳</span>. نمونهٔ ناسازگاری خفیف، سخن ابوتمام است: «کریم متی أمدحه أمدحه والوری معی و إذا ما لمته لمته وحدی» و نویسندهٔ «الایضاح» منشأ ناسازگاری را اجتماع حاء و هاء دانسته، اما این نظر رد شده است، زیرا اجتماع حاء و هاء باعث سنگینی نمی‌شود <span class="pg">ص ۳۴</span>.</p><p>تکرار حروف به‌طور کلی باعث ناسازگاری نمی‌شود، بلکه به ترکیب بستگی دارد و ممکن است حروف تکرار شوند و کلمات پشت سر یکدیگر قرار گیرند، درحالی‌که بی‌تردید فصیح باشند و بر زبان سبک جاری شوند؛ چنان‌که قرآن می‌فرماید ﴿قِيلَ يَا نُوحُ اهْبِطْ بِسَلَامٍ مِّنَّا وَبَرَكَاتٍ عَلَيْكَ﴾ <span class="pg">ص ۳۵</span>. همانند دیگر شروط بلاغت‌دان‌ها، هیچ معیار مشخص یا قواعد معتبری وجود ندارد تا بتوان ناسازگاری کلمات را با آن سنجید و به همین دلیل تنها معیار، ذوق است <span class="pg">ص ۳۶</span>. کلمهٔ «فعميت» با ادغام و تشدیدش معنای پوشیدگی و ابهام را نشان می‌دهد و همین سنگینی ظاهری، معنای آیه را حکایت می‌کند <span class="pg">ص ۳۶</span>.</p><blockquote>«هیچ معیار مشخص یا قواعد معتبری وجود ندارد تا بتوان ناسازگاری کلمات را با آن سنجید»<span class="src">ص ۳۶</span></blockquote></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش 2</span><h2 class="sec-title">ضعف تألیف و تعقید</h2><span class="pages">ص ۳۷–۴۰</span></div><p class="lede">فاصله میان مبتدا و خبر</p><p>شرط دیگر، خالی بودن کلام از ضعف تألیف است، یعنی ترکیب جمله برخلاف قواعد مشهور نحوی نباشد؛ نمونهٔ آن بیت «أنی یکون أبا البرایا آدم وأبوک والثقلان أنت محمد» است که میان مبتدا و خبر فاصله افتاده و خبر بر مبتدا مقدم شده و باعث ابهام در معنا شده است، حال آن‌که ترکیب صحیح بیت صورت دیگری بوده است <span class="pg">ص ۳۷</span>. تعقید، پیچیدگی لفظی یا معنوی است که فهم معنا را دشوار کند؛ قاضی جرجانی دربارهٔ متنبی از زبان مخالفانش می‌گوید چگونه ممکن است واژه‌ای پیچیده و چینشی ساختگی روا باشد، بی‌آن‌که معنایی بدیع در ورایش نهفته باشد که رنج استخراج آن را جبران کند <span class="pg">ص ۳۸</span>.</p><p>نمونهٔ تعقید معنوی بیت «سأطلب بعد الدار عنکم لتقربوا وتسکب عینای الدموع لتجمدا» است که «خشکی چشم» را کنایه از شادی در دیدار دوستان گرفته، درحالی‌که خشکی چشم به معنای نبود اشک در حالتی است که شخص می‌خواهد گریه کند و دکتر عامر الثبیتی دربارهٔ این شرط گفته است شارحان تلخیص نتوانسته‌اند شواهد دیگری بیاورند <span class="pg">ص ۳۹</span>. سخن از نظر نحویون از مسند و مسندالیه تشکیل می‌شود و سبکی دربارهٔ استشهاد به «ضرب غلامه زیدا» گفته است این مثال درستی نیست، زیرا ضعف در اینجا از ناحیهٔ فعل و فاعل است <span class="pg">ص ۴۰</span>. پس این شرایط نیز با مثال‌های محدود و اختلاف شارحان همراه‌اند <span class="pg">ص ۳۷–۴۰</span>.</p></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش 3</span><h2 class="sec-title">مخالفت قرآن و روایات و قرائت‌ها با قواعد</h2><span class="pages">ص ۴۱–۴۳</span></div><p class="lede">دو گزینه پیش روی ما</p><p>پاسخ علمای اسلام به مخالفت آیات با قواعد، حفظ هیبت و شکوه این قواعد و تأویل آیات مخالف با آن‌ها بوده است، درحالی‌که ده‌ها نمونه وجود دارد که در آن‌ها قرآن و روایات و قرائت‌ها و اشعار، قواعد مشهور و رایج نحوی را نقض کرده‌اند و کتاب به ذکر یک مثال از هرکدام بسنده می‌کند <span class="pg">ص ۴۱</span>. معدود اعداد از یازده تا نود و نه طبق نظر عموم نحویدان‌ها مفرد منصوب است، ولی در قرآن نمونهٔ مخالف آن آمده است <span class="pg">ص ۴۱</span>. از محمد بن مسلم روایت شده است امام صادق (ع) قرائت کرد ﴿وَلَقَدْ نَادَانَا نُوحًا﴾ و محمد بن مسلم گفت فدایت شوم، ای کاش در قواعد عربی بیشتر دقت می‌کردید و امام (ع) فرمود مرا از این سهکتان رها کنید؛ در اینجا امام (ع) «نوحا» را با نصب قرائت کرده، درحالی‌که فاعل است و باید مرفوع باشد <span class="pg">ص ۴۲</span>.</p><p>دربارهٔ ﴿وَكَذَٰلِكَ نُنجِي الْمُؤْمِنِينَ﴾ عاصم «ننجي» را با تشدید جیم خوانده و واحدی گفته است تمام نحویدان‌ها این قرائت را نادرست و خطا و لحن دانسته‌اند <span class="pg">ص ۴۳</span>. در نتیجه دو گزینه پیش روی ماست: گزینهٔ اول این شروط را صحیح بدانیم و حکم کنیم قرآن و ائمهٔ اهل‌بیت (ع) غیرفصیح‌اند، یا گزینهٔ دوم این شروط را باطل بدانیم؛ و کتاب گزینهٔ دوم را برمی‌گزیند <span class="pg">ص ۴۳</span>.</p><blockquote>«ده‌ها نمونه وجود دارد که در آن‌ها قرآن، روایات، قرائت‌ها و اشعار، قواعد مشهور و رایج نحوی را نقض کرده‌اند»<span class="src">ص ۴۱</span></blockquote></section><section id="t4"><div class="sec-head"><span class="sec-num">بخش 4</span><h2 class="sec-title">کثرت تکرار و اضافات متوالی و نتیجهٔ مبحث</h2><span class="pages">ص ۴۴–۴۸</span></div><p class="lede">باب اجتهاد همچنان گشوده است</p><p>شرط دیگر، خالی بودن کلام از کثرت تکرار است و نمونهٔ آن بیت متنبی «وتسعدنی فی غمرة بعد غمرة سبوح لها منها علیها شواهد» است که تکرار «لها، منها، علیها» را باعث سنگینی در زبان و مخل فصاحت دانسته‌اند؛ پاسخ این است که اگر سنگینی باشد در حوزهٔ تنافر قرار می‌گیرد، نه تکرار <span class="pg">ص ۴۴</span>. چنین تکراری در قرآن نیز آمده و سنگینی ایجاد نکرده است، مانند ﴿وَالشَّمْسِ وَضُحَاهَا * وَالْقَمَرِ إِذَا تَلَاهَا * وَالنَّهَارِ إِذَا جَلَّاهَا﴾ که ضمیرها تا پایان آیه تکرار شده‌اند <span class="pg">ص ۴۵</span>. اضافات متوالی نیز همه منجر به سنگینی نمی‌شوند، مانند ﴿مِثْلَ دَأْبِ قَوْمِ نُوحٍ﴾ و ﴿ذِكْرُ رَحْمَتِ رَبِّكَ عَبْدَهُ زَكَرِيَّا﴾ و ﴿فَقَدِّمُوا بَيْنَ يَدَيْ نَجْوَاكُمْ صَدَقَةً﴾ <span class="pg">ص ۴۶</span>.</p><p>قرآن می‌فرماید ﴿وَلَوْ كَانَ مِنْ عِندِ غَيْرِ اللَّهِ لَوَجَدُوا فِيهِ اخْتِلَافًا كَثِيرًا﴾ و باب اجتهاد در بلاغت و سایر علوم لغوی همچنان گشوده است و مطالعات ادامه دارد و بر اساس نظرات و اجتهادات شخصی، شروطی حذف و شروط جدیدی اضافه می‌شوند <span class="pg">ص ۴۷</span>. پس شرایط فصاحت کلام نیز استقرای ناقص و اجتهاد شخصی‌اند و نمی‌توانند میزان سنجش قرآن و کلام معصوم (ع) باشند <span class="pg">ص ۴۷</span>. صفحهٔ ۴۸ در چاپ کتاب خالی است و مبحث دوم از صفحهٔ ۴۹ آغاز می‌شود <span class="pg">ص ۴۸–۴۹</span>.</p><blockquote>«باب اجتهاد در بلاغت و سایر علوم لغوی همچنان گشوده است»<span class="src">ص ۴۷</span></blockquote><p>شرایط فصاحت کلام در کتاب‌های بلاغت با مثال‌های شعری محدود توضیح داده شده و شارحان در همان مثال‌ها نیز اختلاف کرده‌اند، چنان‌که در ناسازگاری بیت ابوتمام و تعقید بیت متنبی و تکرار بیت دیگر او دیده شد <span class="pg">ص ۳۴ و ۳۸–۳۹ و ۴۴</span>. در برابر این شرایط، قرآن با تکرار ضمیرها و اضافات متوالی و مخالفت با قواعد مشهور، فصیح‌ترین سخن عربی است و همین نشان می‌دهد معیار فصاحت، شرایط ساختهٔ بلاغت‌دان‌ها نیست <span class="pg">ص ۴۱ و ۴۵–۴۶</span>.</p></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ol><li>شرایط کلام: سلامت از ناسازگاری، ضعف تألیف، تعقید، کثرت تکرار و اضافات متوالی <span class="pg">ص ۳۳–۴۶</span>.</li><li>برای ناسازگاری کلمات هیچ معیار مشخص و معتبری وجود ندارد <span class="pg">ص ۳۶</span>.</li><li>قرآن و روایات و قرائت‌ها ده‌ها بار قواعد مشهور نحوی را نقض کرده‌اند <span class="pg">ص ۴۱</span>.</li><li>امام صادق (ع) «نوحا» را منصوب قرائت کرد و فرمود مرا از این سهکتان رها کنید <span class="pg">ص ۴۲</span>.</li><li>باب اجتهاد در بلاغت گشوده است و شروط با اجتهاد شخصی حذف و اضافه می‌شوند <span class="pg">ص ۴۷</span>.</li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p><div class="quiz" id="quizBox"><div class="q" data-right="0"><p class="qt">1. شرط نخست فصاحت کلام چیست؟</p><div class="opts"><button type="button" class="opt">سلامت از ناسازگاری کلمات کنار یکدیگر</button><button type="button" class="opt">کوتاهی جمله</button><button type="button" class="opt">شعر بودن</button><button type="button" class="opt">قافیه داشتن</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">2. معیار سنجش ناسازگاری کلمات چیست؟</p><div class="opts"><button type="button" class="opt">قاعدهٔ دقیق</button><button type="button" class="opt">هیچ معیار مشخص و معتبری وجود ندارد</button><button type="button" class="opt">نظر بصری‌ها</button><button type="button" class="opt">نظر کوفی‌ها</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">3. امام صادق (ع) در قرائت «نوحا» چه فرمود؟</p><div class="opts"><button type="button" class="opt">درست خواندم</button><button type="button" class="opt">مرا از این سهکتان رها کنید</button><button type="button" class="opt">قاعده همین است</button><button type="button" class="opt">اشتباه شد</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">4. تکرار ضمیر در سورهٔ شمس چه نشان می‌دهد؟</p><div class="opts"><button type="button" class="opt">تکرار همیشه مخل فصاحت است</button><button type="button" class="opt">تکرار در قرآن سنگینی ایجاد نکرده است</button><button type="button" class="opt">قرآن غیرفصیح است</button><button type="button" class="opt">شرط تکرار درست است</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">5. دو گزینهٔ کتاب چیست؟</p><div class="opts"><button type="button" class="opt">شروط صحیح و قرآن غیرفصیح، یا شروط باطل</button><button type="button" class="opt">هر دو صحیح</button><button type="button" class="opt">هر دو باطل</button><button type="button" class="opt">هیچ‌کدام</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۳۳</span><b>ناسازگاری کلمات</b><p>سنگینی سخن از کنار هم قرار گرفتن کلمات.</p></div><div class="term"><span class="p">ص ۳۷</span><b>ضعف تألیف</b><p>ترکیب جمله برخلاف قواعد مشهور نحوی.</p></div><div class="term"><span class="p">ص ۳۸</span><b>تعقید</b><p>پیچیدگی لفظی یا معنوی که فهم معنا را دشوار کند.</p></div><div class="term"><span class="p">ص ۴۴</span><b>کثرت تکرار</b><p>تکرار فراوان لفظ یا ضمیر که مخل فصاحت دانسته شده است.</p></div><div class="term"><span class="p">ص ۴۶</span><b>اضافات متوالی</b><p>پی‌درپی آمدن مضاف‌ها که مخل فصاحت دانسته شده است.</p></div><div class="term"><span class="p">ص ۴۲</span><b>سهکتان</b><p>تعبیر امام صادق (ع) در پاسخ به ایراد نحوی محمد بن مسلم.</p></div><div class="term"><span class="p">ص ۴۳</span><b>لحن</b><p>خطای دستوری که نحویدان‌ها قرائت عاصم را به آن متهم کردند.</p></div><div class="term"><span class="p">ص ۴۷</span><b>اجتهاد در بلاغت</b><p>حذف و اضافه شدن شروط فصاحت بر اساس نظرات شخصی.</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «مفهوم فصاحت از دیدگاه زبان‌شناسی و شریعت (پژوهشی استدلالی)» نوشتهٔ دکتر بشار باقر الفیصلی، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، سلسله‌پژوهش‌های تخصصی شمارهٔ ۲، نوبت انتشار اول ۱۴۰۴، کتاب اصلی «مفهوم الفصاحة بین اللغة والشریعة» ۱۴۳۸ق/۲۰۱۷م، ۷۶ صفحه؛ صفحات این درس: ۳۳ تا ۴۸.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پاورقی‌های مهم کتاب در متن گنجانده شده است.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script>
+<script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>

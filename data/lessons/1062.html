@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>روش تفسیر قرآن با قرآن — بخش 3: نقد روش، دلیل ردکنندگان و اختصاص تفسیر به خلفای خدا</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">روش تفسیر قرآن با قرآن · دکتر بشار باقر الفیصلی</span><h1>روش تفسیر قرآن با قرآن — بخش 3: نقد روش، دلیل ردکنندگان و اختصاص تفسیر به خلفای خدا</h1><p class="bookline">تدریس کتاب <b>«روش تفسیر قرآن با قرآن»</b> نوشتهٔ <b>دکتر بشار باقر الفیصلی</b>، پژوهشی انتقادی، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، سلسله‌پژوهش‌های تخصصی شمارهٔ ۱، نوبت انتشار اول ۱۴۰۵، کتاب اصلی «منهج تفسیر القرآن بالقرآن» ۱۴۳۷ق/۲۰۱۶م</p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>تفسیر قرآن فقط به خلفای خدا در زمینش اختصاص دارد و روش تفسیر قرآن با قرآن ابزاری برای کنار گذاشتن اهل‌بیت (ع) بوده است؛ دین با خلیفهٔ خدا کامل شده، نه با قرآن صامت <span class="pg">ص ۶۵–۸۸</span>.</b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>1. سیرهٔ عقلا قرائن کتاب را می‌پذیرد، ولی مکلف به بیان قرآن فقط خلفای خدایند <span class="pg">ص ۶۵–۶۶</span></p><p>2. کسی آیات قرآن را به یکدیگر عرضه نکرد مگر این‌که کافر شد <span class="pg">ص ۷۵</span></p><p>3. اهل ذکر که باید از آنان پرسید، اهل‌بیت (ع) هستند <span class="pg">ص ۷۸</span></p></div><div class="meta"><span class="chip">صفحات درس: <b>۶۵ تا ۹۴</b></span><span class="chip">تعداد بخش‌ها: <b>4</b></span><span class="chip">کتاب: <b>روش تفسیر قرآن با قرآن</b></span><span class="chip">نویسنده: <b>دکتر بشار باقر الفیصلی</b></span></div></header><nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">1) سیرهٔ عقلا و نقدهایی بر روش</a><a href="#t2">2) دلیل ردکنندگان؛ عرضهٔ آیات و تحریف</a><a href="#t3">3) اختصاص تفسیر قرآن به خلفای خدا</a><a href="#t4">4) پایان و منابع</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش 1</span><h2 class="sec-title">سیرهٔ عقلا و نقدهایی بر روش</h2><span class="pages">ص ۶۵–۷۴</span></div><p class="lede">ابزاری برای کنار گذاشتن اهل‌بیت (ع)</p><p>سومین دلیل اثبات‌کنندگان، سیرهٔ عقلاست: روش عقل در فهم هر کتابی بر اعتماد به قرائن موجود در همان کتاب استوار است، زیرا چه‌بسا نویسنده‌ای سخنی را در جایی مجمل بیاورد و در جای دیگر تفصیل دهد و کسی که بدون رجوع به جملات دیگر اشکال بگیرد اشکالش از نظر عقلا پذیرفته نیست <span class="pg">ص ۶۵</span>. ولی این دلیل بر این‌که هرکسی مکلف به بیان قرآن باشد دلالت نمی‌کند و افرادی که مکلف به بیان قرآن هستند فقط خلفای خدا در زمینش هستند؛ چنان‌که قتادة بن دعامه نزد امام باقر (ع) وارد شد و امام (ع) به او فرمود ای قتاده، تو فقیه اهل بصره هستی و او را از تفسیر قرآن بدون اهل‌بیت (ع) نهی کرد <span class="pg">ص ۶۶</span>.</p><p>نقدهایی بر روش تفسیر قرآن با قرآن نشان می‌دهد این روش ابزاری برای کنار گذاشتن اهل‌بیت (ع) از تفسیر قرآن بوده است و معیار مشخصی ندارد و نتیجه‌اش به معرفت مفسر بستگی دارد و دکتر الطیار گفته است اصطلاح تفسیر قرآن با قرآن در کاربردها بدون معیار مشخص به کار گرفته شده است <span class="pg">ص ۶۷–۶۸</span>. دیدگاه طباطبایی در برخی مسائل با روایات صریح اهل‌بیت (ع) در تضاد قرار می‌گیرد <span class="pg">ص ۶۹</span>. طباطبایی پس از بحث تفسیر به رأی گفته است آنچه از آن نهی شده استقلال در تفسیر قرآن و تکیهٔ مفسر بر خودش بدون رجوع به غیر است و آن غیر یا خود کتاب است یا سنت <span class="pg">ص ۷۱</span>. ادعای بی‌نیاز بودن کتاب از سنت با دلیل‌های مخالف قابل اثبات نیست و شیخ یوسف بحرانی از محدث جزائری نقل کرده است که در مسجد جامع شیراز همین بحث مطرح بوده است <span class="pg">ص ۷۲</span>.</p><p>اگر بسنده کردن فقط به قرآن صحیح بود دین با آن کامل می‌شد، درحالی‌که دین با خلیفهٔ خدا در زمینش کامل شده است، آن هنگام که رسول خدا (ص) امیرالمؤمنین علی (ع) را در روز غدیر به‌عنوان امام تعیین کرد و آیهٔ ﴿الْيَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ﴾ نازل شد <span class="pg">ص ۷۳</span>. صفحهٔ ۷۴ در چاپ کتاب خالی است <span class="pg">ص ۷۴</span>.</p><blockquote>«این روش ابزاری برای کنار گذاشتن اهل‌بیت (ع) از تفسیر قرآن بوده است»<span class="src">ص ۶۷</span></blockquote></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش 2</span><h2 class="sec-title">دلیل ردکنندگان؛ عرضهٔ آیات و تحریف</h2><span class="pages">ص ۷۵–۷۶</span></div><p class="lede">کسی آیات را به یکدیگر عرضه نکرد مگر کافر شد</p><p>مبحث دوم، دلایل ردکنندگان تفسیر قرآن با قرآن، نخست احادیث عرضهٔ آیات قرآن به یکدیگر را می‌آورد: از قاسم بن سلیمان از امام صادق (ع) نقل شده است پدرم (ع) فرمود کسی آیات قرآن را به یکدیگر عرضه نکرد مگر این‌که کافر شد و شیخ صدوق معنای این حدیث را توضیح داده است که عرضهٔ آیات برای ابطال یکدیگر با رأی شخصی، کفر است و آنچه بر شما مشتبه شد باید به آن ایمان بیاورید <span class="pg">ص ۷۵–۷۶</span>.</p><p>دوم، روایات مربوط به تحریف است: روایات بسیاری در کتاب‌های هر دو گروه شیعه و سنی بر وقوع تحریف در قرآن از نظر نقصان و کم شدن دلالت دارند و ممکن است آنچه حذف شده مقیدکنندهٔ آیهٔ مطلقی بوده یا نسخ‌کنندهٔ آیه‌ای دیگر باشد و در این صورت دیگر جایی برای استدلال به آن آیه باقی نخواهد ماند <span class="pg">ص ۷۶</span>. پس روش تفسیر قرآن با قرآن بر متن موجود، بدون رجوع به اهل‌بیت (ع) که قرآن کامل نزد آنان است، استوار نیست <span class="pg">ص ۷۵–۷۶</span>.</p><blockquote>«کسی آیات قرآن را به یکدیگر عرضه نکرد مگر این‌که کافر شد»<span class="src">ص ۷۵</span></blockquote></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش 3</span><h2 class="sec-title">اختصاص تفسیر قرآن به خلفای خدا</h2><span class="pages">ص ۷۷–۸۵</span></div><p class="lede">اهل ذکر ما هستیم</p><p>وجود خلیفهٔ خداوند در میان مردم و ارشاد آن‌ها توسط او به مقاصد شریعت، از بزرگ‌ترین نعمت‌های الهی بر مردم است، زیرا او آن‌ها را از انحراف مصون می‌دارد و در میان امواج فتنه‌ها به ساحل امن هدایت می‌رساند <span class="pg">ص ۷۷</span>. زراره از امام باقر (ع) دربارهٔ ﴿فَاسْأَلُوا أَهْلَ الذِّكْرِ إِن كُنتُمْ لَا تَعْلَمُونَ﴾ نقل کرده است پرسیدم این‌ها چه کسانی هستند و امام (ع) فرمود ما هستیم <span class="pg">ص ۷۸</span>. دربارهٔ ﴿وَلَوْ رَدُّوهُ إِلَى الرَّسُولِ وَإِلَىٰ أُولِي الْأَمْرِ مِنْهُمْ لَعَلِمَهُ الَّذِينَ يَسْتَنبِطُونَهُ مِنْهُمْ﴾ نیز استنباط به اولی‌الامر اختصاص دارد <span class="pg">ص ۷۸</span>.</p><p>شهادت در آیهٔ ﴿سَتُكْتَبُ شَهَادَتُهُمْ وَيُسْأَلُونَ﴾ متعلق به اهل‌بیت (ع) است و پرسشگری از کسی است که برایش شهادت داده شده و این علمی است که امام (ع) به شیعه رسانده است <span class="pg">ص ۷۹</span>. تفسیر به رأی یعنی تفسیر قرآن بدون معصوم و کسی که آن را بگوید پاداشی ندارد و اگر خطا کند گناهش بر عهدهٔ او خواهد بود و تعریف رایج علما، یعنی تفسیر بدون قرائن عقلی و نقلی، در هیچ روایتی نیامده و کلام خدا را در معرض تأویل‌ها و اجتهادات شخصی قرار می‌دهد <span class="pg">ص ۸۰</span>. امام صادق (ع) فرمود ما علماییم و شیعیان ما دانشجویان‌اند و دیگر مردم خس و خاشاک‌اند <span class="pg">ص ۸۱</span>.</p><p>قرآن برای قومی است که آن را آن‌گونه که شایسته‌اش است تلاوت می‌کنند و به قرآن ایمان می‌آورند و آن را می‌شناسند، اما برای دیگران به‌شدت مشتبه به نظر می‌رسد و رسول خدا (ص) فرموده است هیچ‌چیزی دورتر از تفسیر قرآن برای دل‌های مردمان نیست <span class="pg">ص ۸۲</span>. امام صادق (ع) فرمود عقل‌های مردم هیچ‌چیز دورتر از تفسیر قرآن نیست، همانا گاه آیه‌ای آغازش دربارهٔ چیزی است و پایانش دربارهٔ چیزی دیگر، درحالی‌که سخنی پیوسته است که بر وجوه گوناگون جریان می‌یابد <span class="pg">ص ۸۳</span>. رسول خدا (ص) در روز غدیر فرمود در قرآن تدبر کنید و آیات آن را بفهمید و به محکمات آن توجه کنید و از متشابهات آن پیروی نکنید <span class="pg">ص ۸۳</span>. شیخ حر عاملی در «الفوائد الطوسیة» فصلی دربارهٔ احتمال نسخ و ظواهر قرآن آورده و استدلال به ظواهر را بدون نص امامان (ع) جایز ندانسته است <span class="pg">ص ۸۴</span>. هرکس بدون اهل‌بیت (ع) در پی قرآن برآید بر مرکب کوری سوار شده و راه را چون نابینایی گم می‌کند و بعد از حق، آیا جز گمراهی باقی می‌ماند <span class="pg">ص ۸۵</span>.</p><blockquote>«ما علماییم، و شیعیان ما دانشجویان‌اند، و دیگر مردم خس و خاشاک‌اند»<span class="src">ص ۸۱</span></blockquote></section><section id="t4"><div class="sec-head"><span class="sec-num">بخش 4</span><h2 class="sec-title">پایان و منابع</h2><span class="pages">ص ۸۶–۹۴</span></div><p class="lede">دین با خلیفهٔ خدا کامل شد</p><p>پایان کتاب برجسته‌ترین نتایج پژوهش را می‌آورد: روش تفسیر قرآن با قرآن با دلیل قطعی از قرآن کریم ثابت نشده و تمام دلیل‌هایی که ذکر شده ناکامل است و صلاحیت لازم برای اثبات این روش را ندارد، یا آیه‌ای که به‌عنوان دلیل آورده‌اند از آیات متشابه بوده و دلالتی به این روش ندارد، یا طبق تفسیر معصومین (ع) بر معانی دیگری دلالت می‌کند <span class="pg">ص ۸۷</span>. قرآن کریم به بسیاری از جزئیات شریعت مانند عباداتی همچون نماز و زکات نپرداخته و این امور به سنت سپرده شده است و تکمیل دین و تمام کردن نعمت با خلیفهٔ خدا در زمینش انجام شده است، نه با قرآن صامت <span class="pg">ص ۸۸</span>. طرفداران روش تنها به برخی دلیل‌ها تمسک جسته و دلیل‌های بطلان آن را نادیده گرفته‌اند <span class="pg">ص ۸۸</span>.</p><p>منابع کتاب از صفحهٔ ۸۹ تا ۹۴ آمده و ۴۸ منبع را در بر می‌گیرد، از قرآن کریم و الإرشاد شیخ مفید و التحریر و التنویر ابن عاشور و توحید شیخ صدوق و صحیح بخاری تا المیزان طباطبایی و نفحات القرآن مکارم شیرازی و نهج‌البلاغه و وسائل الشیعة و ینابیع المودة قندوزی <span class="pg">ص ۸۹–۹۴</span>. صفحهٔ ۸۶ در چاپ کتاب خالی است <span class="pg">ص ۸۶</span>. نتیجهٔ نهایی کتاب آن است که تفسیر قرآن به خلفای خدا اختصاص دارد و روش تفسیر قرآن با قرآن برای غیرمعصوم، دلیل قطعی ندارد و ابزاری برای کنار گذاشتن اهل‌بیت (ع) بوده است <span class="pg">ص ۶۷ و ۸۷–۸۸</span>.</p><blockquote>«روش «تفسیر قرآن با قرآن» با دلیل قطعی از قرآن کریم ثابت نشده»<span class="src">ص ۸۷</span></blockquote></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ol><li>سیرهٔ عقلا قرائن را می‌پذیرد، ولی مکلف به بیان قرآن فقط خلفای خدایند <span class="pg">ص ۶۵–۶۶</span>.</li><li>روش تفسیر قرآن با قرآن ابزاری برای کنار گذاشتن اهل‌بیت (ع) بوده است <span class="pg">ص ۶۷</span>.</li><li>کسی آیات قرآن را به یکدیگر عرضه نکرد مگر این‌که کافر شد <span class="pg">ص ۷۵</span>.</li><li>اهل ذکر که باید از آنان پرسید، اهل‌بیت (ع) هستند <span class="pg">ص ۷۸</span>.</li><li>دین با خلیفهٔ خدا کامل شده، نه با قرآن صامت <span class="pg">ص ۸۸</span>.</li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p><div class="quiz" id="quizBox"><div class="q" data-right="1"><p class="qt">1. مکلف به بیان قرآن چه کسانی‌اند؟</p><div class="opts"><button type="button" class="opt">همهٔ علما</button><button type="button" class="opt">فقط خلفای خدا در زمینش</button><button type="button" class="opt">مفسران</button><button type="button" class="opt">لغویان</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">2. روش تفسیر قرآن با قرآن در نقد کتاب چیست؟</p><div class="opts"><button type="button" class="opt">بهترین روش</button><button type="button" class="opt">ابزاری برای کنار گذاشتن اهل‌بیت (ع) از تفسیر</button><button type="button" class="opt">روش اهل‌بیت (ع)</button><button type="button" class="opt">روش عقلا</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">3. حدیث عرضهٔ آیات چه می‌گوید؟</p><div class="opts"><button type="button" class="opt">آیات را عرضه کنید</button><button type="button" class="opt">کسی آیات قرآن را به یکدیگر عرضه نکرد مگر این‌که کافر شد</button><button type="button" class="opt">قرآن را با رأی تفسیر کنید</button><button type="button" class="opt">متشابه را پیروی کنید</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">4. اهل ذکر چه کسانی‌اند؟</p><div class="opts"><button type="button" class="opt">علما</button><button type="button" class="opt">اهل‌بیت (ع)؛ امام باقر (ع) فرمود ما هستیم</button><button type="button" class="opt">مفسران</button><button type="button" class="opt">قاریان</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">5. دین با چه چیزی کامل شد؟</p><div class="opts"><button type="button" class="opt">با قرآن صامت</button><button type="button" class="opt">با خلیفهٔ خدا در زمینش در روز غدیر</button><button type="button" class="opt">با تفسیر قرآن با قرآن</button><button type="button" class="opt">با اجماع</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۶۵</span><b>سیرهٔ عقلا</b><p>اعتماد عقلا به قرائن موجود در همان کتاب برای فهم آن.</p></div><div class="term"><span class="p">ص ۶۶</span><b>قتاده</b><p>فقیه بصره که امام باقر (ع) او را از تفسیر بدون اهل‌بیت (ع) نهی کرد.</p></div><div class="term"><span class="p">ص ۷۵</span><b>عرضهٔ آیات</b><p>عرضهٔ آیات قرآن به یکدیگر با رأی شخصی که در حدیث کفر شمرده شده است.</p></div><div class="term"><span class="p">ص ۷۶</span><b>تحریف</b><p>نقصان و کم شدن قرآن در روایات هر دو گروه.</p></div><div class="term"><span class="p">ص ۷۸</span><b>اهل ذکر</b><p>اهل‌بیت (ع) که باید از آنان پرسید.</p></div><div class="term"><span class="p">ص ۸۰</span><b>تفسیر به رأی</b><p>تفسیر قرآن بدون معصوم که پاداشی ندارد.</p></div><div class="term"><span class="p">ص ۸۸</span><b>قرآن صامت</b><p>قرآن بدون خلیفهٔ خدا که دین با آن کامل نمی‌شود.</p></div><div class="term"><span class="p">ص ۷۳</span><b>اکمال دین</b><p>کامل شدن دین با تعیین علی (ع) در روز غدیر.</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «روش تفسیر قرآن با قرآن» نوشتهٔ دکتر بشار باقر الفیصلی، پژوهشی انتقادی، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، سلسله‌پژوهش‌های تخصصی شمارهٔ ۱، نوبت انتشار اول ۱۴۰۵، کتاب اصلی «منهج تفسیر القرآن بالقرآن» ۱۴۳۷ق/۲۰۱۶م، ۹۴ صفحه؛ صفحات این درس: ۶۵ تا ۹۴.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پاورقی‌های مهم کتاب در متن گنجانده شده است.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script>
+<script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>

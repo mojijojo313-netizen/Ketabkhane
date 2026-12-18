@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>وضو و نماز یمانیون در ثقلین — بخش 5: نماز؛ رکوع، سجده و تشهد</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">وضو و نماز یمانیون در ثقلین · حسین طاهر</span><h1>وضو و نماز یمانیون در ثقلین — بخش 5: نماز؛ رکوع، سجده و تشهد</h1><p class="bookline">تدریس کتاب <b>«وضو و نماز یمانیون در ثقلین»</b> نوشتهٔ <b>حسین طاهر</b>، گردآورنده حسین طاهر عبوده، انتشارات انصار امام مهدی (ع)، نوبت انتشار اول، شعبان ۱۴۳۹ق / اردیبهشت ۱۳۹۷ش</p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>رکوع و دو سجده در هر رکعت رکن نماز است و ذکر آن‌ها سبحان ربی العظیم و بحمده و سبحان ربی الاعلی و بحمده است و تشهد با دو شهادت و صلوات بر پیامبر و آل او واجب است <span class="pg">ص ۹۹ و ۱۰۷ و ۱۲۳</span>.</b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>1. در رکوع خم شدن به قدر رسیدن دست‌ها به زانو و طمأنینه و ذکر و تکبیر واجب است <span class="pg">ص ۹۹–۱۰۰</span></p><p>2. سجود بر هفت عضو و بر زمین یا روییدهٔ زمین، جز خوردنی و پوشیدنی، واجب است <span class="pg">ص ۱۰۷ و ۱۰۹</span></p><p>3. سنت نشستن در تشهد تورک است: نشستن بر ورک چپ و بیرون آوردن هر دو پا از سمت راست <span class="pg">ص ۱۳۰</span></p></div><div class="meta"><span class="chip">صفحات درس: <b>۹۹ تا ۱۳۳</b></span><span class="chip">تعداد بخش‌ها: <b>3</b></span><span class="chip">کتاب: <b>وضو و نماز یمانیون در ثقلین</b></span><span class="chip">نویسنده: <b>حسین طاهر</b></span></div></header><nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">1) پنجم: رکوع</a><a href="#t2">2) ششم: سجده و سجود بر خاک و حصیر</a><a href="#t3">3) هفتم: تشهد و شیوهٔ نشستن</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش 1</span><h2 class="sec-title">پنجم: رکوع</h2><span class="pages">ص ۹۹–۱۰۶</span></div><p class="lede">پنج واجب رکوع</p><p>پنجم رکوع است و سید احمدالحسن (ع) فرمود رکوع در هر رکعت یک بار واجب است، جز در کسوف و آیات، و رکن نماز است و با خلل عمدی و سهوی در آن نماز باطل می‌شود و واجب در آن پنج چیز است: اول خم شدن به قدر امکان وضع دست‌ها بر زانوها و اگر دست‌ها چنان بلند باشد که بدون خم شدن به زانو برسد مانند مستوی‌الخلقه خم شود و اگر نتواند به قدر توان و اگر اصلاً عاجز باشد به اشاره اکتفا کند؛ دوم طمأنینه به قدر ادای ذکر واجب با قدرت؛ سوم سر برداشتن از رکوع؛ چهارم اطمینان از سر برداشتن و ایستادن و سکون حتی برای مدت کم؛ پنجم ذکر تسبیح رکوع، کمترین آن یک تسبیح کامل سبحان ربی العظیم و بحمده یا سبحان ربی الاعلی و بحمده یا سه بار سبحان الله و در ضرورت یک بار کفایت می‌کند و تکبیر برای رکوع واجب است <span class="pg">ص ۹۹–۱۰۰</span>.</p><p>سنت در رکوع این است که در تکبیر رکوع دستان را تا نزدیک گوش برساند و بعد دست‌ها را بیندازد و رکوع نماید و دستان را در حالی بر زانوها بگذارد که انگشتان را از هم باز نموده باشد و زانوها به عقب رانده شود <span class="pg">ص ۱۰۰</span>. نزد اهل شیعه عقبه بن عامر گفت چون ﴿فَسَبِّحْ بِاسْمِ رَبِّكَ الْعَظِيمِ﴾ نازل شد رسول الله (ص) فرمود این ذکر را در رکوع خود بگویید و چون ﴿سَبِّحِ اسْمَ رَبِّكَ الْأَعْلَى﴾ نازل شد فرمود این ذکر را در سجده‌های خود قرار دهید و امام باقر (ع) فرمود در رکوع سه بار سبحان ربی العظیم و بحمده و در سجود سبحان ربی الاعلی و بحمده بگو <span class="pg">ص ۱۰۱</span>. امام صادق (ع) دست‌هایش را بالا می‌برد موقعی که رکوع می‌کند و موقعی که سر از رکوع برمی‌دارد و موقع سجده و سر برداشتن از آن و امیرالمؤمنین (ع) فرمود نمازگزاری که بعد از خم شدن استوارگونه بازنگردد نمازش مورد قبول واقع نمی‌گردد <span class="pg">ص ۱۰۲</span>.</p><blockquote>«نماز گزاری که [بعد از خم شدن] استوارگونه باز نگردد نمازش مورد قبول واقع نمی‌گردد»<span class="src">ص ۱۰۲</span></blockquote><p>نزد اهل سنت کسانی که ذکر تسبیح در رکوع و سجده را واجب نمی‌دانند و مستحب قلمداد کرده‌اند مالکی‌ها و حنفی‌ها و شافعی‌ها هستند و مالک در موطأ روایت می‌کند رسول الله (ص) هنگام برخاستن از رکوع سمع الله لمن حمده می‌فرمود و بالا بردن دست‌ها هنگام رکوع و سجده و برخاستن و تکبیر گفتن موقع خم شدن و برخاستن را نیز روایت می‌کند <span class="pg">ص ۱۰۳</span>. حذیفه رسول الله (ص) را در نماز شب دید که در رکوعش می‌گفت سبحان ربی العظیم و ابن مسعود از پیامبر (ص) نقل کرد هر یک از شما که رکوع کند و سه مرتبه سبحان ربی العظیم بگوید رکوعش را کامل انجام داده و این کمترین آن است و هرکه سجده کند و سه مرتبه سبحان ربی الاعلی بگوید سجودش کامل شده است <span class="pg">ص ۱۰۴</span>. علی بن ابی‌طالب فرمود رسول الله (ص) هنگامی که سر از رکوع برمی‌داشت می‌گفت سمع الله لمن حمده و مالک بن حویرث گفت رسول الله (ص) هنگام تکبیر و رکوع و سر برداشتن از رکوع دست‌هایش را تا برابر گوش‌هایش بالا می‌برد <span class="pg">ص ۱۰۵–۱۰۶</span>.</p></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش 2</span><h2 class="sec-title">ششم: سجده و سجود بر خاک و حصیر</h2><span class="pages">ص ۱۰۷–۱۲۲</span></div><p class="lede">هفت عضو و زمین</p><p>ششم سجده است و سید احمدالحسن (ع) فرمود سجود واجب است و در هر رکعت دو سجده است و هر دو با هم رکن نمازند و با خلل در هر دو از هر رکعت، عمدی و سهوی، نماز باطل می‌شود و با خلل در یکی سهواً باطل نمی‌شود و واجبات سجود شش چیز است: سجود بر هفت عضو، پیشانی و دو کف و دو زانو و دو انگشت بزرگ پا؛ وضع پیشانی بر آنچه سجود بر آن صحیح است و سجده بر دور عمامه جایز نیست؛ خم شدن برای سجود تا موضع پیشانی با موقفش برابر شود جز بلندی اندک به مقدار یک خشت؛ ذکر سجود مانند رکوع ولی به جای عظیم و علی، اعظم و اعلی؛ طمأنینه مگر در مانع و ضرورت؛ نشستن و سر برداشتن از سجدهٔ اول برای سجدهٔ دوم و تکبیر هنگام شروع سجده و سر برداشتن از آن <span class="pg">ص ۱۰۷–۱۰۸</span>.</p><p>مستحبات سجود این است که برای سجود هنگام ایستادن چنان تکبیر کند که سر انگشتان تا نزدیک گوش‌ها برسد و انگشت شست روبروی حلق قرار گیرد و این نماز ملائکه است؛ سپس به سمت زمین چنان برود که با دستان خود زمین را بگیرد و محل پیشانی هم‌سطح یا کمتر از موضع ایستادن باشد و بینی را به خاک بمالد و دعا کند <span class="pg">ص ۱۰۸</span>. نزد اهل شیعه هشام بن حکم از امام صادق (ع) پرسید از آنچه سجود بر آن جایز است و آنچه جایز نیست آگاهم کن؛ فرمود سجود جایز نیست مگر بر زمین یا آنچه زمین رویانده، جز آنچه خورده یا پوشیده می‌شود؛ علت این است که سجود خضوع برای خدای عزوجل است و شایسته نیست بر آنچه خورده و پوشیده می‌شود باشد، زیرا ابناء دنیا بندگان آنچه می‌خورند و می‌پوشند و ساجد در سجودش در عبادت خداست و شایسته نیست پیشانی‌اش را بر معبود ابناء دنیا بگذارد و سجود بر زمین افضل است، زیرا در تواضع و خضوع برای خدا رساتر است <span class="pg">ص ۱۰۹</span>.</p><blockquote>«السجود لا يجوز إلا على الأرض أو ما أنبتت الأرض إلا ما اكل أو لبس»<span class="src">ص ۱۰۹</span></blockquote><p>در تسبیح رکوع و سجود امام صادق (ع) فرمود در رکوع بگو سبحان ربی العظیم و در سجود سبحان ربی الاعلی، فریضه از آن یک تسبیح و سنت سه و فضل در هفت است و زراره از امام باقر (ع) پرسید مقدار ذکر لازم در رکوع و سجود چقدر است؟ فرمود سه تسبیح با ترسل و یک تسبیح کامل کافیست <span class="pg">ص ۱۱۰–۱۱۲</span>. نزد اهل سنت تسبیح رکوع و سجود را واجب نمی‌دانند و به استحباب قائل‌اند، ولی احمد بن حنبل آن را واجب قلمداد می‌کند و حنفی‌ها سنت را جز با سه تسبیح حاصل نمی‌دانند و حنبلی‌ها صیغهٔ تسبیح مذکور را واجب و بیشتر از آن را سنت و شافعی‌ها اصل سنت را با هر صیغهٔ تسبیح حاصل می‌دانند <span class="pg">ص ۱۱۲ و ۱۱۵</span>. ابن عباس از رسول الله (ص) نقل کرد مأمور شده‌ام بر هفت عضو سجود کنم که مو و لباس‌ها را از روی آن‌ها برندارم: پیشانی و نک بینی و دست‌ها و زانوها و پنجهٔ پاها <span class="pg">ص ۱۱۴</span>.</p><p>سجود رسول خدا (ص) بر حصیر و خاک و خمره مبحث جداگانه‌ای است: سجده بر زمین یا هر چیزی که زمین می‌رویاند الزامی است، به غیر از نبات‌های خوردنی و پوشاکی و سجده بر چوب و برگ درختان غیرخوردنی جایز است و در روزگار رسول الله (ص) بیشتر استفادهٔ مردم از حصیر بود که از نی و لیف نخل بافته می‌شد و در کف خانه‌ها پهن بود و سجده بر حصیر جایز است و لزومی به گذاشتن مهر نیست <span class="pg">ص ۱۱۶</span>. میمونه همسر پیامبر (ص) گفت پیامبر بر روی خمره نماز می‌خواند و ابوسعید گفت رسول الله (ص) بر روی حصیر نماز خواند <span class="pg">ص ۱۱۷</span>. جابر بن عبدالله می‌گوید با پیامبر (ص) نماز ظهر می‌گزاردم، مشتی سنگریزه برمی‌گرفتم و در دست نگه می‌داشتم تا سرد شود و هنگام سجده پیشانی بر آن‌ها می‌گذاشتم به خاطر شدت گرما؛ و راوی می‌افزاید اگر سجده بر لباسی که بر تن داشت جایز بود از برداشتن سنگریزه و سرد کردن آن در کف دست آسان‌تر بود <span class="pg">ص ۱۱۹</span>.</p><p>انس بن مالک می‌گوید مادربزرگم ملیکه رسول الله (ص) را به غذایی دعوت نمود و حضرت فرمود برخیزید که بر شما نماز اقتدا کنم؛ حصیری از حصیرهایمان را که از کثرت استعمال سیاه شده بود آوردم و بر آن آب پاشیدم و رسول الله (ص) روی آن ایستاد و من و کودکی یتیم پشت سر حضرت صف بستیم و پیرزن پشت سر ما ایستاد و دو رکعت نماز اقتدا کردیم <span class="pg">ص ۱۲۰</span>. ابن عمر موقعی که سجده می‌کرد و عمامه بر سر داشت به مقداری آن را برمی‌داشت تا پیشانی خود را بر زمین افکند و رسول الله (ص) شخصی را در سجده دید که بر پیشانی خود دستار بسته بود، پس دستار را از پیشانی ایشان کنار زد و به مردی که بر گوشهٔ عمامه‌اش سجده می‌نمود با دست اشاره کرد عمامه‌ات را بردار و به پیشانی‌اش اشاره نمود <span class="pg">ص ۱۲۱</span>. در سجده بر خاک کربلا شیخ جواهری از معاویه بن عمار روایت می‌کند امام صادق (ع) سجاده‌ای زرد از دیباج داشت که لای آن خاک ابوعبدالله الحسین (ع) بود و چون وقت نماز می‌رسید خاک را بر سجاده می‌ریخت و بر آن سجده می‌نمود و می‌فرمود سجود بر خاک ابوعبدالله الحسین (ع) حجاب‌های هفتگانه را دربر می‌گیرد <span class="pg">ص ۱۲۲</span>.</p></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش 3</span><h2 class="sec-title">هفتم: تشهد و شیوهٔ نشستن</h2><span class="pages">ص ۱۲۳–۱۳۳</span></div><p class="lede">دو شهادت و صلوات و تورک</p><p>هفتم تشهد است و سید احمدالحسن (ع) فرمود تشهد در هر نماز دو رکعتی یک بار و در سه رکعتی و چهار رکعتی دو بار واجب است و اگر عمداً در هر دو یا یکی خلل کند نمازش باطل است و واجب در هر یک پنج چیز است: جلوس به قدر تشهد و دو شهادت و صلوات بر پیامبر و آل او؛ صورت آن اشهد ان لا اله الا الله وحده لا شریک له و اشهد ان محمدا عبده و رسوله است، سپس صلوات می‌آورد و می‌گوید اللهم صل علی محمد و آل محمد؛ و کسی که تشهد را خوب نمی‌داند باید آنچه می‌داند بیاورد و سپس یاد بگیرد و سنت این قسمت نشستن به صورت تورک است: بر ورک چپ بنشیند و هر دو پا را بیرون آورد و ظاهر قدم چپ را به زمین و ظاهر قدم راست را بر قسمت داخلی قدم چپ قرار دهد <span class="pg">ص ۱۲۳–۱۲۴</span>.</p><p>نزد اهل شیعه امام صادق (ع) فرمود تشهد در دو رکعت اول بدین نحو است: الحمد لله اشهد ان لا اله الا الله وحده لا شریک له و اشهد ان محمدا عبده و رسوله اللهم صل علی محمد و آل محمد و تقبل شفاعته فی امته و ارفع درجته؛ و ابوبصیر از امام صادق (ع) نقل می‌کند هرگاه بعد از اتمام رکعت دوم نشستی بگو بسم الله و بالله و الحمد لله و خیر الاسماء لله اشهد ان لا اله الا الله وحده لا شریک له و اشهد ان محمدا عبده و رسوله ارسل بالحق بشیرا و نذیرا بین یدی الساعة اشهد انک نعم الرب و ان محمدا نعم الرسول اللهم صل علی محمد و آل محمد و تقبل شفاعته فی امته و ارفع درجته، سپس دو یا سه بار می‌گویی الحمد لله <span class="pg">ص ۱۲۵</span>. </p><p>تشهد نزد مالکی‌ها بهترین تشهد عمر بن خطاب است: التحیات لله الزاکیات لله الطیبات الصلوات لله السلام علیک ایها النبی و رحمة الله و برکاته السلام علینا و علی عباد الله الصالحین اشهد ان لا اله الا الله وحده لا شریک له و اشهد ان محمدا عبده و رسوله؛ و نزد شافعی‌ها بهترین تشهد ابن عباس است: التحیات المبارکات الصلوات الطیبات لله السلام علیک ایها النبی و رحمة الله و برکاته السلام علینا و علی عباد الله الصالحین اشهد ان لا اله الا الله و اشهد ان محمدا عبده و رسوله؛ و فقهای مذاهب در وجوب و استحباب اجزای آن اختلاف دارند <span class="pg">ص ۱۲۷</span>. نووی می‌گوید اصحاب ما اضافه نمودن عنوانی غیر از لفظ تشهد و صلوات در تشهد اول را مکروه می‌دانند و دعا و طولانی کردن آن مکروه است لکن نماز را باطل نمی‌کند و صلوات بر پیامبر (ص) در جلوس آخر فرض است <span class="pg">ص ۱۲۸</span>. مالکی‌ها و شافعی‌ها دعا در جلوس آخر را مندوب و سنت می‌دانند <span class="pg">ص ۱۲۹</span>.</p><p>شیوهٔ نشستن نزد اهل شیعه و سنت در پایان این بخش آمده است: سید احمدالحسن (ع) فرمود سنت در تشهد چنین است که در حین نشستن بر ورک چپ خود بنشینید، یعنی هر دو پای خود را از تحت خود از سمت راست خارج سازد و ظاهر کف پای چپ را روی زمین بگذارد و ظاهر کف پای راست را روی قسمت داخلی کف پای چپ قرار دهد <span class="pg">ص ۱۳۰</span>. احمد بن علی راهب از امیرالمؤمنین (ع) معنی سجدهٔ اول و دوم و رفع پای راست و طرح پای چپ در تشهد را پرسید؛ حضرت فرمود سجدهٔ اول یعنی خدایا مرا از همین خاک آفریدی و سر برداشتن یعنی از همین خاک مرا بیرون آوردی و سجدهٔ دوم یعنی خداوندا مرا به همین خاک بازمی‌گردانی و تأویل رفع پا این است: خداوندا باطل را بمیران و حق را برپا کن <span class="pg">ص ۱۳۱</span>.</p><p>نووی سنت تورک در آخر نماز و افتراش در غیر آن را شرح می‌دهد <span class="pg">ص ۱۳۲</span>. ابوحمید ساعدی شیوهٔ نماز رسول الله (ص) را چنین به یاد دارد که هنگام تکبیر تحریمه دست‌هایش را تا برابر شانه‌هایش بلند می‌کرد و در رکوع زانوها را با کف دست‌هایش محکم می‌گرفت و کمرش را چنان خم می‌کرد که سر و کمرش در راستای هم قرار می‌گرفت و هنگام سجده ساعدهایش نه به زمین فرش می‌شد و نه به بدنش می‌چسبید و انگشتان پاهایش به طرف قبله قرار می‌گرفت و در تشهد اول روی پای چپ می‌نشست و پای راست را نصب می‌کرد و در تشهد آخر پای چپ را مقداری جلو می‌آورد <span class="pg">ص ۱۳۳</span>.</p></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ol><li>رکوع رکن نماز است و خم شدن تا رسیدن دست‌ها به زانو و طمأنینه و ذکر و تکبیر در آن واجب است <span class="pg">ص ۹۹–۱۰۰</span>.</li><li>دو سجده با هم رکن نماز است و سجود بر هفت عضو و بر زمین یا روییدهٔ غیرخوردنی و غیرپوشیدنی واجب است <span class="pg">ص ۱۰۷ و ۱۰۹</span>.</li><li>رسول خدا (ص) بر حصیر و خمره نماز خواند و سجود بر خاک حسین (ع) حجاب‌های هفتگانه را دربر می‌گیرد <span class="pg">ص ۱۱۷ و ۱۲۲</span>.</li><li>تشهد با دو شهادت و صلوات بر محمد و آل محمد واجب است و سنت نشستن آن تورک است <span class="pg">ص ۱۲۳ و ۱۳۰</span>.</li><li>تأویل سجده‌ها آفرینش از خاک و بازگشت به خاک و بیرون آمدن دوباره از آن است <span class="pg">ص ۱۳۱</span>.</li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p><div class="quiz" id="quizBox"><div class="q" data-right="1"><p class="qt">1. ذکر واجب رکوع چیست؟</p><div class="opts"><button type="button" class="opt">سبحان الله فقط</button><button type="button" class="opt">سبحان ربی العظیم و بحمده یا تسبیح کامل</button><button type="button" class="opt">الله اکبر</button><button type="button" class="opt">سمع الله لمن حمده</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">2. سجود بر چه چیزی جایز است؟</p><div class="opts"><button type="button" class="opt">لباس</button><button type="button" class="opt">زمین یا روییدهٔ زمین جز خوردنی و پوشیدنی</button><button type="button" class="opt">عمامه</button><button type="button" class="opt">فرش پشمی</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">3. اعضای سجود چند تاست؟</p><div class="opts"><button type="button" class="opt">پنج</button><button type="button" class="opt">هفت: پیشانی و دو کف و دو زانو و دو انگشت بزرگ پا</button><button type="button" class="opt">نه</button><button type="button" class="opt">سه</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">4. صورت تشهد واجب چیست؟</p><div class="opts"><button type="button" class="opt">التحیات لله فقط</button><button type="button" class="opt">دو شهادت و صلوات بر پیامبر و آل او</button><button type="button" class="opt">سلام فقط</button><button type="button" class="opt">حمد فقط</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">5. تورک در تشهد یعنی چه؟</p><div class="opts"><button type="button" class="opt">نشستن بر ورک چپ و بیرون آوردن هر دو پا از سمت راست</button><button type="button" class="opt">چهارزانو نشستن</button><button type="button" class="opt">نشستن بر پای راست</button><button type="button" class="opt">ایستادن</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۹۹</span><b>رکوع</b><p>خم شدن در نماز به قدر رسیدن دست‌ها به زانوها.</p></div><div class="term"><span class="p">ص ۱۰۰</span><b>طمأنینه</b><p>آرامش و سکون به قدر ادای ذکر واجب در رکوع و سجود.</p></div><div class="term"><span class="p">ص ۱۰۵</span><b>سمع الله لمن حمده</b><p>ذکر برخاستن از رکوع: شنواست خداوند سپاسگویانش را.</p></div><div class="term"><span class="p">ص ۱۱۷</span><b>خمره</b><p>حصیر کوچک که رسول خدا (ص) بر آن نماز خواند.</p></div><div class="term"><span class="p">ص ۱۲۲</span><b>تربت حسین</b><p>خاک کربلا که سجود بر آن حجاب‌های هفتگانه را دربر می‌گیرد.</p></div><div class="term"><span class="p">ص ۱۲۳</span><b>تشهد</b><p>دو شهادت و صلوات بر محمد و آل محمد در جلوس نماز.</p></div><div class="term"><span class="p">ص ۱۳۰</span><b>ورک</b><p>بالاترین قسمت ران که در تورک بر ورک چپ می‌نشینند.</p></div><div class="term"><span class="p">ص ۱۳۲</span><b>افتراش</b><p>نشستن بر کعب پای چپ و نصب پای راست رو به قبله.</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «وضو و نماز یمانیون در ثقلین» نوشتهٔ حسین طاهر، گردآورنده حسین طاهر عبوده، انتشارات انصار امام مهدی (ع)، نوبت انتشار اول، شعبان ۱۴۳۹ق / اردیبهشت ۱۳۹۷ش، ۱۵۲ صفحه؛ صفحات این درس: ۹۹ تا ۱۳۳.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پاورقی‌های مهم کتاب در متن گنجانده شده است.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script>
+<script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>

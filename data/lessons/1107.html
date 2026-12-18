@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>به راستی تأویلش رسید — بخش 4: دلیل معرفت کیست؟ دروازهٔ شهر علم</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">به راستی تأویلش رسید · زکی انصاری</span><h1>به راستی تأویلش رسید — بخش 4: دلیل معرفت کیست؟ دروازهٔ شهر علم</h1><p class="bookline">تدریس کتاب <b>«به راستی تأویلش رسید»</b> نوشتهٔ <b>زکی انصاری</b>، بازخوانی سؤال اول و دوم از جلد اول کتاب متشابهات، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، کد کتاب ۱۶۳، نوبت انتشار اول ۱۴۰۳، کتاب اصلی «قد جاء تأویله» (۱۴۳۳ق/۲۰۱۲م)</p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>دلیل معرفت دروازهٔ شهر علم است و یمانی یا دروازهٔ شهر است یا نخستین واردشونده و اولین مؤمنان به آن، و وصیت رسول خدا (ص) او را مشخص کرده است <span class="pg">ص ۱۰۳–۱۰۵</span>.</b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>1. اوصیا دروازه‌های خداوندند و اگر نبودند خداوند شناخته نمی‌شد <span class="pg">ص ۱۱۱</span></p><p>2. وصیت، دوازده امام و پس از آنان دوازده مهدی را نام برده است <span class="pg">ص ۱۱۲–۱۱۳</span></p><p>3. مستحفظ امام مهدی و کتاب احمد و مهدیون و میزان علی و ائمه‌اند <span class="pg">ص ۱۱۵</span></p></div><div class="meta"><span class="chip">صفحات درس: <b>۱۰۳ تا ۱۲۲</b></span><span class="chip">تعداد بخش‌ها: <b>3</b></span><span class="chip">کتاب: <b>به راستی تأویلش رسید</b></span><span class="chip">نویسنده: <b>زکی انصاری</b></span></div></header><nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">1) شهر علم و دروازهٔ آن</a><a href="#t2">2) وصیت و اوصیا؛ نص تا روز قیامت</a><a href="#t3">3) درک قائم و اولیای او و بیانیهٔ اسرار</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش 1</span><h2 class="sec-title">شهر علم و دروازهٔ آن</h2><span class="pages">ص ۱۰۳–۱۱۰</span></div><p class="lede">ضرورتی که مردم پنهان می‌کنند</p><p>پاسخ سید یمانی ضرورتی را نشان می‌دهد که مردم سخت می‌کوشند پنهان کنند یا از آن روی بگردانند؛ کسی که قبول دارد امام مهدی (ع) تجلی شهر کمالات الهی و تصویر شهر علم است ناگزیر باید به‌دنبال دروازه و راه آن شهر بگردد، چنان‌که رسول خدا (ص) فرمود ای علی من شهر علم هستم و تو دروازهٔ آن هستی و آیا به شهر جز از دروازه‌اش وارد می‌شوند و آیهٔ هلال‌ها می‌گوید به خانه‌ها از درهایشان وارد شوید <span class="pg">ص ۱۰۳</span>. شهر را نمی‌شناسد مگر کسی که جزئی از آن و در آن باشد و مهم‌ترین جزء شهر محل ورود به آن است؛ پاسخ سؤال اول متشابهات تعریف روشن دروازهٔ شهر است <span class="pg">ص ۱۰۴</span>.</p><p>آشکارسازی یمانی دو احتمال دارد و احتمال سومی نیست: یا او مهم‌ترین قسمت شهر یعنی دروازه‌اش است، یا از واردشوندگان به آن است؛ در احتمال دوم نیز باید نخستین واردشونده و نخستین عارف به اسرار شهر باشد، وگرنه کسی که قبل از او بوده برای بیان شایسته‌تر بود؛ پس یمانی اولین واردشوندگان و اولین مؤمنان است و وصیت رسول خدا (ص) می‌گوید وقتی وفات امام فرا رسید آن را به پسرش اولین مهدیون با سه نام عبدالله و احمد و مهدی بسپارد <span class="pg">ص ۱۰۵</span>.</p><p>بر امامت او جز کسی که خداوند قلبش را برای ایمان آزموده پایدار نمی‌ماند و شیعیان در غیبت از نور او بهره‌مند می‌شوند مانند بهره‌مندی از خورشید پوشیده با ابرها و این از اسرار پنهان خدا و علم مخزون اوست؛ حدیث آل‌محمد سخت و دشوار و سنگین و عمیق است و جز فرشتهٔ مقرب یا پیامبر مرسل یا بندهٔ مؤمن آزموده‌قلب آن را تحمل نمی‌کند <span class="pg">ص ۱۰۶</span>. حجت یمانی قرآن خواهد بود و قرآن گفتهٔ او «از خدا دربارهٔ من بپرسید» را تصدیق می‌کند و می‌گوید کافی است خدا میان من و شما شاهد باشد و کسی که علم کتاب نزد اوست و قرآن به آنچه استوارتر است هدایت می‌کند <span class="pg">ص ۱۰۷</span>.</p><p>امیرالمؤمنین (ع) دربارهٔ جنبنده‌ای که در آخرالزمان با مردم سخن می‌گوید فرمود جنبنده‌ای است که غذا می‌خورد و در بازارها می‌گردد و با زنان ازدواج می‌کند و او کسی است که خداوند درباره‌اش فرموده و شاهدی از او پیروی‌اش می‌کند <span class="pg">ص ۱۰۸</span>. یمانی و حجتش را جز خودشان نمی‌شناسند، زیرا هر دو اولین مؤمنان و دروازهٔ شهر الهی در زمان خود و اولین واردشوندگان به آن شهرند؛ رسول خدا (ص) در نزدیک‌شدن مرگش علی (ع) را وصی و جانشین خود بر خانواده و امتش خواند و راز هزار درب علم را به او نجوا کرد که هر درب هزار درب دیگر می‌گشاید و این امروز زبان حال یمانی، وصی و فرستادهٔ امام مهدی و اولین مؤمنان به اوست <span class="pg">ص ۱۰۹</span>.</p><p>گویندهٔ سخن دربارهٔ معرفت و قانونش حتماً باید دلیل آن باشد، وگرنه چگونه کسی که دلیل آن نیست درباره‌اش سخن بگوید و در گفتارش اختلاف و تناقض دیده نشود؛ اگر قرآن از نزد غیر خدا بود در آن اختلاف بسیار می‌یافتند <span class="pg">ص ۱۱۰</span>.</p></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش 2</span><h2 class="sec-title">وصیت و اوصیا؛ نص تا روز قیامت</h2><span class="pages">ص ۱۱۱–۱۱۵</span></div><p class="lede">مستحفظ و کتاب و میزان</p><p>خداوند بابی سخن‌گو قرار داد و هرکس او را شناخت خدا را شناخته و هرکس او را انکار کرد خدا را انکار کرده و این شخص رسول خدا و ما هستیم؛ امام صادق (ع) فرمود اوصیا دروازه‌های خداوندند که از آن‌ها وارد می‌شوند و اگر نبودند خداوند شناخته نمی‌شد و خداوند به‌وسیلهٔ آنان بر خلقش حجت آورده است. هرکس دربارهٔ متشابهات سخن می‌گوید و ادعای فهم و محکم‌کردن آن را دارد باید ثابت کند از اوصیای رسول خداست و به او نص شده باشد و نص کامل اوصیا تا روز قیامت جز وصیت رسول خدا (ص) در شب وفاتش نیست <span class="pg">ص ۱۱۱</span>.</p><p>وصیت می‌گوید پس از من دوازده امام و بعد از آنان دوازده مهدی خواهند بود و علی اولین دوازده امام است و وصایت از امامی به امام دیگر تا محمد مستحفظ از آل‌محمد (ع) می‌رسد و سپس به فرزندش اولین مقربین با سه نام عبدالله و احمد و مهدی، اولین مؤمنان، سپرده می‌شود؛ توصیف امام مهدی به مستحفظ سری از اسرار غیبت و انتظار را آشکار می‌کند <span class="pg">ص ۱۱۲–۱۱۳</span>. موسی به یوشع و یوشع به فرزند هارون وصیت کرد نه فرزند خودش، زیرا اختیار با خداوند است و او هرچه بخواهد از هرکس بخواهد برمی‌گزیند و جبرئیل به محمد (ص) گفت اسم اکبر و میراث علم و آثار نبوت را به علی بسپار، زیرا زمین را بدون عالمی که به‌وسیلهٔ او اطاعت شوم رها نمی‌کنم <span class="pg">ص ۱۱۴–۱۱۵</span>.</p><p>مستحفظ اسم اکبر امام مهدی محمد بن حسن (ع) است و کتاب احمد و مهدیون و عهد خلافت است و میزان علی و ائمه و عهد ولایت است؛ پس احمد همان کتاب و کاف و اسم اکبر و میراث علم و آثار نبوت است و آیهٔ الم، ذلک الکتاب لا ریب فیه هدی للمتقین همین را نشان می‌دهد <span class="pg">ص ۱۱۵</span>.</p><blockquote>«اوصیا همان دروازه‌های خداوند عزوجل هستند که از آن‌ها وارد می‌شوند؛ و اگر آن‌ها نبودند خداوند عزوجل شناخته نمی‌شد»<span class="src">روایت امام صادق (ع) <span class="pg">ص ۱۱۱</span></span></blockquote></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش 3</span><h2 class="sec-title">درک قائم و اولیای او و بیانیهٔ اسرار</h2><span class="pages">ص ۱۱۶–۱۲۲</span></div><p class="lede">غیب و اولین مؤمنان</p><p>امتحان مردم در دعوت رسول خدا (ص) در خود محمد نبود، بلکه در اولین مؤمنان و وصی او علی (ع) بود؛ «خوشا به حال کسی که قائم اهل‌بیت مرا درک کند» یعنی قائم ظاهر می‌شود و مردم را به خودش دعوت می‌کند تا فرصت درک او را پیدا کنند، زیرا غایب را نمی‌توان درک کرد و امام مهدی محمد بن حسن یکی از مصادیق غیب است، پس شخص درک‌شونده غیر از او و همان وصی و اولین مؤمنان به امامت اوست <span class="pg">ص ۱۱۶</span>. قائم سنتی از موسی (ع) و خوف دارد، اما امام مهدی نمازش را به قنوتش متصل می‌کند تا مصداق غیب شد و چشم‌ها او را درک نمی‌کنند ولی او چشم‌ها را درک می‌کند <span class="pg">ص ۱۱۷</span>.</p><p>دوستان قائم امروز کسانی‌اند که روایت‌های آل‌محمد (ع) را تصدیق می‌کنند و به حاکمیت خدا دعوت می‌کنند و دشمنانش کسانی‌اند که به حاکمیت خداوند و تنصیبش ایمان ندارند و روایت‌های اهل‌بیت را محو می‌کنند و به حاکمیت مردم و دموکراسی آمریکا، پرچم شیطان، دعوت می‌کنند؛ اولیای قائم به پیامبری ملحق نشده‌اند و حجت از آنان مخفی بوده و به سیاهی روی سفیدی و وصیت رسول خدا (ص) ایمان می‌آورند <span class="pg">ص ۱۱۷–۱۱۸</span>.</p><p>بیانیهٔ «اسرار امام مهدی شمارهٔ ۱» با آیهٔ رؤیای یوسف و الم ذلک الکتاب آغاز می‌شود و می‌گوید غیب امام مهدی محمد بن حسن است همان‌طور که آل‌محمد تفسیر کرده‌اند <span class="pg">ص ۱۱۹–۱۲۰</span>. علم مکنون را جز پاکان لمس نمی‌کنند و کتاب واحدی است که تجزیه نمی‌شود تا به واحد دلالت کند و راه‌های سلام همه در صراط مستقیم به هم می‌رسند و ریسمان‌ها همه به ریسمان استوار خدا مرتبط‌اند که به غیب مرتبط است؛ اگر انسان از آن‌ها برای رسیدن به ریسمان استوار استفاده نکند از آن قطع و به قعر جهنم انداخته می‌شود <span class="pg">ص ۱۲۱</span>. این بیانیه به تاریخ هشتم آذر ۱۳۸۲ آمده است <span class="pg">ص ۱۲۲</span>.</p><p>کتاب در این بخش بر پیوند وصیت و دروازه تأکید می‌کند: اوصیا دروازه‌های خداوندند که از آن‌ها وارد می‌شوند و اگر آنان نبودند خداوند شناخته نمی‌شد و خداوند به‌وسیلهٔ آنان بر خلقش حجت آورده است <span class="pg">ص ۱۱۱</span>؛ پس شناخت دلیل معرفت از راه نص و وصیت و دروازهٔ شهر علم به دست می‌آید و قائم و اولیای او در غیبت و پیش از قیام نیز موضوع اقتدا و دوستی و دشمنی مؤمنان‌اند <span class="pg">ص ۱۱۶–۱۱۷</span>.</p></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ol><li>دلیل معرفت دروازهٔ شهر علم است <span class="pg">ص ۱۰۳–۱۰۴</span>.</li><li>یمانی اولین واردشونده و اولین مؤمنان است <span class="pg">ص ۱۰۵</span>.</li><li>اوصیا دروازه‌های خداوندند و نص آنان وصیت است <span class="pg">ص ۱۱۱</span>.</li><li>مستحفظ مهدی و کتاب احمد و میزان علی و ائمه‌اند <span class="pg">ص ۱۱۵</span>.</li><li>قائم درک‌شونده وصی امام مهدی و اولین مؤمنان به اوست <span class="pg">ص ۱۱۶</span>.</li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p><div class="quiz" id="quizBox"><div class="q" data-right="0"><p class="qt">1. دو احتمال دربارهٔ یمانی چیست؟</p><div class="opts"><button type="button" class="opt">دروازهٔ شهر یا نخستین واردشونده به آن</button><button type="button" class="opt">فیلسوف یا حاکم</button><button type="button" class="opt">قاری یا مترجم لفظی</button><button type="button" class="opt">غایب یا حاضر</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">2. نص کامل اوصیا تا قیامت چیست؟</p><div class="opts"><button type="button" class="opt">وصیت رسول خدا (ص) در شب وفاتش</button><button type="button" class="opt">قانون بشری</button><button type="button" class="opt">رأی مردم</button><button type="button" class="opt">شعر جاهلی</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">3. مستحفظ کیست؟</p><div class="opts"><button type="button" class="opt">امام مهدی محمد بن حسن (ع)</button><button type="button" class="opt">احمد (ع)</button><button type="button" class="opt">علی (ع)</button><button type="button" class="opt">یوشع</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">4. کتاب در این تفسیر کیست؟</p><div class="opts"><button type="button" class="opt">احمد و مهدیون</button><button type="button" class="opt">قانون اساسی</button><button type="button" class="opt">دیوان شعر</button><button type="button" class="opt">کتاب لغت</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">5. چرا قائم درک‌شونده غیر از امام مهدی غایب است؟</p><div class="opts"><button type="button" class="opt">چون غایب را نمی‌توان درک کرد و درک یعنی ظهور و دعوت</button><button type="button" class="opt">چون مهدی خواب است</button><button type="button" class="opt">چون مردم نمی‌خواهند</button><button type="button" class="opt">چون شهر بسته است</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۱۰۳</span><b>شهر علم</b><p>محمد (ص) و در زمان تأویل امام مهدی (ع)، تجلی کمالات الهی.</p></div><div class="term"><span class="p">ص ۱۰۳</span><b>دروازهٔ شهر</b><p>علی (ع) در تنزیل و یمانی در تأویل، راه ورود به شهر علم.</p></div><div class="term"><span class="p">ص ۱۰۵</span><b>اولین مؤمنان</b><p>علی (ع) نسبت به محمد و احمد نسبت به مهدی (ع).</p></div><div class="term"><span class="p">ص ۱۱۵</span><b>مستحفظ</b><p>امام مهدی محمد بن حسن (ع)، نگه‌دارندهٔ اسم اکبر.</p></div><div class="term"><span class="p">ص ۱۱۵</span><b>اسم اکبر</b><p>میراث علم و آثار نبوت که به علی و سپس اوصیا سپرده شد.</p></div><div class="term"><span class="p">ص ۱۱۵</span><b>میزان</b><p>علی و ائمه (ع)، عهد ولایت.</p></div><div class="term"><span class="p">ص ۱۰۸</span><b>دابةالارض</b><p>جنبنده‌ای که غذا می‌خورد و در بازارها می‌گردد و شاهد پیرو اوست.</p></div><div class="term"><span class="p">ص ۱۲۱</span><b>علم مکنون</b><p>علمی که جز پاکان آن را لمس نمی‌کنند.</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «به راستی تأویلش رسید» نوشتهٔ زکی انصاری، بازخوانی سؤال اول و دوم از جلد اول کتاب متشابهات، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، کد کتاب ۱۶۳، نوبت انتشار اول ۱۴۰۳، کتاب اصلی «قد جاء تأویله» (۱۴۳۳ق/۲۰۱۲م)، ۱۵۰ صفحه؛ صفحات این درس: ۱۰۳ تا ۱۲۲.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پاورقی‌های مهم کتاب در متن گنجانده شده است.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script>
+<script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>

@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>از زبانِ قراردادی تا زبانِ گویا به حق — بخش 4: قانون زبانی، کشمکش هو و انا و زبان معصوم</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">از زبانِ قراردادی تا زبانِ گویا به حق · زکی انصاری</span><h1>از زبانِ قراردادی تا زبانِ گویا به حق — بخش 4: قانون زبانی، کشمکش هو و انا و زبان معصوم</h1><p class="bookline">تدریس کتاب <b>«از زبانِ قراردادی تا زبانِ گویا به حق»</b> نوشتهٔ <b>زکی انصاری</b>، مطالعه‌ای در تحول درک زبانی، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، کد کتاب ۱۷۹، نوبت انتشار اول ۱۴۰۰، کتاب اصلی «من لسان الاعتباط إلى اللسان الناطق بالحق» (۱۴۳۴ق/۲۰۱۳م)</p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>لفظ فقط قسمتی از معناست و با بستن پنجره‌های توهم فعالیت «انا» متوقف و «هو» در نفس مستقر می‌شود و زبان معصوم میزان سنجش زبان گفتاری است <span class="pg">ص ۱۱۴ و ۱۱۷ و ۱۱۹</span>.</b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>1. تغییر مادی تکامل نیست و ارتباط عرضی مراحل است <span class="pg">ص ۱۰۴</span></p><p>2. وصیت نوشتهٔ ضمانت‌کننده از گمراهی و صاحبش تنها مدعی آن است <span class="pg">ص ۱۰۹</span></p><p>3. پندار بی‌نیازی قرآن از سخن‌گو همان «کتاب خدا ما را کافی است» است <span class="pg">ص ۱۲۶</span></p></div><div class="meta"><span class="chip">صفحات درس: <b>۱۰۱ تا ۱۲۹</b></span><span class="chip">تعداد بخش‌ها: <b>3</b></span><span class="chip">کتاب: <b>از زبانِ قراردادی تا زبانِ گویا به حق</b></span><span class="chip">نویسنده: <b>زکی انصاری</b></span></div></header><nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">1) توضیحی برای قانون زبانی</a><a href="#t2">2) کشمکش میان دو قطب کلمه: او ـ من</a><a href="#t3">3) زبان معصوم، میزان و ترازوی زبان است</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش 1</span><h2 class="sec-title">توضیحی برای قانون زبانی</h2><span class="pages">ص ۱۰۱–۱۱۰</span></div><p class="lede">تکامل عمودی و تغییر عرضی</p><p>فکر بشری به قانونی که بر زبان و استعداد متمایزکنندهٔ انسان از دیگر مخلوقات حکم می‌راند دست نیافته است؛ نظریات پیدایش زبان از نقطه‌ای در نقشهٔ تاریخ شروع و به پایانی گشوده ختم می‌شوند و همه ادعا می‌کنند به لیلی وصل‌اند و بحث به بیهودگی کشیده، زیرا فاقد قانون حاکم بر مسیر تاریخی و تکامل و نقاط عطف آن است <span class="pg">ص ۱۰۱</span>. زبان گفتاری سیستمی از نمادهاست که به قسمتی از معنا اشاره می‌کند و مردم آن قسمت را یا از جهان توهمی و عوالم پایینی یا از ملکوت و حقایق اشیا می‌گیرند و عالم متشابهات رخدادهایی دارد که یا رخ نمی‌دهد یا بر وجه‌های متعدد رخ می‌دهد و معصوم آن را برای مردم تبیین می‌کند؛ با بیان یمانی قانون زبانی روشن استعدادی به دست می‌آید که خداوند بر اساس نظام کیهانی در انسان قرار داده است <span class="pg">ص ۱۰۲</span>.</p><p>غایب‌کردن قانون باعث می‌شود لفظ به معنایی از عالم ظلمت اشاره کند و معنای حاصل غیرحقیقی و بی‌ارزش شود؛ آشکارشدن قانون زبان‌شناسی تاریخ سیستم زبانی و تغییراتش را روشن و پژوهشگران را از دایرهٔ خالی اعتباط خارج می‌کند و ناتوانی قصدیت را محکم می‌سازد. اعتباط در کشف قوانین به تجربه و آزمون مادی تکیه دارد و در تلفظ حیران می‌ماند، زیرا لفظ تنها دادهٔ مادی سیستم است و رویکرد تجربی فقط تفسیرهای فیزیکی تولید صدا و مخارج آن را می‌دهد <span class="pg">ص ۱۰۳</span>.</p><p>دیدگاه قراردادی تغییرات مادی زندگی را تکامل نامیده، حال آن‌که تغییر پاسخ به واقعیت نفسانی و ارتباط عرضی میان مراحل است و هیچ ارتباط واقعی میان مرحلهٔ «س» با قبل و بعدش جز نزدیکی و همسایگی نیست و امتداد عرضی تحول نامیده می‌شود نه تکامل <span class="pg">ص ۱۰۴</span>. حجم شگفت‌انگیز داده‌ها پشته‌ای کوه‌مانند بدون ارتباط حقیقی است و تمدن بشری برای رهایی تخصصی‌کردن و تقسیم به اجزا و اجزای اجزا را ابداع کرد تا هیچ جمع‌کنندهٔ حقیقی برای ترکیب‌های زندگی نماند و ترکیب پنداشته‌شده حجمی از داده‌ها با ارتباطات فرضی وهم و خیال شد <span class="pg">ص ۱۰۵</span>.</p><p>بشریت سرگردان برای مقابله با تخریب، خودش از میان خود راهنمایی منصوب کرد و عقل‌ها چگونه راضی می‌شوند راهنمایی داشته باشند که خودش در سرگردانی با آنان شریک است؟ خداوند رحمتش را برای پرهیزگاران و زکات‌دهندگان و مؤمنان به آیاتش می‌نویسد <span class="pg">ص ۱۰۶</span>. حکم و تدبیر از آن کلمهٔ اوست نه انا و انبیا و اوصیا این حقیقت را با خون‌های پاک روشن کردند تا وعدهٔ دولت عدل و راستی و رحمت محقق شود و رسولان بشارتگر و هشداردهنده آمدند تا مردم پس از آنان حجتی بر خدا نداشته باشند <span class="pg">ص ۱۰۷</span>.</p><p>نظام کیهانی ظاهر و آشکار است و جز منکر یا نادان آن را انکار نمی‌کند و با برپایی سیستم نفوذناپذیر وجود حکمت و قانون حاکم از ابتدای آفرینش لازم می‌گردد و گفتن این‌که خداوند نظام را بر پا کرد و امرش را به خلق واگذاشت نقض عزتمندی و حکمت است <span class="pg">ص ۱۰۸</span>. وصیت نوشتهٔ ضمانت‌کننده از گمراهی است و جز صاحبش آن را ادعا نمی‌کند و احتمال ادعای غیرصاحب انگشت اتهام به اعتبار رسول خداست؛ این مرد همان ایمان است با خبری از علم غیب که دیگری نمی‌تواند همانندش بیاورد یا رد کند و امام امت و اهل زمانش با دعوت به حاکمیت خدا و پرچم البیعة لله است، حتی اگر با همهٔ بشریت رویارو شود <span class="pg">ص ۱۰۹</span>.</p><p>اقامهٔ حجت با دادن فرصت انتخاب بدون زور است و انتخاب نتیجهٔ شناخته‌شده‌اش را دارد و عذری برای انتخاب اشتباه نیست؛ راز آخرین‌بودن دولت دین این است که پس از آشکارشدن شکست جامعهٔ بشری در برپایی حکومتی منطبق بر نظام بنا می‌شود <span class="pg">ص ۱۱۰</span>.</p></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش 2</span><h2 class="sec-title">کشمکش میان دو قطب کلمه: او ـ من</h2><span class="pages">ص ۱۱۱–۱۱۸</span></div><p class="lede">بستن پنجره‌های توهم</p><p>دعوت یمانی کلیدهایی برای تفکر بخشیده تا قفل دروازه‌هایی را بگشاید که فکر بشری فقط تصورات ساختهٔ دروازه‌های بسته را درباره‌شان می‌شناخت و با گشوده‌شدن آرام دروازه‌ها معنای سخن عیسی روشن شد که در ابتدا کلمه بود و کلمه نزد خدا بود و کلمه خدا بود <span class="pg">ص ۱۱۱</span>. ما از دانش هو فقط لفظ هاء و واو را داریم و لفظ فقط به گوشه‌ای از معنا و متعلق آن اشاره می‌کند؛ متعلق یا از عالم توهم و دانش ماده، عدم با قابلیت وجود، و غیرحقیقی است یا از ملکوت و تصویرهای متضادی که برخی رخ می‌دهند و برخی رخ نمی‌دهند و تصویرهای رخ‌داده با همهٔ جزئیات همان معنا هستند <span class="pg">ص ۱۱۲</span>.</p><p>لفظ ظرف پذیرنده از ملکوت است و قسمتی از صورت نشان‌دهندهٔ صورت در آن قرار می‌گیرد یا ظرف پذیرش از توهم و جهان‌های پایینی است و خیال شبیه صورت ولی نه مشابه و نشان‌دهندهٔ آن در آن می‌نشیند؛ جداسازی دو حالت برای عموم دشوار یا ناممکن است مگر با توسل به کسانی که نگاهشان فقط به ملکوت است و صورت‌ها را با جزئیات شناخته‌اند و توسل یعنی یادگیری و برگرفتن و عمل بر اساس آن <span class="pg">ص ۱۱۳</span>. علی (ع) نگاهش فقط به عالم قدسی بود و دنیا را سه‌طلاقه کرد و مردم باید پنجره‌های دریافت توهم از جهان‌های تاریک زیرین را ببندند و قفل محکم بزنند، زیرا کوچک‌ترین پنجره دانش را غیرحقیقی و ساخته‌های بر آن را غیرحقیقی می‌کند؛ لفظ فقط قسمتی از معناست <span class="pg">ص ۱۱۴</span>.</p><p>معصومین از حد تمییز سفر بستن پنجره‌های تاریکی را با بیشترین اخلاص و به‌صورت ارادی آغاز کردند، درحالی‌که عموم مردم آن را از سن تکلیف شروع می‌کنند و فرصت معرفت را تباه می‌سازند و معرفت تزئینی به هیجان و حیرت وابسته است <span class="pg">ص ۱۱۵</span>. مراحل بستن پنجره‌ها شناخت و کیفیت و اقدام کامل است تا پنجره‌های ملکوت برای دریافت فعال شود و انسان هنگام استوارشدن پنجره‌های ده‌گانهٔ هر دو عالم ملک و ملکوت را دارد <span class="pg">ص ۱۱۶</span>.</p><p>هرکس خود را با تمام وجود به خدا تسلیم کند و نیکوکار باشد مزدش نزد پروردگار است و بیم و اندوهی بر آنان نیست؛ با بستن پنجره‌های پلیدی فعالیت «من: انا» در نفس متوقف و مجال دریافت از پنجره‌های تقوا و ظرف پاک‌شدن برای استقرار «او: هو» فراهم و عملکرد هو برای محکم‌کردن ارتباط نفس با عالم اخروی شدید می‌شود؛ استقرار ارتباط دائم با حقیقت و کنه است و بنده را عارف به حقیقت خودش و مصداق هرکس خودش را شناخت پروردگارش را شناخته است می‌کند <span class="pg">ص ۱۱۷</span>.</p><blockquote>«هیهات! [ای دنیا] دیگری را بفریب که من به تو هیچ نیازی ندارم. تو را سه طلاقه کردم؛ به‌طوری که هیچ باز‌گشتی در آن نباشد.»<span class="src">سخن امیرالمؤمنین (ع) <span class="pg">ص ۱۱۴</span></span></blockquote></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش 3</span><h2 class="sec-title">زبان معصوم، میزان و ترازوی زبان است</h2><span class="pages">ص ۱۱۹–۱۲۹</span></div><p class="lede">خلاصه و وصیت</p><p>زبان فرد منصوب از طرف خدا میزان سنجش زبان گفتاری است، زیرا منصوب به حقایق اشیا می‌نگرد و کارکرد زبان گفتاری بیان معانی و حقایق اشیاست و بیان و امتحان اول همین بود؛ خداوند همهٔ نام‌ها را به آدم آموخت و بر فرشتگان عرضه کرد و فرمود اگر راست می‌گویید از اسامی این‌ها به من خبر دهید و این امتحان ترازوی روشن‌شدن حقایق اشیا و بدون آن تباهی حقایق و شیوع سخن بر اساس هواوهوس است <span class="pg">ص ۱۱۹</span>. زبان گنگ و نامفهوم در جهت مخالف زبان عربی قرآن است و زبان ناطق زمان تنزیل زبان محمد (ص) بود که به حقایق اشیای عوالم زیر نظر خداوند می‌نگرد و توصیف درست و حقیقی آن را به این عالم ارائه می‌دهد؛ عالم دنیوی منقطع از معرفت است و اگر خلیفهٔ منصوب واسطهٔ اتصال به عوالم بالاتر نبود منقطع و هدف وجودش مختل می‌شد <span class="pg">ص ۱۲۰</span>.</p><p>لفظ فقط اشاره‌ای دلالت‌کننده به زبان حمل‌کنندهٔ معناست و حمل‌کنندهٔ معنا زبان است نه لفظ و لفظ از دلالت برای زبان ناطق فراتر نمی‌رود؛ از زبان گفتاری خواسته شده معرفی‌کنندهٔ معانی اشیا باشد تا عارف از طریق معانی به حقایق نگاه کند و ارتقا یابد و همه جز با رجوع به زبان حمل‌کنندهٔ معنا ممکن نیست <span class="pg">ص ۱۲۱</span>. زبان گنگ مردم را از هدف شناخت دور و در آتش جهنم نادانی غرق می‌کند، همان جهنمی که باید از آن گریخت و به بهشت دانش و معرفت شتافت؛ عاقلانه نیست آفریده خودش را به آتش بسپارد و بهشتی را که برایش آفریده شده و هدف خلقت و رضایت آفریننده است رها کند <span class="pg">ص ۱۲۲</span>.</p><p>خلاصه می‌گوید اعتباط فهم زبانی را در ایجاد پیوند دال و مدلول می‌دید و چون راهی نیافت واسطه را به منطقهٔ خالی از ادراک حواله کرد که فقط فهم انفرادی گوینده آن را پر می‌کند و نتایج عرضی کمی بر اساس جهل مرتب شد و دستاورد کیفی نیامد و فهم زبانی در پیشرفت درجا زد و تولیدات فراوان فقط با پیوند ظنی قراردادی نظم یافت <span class="pg">ص ۱۲۳</span>. این رویکرد درک زبانی را ابتر و در دایرهٔ کثرت کمی عرضی محبوس و دایرهٔ تولیدات نوعی تکاملی را نابود می‌کند؛ نیلی در سیاست انتقادی موفق شد و عقیم‌بودن گفتار زبانی دوران اعتباط را هویدا ساخت، ولی در همان تنگنا گرفتار شد، زیرا قانون درک زبانی را وابسته به ارزش‌ها و کمیت‌های فیزیکی نمادها دانست و از انرژی‌های فیزیکی آن‌ها غافل ماند <span class="pg">ص ۱۲۴</span>.</p><p>نیلی اولین توجه‌کننده به ارزش‌های فیزیکی صداها نبود، اما در تصور سیستم هم‌بستگی و ترکیب و تألیف از آن‌ها پا را فراتر گذاشت و نمادهای آوایی عامل تعیین قصد و نیت عبارت شدند و قصدی‌بودن درون خودشان نهفته شد؛ اما چه‌کسی می‌تواند قصدی‌بودن را از دل نمادها استنباط کند و آیا نمادها با معادله‌های مشخص قصد خود را اعلام می‌کنند؟ او پنداشت سیستم خصوصیت ذاتی نمادهاست و قصدیت هر متن درون خودش نهفته و خودش آن را روشن می‌کند <span class="pg">ص ۱۲۵</span>.</p><p>پندار نهفته‌بودن قصدی‌بودن قرآن در نمادها یعنی بی‌نیازی قرآن از سخن‌گویش و بی‌اعتباری وصیت دو چیز گران‌بها، کتاب خدا و اهل‌بیت، که هرگز جدا نمی‌شوند تا در حوض بر پیامبر وارد شوند؛ این همان اشارهٔ گویندهٔ مصیبت پنجشنبه است که کتاب خدا ما را کافی است، حال آن‌که کتاب مجموعهٔ کدشده و نمادین است و مردم در آن اختلاف کردند <span class="pg">ص ۱۲۶</span>. خداوند ذکر را فرود آورد تا پیامبر آنچه را به‌سوی مردم نازل شده توضیح دهد و امید که بیندیشند و فرمود ای رسول آنچه از پروردگارت نازل شده ابلاغ کن که اگر نکنی پیام او را نرسانده‌ای؛ وصیت شب وفات، وصیت اجمالی تمسک به اهل‌بیت را با متنی تفصیلی توضیح می‌دهد <span class="pg">ص ۱۲۷</span>.</p><p>وصیت می‌گوید پس از من دوازده امام و بعد از آنان دوازده مهدی خواهند بود و علی اولین دوازده امام و در آسمان علی مرتضی و امیر مؤمنان و صدیق اکبر و فاروق اعظم و مأمون و مهدی نامیده شده است <span class="pg">ص ۱۲۸</span> و وصایت از امامی به امام دیگر تا محمد نگهداشته‌شده از آل‌محمد و سپس فرزندش اولین مقربین با سه نام عبدالله و احمد و مهدی، اولین مؤمنان، می‌رسد و کتاب با الحمد لله وحده وحده وحده پایان می‌یابد <span class="pg">ص ۱۲۹</span>.</p><blockquote>«من در میان شما دو چیز گرانب‌ها باقی می‌گذارم و تا زمانی که به آن‌ها تمسک جویید، هرگز بعد از من گمراه نمی‌شوید: کتاب خدا و خاندانم اهل‌بیتم؛ و این دو هرگز از یکدیگر جدا نمی‌شوند تا آن‌که در حوض بر من وارد شوند.»<span class="src">وصیت رسول خدا (ص) <span class="pg">ص ۱۲۶</span></span></blockquote></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ol><li>لفظ قسمتی از معناست و ظرف دریافت از ملکوت یا توهم است <span class="pg">ص ۱۱۲–۱۱۴</span>.</li><li>بستن پنجره‌های توهم انا را متوقف و هو را مستقر می‌کند <span class="pg">ص ۱۱۷</span>.</li><li>زبان معصوم میزان سنجش زبان گفتاری است <span class="pg">ص ۱۱۹</span>.</li><li>حمل‌کنندهٔ معنا زبان است نه لفظ <span class="pg">ص ۱۲۱</span>.</li><li>بی‌نیازی متن از سخن‌گو همان کتاب خدا ما را کافی است است <span class="pg">ص ۱۲۶</span>.</li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p><div class="quiz" id="quizBox"><div class="q" data-right="1"><p class="qt">1. تغییر مادی چیست؟</p><div class="opts"><button type="button" class="opt">تکامل عمودی</button><button type="button" class="opt">ارتباط عرضی مراحل، نه تکامل</button><button type="button" class="opt">معرفت</button><button type="button" class="opt">حکمت</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">2. لفظ چیست؟</p><div class="opts"><button type="button" class="opt">همهٔ معنا</button><button type="button" class="opt">فقط قسمتی از معنا و ظرف دریافت</button><button type="button" class="opt">حقیقت کامل</button><button type="button" class="opt">قانون نحو</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">3. با بستن پنجره‌های پلیدی چه می‌شود؟</p><div class="opts"><button type="button" class="opt">انا فعال‌تر می‌شود</button><button type="button" class="opt">فعالیت انا متوقف و هو مستقر می‌شود</button><button type="button" class="opt">لفظ نابود می‌شود</button><button type="button" class="opt">متن صامت می‌شود</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">4. میزان زبان گفتاری چیست؟</p><div class="opts"><button type="button" class="opt">زبان معصوم منصوب از طرف خدا</button><button type="button" class="opt">فرهنگ لغت</button><button type="button" class="opt">نحو</button><button type="button" class="opt">رأی مردم</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">5. پندار قصدیت نهفته در نمادها به چه می‌انجامد؟</p><div class="opts"><button type="button" class="opt">بی‌نیازی قرآن از سخن‌گو و کتاب خدا ما را کافی است</button><button type="button" class="opt">شناخت گوینده</button><button type="button" class="opt">عمل به وصیت</button><button type="button" class="opt">تکامل کیفی</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۱۰۱</span><b>قانون زبانی</b><p>قانون حاکم بر استعداد زبان بر اساس نظام کیهانی.</p></div><div class="term"><span class="p">ص ۱۰۴</span><b>تکامل</b><p>حرکت عمودی کیفی به‌سوی حکمت، نه تغییر عرضی.</p></div><div class="term"><span class="p">ص ۱۱۷</span><b>انا</b><p>من و خودخواهی نفس که با بستن پنجره‌های توهم متوقف می‌شود.</p></div><div class="term"><span class="p">ص ۱۱۷</span><b>هو</b><p>او و حقیقت مستقرشونده در نفس پاک.</p></div><div class="term"><span class="p">ص ۱۱۷</span><b>استقرار</b><p>ارتباط دائم و مستمر با حقیقت و کنه.</p></div><div class="term"><span class="p">ص ۱۱۹</span><b>زبان معصوم</b><p>زبان منصوب نگران به حقایق اشیا و میزان زبان گفتاری.</p></div><div class="term"><span class="p">ص ۱۲۱</span><b>حمل‌کنندهٔ معنا</b><p>زبان ناطق، نه لفظ اشاره‌کننده به آن.</p></div><div class="term"><span class="p">ص ۱۲۶</span><b>دو چیز گران‌بها</b><p>کتاب خدا و اهل‌بیت که هرگز جدا نمی‌شوند.</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «از زبانِ قراردادی تا زبانِ گویا به حق» نوشتهٔ زکی انصاری، مطالعه‌ای در تحول درک زبانی، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، کد کتاب ۱۷۹، نوبت انتشار اول ۱۴۰۰، کتاب اصلی «من لسان الاعتباط إلى اللسان الناطق بالحق» (۱۴۳۴ق/۲۰۱۳م)، ۱۲۹ صفحه؛ صفحات این درس: ۱۰۱ تا ۱۲۹.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پاورقی‌های مهم کتاب در متن گنجانده شده است.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script>
+<script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>
