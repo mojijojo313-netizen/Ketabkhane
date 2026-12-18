@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>جهاد درب بهشت است — بخش ۷: جهاد همراه با حق</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{overflow-wrap:anywhere;margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero">
+<span class="kicker">جهاد درب بهشت است · سید احمدالحسن</span>
+<h1>جهاد درب بهشت است — بخش ۷: جهاد همراه با حق</h1>
+<p class="bookline">تدریس کتاب <b>«جهاد درب بهشت است»</b> نوشتهٔ <b>سید احمدالحسن</b>، وصی و فرستادهٔ امام مهدی (ع) — ترجمهٔ فارسی کتاب «الجهاد باب الجنة» (اصل: ۱۴۳۱ق)، گروه مترجمان انتشارات انصار امام مهدی (ع)، شمارهٔ ۵۱، چاپ دوم ۱۳۹۵، ویرایش ترجمهٔ سوم</p>
+<div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>از آنچه گذشت روشن می‌شود که جهاد همراه با خلیفه و جانشین خدا در زمینش و به دستور او، حق است و هر چیز دیگری غیر از آن، بیهوده و باطل است.</b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>۱. <b>کلمهٔ برتر الله:</b> خلیفه و جانشین خداوند در زمینش، همان کلمهٔ الله است که هر کس به آن اعتراف کند، موحّد و هر کس انکارش کند، مشرک است <span class="pg">ص ۷۳</span>.</p><p>۲. <b>سه راه شناخت:</b> نص و وصیت، علم و حکمت، و برافراشتن پرچم بیعت برای خدا <span class="pg">ص ۷۴–۷۶</span>.</p><p>۳. <b>ایمان به غیب:</b> معجزهٔ مادی با مقداری شبهه و پوشیدگی می‌آید؛ خداوند به ایمان مادی رضایت نمی‌دهد، بلکه ایمان باید مبتنی بر غیب باشد <span class="pg">ص ۸۰</span>.</p></div>
+<div class="meta"><span class="chip">صفحات درس: <b>۷۱ تا ۸۵</b></span><span class="chip">تعداد بخش‌ها: <b>۴</b></span><span class="chip">کتاب: <b>جهاد درب بهشت است</b></span><span class="chip">نویسنده: <b>سید احمدالحسن</b></span></div>
+</header>
+<nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#withtruth">۱) جهاد همراه با حق</a><a href="#word">۲) کلمهٔ برتر الله</a><a href="#known">۳) چگونه خلیفهٔ خدا در زمینش در هر زمان شناخته می‌شود؟</a><a href="#miracle">۴) معجزه و ایمان به غیب</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون کوتاه</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="withtruth"><div class="sec-head"><span class="sec-num">بخش ۱</span><h2 class="sec-title">جهاد همراه با حق</h2><span class="pages">ص ۷۱–۷۲</span></div><p class="lede">حق و باطل درهم‌آمیخته</p>
+<p>جهاد برای برافراشتن کلمهٔ الله امری مشروع و حتی در تمام ادیان الهی که اهل زمین آن‌ها را می‌شناسند واجب است؛ اما برخی تلاش می‌کنند حق را با باطل درهم آمیزند تا چیزی دگرگون و تحریف‌شده پدید آورند و آن را جهاد برای برافراشتن کلمهٔ الله نام نهند. بنابراین ضروری است هر انسان عاقلی که برای عقل و خرد خود احترامی قائل است بر چهارچوب آن «کلمهٔ برتر الله» که خداوند استقرارش را بر این زمین می‌خواهد درنگ نماید تا در زمرهٔ صفوف به استحمار کشیده‌شدهٔ مقلدان پیرو علمای بی‌عمل نباشد؛ همانان که قرآن مثلشان را خر حمل‌کنندهٔ کتاب‌هایی می‌داند که تورات بر آنان تحمیل شد ولی به آن عمل نمی‌کنند (جمعه: ۵). مسلمانانی هم که قرآن و احادیث معصومین بر آنان تکلیف شده و به آن عمل نمی‌کنند مثل همان خرند و صدای علمای بی‌عمل بلند و توسط مقلدان شنیده می‌شود، ولی زشت و ناپسند است: «به‌راستی که ناخوش‌ترین بانگ‌ها، بانگ خران است» (لقمان: ۱۹) <span class="pg">ص ۷۱–۷۲</span>.</p>
+<p>همواره در هر جامعه‌ای که نبی یا وصی مبعوث شد، علمای بی‌عمل با او می‌جنگیدند و مقلدان بدون تدبر و تفکر و حتی با استهزا و حمله‌ور شدن از آنان پیروی می‌کردند و در روز قیامت پیشوایان از پیروان بیزاری می‌جویند و میانشان پیوندها بریده می‌گردد (بقره: ۱۶۶). این موضوع مبحثی عقیدتی برای اثبات صاحب حق نیست؛ نویسنده صرفاً توجه استحمارشدگان به دست علمای گمراهی ـ مسلمان، مسیحی یا یهودی ـ را جلب می‌کند به اینکه خداوند انسان را تنها برای بندهٔ او بودن آفریده است: «جن و انس را جز برای پرستش خود نیافریده‌ام» (ذاریات: ۵۶)، نه بندهٔ پیشوایان گمراهی بی‌عمل: «آن‌ها احبار و راهبان خویش را به‌جای الله به پروردگاری گرفتند» (توبه: ۳۱) <span class="pg">ص ۷۲</span>.</p></section>
+<section id="word"><div class="sec-head"><span class="sec-num">بخش ۲</span><h2 class="sec-title">کلمهٔ برتر الله</h2><span class="pages">ص ۷۲–۷۴</span></div><p class="lede">خلیفهٔ خدا همان کلمهٔ الله است</p>
+<p>خداوند در ابتدای خلقت انسان به ملائکه می‌فرماید: «من در زمین خلیفه و جانشینی می‌گمارم» (بقره: ۳۰) و نخستین خلیفه در این زمین پیامبر خدا حضرت آدم بود. این خلافت در گذشته قطع نشد و تا روز قیامت نیز قطع نخواهد شد. همان‌گونه که فرشتگان به دو دسته تقسیم شدند ـ پذیرندگان خلافت و انکارکنندگان ناسپاس کافر به کلمهٔ الله ـ این وضعیت نخستین بر زمین تکرار می‌شود تا مردم به دو گروه تقسیم شوند: پیروان انکارکنندهٔ نخستین در آزمایش نخستین (ابلیس) و پیروان اقرارکنندگان نخستین (ملائکه). این همان کلمهٔ برتر الله است که در هر زمان تکرار می‌شود و مردم به اقرارکنندگان و منکران آن تقسیم می‌شوند <span class="pg">ص ۷۲–۷۳</span>.</p>
+<blockquote>خلیفه و جانشین خداوند در زمینش، همان کلمهٔ الله است که هر کس به آن اعتراف کند، موحد و هر کس انکارش کند، مشرک است؛ به همین سادگی و واضحی، بدون هیچ قید و بندی.<span class="src">جهاد درب بهشت است <span class="pg">ص ۷۳</span></span></blockquote>
+<p>در هر زمانی موسی، عیسی، محمد (ص) و حسین پیدا می‌شود و تمامی انبیا و اوصیا در شخصیت خلیفهٔ خدا نمود پیدا می‌کنند؛ پس انکارکنندهٔ خلیفهٔ خدا در واقع انکارکنندهٔ موسی است حتی اگر ادعای یهودی‌بودن داشته باشد و انکارکنندهٔ عیسی است حتی اگر ادعای مسیحی‌بودن داشته باشد و منکر محمد (ص) است حتی اگر ادعای مسلمان‌بودن کند و منکر حسین است هرچند ادعا کند از شیعیان حسین بن علی است. جهاد برای برافراشتن و آشکار‌کردن موضوع خلیفهٔ خداوند نیز همین‌گونه است، چرا که او همان کلمهٔ الله و جانشین خداوند است که خداوند تعیینش فرموده و توحید با شناخت و معرفت او حاصل می‌شود؛ با آنان خدا شناخته می‌شود و هر کس خلفای خداوند را بشناسد خداوند را شناخته و هر کس انکارشان کند خداوند را انکار کرده و هر کس حق آنان را نشناسد خداوند را نشناخته است، زیرا آنان همان نام‌های نیکوتر خداوند و وجه خدا و دست خداوند هستند <span class="pg">ص ۷۳–۷۴</span>.</p></section>
+<section id="known"><div class="sec-head"><span class="sec-num">بخش ۳</span><h2 class="sec-title">چگونه خلیفهٔ خدا در زمینش در هر زمان شناخته می‌شود؟</h2><span class="pages">ص ۷۴–۸۰</span></div><p class="lede">سه راه شناخت خلیفه</p>
+<p>مهم‌ترین راه شناخت خلیفه و جانشین خدا در زمینش سه چیز است و مردم برای شناسایی او به بیش از این سه ابزار نیاز ندارند؛ این سه شاخصه جز در خلیفهٔ خدا در هیچ‌کس دیگری جمع نمی‌شود و حجت کامل خداوند برای راهنمایی خلق به خلیفهٔ او هستند <span class="pg">ص ۷۴–۷۹</span>.</p>
+<h3>راه اول: نص یا وصیت</h3>
+<p>راه اول همان راهی است که فرشتگان از آن طریق آدم را شناختند: نص یا وصیت. خداوند بر آدم تصریح فرمود که او خلیفه‌اش در زمینش است (بقره: ۳۰). پس از آدم نیز نص و تصریح الهی راه شناخت خلیفه است، ولی این بار از طریق خلیفهٔ پیشین شناخته می‌شود که به فرمان خداوند با وصیت به امتش دربارهٔ خلیفهٔ پس از خود سفارش می‌کند؛ او خلیفهٔ پس از خود را تعیین نمی‌کند، بلکه خداوند خلیفه‌اش را در هر زمان تعیین می‌فرماید و نقش خلیفهٔ قبلی فقط رساندن این متن و تصریح الهی از طریق وصیت است. از همین جهت خلفای خداوند با نام وصی شناخته می‌شوند و هیچ نبی یا امامی را نمی‌توان یافت جز آنکه فرد پیش از او بر وی وصیت کرده باشد: ابراهیم و اسحاق و یعقوب و انبیای بنی‌اسرائیل بر موسی تصریح و وصیت کردند و موسی و انبیا به عیسی و عیسی به محمد (ص) و محمد (ص) به علی و ائمه و مهدیین از فرزندانش وصیت کرد و جای خالی باقی نماند که غیر آنان آن را پر کند؛ ولی امت‌ها از آنان منحرف شدند و علمای غیرعامل کوشیدند نقش اوصیا را برعهده بگیرند، همان‌گونه که ابن ابی‌قحافه آن را برعهده گرفت <span class="pg">ص ۷۴–۷۵</span>.</p>
+<p>امیرالمؤمنین در خطبهٔ شقشقیه می‌فرماید ابن ابی‌قحافه خلافت را چون جامه‌ای بر تن کرد در حالی که می‌دانست جایگاه علی نسبت به آن چونان محور است به آسیاب؛ علی میان خود و خلافت پرده آویخت و در اندیشه شد که با دست شکسته بتازد یا بر آن فضای ظلمانی شکیبایی ورزد و دید شکیبایی خردمندانه‌تر است و طریق شکیبایی گزید، در حالی که خاشاک به چشمش رفته و استخوان در گلویش مانده بود و می‌دید میراثش به غارت می‌رود (نهج‌البلاغه با شرح محمد عبده، ج ۱، ص ۳۰، در پاورقی کتاب) <span class="pg">ص ۷۵–۷۶</span>.</p>
+<h3>راه دوم: علم و حکمت</h3>
+<p>راه دوم سلاح انبیا و اوصیاست که همان علم و حکمت است و از کلام آنان و علاج مشکلات و امور توسط آنان مشخص می‌شود؛ گریزی نیست از اینکه انسان از هوا و هوس و منیت رها شود تا حکمت و علم آنان برایش آشکار شود. خداوند با همین علم بر فرشتگان حجت آورد: همهٔ اسم‌ها را به آدم آموخت و آنان را به فرشتگان عرضه کرد (بقره: ۳۱) و این بهترین دلیل برای خلیفهٔ خدا در زمینش است <span class="pg">ص ۷۶</span>.</p>
+<h3>راه سوم: پرچم بیعت برای خدا</h3>
+<p>راه سوم برافراشتن پرچم بیعت برای خدا ـ یا ملک و پادشاهی تنها از آن خداوند است ـ است که خداوند برای اولین خلیفه‌اش آدم خواستار شد: چون آفرینشش را به پایان بردم و از روح خود در آن دمیدم در برابر او به سجده بیفتید (حجر: ۲۹)؛ یعنی او را اطاعت کنید و فرمانش را گردن نهید، چرا که او خلیفه و جانشین من است. خداوند صاحب ملک است و به هرکه بخواهد ملک می‌دهد و از هرکه بخواهد می‌ستاند (آل‌عمران: ۲۶) و مالک روز جزاست (فاتحه: ۴) و در تلبیهٔ حج می‌گوییم: «الْمُلْكُ لَكَ لَا شَرِيكَ لَكَ»؛ پادشاهی از آن توست و شریکی نداری <span class="pg">ص ۷۶–۷۷</span>.</p>
+<p>انبیا و اوصیا با هیچ‌کس بر سر این حقیقت مدارا و سازش نمی‌کنند، حتی اگر به‌خاطر به دوش‌کشیدن این پرچم متهم شوند: دربارهٔ عیسی می‌گفتند بر پادشاهی بنی‌اسرائیل حریص است، همان پادشاهی که علمای بی‌عمل بنی‌اسرائیل با سازش با روم تباهش کرده بودند؛ دربارهٔ دعوت محمد (ص) می‌گفتند نه بهشتی در کار است و نه جهنمی، فقط مدعی حکومت است ـ در پاورقی سخن ابوسفیان آمده که حکومت را چون توپ دست به دست کنید و نه عذابی در کار است و نه حسابی و نه بهشتی و نه آتشی و نه برانگیختنی و نه قیامتی (شرح نهج‌البلاغهٔ ابن ابی‌الحدید، ج ۹، ص ۵۳) ـ و دربارهٔ علی گفته شد بر پادشاهی حریص است، با آنکه می‌شنیدند می‌گفت: «علی را با سلطنتی که دوام ندارد، چه کار!» و زهد و روی‌گردانی او از دنیا و زینت‌هایش را می‌دیدند. انبیا و اوصیا اتهامات مردم را به حساب نمی‌آورند و چون علمای بی‌عمل رضایت مردم را بر خشم خدا ترجیح نمی‌دهند؛ از این رو مردم پیرو علمای بی‌عمل می‌شوند و با انبیا و اوصیای خواهان حاکمیت خدا در تشریع و تنفیذ به نبرد برمی‌خیزند. قانون و دستور باید از طرف خدا باشد و حاکم نیز از طرف خداوند انتخاب شود و این باب طبع بیشتر مردم پیرو شهوات و متمایل به راحتی و عافیت دنیا نیست؛ قرآن وضعیت بیشتر مردم را خبر داده و چیزی نمی‌توان بر آن افزود: پیروی از اکثریت مردم انسان را از راه خدا گمراه می‌سازد (انعام: ۱۱۶) و بیشتر مردم ایمان نمی‌آورند (هود: ۱۷؛ یوسف: ۱۰۳، در پاورقی کتاب «یوسف: ۱۳۶» آمده است) و بیشتر گذشتگان گمراه شدند (صافات: ۷۱) و بیشترشان نمی‌دانند و نمی‌اندیشند (دخان: ۳۹؛ لقمان: ۲۵؛ عنکبوت: ۶۳؛ قصص: ۵۷) <span class="pg">ص ۷۷–۷۹</span>.</p>
+<p>مردم درست مثل گروه نخستین تفکیک شدند: فرشتگان ایمان آوردند و سجده کردند و ابلیس کفر ورزید و بزرگی فروخت و راضی نشد بین او و خدا واسطه‌ای ـ یعنی خلیفهٔ خدا ـ باشد. با این حال خداوند از سر لطف و رحمت وسیعش انبیا و اوصیا را با آیات و نشانه‌های بسیار یاری داد که از جملهٔ آن‌ها معجزات و رؤیاهایی است که مؤمنان می‌بینند و نویسنده به‌دنبال باز‌کردن و بحث آن‌ها نیست و خواننده را به کتاب‌های برادران انصار امام مهدی ارجاع می‌دهد <span class="pg">ص ۷۹–۸۰</span>.</p></section>
+<section id="miracle"><div class="sec-head"><span class="sec-num">بخش ۴</span><h2 class="sec-title">معجزه و ایمان به غیب</h2><span class="pages">ص ۸۰–۸۵</span></div><p class="lede">چرا معجزه با شبهه می‌آید؟</p>
+<p>دربارهٔ معجزه فقط به‌صورت جزئی و گذرا بحث می‌شود، به‌دلیل اهمیت آن و غفلت مردم در خصوص شبهه و سوءتفاهم دربارهٔ معجزه و هدف از آن. از معجزات موسی عصاست که تبدیل به افعی شد، در زمانی که سحر و جادوگری رایج بود؛ از معجزات عیسی شفای بیماران است، در زمانی که طب بسیار شایع بود؛ و از معجزات محمد (ص) قرآن است، در زمانی که بلاغت بسیار شایع و منتشر شده بود <span class="pg">ص ۸۰</span>.</p>
+<p>کسی که درکی از حقیقت ندارد علت مشابهت معجزه با آنچه در آن زمان شایع بوده را این‌گونه تحلیل می‌کند که هدف معجزه صرفاً پیروزی بر ساحران و پزشکان و سخنوران و اثبات عجز آنان است؛ ولی حقیقتی که بر مردم پوشیده مانده ـ با اینکه در قرآن ذکر شده ـ این است که معجزهٔ مادی همراه با مقداری شبهه و پوشیدگی می‌آید، برای مقهور‌کردن کسی که جز ماده را نمی‌شناسد. خداوند به ایمان مادی رضایت نمی‌دهد، بلکه ایمان باید مبتنی بر غیب باشد: مؤمنان به غیب ایمان می‌آورند (بقره: ۳) و بیم‌دادن تنها برای پیرو قرآن و ترسنده از خدای رحمان در نهان است (یس: ۱۱؛ ق: ۳۳) و خداوند فرستادگان را با دلیل‌های روشن فرستاد تا بداند چه کسی به نادیده او و پیامبرانش را یاری می‌کند (حدید: ۲۵). آنچه مطلوب است ایمان به غیب است و معجزه باید میدانی برای ایمان به غیب باقی گذارد؛ از همین روست که مقداری شبهه و پوشیدگی در آن وجود دارد و در بسیاری مواقع با آنچه در زمان فرستادنش رایج بوده مشابهت داشته است؛ و اگر فرشته‌ای قرار داده می‌شد حتماً به‌صورت مردی درمی‌آمد و امر همچنان بر آنان مشتبه می‌شد (انعام: ۹) <span class="pg">ص ۸۰–۸۲</span>.</p>
+<p>مادی‌گرایان و کسانی که جز ماده نمی‌شناسند همین تشابه را بهانهٔ سقوطشان قرار می‌دهند: چون حق آمد گفتند چرا آنچه به موسی داده شده به او داده نشده است و گفتند این هر دو دو جادو هستند که پشتیبان یکدیگرند و ما به هیچ‌یک ایمان نمی‌آوریم (قصص: ۴۸). امیرالمؤمنین در وصف یکی از منافقان می‌فرماید شبهات را عذری برای سقوط خود قرار داده است؛ در پاورقی، سخن او به عمار بن یاسر دربارهٔ مغیرة بن شعبه آمده است (نهج‌البلاغه با شرح محمد عبده، ج ۴، ص ۹۵) <span class="pg">ص ۸۲</span>.</p>
+<p>اگر معجزه قاهر و چیره باشد و هیچ تشابه و شبهه‌ای در آن باقی نماند، دیگر مجالی برای ایمان به غیب باقی نمی‌ماند و نتیجه ایمانی خواهد بود که با زور و اجبار حاصل می‌شود و در حقیقت ایمان نیست و چیزی از اسلام در آن وجود ندارد؛ تسلیم‌شدنی است که مورد رضایت خداوند نیست. فرعون در آستانهٔ غرق‌شدن ایمان آورد و گفت به خدای بنی‌اسرائیل ایمان آوردم و از تسلیم‌شدگانم (یونس: ۹۰)، ولی خدا از این ایمان راضی نیست و پاسخ می‌دهد: آیا اکنون ایمان می‌آوری، در حالی که پیش از این عصیان می‌کردی و از مفسدان بودی؟ (یونس: ۹۱). ایمان حاصل از معجزهٔ مقهورکننده مجالی برای تأویل و شبهه باقی نمی‌گذارد و مجالی برای ایمان به غیبی که خداوند ایمان را به واسطهٔ آن می‌خواهد بر جای نمی‌ماند؛ چنین ایمانی پناه‌بردن از روی قهر و اجبار است و ایمان حقیقی محسوب نمی‌شود و پذیرفته نمی‌شود. روزی که برخی نشانه‌های پروردگار بیاید ایمان کسی که پیش از آن ایمان نیاورده سودی نخواهد داشت (انعام: ۱۵۸) و در روز فتح ایمان کافران سودشان ندهد و مهلت نیز داده نشوند (سجده: ۲۹) <span class="pg">ص ۸۲–۸۴</span>.</p>
+<p>اگر خداوند می‌خواست مردم را از روی ناچاری و اجبار مؤمن کند، با انبیایش معجزات قاهر و ناتوان‌کننده می‌فرستاد تا مجالی برای گفتن «هر دو جادو هستند» یا «خواب‌های پریشان است، یا دروغی است که می‌بندد یا شاعری است» (انبیاء: ۵) باقی نماند. اگر پروردگار بخواهد همهٔ روی زمین ایمان می‌آورند؛ آیا تو مردم را به اجبار وا می‌داری که ایمان بیاورند؟ (یونس: ۹۹). و اگر روی‌گردانی آنان گران است، نقبی در زمین یا نردبانی بر آسمان بجوی تا معجزه‌ای برایشان بیاوری؛ اگر خدا بخواهد همه را به راه راست می‌برد (انعام: ۳۵). سپاس خداوند را که به ایمان از طریق غیب رضایت داد و ایمان را همراه با غیب و از میان غیب قرار داد و به ایمان بر اساس ماده رضایت نداد تا صاحبان قلب‌های زنده و چشم‌های بینا از دیده‌های نابینا و قلب‌های مهرزده‌شده متمایز شوند. مباحث بسیاری باقی مانده ولی نویسنده به مقدار کمی برای گشودن باب گفت‌وگو اکتفا می‌کند و بقیه را برای مؤمنان می‌گذارد تا شرح و بسط دهند و به اصل موضوع برمی‌گردد <span class="pg">ص ۸۴–۸۵</span>.</p>
+<blockquote>از آنچه گذشت روشن می‌شود که جهاد همراه با خلیفه و جانشین خدا در زمینش و به دستور او، حق است و هر چیز دیگری غیر از آن، بیهوده و باطل است.<span class="src">جهاد درب بهشت است <span class="pg">ص ۸۵</span></span></blockquote>
+<p>از ابان بن تغلب روایت شده است: هرگاه از کشته‌شدگان مرزها یاد می‌شد، امام صادق می‌فرمود: «وای بر آن‌ها! با این عمل در پی چه هستند؟ در کشته‌شدن در دنیا و کشته‌شدن در آخرت شتاب می‌کنند. به خدا سوگند کسی شهید محسوب نمی‌شود مگر شیعیان ما؛ حتی اگر در بسترهای خویش بمیرند» (محاسن، ج ۱، ص ۱۶۴، در پاورقی کتاب) <span class="pg">ص ۸۵</span>.</p></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div>
+<div class="conclusion"><h3>چیزهایی که از این بخش باید بماند</h3><ol><li><b>جهاد برای برافراشتن کلمهٔ الله سبحان‌ومتعال امری مشروع و در تمام ادیان الهی واجب است؛</b> اما برخی حق را با باطل در هم می‌آمیزند و آن را جهاد برای برافراشتن کلمهٔ الله می‌نامند؛ پس باید بر چهارچوب «کلمهٔ برتر الله» درنگ کرد تا پیرو علمای بی‌عمل نشد (ص ۷۱).</li><li><b>خلیفه و جانشین خداوند در زمینش، همان کلمهٔ الله است</b> که هر کس به آن اعتراف کند، موحّد و هر کس انکارش کند، مشرک است؛ به همین سادگی و واضحی، بدون هیچ قید و بندی (ص ۷۳).</li><li><b>این خلافت در گذشته قطع نشد و تا روز قیامت نیز قطع نخواهد شد؛</b> و وضعیت نخستین ـ اقرارکنندگان و منکران ـ در هر زمان بر این زمین تکرار می‌شود (ص ۷۳).</li><li><b>راه اول شناخت خلیفه، نص یا وصیت است؛</b> همان راهی که فرشتگان از آن طریق آدم را شناختند؛ و پس از آدم، نص الهی از طریق خلیفهٔ پیشین شناخته می‌شود (ص ۷۴).</li><li><b>راه دوم، سلاح انبیا و اوصیا یعنی علم و حکمت است؛</b> و راه سوم، برافراشتن پرچم بیعت برای خدا ـ یا ملک و پادشاهی تنها از آن خداوند است (ص ۷۶).</li><li><b>این سه شاخصه، جز در خلیفهٔ خدا در زمینش، در هیچ‌کس دیگری جمع نمی‌شود</b> و حجت کامل خدای سبحان برای راهنمایی خلق به خلیفهٔ او در زمینش هستند (ص ۷۹–۸۰).</li><li><b>معجزهٔ مادی با مقداری شبهه و پوشیدگی می‌آید؛</b> زیرا خداوند سبحان به ایمان مادی رضایت نمی‌دهد، بلکه ایمان باید مبتنی بر غیب باشد (ص ۸۰).</li><li><b>جهاد همراه با خلیفه و جانشین خدا در زمینش و به دستور او، حق است</b> و هر چیز دیگری غیر از آن، بیهوده و باطل است (ص ۸۵).</li></ol></div>
+<p class="final-quote">«از آنچه گذشت روشن می‌شود که جهاد همراه با خلیفه و جانشین خدا در زمینش و به دستور او، حق است و هر چیز دیگری غیر از آن، بیهوده و باطل است.»<br><span style="color:var(--muted);font-size:.9rem;font-weight:500">— بخش ۷، ص ۸۵</span></p></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">خودت را بسنج: ۵ پرسش از این بخش</h2></div>
+<p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p>
+<div class="quiz" id="quizBox">
+<div class="q" data-right="0"><p class="qt">1. خلیفه و جانشین خداوند در زمینش، در کتاب چه نامیده شده است؟ <span class="pg">ص ۷۳</span></p><div class="opts">
+<button type="button" class="opt">همان کلمهٔ الله است</button>
+<button type="button" class="opt">یک حاکم سیاسی است</button>
+<button type="button" class="opt">فقط یک عالم دینی است</button>
+</div><p class="fb"></p></div>
+<div class="q" data-right="0"><p class="qt">2. راه اول شناخت خلیفهٔ خدا در زمینش چیست؟ <span class="pg">ص ۷۴</span></p><div class="opts">
+<button type="button" class="opt">نص یا وصیت</button>
+<button type="button" class="opt">ثروت و قدرت</button>
+<button type="button" class="opt">تعداد پیروان</button>
+</div><p class="fb"></p></div>
+<div class="q" data-right="0"><p class="qt">3. راه دوم شناخت خلیفهٔ خدا چیست؟ <span class="pg">ص ۷۶</span></p><div class="opts">
+<button type="button" class="opt">سلاح انبیا و اوصیا که همان علم و حکمت است</button>
+<button type="button" class="opt">شمشیر و لشکر</button>
+<button type="button" class="opt">نسب و قبیله</button>
+</div><p class="fb"></p></div>
+<div class="q" data-right="0"><p class="qt">4. راه سوم شناخت خلیفهٔ خدا چیست؟ <span class="pg">ص ۷۶</span></p><div class="opts">
+<button type="button" class="opt">برافراشتن پرچم بیعت برای خدا</button>
+<button type="button" class="opt">سازش با طاغوت</button>
+<button type="button" class="opt">رضایت مردم</button>
+</div><p class="fb"></p></div>
+<div class="q" data-right="0"><p class="qt">5. چرا معجزهٔ مادی با مقداری شبهه و پوشیدگی می‌آید؟ <span class="pg">ص ۸۰</span></p><div class="opts">
+<button type="button" class="opt">چون خداوند به ایمان مادی رضایت نمی‌دهد و ایمان باید مبتنی بر غیب باشد</button>
+<button type="button" class="opt">چون معجزه ناتوان است</button>
+<button type="button" class="opt">چون مردم آن را نمی‌بینند</button>
+</div><p class="fb"></p></div>
+<p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div>
+<input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه">
+<div class="gloss" id="glossList">
+<div class="term"><span class="p">ص ۷۲–۷۳</span><b>کلمهٔ برتر الله</b><p>کلمهٔ الله العلیا؛ همان خلیفه و جانشین خداوند در زمینش که مردم به دو دستهٔ اقرارکنندگان و منکران به آن تقسیم می‌شوند.</p></div>
+<div class="term"><span class="p">ص ۷۱</span><b>علمای بی‌عمل</b><p>کسانی که قرآن و احادیث معصومین بر آنان تکلیف شده و به آن عمل نمی‌کنند؛ مثل آنان مثل خر است که کتاب‌هایی را حمل می‌کند.</p></div>
+<div class="term"><span class="p">ص ۷۴</span><b>نص و وصیت</b><p>راه اول شناخت خلیفهٔ خدا؛ تصریح الهی بر خلیفه، و پس از آدم از طریق وصیت خلیفهٔ پیشین.</p></div>
+<div class="term"><span class="p">ص ۷۶</span><b>علم و حکمت</b><p>سلاح انبیا و اوصیا و راه دوم شناخت خلیفهٔ خدا در زمینش.</p></div>
+<div class="term"><span class="p">ص ۷۶</span><b>پرچم بیعت برای خدا</b><p>راه سوم شناخت خلیفه؛ ملک و پادشاهی تنها از آن خداوند است.</p></div>
+<div class="term"><span class="p">ص ۸۱</span><b>ایمان به غیب</b><p>آنچه مطلوب است و خداوند سبحان می‌خواهد؛ معجزه باید میدانی برای ایمان به غیب باقی گذارد.</p></div>
+<div class="term"><span class="p">ص ۸۲–۸۳</span><b>معجزهٔ قاهر</b><p>معجزه‌ای که هیچ تشابه و شبهه‌ای در آن باقی نماند؛ نتیجه‌اش ایمانی از روی زور و اجبار است که در حقیقت ایمان نیست.</p></div>
+</div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer>
+<p><b>منبع:</b> متن کامل کتاب «جهاد درب بهشت است» نوشتهٔ سید احمدالحسن، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، شمارهٔ ۵۱، چاپ دوم ۱۳۹۵؛ نسخهٔ رسمی PDF.</p>
+<p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است: نکات مهم و جریان استدلال کتاب با شمارهٔ صفحه آمده و نقل‌قول‌های کلیدی عین عبارت کتاب‌اند؛ نه متن کامل صفحه‌به‌صفحه، نه داوری مستقل و نه نتیجه‌گیری شخصی. پاورقی‌های مهم کتاب در متن گنجانده شده است.</p>
+<p>این بخش، فصل «جهاد همراه با حق» کتاب است؛ صفحهٔ ۸۶ کتاب سفید است و درس بعد از صفحهٔ ۸۷ آغاز می‌شود.</p>
+</footer>
+</div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script>
+<script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body>
+</html>

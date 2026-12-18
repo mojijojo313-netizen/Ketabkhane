@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>ارزش ذاتی متن دینی — بخش 2: فصل اول؛ روش سندی و اصل عدم حجیت ظن و آغاز روزگار صحابه</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">ارزش ذاتی متن دینی · شیخ ناظم العقیلی</span><h1>ارزش ذاتی متن دینی — بخش 2: فصل اول؛ روش سندی و اصل عدم حجیت ظن و آغاز روزگار صحابه</h1><p class="bookline">تدریس کتاب <b>«ارزش ذاتی متن دینی»</b> نوشتهٔ <b>ناظم فلیح عبدالسید العقیلی</b>، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، پایان‌نامهٔ شمارهٔ ۱۱، نوبت انتشار اول ۱۴۰۲</p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>پایهٔ رویکرد سندی حجیت خبر واحد مجرد است و اگر این اصل باطل شود فروع آن نیز ساقط می‌شود؛ اصل این است که ظن حجت نیست و تعبد فقط با علم و یقین یا اطمینان و اعتماد نزدیک به علم جایز است، و در روزگار صحابه نیز خبر آحاد مجرد حجت نبوده است. <span class="pg">ص ۴۰ و ۴۶ و ۵۴</span></b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>1. حجیت خبر واحد مجرد موضوع و پایهٔ رویکرد سندی است <span class="pg">ص ۴۰</span></p><p>2. اصل، عدم حجیت ظن است و خروج از آن فقط با دلیل قطعی ممکن است <span class="pg">ص ۴۶ و ۵۲</span></p><p>3. صحابه برای روایت یک صحابی شاهد دیگر یا سوگند می‌خواستند و برخی روایات را به دلیل مخالفت با قرآن رد می‌کردند <span class="pg">ص ۵۵</span></p></div><div class="meta"><span class="chip">صفحات درس: <b>۳۹ تا ۸۰</b></span><span class="chip">تعداد بخش‌ها: <b>7</b></span><span class="chip">کتاب: <b>ارزش ذاتی متن دینی</b></span><span class="chip">نویسنده: <b>شیخ ناظم العقیلی</b></span></div></header><nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">1) دو روش و پایه</a><a href="#t2">2) خبر آحاد و ظن</a><a href="#t3">3) اصل عدم حجیت ظن</a><a href="#t4">4) امور سه دسته</a><a href="#t5">5) روزگار صحابه</a><a href="#t6">6) رد روایات صحابه</a><a href="#t7">7) قرائن صحابه</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش 1</span><h2 class="sec-title">دو روش تعامل با حدیث و پایهٔ رویکرد سندی</h2><span class="pages">ص ۳۹–۴۲</span></div><p class="lede">اگر اصل باطل شود، فرع نیز ساقط است</p><p>فصل اول «روش سندی و ادلهٔ آن» است. در تعامل با حدیث برای پذیرفتن یا نپذیرفتن احادیث دو روش و رویکرد اصلی وجود دارد: روش عرضه به قرآن و سنت، یعنی روش نقد و بررسی متن، و روش سندی. این فصل روی اصل ایدهٔ رویکرد سندی تمرکز می‌کند: آیا از نظر شرعی ایمن‌سازی و قانون‌گذاری شده است و آیا با روش‌ها و محتوای فعلی‌اش برای حل مشکل تعامل با احادیث مفید و موفق بوده است یا خیر <span class="pg">ص ۴۰</span>.</p><p>رویکرد سندی بر اصل و پایه‌ای استوار است که اگر آن اصل نابود شود این رویکرد نیز از عرصهٔ روزگار محو خواهد شد و سخن‌پردازی درباره‌اش بی‌فایده خواهد بود؛ این اصل اساسی «حجیت خبر واحد مجرد» است که به‌مثابه موضوع برای رویکرد سندی برشمرده می‌شود <span class="pg">ص ۴۰</span>.</p><blockquote>«این اصل و پایهٔ اساسی عبارت است از «حجیت خبر واحد مجرد» که به‌مثابه «موضوع» برای «رویکرد سندی» برشمرده می‌شود»<span class="src">ص ۴۰</span></blockquote><p>شیخ عبدالله مامقانی گفته است کسی که در علم اصول حجیت خبر واحد را انکار و به عمل به خبر متواتر یا خبر محفوف به قرائن قطعی بسنده کند فقط در مقام ترجیح می‌تواند به رجال مراجعه کند؛ اما قائلان به حجیت خبر واحد عمل به خبر صحیح و موثق و حسن و ضعیفی را که با شهرت جبران می‌شود جایز دانسته‌اند <span class="pg">ص ۴۱</span>.</p></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش 2</span><h2 class="sec-title">خبر آحاد جز ظن نمی‌رساند؛ وثاقت کافی نیست</h2><span class="pages">ص ۴۲–۴۵</span></div><p class="lede">میان وثاقت و عدم خطا ملازمه‌ای نیست</p><p>شیعه و همهٔ اهل سنت اجماع دارند اخبار آحاد، راویانش به هر درجه‌ای از عدالت و وثاقت هم که برسند، جز ظن و گمان نمی‌رسانند؛ زیرا امکان وجود خطا و توهم و اشتباه در آن‌ها وجود دارد. پس برای آن‌که خبر آحاد مفید علم شود وثاقت کافی نیست، چون هیچ ملازمتی میان عدالت و وثاقت با عدم وقوع خطا و توهم و اشتباه و فراموشی وجود ندارد و ما یقین نداریم خبر ثقه خالی از خطا باشد <span class="pg">ص ۴۱–۴۳</span>.</p><p>حال وقتی حجیت اخبار آحاد منتفی شود رویکرد سندی و علم رجال نیز از پایه و اساس منتفی و بی‌فایده خواهد شد؛ زیرا پس از منتفی‌شدن حجیت خبر واحد، بحث دربارهٔ احوال راویان سند و شایستگی آن‌ها سخنی بیهوده است و اثبات وثاقت یا ضعف راویان هیچ ارزش واقعی ندارد، چه راوی ثقهٔ عادل بوده باشد و چه ضعیف و متروک <span class="pg">ص ۴۳</span>.</p><p>قائلان به حجیت اخبار آحاد به شواهدی تکیه کرده‌اند، اما هنگام تحقیق این ادله به چیزی که روح و روان انسان به آن اطمینان پیدا کند نمی‌رسند و هیچ‌کدام به‌شکل قاعده‌مند و قانونی وارد نشده‌اند، بلکه تأویلاتی بعید و استحساناتی هستند که از فقدان دلیل محکم رنج می‌برند؛ مثل استدلال به آیهٔ نبأ و آیهٔ نفر و برخی روایات مراجعه به افراد معتمد ائمه با ذکر نامشان و استدلال به سیرهٔ شرعی و عقلایی که به اعتراف خودشان عمده دلیل آن‌ها برای حجیت اخبار آحاد مجرد است <span class="pg">ص ۴۴–۴۵</span>.</p></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش 3</span><h2 class="sec-title">مبحث اول؛ اصل، عدم حجیت ظن است</h2><span class="pages">ص ۴۶–۴۹</span></div><p class="lede">از چیزی که به آن علم نداری پیروی مکن</p><p>مبحث اول فصل اول «اصل، عدم حجیت ظن است». اصل این است که چیزی مفید یقین نیست تا وقتی با دلیل قطعی یا دلیلی که دست‌کم روح انسان با آن به اطمینان برسد اثبات گردد <span class="pg">ص ۴۶</span>.</p><blockquote>«﴿وَلَا تَقْفُ مَا لَيْسَ لَكَ بِهِ عِلْمٌ إِنَّ السَّمْعَ وَالْبَصَرَ وَالْفُؤَادَ كُلُّ أُولَٰئِكَ كَانَ عَنْهُ مَسْئُولًا﴾»<span class="src">ص ۴۶</span></blockquote><p>سید خویی گفته است با ادلهٔ چهارگانه ثابت شده عمل به ظن حرام است و نسبت‌دادن حکم به خداوند مادام که با دلیل قطعی یا چیزی که منتهی به دلیل قطعی شود ثابت نشده باشد جایز نیست و ظن به‌خودی‌خود منجز به واقع نیست <span class="pg">ص ۴۶–۴۷</span>.</p><p>اخبار در منع از تبعیت از ظن و تعبد بدون علم به حد تواتر رسیده است: امام باقر فرمود توقف هنگام شبهه بهتر از افتادن در هلاکت است؛ امام صادق فرمود حق خداوند بر خلقش این است که چیزی را بگویند که می‌دانند و از چیزی که نمی‌دانند پرهیز کنند و خداوند بندگانش را به دو آیه مخصوص گردانده است که نگویند تا وقتی بدانند و آنچه را نمی‌دانند رد نکنند؛ و نیز فرمود کسی که بدون علم عمل کند فسادی که ایجاد می‌کند بیشتر از اصلاحش است و از دو خصلت پرهیز کن که هرکس هلاک شده در آن دو هلاک شده است: فتوا دادن با رأی خودت یا ندانسته دینی را برگرفتن <span class="pg">ص ۴۷–۴۸</span>.</p></section><section id="t4"><div class="sec-head"><span class="sec-num">بخش 4</span><h2 class="sec-title">امور سه دسته‌اند و استثنای خبر ثقه دلیل ندارد</h2><span class="pages">ص ۵۰–۵۴</span></div><p class="lede">رشد روشن، گمراهی روشن و امر مشکل‌دار</p><p>امام صادق فرمود امور بر سه دسته‌اند: امری که رشد و هدایتش روشن است پس پیروی می‌شود، امری که ضلالتش روشن است پس اجتناب می‌شود و امری که مشکل‌دار است که به خدا و به رسول خدا عرضه می‌شود <span class="pg">ص ۵۰</span>.</p><p>همهٔ ادله‌ای که برای خارج‌کردن یا استثنای خبر ثقه از این منع آورده‌اند ناقص است و تکلفشان روشن است و هیچ ارتباط قابل‌ذکری با واقع‌گرایی ندارد <span class="pg">ص ۵۰–۵۱</span>.</p><p>آنچه موافق اصل است، یعنی عدم حجیت، نیازمند استدلال نیست. سید محمدسعید حکیم اشاره کرده است از جماعتی از بزرگان مثل سیدین و قاضی و طبرسی و ابن‌ادریس عدم حجیت خبر واحد به‌طور کلی نقل شده و چون عدم حجیت مطابق با اصل است به استدلال نیاز ندارد <span class="pg">ص ۵۱</span>. ادعای استثنای خبر ثقه این است که عمل به خبر ثقه استثنا شده و شرط علم فقط به مسائل اعتقادی مربوط است، اما در بعد عملی و فقهی شرط علم ضروری نیست و ظن حاصل از خبر آحاد در جایگاه علم می‌نشیند؛ کتاب این استثنا را بی‌دلیل می‌داند <span class="pg">ص ۴۳–۴۴</span>. از اصل عدم حجیت ظن نمی‌توان خارج شد مگر با دلیل قطعی دارای دلالت کامل، و آیات کتاب از نسبت‌دادن سخن بدون علم به خدا نهی می‌کنند <span class="pg">ص ۵۲–۵۴</span>.</p></section><section id="t5"><div class="sec-head"><span class="sec-num">بخش 5</span><h2 class="sec-title">مبحث دوم؛ عدم حجیت خبر آحاد مجرد در روزگار صحابه</h2><span class="pages">ص ۵۴–۶۰</span></div><p class="lede">شاهد دیگر، سوگند و رد به دلیل مخالفت با قرآن</p><p>مبحث دوم «عدم حجیت خبر آحاد مجرد در روزگار صحابه» است. در سطح اهل سنت، به‌رغم شهرت عمل به اخبار آحاد، مخالفت‌ها با آن از قرون اولیهٔ پس از وفات پیامبر آغاز شد و حتی وجود این مخالفت در روزگار صحابه واضح است؛ در آن زمان کسانی بودند که برای خبر آحاد شروطی گذاشتند و آن را به‌طور مطلق نپذیرفتند <span class="pg">ص ۵۵</span>.</p><p>اگر خبر آحاد در جامعهٔ اسلامی در زمان پیامبر و صدر اول حجت بود اخذ توثیق از روایات صحابه مشهور نمی‌شد و در روایات بسیاری از آن‌ها تشکیک و متهم‌شدن به جعل یا کثرت توهم و خطا و سهل‌انگاری در روایت وجود دارد <span class="pg">ص ۵۵</span>.</p><blockquote>«وقتی شخص دیگری برای من حدیث می‌خواند او را سوگند می‌دادم؛ و هنگامی که او سوگند یاد می‌کرد تصدیقش می‌کردم»<span class="src">ص ۵۵</span></blockquote><p>اگر خبر آحاد در آن زمان یا از نظر امیرالمؤمنین حجت بود چرا راوی حدیث را تصدیق نمی‌فرمود و او را مجبور می‌کرد قسم یاد کند، با وجود این‌که این کار تشکیک و تنقیص را با خود به همراه دارد، در حالی که راوی یک صحابی بود و هنوز کارها و فرمایش‌ها و سیرهٔ پیامبر تروتازه بود و مدینه پر از اصحاب و حواریون رسول خدا بود <span class="pg">ص ۵۶</span>.</p><p>عمر بن خطاب نیز روایت ابوموسی اشعری را نپذیرفت تا وقتی شخص دیگری به همراهش گواهی داد وگرنه باید خود را آمادهٔ عقوبتی شدید می‌کرد؛ ابوموسی در مجلس انصار درخواست کمک کرد و ابوسعید خدری برایش گواهی داد. عمر به ابوموسی گفت بینه‌ای برای این گفته‌ات بیاور که در غیر این صورت مجازاتت خواهم کرد <span class="pg">ص ۵۹</span>.</p></section><section id="t6"><div class="sec-head"><span class="sec-num">بخش 6</span><h2 class="sec-title">تأویل سختگیری صحابه و رد روایات ابوهریره و دیگران</h2><span class="pages">ص ۶۵–۸۰</span></div><p class="lede">عایشه روایات را با قرآن می‌سنجید</p><p>این‌که گفته‌اند سختگیری صحابه در پذیرفتن اخبار فقط ناشی از شک‌وتردید نسبت به برخی راویان بوده و به همین دلیل به درخواست شاهدی دیگر یا قسم‌دادن راوی روی می‌آوردند، صرفاً تأویلی از پیش خود و فاقد دلیل و مخالف اطلاق برخی روایات و سیاق برخی دیگر است؛ زیرا قرینه فقط به شاهد و تعدد منحصر نمی‌شود و این تأویل با مذهب عدالت و وثاقت همهٔ صحابه نیز در تضاد است، چون اخباری که علی بن ابی‌طالب و ابوبکر و عمر و دیگران رد کرده‌اند اخبار صحابه‌ای بوده که به شنیدن از رسول خدا تصریح کرده بودند و با این وجود به‌صورت مجرد پذیرفته نشدند <span class="pg">ص ۶۵</span>.</p><p>عایشه بارها و آشکار و بدون هیچ تردیدی ابوهریره را رد و تکذیب و تخطئه کرده است؛ او ابوهریره را فراخواند و گفت این چه احادیثی است که به ما می‌رسد و تو از نبی نقل می‌کنی، آیا چیزی غیر از آنچه ما شنیده‌ایم شنیده‌ای و چیزی غیر از آنچه ما دیده‌ایم دیده‌ای؟ ابوهریره پاسخ داد آینه و سرمه‌دان و آرایش تو را از رسول خدا بازمی‌داشت ولی چیزی مرا از او بازنمی‌داشت <span class="pg">ص ۷۰</span>.</p><p>عایشه در رد خبر عمر بن خطاب و پسرش عبدالله دربارهٔ معذب‌شدن میت در اثر گریهٔ خانواده‌اش تردید نکرده است؛ به‌رغم شهرت عمر در سختگیری در پذیرفتن حدیث و شهرت پسرش در روایت، عایشه قاطعانه خبر هر دو را رد کرد و گفتهٔ خودش را با متن قرآنی تقویت کرد تا ثابت کند روایت عمر و پسرش مخالف نص کتاب خداوند است و در نتیجه توجهی به آن نمی‌شود <span class="pg">ص ۷۵</span>.</p><blockquote>«آیا ندیدی عمر با سخن عمار قانع نشد؟»<span class="src">ص ۶۷</span></blockquote><p>در ماجرای تیمم بدل از غسل، عمر سخن عمار بن یاسر را تصدیق نکرد، به‌رغم جایگاه بزرگ عمار در اسلام و تقرب و همراهی‌اش با رسول خدا و بشارت بهشت به او؛ و عبدالله بن مسعود همچنان به تکذیب روایت عمار اصرار ورزید و به قانع‌نشدن عمر به روایت عمار استدلال کرد، در حالی که روایت عمار با متن کتاب خداوند موافقت دارد <span class="pg">ص ۶۶–۶۷</span>.</p><p>عایشه در رد روایات صحابه و اصرار بر تخطئهٔ آن‌ها بسیار فعال بود تا جایی که ابوهریره موضع منفی در برابر او اتخاذ کرد؛ زیرا عایشه بسیار به او اعتراض و او را مشهور به فراوانی روایت و ضعف در دقت و سهل‌انگاری در روایت توصیف می‌کرد <span class="pg">ص ۶۹–۷۰</span>. روایات در رد احادیث ابوهریره و تشکیک در آن‌ها توسط عایشه و دیگر صحابه بسیار هستند تا آنجا که او به اتهام و شک‌وتردید و بی‌مبالاتی در روایت متهم شد <span class="pg">ص ۷۲</span>.</p><p>نتیجهٔ این بخش از فصل اول این است که هم اصل نظری رویکرد سندی، یعنی حجیت خبر واحد مجرد، با اصل عدم حجیت ظن ناسازگار است و خروج از این اصل فقط با دلیل قطعی دارای دلالت کامل ممکن است <span class="pg">ص ۴۶ و ۵۲</span>، و هم عمل صحابه بر خلاف آن بوده است؛ صحابه شاهد دیگر یا سوگند می‌خواستند و روایات مخالف قرآن را رد می‌کردند و عایشه روایات ابوهریره و عمر و پسرش را رد کرد و عمر بن خطاب و عایشه و مروان بن حکم حدیث فاطمه دختر قیس را دربارهٔ خروج زن مطلقه از خانه‌اش انکار کردند <span class="pg">ص ۵۵ و ۷۰ و ۷۵ و ۸۰</span>. پس نه دلیل قطعی بر حجیت خبر آحاد مجرد هست و نه سیرهٔ صحابه آن را تأیید می‌کند و ادامهٔ همین بحث در بخش بعد، رد و انکار روایات صحابه از یکدیگر و روش ائمه است.</p></section>
+<section id="t7"><div class="sec-head"><span class="sec-num">بخش 7</span><h2 class="sec-title">قرائن صحابه و تعریف خبر مجرد</h2><span class="pages">ص ۵۷–۸۰</span></div><p class="lede">پذیرفتن با قرینه، حجیت خبر مجرد نیست</p><p>پذیرفتن صحابه بدون تعدد راوی به‌معنای حجیت خبر آحاد مجرد نیست، زیرا قرائن منحصر به تعدد راوی نبوده است؛ خبر مجرد یعنی خبری مجرد از هرگونه قرائن صحت و وثوق <span class="pg">ص ۶۲–۶۳</span>. اشکال عبدالغنی عبدالخالق این است که خبر دو و سه نفر نیز آحاد است؛ پاسخ کتاب این است که اعتبار برای احراز قرینه خواهد بود و با دو یا سه راوی نیز امکان تواتر هست، چنان‌که ابن‌حزم گفته است <span class="pg">ص ۶۳–۶۴</span>. شاهدهای این روش در روزگار صحابه فراوان است: ابوبکر برای میراث جده شاهد خواست و محمد بن مسلمه تأیید کرد و یک‌ششم داده شد <span class="pg">ص ۵۷–۵۸</span>؛ عمر بر ابی بن کعب سخت گرفت <span class="pg">ص ۶۸</span>؛ عایشه روایت‌های ابوهریره و حذیفه را رد کرد <span class="pg">ص ۷۱–۷۵</span>؛ عمران بن حصین روایت سمرة بن جندب را انکار کرد <span class="pg">ص ۷۷</span>؛ و در ارث فاطمه، علی و عباس به کذب روایت ابوبکر اعتقاد داشتند <span class="pg">ص ۷۸–۸۰</span>.</p></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ol><li>حجیت خبر واحد مجرد پایهٔ رویکرد سندی است و با بطلان اصل، فروع ساقط می‌شود <span class="pg">ص ۴۰</span></li><li>خبر آحاد جز ظن نمی‌رساند و وثاقت با عدم خطا ملازمه ندارد <span class="pg">ص ۴۲–۴۳</span></li><li>ادلهٔ حجیت خبر آحاد اختلافی و بدون اجماع مذهبی است <span class="pg">ص ۴۵</span></li><li>اصل عدم حجیت ظن است و آیات و اخبار متواتر از عمل بدون علم نهی می‌کنند <span class="pg">ص ۴۶–۴۹</span></li><li>امر مشکل‌دار به خدا و رسول عرضه می‌شود و شبهات ترک می‌شوند <span class="pg">ص ۵۰</span></li><li>خروج از اصل فقط با دلیل قطعی دارای دلالت کامل ممکن است <span class="pg">ص ۵۲</span></li><li>صحابه شاهد دیگر یا سوگند می‌خواستند و روایات مخالف قرآن را رد می‌کردند <span class="pg">ص ۵۵</span></li><li>عایشه روایات ابوهریره و عمر و پسرش را رد کرد و عمر حدیث فاطمه دختر قیس را نپذیرفت <span class="pg">ص ۷۰ و ۷۵ و ۸۰</span></li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p><div class="quiz" id="quizBox"><div class="q" data-right="0"><p class="qt">1. پایه و موضوع رویکرد سندی چیست؟</p><div class="opts"><button type="button" class="opt">حجیت خبر واحد مجرد</button><button type="button" class="opt">حجیت خبر متواتر</button><button type="button" class="opt">عرضه به قرآن</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">2. چرا وثاقت راوی خبر آحاد را مفید علم نمی‌کند؟</p><div class="opts"><button type="button" class="opt">چون میان وثاقت و عدم خطا و توهم و فراموشی ملازمه‌ای نیست</button><button type="button" class="opt">چون همهٔ راویان مجهول‌اند</button><button type="button" class="opt">چون سند همیشه مرسل است</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">3. اصل در مبحث اول فصل اول چیست؟</p><div class="opts"><button type="button" class="opt">حجیت ظن</button><button type="button" class="opt">عدم حجیت ظن</button><button type="button" class="opt">حجیت شهرت</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">4. امر مشکل‌دار در حدیث امام صادق چه می‌شود؟</p><div class="opts"><button type="button" class="opt">بدون بررسی پذیرفته می‌شود</button><button type="button" class="opt">به خدا و رسول خدا عرضه می‌شود</button><button type="button" class="opt">به رأی مردم واگذار می‌شود</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">5. امیرالمؤمنین با راوی حدیث از رسول خدا چه می‌کرد؟</p><div class="opts"><button type="button" class="opt">بدون پرسش تصدیق می‌کرد</button><button type="button" class="opt">او را سوگند می‌داد و پس از سوگند تصدیقش می‌کرد</button><button type="button" class="opt">همیشه رد می‌کرد</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۴۰</span><b>خبر واحد مجرد</b><p>خبری مجرد از هرگونه قرائن صحت و وثوق که حجیتش پایهٔ رویکرد سندی است (تعریف در ص ۶۳)</p></div><div class="term"><span class="p">ص ۴۶</span><b>ظن</b><p>گمانی که مفید علم و یقین نیست و اصل، عدم حجیت آن است</p></div><div class="term"><span class="p">ص ۲۱–۲۲</span><b>ثقهٔ ضابط</b><p>راوی مورد اعتماد و دقیق در نقل که در تعریف رویکرد سندمحور آمده است</p></div><div class="term"><span class="p">ص ۲۱–۲۲</span><b>شذوذ</b><p>مخالفت متن حدیث با روایتی که مشهور آن را نقل کرده‌اند؛ در تعریف روش سندی، نبودن شذوذ و عارضه هر دو شرط دانسته شده است</p></div><div class="term"><span class="p">ص ۴۴</span><b>آیهٔ نبأ و آیهٔ نفر</b><p>آیاتی که قائلان به حجیت خبر آحاد به آن‌ها استدلال کرده‌اند و کتاب آن را ناتمام می‌داند</p></div><div class="term"><span class="p">ص ۴۵</span><b>سیرهٔ شرعی و عقلایی</b><p>عمده دلیل ادعایی برای حجیت اخبار آحاد مجرد به اعتراف قائلان آن</p></div><div class="term"><span class="p">ص ۶۰</span><b>غره</b><p>حکم سقط جنین، یعنی آزادکردن یک بنده یا کنیز، که عمر برای آن شاهد خواست</p></div><div class="term"><span class="p">ص ۱۳۸</span><b>زخرف</b><p>حدیثی که موافق قرآن نباشد؛ در روایات عرضه چنین نامیده شده است</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «ارزش ذاتی متن دینی» نوشتهٔ ناظم فلیح عبدالسید العقیلی، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، پایان‌نامهٔ شمارهٔ ۱۱ مؤسسهٔ آموزش عالی مطالعات دینی و زبان‌شناسی، نوبت انتشار اول ۱۴۰۲، ۷۴۶ صفحه؛ صفحات این درس: ۳۹ تا ۸۰.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پاورقی‌های مهم کتاب در متن گنجانده شده است.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script>
+<script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>

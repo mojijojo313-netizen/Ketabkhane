@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>ارزش ذاتی متن دینی — بخش 15: تحقیقی در دلالت روایات عرضه و پایان کتاب</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">ارزش ذاتی متن دینی · شیخ ناظم العقیلی</span><h1>ارزش ذاتی متن دینی — بخش 15: تحقیقی در دلالت روایات عرضه و پایان کتاب</h1><p class="bookline">تدریس کتاب <b>«ارزش ذاتی متن دینی»</b> نوشتهٔ <b>ناظم فلیح عبدالسید العقیلی</b>، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، پایان‌نامهٔ شمارهٔ ۱۱، نوبت انتشار اول ۱۴۰۲</p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>موافقت و مخالفت دو اصطلاح اساسی روایات عرضه‌اند و نداشتن شاهد در کتاب خدا نیز مخالفت شمرده می‌شود؛ پایان کتاب روش عرضه را راه بازگشت امت به کتاب و سنت ثابت و پایان تفرقه می‌داند.</b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>1. حدیثی که موافق قرآن نباشد زخرف است <span class="pg">ص ۶۰۰</span></p><p>2. هرآنچه تأییدکننده‌ای از کتاب خدا ندارد قطعاً معارضی از قرآن دارد <span class="pg">ص ۶۳۵</span></p><p>3. نویسنده بر صحت تمام گردآورده‌اش شرط نمی‌بندد، ولی به اصل مطلب اطمینان دارد <span class="pg">ص ۶۵۰</span></p></div><div class="meta"><span class="chip">صفحات درس: <b>۵۹۹ تا ۶۵۸</b></span><span class="chip">تعداد بخش‌ها: <b>5</b></span><span class="chip">کتاب: <b>ارزش ذاتی متن دینی</b></span><span class="chip">نویسنده: <b>شیخ ناظم العقیلی</b></span></div></header><nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">1) موافقت و مخالفت</a><a href="#t2">2) عدم موافقت و اشکال مردم</a><a href="#t3">3) پاسخ اشکال‌های صدر</a><a href="#t4">4) پایان کتاب</a><a href="#t5">5) خلاصهٔ کتاب</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش 1</span><h2 class="sec-title">مبحث سوم؛ تحقیقی در دلالت روایات عرضه</h2><span class="pages">ص ۵۹۹–۶۰۵</span></div><p class="lede">موافقت و مخالفت و سازوکار عرضه و بازگرداندن و مقایسه</p><p>مبحث سوم فصل پنجم «تحقیقی در دلالت روایات عرضه» است <span class="pg">ص ۵۹۹</span>.</p><p>محمد بن مسلم از امام صادق (ع) روایت کرده است ای محمد، روایتی که از شخص نیکوکار یا گناهکار به تو می‌رسد و موافق قرآن بود آن را برگیر و روایتی را که از شخص نیکوکار یا گناهکار به تو می‌رسد و مخالف قرآن بود آن را اخذ نکن <span class="pg">ص ۶۰۰</span>.</p><blockquote>«حدیثی که موافق قرآن نباشد زخرف [آمیخته با دروغ] است»<span class="src">ص ۶۰۰</span></blockquote><p>سید عبدالاعلی سبزواری دربارهٔ مخالفت و موافقت با کتاب گفته است بدیهی است معصوم دعوت‌کننده به کتاب خداوند و تفسیرکننده و بیان‌کنندهٔ آن است و کسی که به‌سوی چیزی دعوت و آن را تفسیر و بیان می‌کند عاقلانه نیست مخالف آن باشد و با آن تباین داشته باشد؛ عدم صدور مخالف کتاب از سوی معصوم جزو فطریاتی است که ملازم دعوت او به‌سوی کتاب است و جزو تعبدیات نیست <span class="pg">ص ۶۰۰</span>.</p><p>شهید صدر روایات عرضه را به سه دسته تقسیم کرده است: تقبیح مخالف کتاب؛ مشروط‌کردن عمل به موافقت و شاهد؛ و نفی حجیت مخالف کتاب <span class="pg">ص ۶۰۰–۶۰۲</span>.</p><p>شهید سید محمدباقر صدر برای موافقت و مخالفت در این روایات دو معنا بیان کرده است. معنای اول تفسیر مشهور مفاد این دسته است: هر حدیثی که در قرآن دلالتی ندارد، حتی به‌شکل عموم یا کلی، تا با مدلول آن موافقت داشته باشد و برایش گواهی بدهد، پذیرفتنی نیست <span class="pg">ص ۶۰۲</span>.</p><p>معنای دوم موافقت و مخالفت نزد شهید صدر مخالفت با روح کلی قرآن است <span class="pg">ص ۶۰۲</span>. نویسنده استدلال می‌کند مخالفت بر حدیثی که شاهدی از قرآن برایش وجود نداشته باشد نیز صدق می‌کند؛ به این معنا که فرقی نمی‌کند حدیث عملاً با یک حکم موجود در کتاب خدا مخالفت داشته باشد یا حکمی بیاورد که در کتاب خدا وجود نداشته باشد؛ در هر دو حالت مخالف کتاب خداوند شمرده می‌شود <span class="pg">ص ۶۰۵</span>.</p></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش 2</span><h2 class="sec-title">گروه‌های روایات عدم موافقت و پاسخ اشکال ناتوانی مردم</h2><span class="pages">ص ۶۰۵–۶۲۵</span></div><p class="lede">اگر چیزی به شما گفتم از جای آن در کتاب خدا از من بپرسید</p><p>گروه اول روایاتی است که می‌گویند هر حدیثی که موافق کتاب خدا نباشد زخرف است. ایوب بن حر گفته است از امام صادق (ع) شنیدم که می‌فرمود هر چیزی به کتاب و سنت عرضه می‌شود و هر حدیثی که موافق کتاب خدا نباشد زخرف است <span class="pg">ص ۶۰۵</span>.</p><p>اشکال می‌شود که مردم عادی نمی‌توانند برای هر حدیثی اصل و شاهدش را در قرآن بیابند <span class="pg">ص ۶۰۹</span>. پاسخ این است که اصل در مرحلهٔ ثبوت است و ضرورتی ندارد همهٔ بندگان به آن رسیده باشند <span class="pg">ص ۶۱۰</span>.</p><blockquote>«اگر چیزی به شما گفتم از [جای آن در] کتاب خدا از من بپرسید»<span class="src">ص ۶۱۰</span></blockquote><p>این امام باقر (ع) است که می‌فرماید اگر چیزی به شما گفتم از جای آن در کتاب خدا از من بپرسید. سپس در یکی از سخنانش فرمود رسول خدا از قیل‌وقال و فساد مال و درخواست‌های بسیار نهی فرموده است؛ به ایشان عرض شد ای پسر رسول خدا این در کجای کتاب خداست؟ <span class="pg">ص ۶۱۰</span>.</p><p>اگر سفر انحرافی و سرگردانی امت، چهارده قرن پس از وفات پیامبر خدا، امت را به پناه‌بردن به اوصیای حقیقی محمد و برگرفتن علوم قرآنی از ایشان کشانده است، در عمل بهترین امتی را خواهیم داشت که برای مردم پدیدار شده است؛ امت واحده‌ای با یک ماهیت فکری الهی که به‌طور کامل با ارادهٔ الهی انسجام دارد؛ و قطعاً مسئلهٔ عرضهٔ حدیث به قرآن و شناخت درست از نادرست سنت در دسترس کودکان و بچه‌ها نیز قرار خواهد گرفت، چه برسد به جوانان و شیوخ؛ و باب میراث اسلامی به‌طور کامل در برابر هر حدیث جعلی یا تقلبی بسته خواهد شد و چیزی جز آن‌چه از جنس و ماهیت خودش باشد به آن نفوذ نخواهد کرد <span class="pg">ص ۶۱۸</span>.</p><p>آیات ارجاع اختلاف به خدا و رسول نیز عرضه به سنت را در کنار عرضه به کتاب ثابت می‌کنند: هیچ مرد و زن مؤمنی را نسزد که چون خدا و فرستاده‌اش به کاری فرمان دهند برای آنان در کارشان اختیاری باشد و هرکس خدا و فرستاده‌اش را نافرمانی کند قطعاً دچار گمراهی آشکاری گردیده است؛ و ای کسانی که ایمان آورده‌اید خدا را اطاعت کنید و رسول و اولیای امر خود را اطاعت کنید؛ پس هرگاه در امری نزاع کردید، اگر به خدا و روز بازپسین ایمان دارید، آن را به خدا و رسول عرضه بدارید <span class="pg">ص ۶۲۵</span>.</p></section><p>گروه دوم روایاتی است که با آن‌ها برای رد احادیثی که با کتاب خدا موافقت ندارد استدلال می‌شود <span class="pg">ص ۶۱۸–۶۲۵</span>؛ پس استدلال کتاب با دو گروه از روایات است <span class="pg">ص ۶۰۵</span>.</p>
+<section id="t3"><div class="sec-head"><span class="sec-num">بخش 3</span><h2 class="sec-title">فهرست تعبیرهای روایات عرضه و پاسخ اشکال‌های شهید صدر</h2><span class="pages">ص ۶۲۵–۶۴۰</span></div><p class="lede">هر حدیثی که با قرآن موافقت ندارد زخرف است</p><p>نویسنده می‌گوید به متون روایات دقت کنید تا سخن شهید صدر و اشکالات وارد بر آن برایتان روشن شود: هر حدیثی که با قرآن موافقت ندارد زخرف، باطل و دروغین، است؛ هر حدیثی که با کتاب خدا موافقت ندارد زخرف است؛ آن‌چه را با کتاب خدا موافقت دارد بگیرید و آن‌چه را با کتاب خدا مخالفت دارد رها کنید؛ ای مردم آن‌چه از من برایتان آمد که با کتاب خدا موافقت دارد من آن را گفته‌ام و آن‌چه برایتان آمد که با کتاب خدا مخالفت دارد من آن را نگفته‌ام؛ به امر ما و آن‌چه از سوی ما آمده است نگاه کنید، اگر آن را موافق با قرآن دیدید آن را بگیرید و اگر موافق با قرآن ندیدید آن را رد کنید؛ اگر حدیثی از ما برایتان آمد و یک یا دو شاهد از کتاب خدا برایش پیدا کردید آن را بگیرید وگرنه نزد آن توقف کنید، سپس آن را به‌سوی ما بازگردانید تا برایتان روشن شود؛ اگر حدیثی برایتان آمد و برایش شاهدی از کتاب خدا یا از سخن رسول خدا پیدا کردید آن را بگیرید <span class="pg">ص ۶۳۰</span>. تعبیرهای پایانی فهرست نیز این‌هاست: از ما حدیثی نپذیرید مگر موافق قرآن و سنت باشد؛ از ما بر خلاف قرآن نپذیرید؛ هیچ سخنی را از ما راست نشمارید مگر موافق کتاب و سنت باشد؛ و اگر دو حدیث مختلف آمد آن دو را به کتاب و احادیث پیشین ما عرضه کنید <span class="pg">ص ۶۳۰</span>.</p><blockquote>«هر حدیثی که با قرآن موافقت ندارد زخرف (باطل و دروغین) است»<span class="src">ص ۶۳۰</span></blockquote><p>در قرآن شاهد و اصلی هست که به بطلان هر بدعتی در دین خداوند دلالت می‌کند و کسی که آن را بشناسد به شناخت رسیده است و کسی که از آن اطلاع نداشته باشد نادان است <span class="pg">ص ۶۳۵</span>.</p><blockquote>«هرآن‌چه تأییدکننده‌ای از کتاب خدا ندارد قطعاً معارضی از قرآن دارد»<span class="src">ص ۶۳۵</span></blockquote><p>اشکال دیگری که از شهید صدر نقل شده این است که مفاد این روایات از نظر عرفی دربارهٔ حکم الغای حجیت خبر واحد است، ولی خود این اخبار خبرهای واحدی هستند و نمی‌توان برای الغای حجیت خبر واحد به خبر واحد استناد کرد؛ زیرا بدیهی است این کار خلاف فرض را لازم می‌گرداند و این اعتراضی صحیح است و هیچ پاسخی ندارد <span class="pg">ص ۶۴۰</span>. اما نویسنده بلافاصله می‌گوید توضیحات پاسخ به این گفته در مبحث چهارم از فصل اول گفته شد و نیازی به تکرار نیست <span class="pg">ص ۶۴۰</span>.</p></section><section id="t4"><div class="sec-head"><span class="sec-num">بخش 4</span><h2 class="sec-title">پایان کتاب؛ بازگشت به نقطهٔ جدایی و تحکیم قرآن</h2><span class="pages">ص ۶۴۱–۶۵۴</span></div><p class="lede">روش سندی و پیشگویی هفتادوسه فرقه</p><p>در پایان کتاب آمده است هدف از این پژوهش بررسی جدی و ریشه‌ای و واقع‌گرایانهٔ سازوکارهای اثبات صدور روایت‌شده از خلفای خداوند و مطلع‌شدن از میزان شرعیت و شایستگی روش مشهور، یعنی روش سندی، بوده است و این‌که آیا روشی الهی وجود داشته که شارع به آن تصریح و بر آن تأکید کرده است یا خیر و اگر روشی الهی وجود داشته است پس چرا در طول تمام این قرن‌ها از آن روی‌گردان بوده‌اند و آیا این روش عملاً قابل پیاده‌سازی بوده است یا خیر <span class="pg">ص ۶۴۱</span>.</p><p>ولی روش سندی به عاملی برای عملی‌شدن پیشگویی پیامبر خدا محمد (ص) تبدیل شده است که امتش به هفتادوسه فرقه تقسیم خواهند شد و همهٔ آن‌ها در آتش‌اند به‌جز یک فرقه؛ و بدیهی است علت استحقاق هلاکت و خشم الهی بدعت‌گذاری مذاهب و نظرات باطلی بوده است که از پایه و اساس مبتنی بر احادیث جعلی و تحریفی بوده‌اند، مذاهب باطلی که زیر سایهٔ روش سندی و تحت سرپرستی علمای جرح و تعدیل زمین حاصلخیزی برای پیدایش و توسعهٔ خود پیدا کردند <span class="pg">ص ۶۴۲</span>.</p><blockquote>«عاقلانه نیست پیامبر خدا محمد (ص) میراث حدیثی بزرگی را به جا گذاشته، و به پیروی و مراجعه به آن هم در مسائل فقهی و هم عقیدتی و هم اخلاقی دستور داده باشد، ولی هیچ روشی را برای نگهبانی و پاسداری از این میراث در برابر تحریف و نابودی و ورود بدعت‌ها ایجاد نکرده باشد»<span class="src">ص ۶۴۲</span></blockquote><p>عاقلانه نیست پیامبر میراث حدیثی بزرگی را به جا گذاشته و به پیروی و مراجعه به آن هم در مسائل فقهی و هم عقیدتی و هم اخلاقی دستور داده باشد، ولی هیچ روشی را برای نگهبانی و پاسداری از این میراث در برابر تحریف و نابودی و ورود بدعت‌ها ایجاد نکرده باشد <span class="pg">ص ۶۴۲ و ۶۴۳</span>.</p><p>نویسنده سپس مزیت‌های روش عرضه بر روش سندی را برمی‌شمارد: روش عرضه واقعیتی عملی است که وجودش در میان مسلمانان در زمان پیامبر و زمان صحابه پذیرفته‌شده است و احادیثی که بیان می‌دارند صحابه و اهل‌بیت برای بررسی احادیث از روش عرضه به کتاب خداوند و سنت ثابت پیامبر استفاده می‌کرده‌اند متواتر هستند، در حالی که روش سندی در آن دوران رایج نبوده یا دست‌کم برای وجودش اتفاق‌نظری وجود ندارد؛ پس وجودش در آن زمان در پرده‌ای از شک‌وتردید قرار دارد، در حالی که وجود روش عرضه امری یقینی و مورد اتفاق است <span class="pg">ص ۶۴۴</span>.</p><p>روش عرضه هدف باقی‌نگه‌داشتن فرهنگ امت را در چهارچوب محکم قرآن و سنت دنبال می‌کند که سهم بزرگی در بقای نشان و هویت دین الهی، ولو از نظر مضمون و روح و محتوا، بر عهده دارد؛ در حالی که روش سندی سنت را به‌راحتی می‌پذیرد، چراکه این روش بر خروج از محدوده و چهارچوب قرآن و مدار وثاقت راویان دور می‌زند که چه بسا گاهی صفت وثاقت به دروغگویان و فریبکاران و دشمنان دین نیز نسبت داده شده است و این به آن معنا نیست که هرکس وثاقتش ثابت شده است عدم اشتباه و فراموشی و توهم نیز برایش ثابت شده باشد؛ دین از سوی افراد ثقه و مورد اعتماد گرفتار مصیبت‌هایی شده است که از سوی منافقین و دروغگویان دچارش نشده است <span class="pg">ص ۶۴۵</span>.</p><p>روش عرضه قطعاً و یقیناً به افزایش سطح معرفتی و فرهنگی امت خواهد انجامید و این خصوصیت حتی به اهل صنایع دنیوی نیز کشیده خواهد شد، در حالی که روش سندی امت را به‌دور از کشتزار قرآن و سنت باقی نگه می‌دارد و آن‌ها را به سندها و گفته‌های اهل جرح و تعدیل مشغول می‌کند و بدیهی است این خسارت بزرگی برای تلاش‌ها و عمر باارزش خواهد بود <span class="pg">ص ۶۴۶</span>.</p><p>روش عرضه عزت و سربلندی دین الهی را تضمین می‌کند، بر خلاف روش سندی که دین را محتاج علمای جرح و تعدیل کرده است <span class="pg">ص ۶۴۷</span>.</p><p>پیاده‌سازی روش عرضه تمام احادیث مربوط به شئون مسلمانان را در بر خواهد گرفت، چه نیازمندی‌های فقهی، چه عقیدتی، چه اخلاقی و چه تاریخی؛ اما روش سندی از این شایستگی که روشی برای همهٔ فرقه‌ها و طوایف مسلمانان باشد برخوردار نیست، زیرا هر طایفه‌ای در داوری‌های رجالی خود غالباً از دید منطق مذهبی طایفه‌ای خودش به مسئله نگاه می‌کند و برای توثیق و تعدیل اهل سنت و استقامت بر اساس دیدگاه‌های خودش حکم صادر می‌کند و برای ضعف و ترک اهل بدعت و گمراهی نیز بر اساس دیدگاه‌های خودش حکم صادر می‌کند؛ در نتیجه هر طایفه رجال و راویان قابل اعتماد خودش را برای نقل احادیث نبی خواهد داشت و این باعث شده است هر طایفه از میراث فکری فقهی و عقیدتی مخصوص به خودش برخوردار شود <span class="pg">ص ۶۴۸</span>.</p><p>ابن ابی‌حاتم این مسئله را در بوتهٔ نقد و بررسی قرار داده و از تألیف کتاب جرح و تعدیل توسط خودش اظهار ندامت و پشیمانی کرده است <span class="pg">ص ۶۴۹</span>.</p><p>دست‌کم روش عرضه بسیار بهتر از روش سندی به نظر می‌رسد؛ پس هیچ اشکالی ندارد آن را به‌عنوان راه‌حلی الهی بدانیم که در برابر روش سندی که حال‌وروزش این‌چنین است برای مسلمانان مطرح شده است. امید است قدر الهی در جهت همگرایی تلاش‌های مسلمانان برای تحکیم ارکان این روش و اشتیاق برای پیاده‌سازی و ترویج آن در میان افراد و طوایف امت اسلامی پیش برود <span class="pg">ص ۶۵۰</span>.</p><blockquote>«بنده به آن اندازه که به صحت و مشروعیت اصل مطلب اطمینان دارم روی صحت و درستی تمام آن‌چه در این تحقیق گرد آورده‌ام شرط نمی‌بندم»<span class="src">ص ۶۵۰</span></blockquote><p>نویسنده می‌گوید به آن اندازه که به صحت و مشروعیت اصل مطلب اطمینان دارم روی صحت و درستی تمام آن‌چه در این تحقیق گرد آورده‌ام شرط نمی‌بندم؛ یعنی به صحت تحکیم و استوارسازی کتاب و سنت هنگام بروز اختلافات و شک‌وتردید و سرگردانی <span class="pg">ص ۶۵۰ و ۶۵۱</span>.</p><p>زبان کتاب خدا در ضرورت استحکام‌بخشی رسول خدا در رفع درگیری‌ها و اختلافات میان مؤمنان شدید است و ایمان را به مراجعه و داوری و تسلیم‌بودن به حکم رسول خدا منوط کرده است <span class="pg">ص ۶۵۲ تا ۶۵۴</span>.</p></section><p>نقاط قوت روش عرضه سیزده‌تاست <span class="pg">ص ۶۴۳–۶۴۹</span>: اول اصالت روش، دوم واقعیت عملی در زمان پیامبر و صحابه، سوم انتساب به رسول خدا و تصدیگری سنت، چهارم قاعده‌سازی، پنجم باقی‌نگه‌داشتن فرهنگ امت در چهارچوب قرآن و سنت، ششم معذوریت در خطای پیاده‌سازی، هفتم قطعی‌بودن صحت ابزار عرضه، هشتم اهتمام به نقد متن و افزایش سطح معرفتی امت، نهم تکامل و بلوغ عملی، دهم تکیه بر ارزش ذاتی متون و تضمین عزت دین، یازدهم حرکت اصولی‌ها از خبر ثقه به خبر موثوق، دوازدهم روش همهٔ فرقه‌های مسلمان و سیزدهم دوری از غیبت و تحقیر مسلمانان.</p>
+<section id="t5"><div class="sec-head"><span class="sec-num">بخش 5</span><h2 class="sec-title">خلاصهٔ کتاب به انگلیسی و فارسی</h2><span class="pages">ص ۶۵۵–۶۵۸</span></div><p class="lede">سه گزینهٔ مردم در برابر حجم عظیم احادیث</p><p>پس از پایان متن اصلی، خلاصهٔ کتاب به انگلیسی و سپس به فارسی آمده است <span class="pg">ص ۶۵۵ تا ۶۵۷</span>. مردم با سه گزینه روبه‌رو می‌شوند: پذیرفتن همهٔ روایات، نفی همه، یا پذیرفتن برخی و انکار برخی دیگر و گزینهٔ سوم درست است <span class="pg">ص ۶۵۷</span>.</p><p>خلاصه می‌پرسد آیا رویکرد سندی، با وجود تعصبات مذهبی و سیاسی و نژادی، در محافظت از منظومهٔ معرفتی دینی از تحریف و جعل و متحدکردن امت بر راه راست موفق بوده است یا دقیقاً برعکس؟ و روش جایگزینی را بحث و بررسی می‌کند که به ارزش ذاتی متن دینی تکیه دارد؛ یعنی این خود متن دینی است که اصالت و تعلق‌داشتن خودش را به منظومهٔ معرفتی دینی ثابت می‌کند <span class="pg">ص ۶۵۶ تا ۶۵۸</span>.</p><p>بر اساس این رویکرد قضاوت دربارهٔ احادیث بر اساس دو چیز انجام می‌شود: اول کلمات قرآن که معنای قطعی و غیرقابل تأویل دارند و دوم سنت قطعاً روایت‌شده از معصومین که معنای قطعی و غیرقابل تأویل دارد <span class="pg">ص ۶۵۶ و ۶۵۸</span>. بدین‌سان متن اصلی کتاب با خلاصهٔ انگلیسی و فارسی آن به پایان می‌رسد و پیوست‌ها و منابع در ادامه می‌آیند <span class="pg">ص ۶۵۸</span>.</p></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ol><li>موافقت و مخالفت دو اصطلاح اساسی روایات عرضه‌اند <span class="pg">ص ۵۹۹</span></li><li>حدیثی که موافق قرآن نباشد زخرف است <span class="pg">ص ۶۰۰</span></li><li>نداشتن شاهد در کتاب خدا نیز مخالفت شمرده می‌شود <span class="pg">ص ۶۰۵</span></li><li>امام باقر: اگر چیزی گفتم از جای آن در کتاب خدا بپرسید <span class="pg">ص ۶۱۰</span></li><li>هرآنچه تأییدکننده ندارد قطعاً معارض قرآنی دارد <span class="pg">ص ۶۳۵</span></li><li>روش سندی عامل عملی‌شدن پیشگویی هفتادوسه فرقه شد <span class="pg">ص ۶۴۲</span></li><li>روش عرضه عزت دین را تضمین می‌کند و روش سندی دین را محتاج رجالیون کرد <span class="pg">ص ۶۴۷</span></li><li>خلاصه: متن دینی اصالت خودش را خودش ثابت می‌کند <span class="pg">ص ۶۵۸</span></li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p><div class="quiz" id="quizBox"><div class="q" data-right="1"><p class="qt">1. دو اصطلاح اساسی روایات عرضه کدام‌اند؟</p><div class="opts"><button type="button" class="opt">وثاقت و ضعف</button><button type="button" class="opt">موافقت و مخالفت یا عدم موافقت</button><button type="button" class="opt">شهرت و شذوذ</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">2. حدیثی که موافق قرآن نباشد چیست؟</p><div class="opts"><button type="button" class="opt">حسن</button><button type="button" class="opt">زخرف، آمیخته با دروغ</button><button type="button" class="opt">موقوف</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">3. نداشتن شاهد در کتاب خدا چه حکمی دارد؟</p><div class="opts"><button type="button" class="opt">بی‌اشکال است</button><button type="button" class="opt">مخالفت با کتاب خدا شمرده می‌شود</button><button type="button" class="opt">فقط کراهت دارد</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">4. پاسخ اشکال ناتوانی مردم عادی چیست؟</p><div class="opts"><button type="button" class="opt">ترک روش عرضه</button><button type="button" class="opt">اصل در مرحلهٔ ثبوت است و رسیدن همه به آن شرط نیست</button><button type="button" class="opt">بازگشت به رجال</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">5. سه گزینهٔ مردم در برابر احادیث در خلاصهٔ کتاب کدام است؟</p><div class="opts"><button type="button" class="opt">پذیرش همه، نفی همه، پذیرش برخی و انکار برخی</button><button type="button" class="opt">فقط پذیرش همه</button><button type="button" class="opt">فقط نفی همه</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۵۹۹</span><b>موافقت</b><p>هم‌جنسی حدیث با قرآن و سنت ثابت که سنجهٔ پذیرش آن است</p></div><div class="term"><span class="p">ص ۵۹۹</span><b>عدم موافقت</b><p>نداشتن شاهد در کتاب خدا که مخالفت شمرده می‌شود</p></div><div class="term"><span class="p">ص ۶۰۰</span><b>زخرف</b><p>حدیث آمیخته با دروغ که موافق قرآن نیست</p></div><div class="term"><span class="p">ص ۶۰۲</span><b>روح کلی قرآن</b><p>معنای دوم مخالفت نزد شهید صدر؛ ناهماهنگی با روح تشریع قرآنی</p></div><div class="term"><span class="p">ص ۶۱۰</span><b>مرحلهٔ ثبوت</b><p>خود امر و واقعیت اصل و شاهد در کتاب، جدا از رسیدن مردم به آن</p></div><div class="term"><span class="p">ص ۶۳۵</span><b>معارض پنهانی</b><p>مخالفت حکمی حدیث بی‌شاهد با قرآن، هرچند معارضش روشن نباشد</p></div><div class="term"><span class="p">ص ۶۴۲</span><b>هفتادوسه فرقه</b><p>پیشگویی پیامبر که روش سندی عامل عملی‌شدن آن شد</p></div><div class="term"><span class="p">ص ۶۴۷</span><b>خبر موثوق</b><p>گرایش اصولی‌ها از خبر فرد ثقه به خبری که به آن اعتماد حاصل شود</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «ارزش ذاتی متن دینی» نوشتهٔ ناظم فلیح عبدالسید العقیلی، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، پایان‌نامهٔ شمارهٔ ۱۱ مؤسسهٔ آموزش عالی مطالعات دینی و زبان‌شناسی، نوبت انتشار اول ۱۴۰۲، ۷۴۶ صفحه؛ صفحات این درس: ۵۹۹ تا ۶۵۸.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پاورقی‌های مهم کتاب در متن گنجانده شده است.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script>
+<script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>

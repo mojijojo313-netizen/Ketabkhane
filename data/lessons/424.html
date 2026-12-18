@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>ابلاغ آشکار — بخش 2: بُعد غیبی؛ رؤیای صادقه و استخاره حجت‌اند</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">ابلاغ آشکار · شیخ ناظم العقیلی</span><h1>ابلاغ آشکار — بخش 2: بُعد غیبی؛ رؤیای صادقه و استخاره حجت‌اند</h1><p class="bookline">تدریس کتاب <b>«ابلاغ آشکار»</b> نوشتهٔ <b>شیخ ناظم عقیلی</b>، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، جلد اول، کد کتاب ۷، چاپ اول ۱۴۰۱</p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>علاوه بر نام احمدالحسن در روایات، بُعد غیبی ـ خبرهای غیبی، خواب‌های صادقه، مکاشفات و استخاره ـ نیز او را تأیید می‌کند و رؤیای صادقه و استخاره در کتاب و سنت حجت شمرده شده‌اند <span class="pg">ص ۱۳–۲۰</span>.</b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>1. ده‌ها مؤمن امام مهدی (ع) یا یکی از ائمه (ع) یا فاطمه زهرا (ع) را در خواب دیده‌اند که احمدالحسن فرستادهٔ امام است <span class="pg">ص ۱۳</span></p><p>2. شیطان به صورت پیامبر (ص) و اوصیای او و شیعیانش در خواب ظاهر نمی‌شود و رؤیای صادقه جزئی از هفتاد جزء نبوت است <span class="pg">ص ۱۷</span></p><p>3. استخاره راه پناه‌بردن به خدا هنگام سرگردانی است و صفوان بن یحیی با آن به امامت امام رضا (ع) یقین کرد <span class="pg">ص ۱۸–۲۰</span></p></div><div class="meta"><span class="chip">صفحات درس: <b>۱۳ تا ۲۱</b></span><span class="chip">بخش‌های تدریس کتاب: <b>3</b></span><span class="chip">کتاب: <b>ابلاغ آشکار</b></span><span class="chip">نویسنده: <b>شیخ ناظم العقیلی</b></span></div></header><nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">1) بُعد غیبی چیست</a><a href="#t2">2) خواب حجت است</a><a href="#t3">3) وهب و شیخ صدوق</a><a href="#t4">4) امر به نوشتن کتاب غیبت</a><a href="#t5">5) شیطان به صورت معصوم نمی‌آید</a><a href="#t6">6) استخارهٔ مؤمنان</a><a href="#t7">7) دعای جوشن کبیر</a><a href="#t8">8) روایات استخاره و صفوان</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش 1</span><h2 class="sec-title">دوم: بُعد غیبی؛ خبرهای غیبی، خواب‌های صادقه و مکاشفات</h2><span class="pages">ص ۱۳</span></div><p class="lede">«همان کسانی که به غیب ایمان دارند» (بقره، ۱–۳)</p><p>بُعد غیبی چنین معرفی می‌شود: علاوه بر وجود نام احمدالحسن در روایات اهل‌بیت (ع)، بُعد غیبی، مثل خبرهای غیبی، خواب‌های صادقه و مکاشفات ائمهٔ اطهار، نیز او را تأیید می‌کند. حق‌تعالی می‌فرماید الف لام میم، این کتابی است که هیچ شکی در آن نیست، هدایتی است برای تقواپیشگان، همان کسانی که به غیب ایمان دارند و نماز بر پا می‌دارند و از آنچه روزی‌شان داده‌ایم انفاق می‌کنند (بقره، ۱ تا ۳) <span class="pg">ص ۱۳</span>.</p><p>احمدالحسن اخبار غیبی بسیاری را خبر داده است که محقق شده‌اند و بسیاری از مؤمنان مکاشفاتی از ائمهٔ اطهار (ع) مشاهده کرده‌اند که در آن‌ها ائمه (ع) تأکید کرده‌اند احمدالحسن بر حق و فرستاده‌ای از طرف امام مهدی (ع) است. اما رؤیاها برای ده‌ها نفر از مؤمنان حاصل شده و آن‌ها امام مهدی (ع) یا یکی از ائمهٔ اطهار (ع) یا فاطمه زهرا (ع) را در خواب دیده‌اند که تأکید کرده‌اند احمدالحسن فرستاده‌ای از سوی امام مهدی (ع) است و مردم باید یاری‌اش کنند <span class="pg">ص ۱۳</span>:</p><blockquote>«احمدالحسن اخبار غیبی بسیاری را خبر داده است که محقق شده‌اند»<span class="src">ص ۱۳</span></blockquote></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش 2</span><h2 class="sec-title">اشکال «خواب حجت نیست» و نقض آن با داستان‌های صدر اسلام</h2><span class="pages">ص ۱۴</span></div><p class="lede">جندل یهودی، خالد بن سعید و نرگس، مادر امام مهدی (ع)</p><p>اگر گفته شود خواب نمی‌تواند حجت یا دلیل برای صحت هر دعوتی باشد، نویسنده می‌گوید نمی‌توان چنین قاعده‌ای را بنیان نهاد، چراکه این قاعده با داستان‌هایی از رسول خدا (ص) یا یکی از ائمهٔ اطهار (ع) نقض شده است. از جابر بن عبدالله انصاری نقل شده است که جندل بن جناده بن جبیر یهودی به محضر رسول خدا وارد شد و گفت دیشب خواب دیدم موسی (ع) به من فرمود ای جندل، به دست محمد خاتم انبیا (ص) مسلمان شو و به اوصیای بعد از وی تمسک بجوی؛ گفتم تسلیم شدم و سپاس و ستایش از آن خداوند که به‌وسیلهٔ تو هدایت شدم؛ سپس از اوصیای بعد از پیامبر پرسید و فرمود اوصیای من دوازده نفر هستند و جندل گفت ما هم در تورات چنین دیده‌ایم <span class="pg">ص ۱۴</span>.</p><p>اسلام آوردن خالد بن سعید بن عاص اموی نیز چنین بود که خواب دید پدرش او را به‌سوی آتش می‌کشد و رسول خدا محمد (ص) او را به‌سوی بهشت؛ نزد رسول خدا آمد و خواب خود را تعریف کرد و اسلام آورد و چه نیکو اسلام آورد و او یکی از یارانی بود که امام علی (ع) را بعد از وفات رسول خدا (ص) یاری داد، وقتی همه تنهایش گذاشته بودند. داستان نرگس (ع) مادر امام مهدی (ع) نیز مشهور است: دختر پادشاه روم در خواب دید رسول خدا (ص) او را از عیسی بن مریم (ع) برای امام حسن عسکری (ع) خواستگاری می‌کند و بعد از آن فاطمهٔ زهرا (ع) و مریم (ع) را دید و فاطمهٔ زهرا (ع) به او دستور داد اسلام بیاورد و شهادتین بگوید و او ایمان آورد؛ سپس هر شب امام حسن عسکری (ع) را در خواب می‌دید و دستور گرفت تغییر چهره بدهد و لباس کنیزان بپوشد و مخفیانه با لشکر پدرش، که برای جنگ با مسلمانان راهی می‌شد، رهسپار شود تا به اسارت مسلمانان درآید و فرستادهٔ امام هادی (ع) او را بخرد و سرانجام با امام حسن عسکری (ع) ازدواج نماید <span class="pg">ص ۱۴–۱۵</span>.</p></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش 3</span><h2 class="sec-title">وهب نصرانی و شیخ صدوق؛ عمل به رؤیا در سیرهٔ بزرگان</h2><span class="pages">ص ۱۵</span></div><p class="lede">«کمال‌الدین» به امر امام مهدی (ع) در خواب نوشته شد</p><p>داستان وهب نصرانی و شهید شدنش با امام حسین (ع) نیز مشهور است: او به‌سبب دیدن عیسی (ع) در خواب که به او امر کرد حسین (ع) را یاری کند، خود و خانواده‌اش را فقط به‌واسطهٔ دیدن همین خواب فدا کرد. همچنین شیخ صدوق امام مهدی (ع) را در خواب می‌بیند که به او دستور می‌دهد کتابی دربارهٔ غیبت تألیف کند؛ او نیز گردن نهاد و کتابی به نام «کمال‌الدین» نوشت. نویسنده می‌گوید این شیخ صدوق از بزرگان علمای شیعه است که به رؤیا اهمیت می‌دهد و طبق امر امام (ع) عمل می‌کند؛ حال اگر دیدن خواب حجت باشد عمل شیخ صدوق صحیح است و اگر خواب حجت نباشد عمل او ساده‌لوحانه و سفیهانه خواهد بود، در حالی که چنین نسبتی از او بسی به‌دور است، چراکه او صاحب مقامی رفیع و جایگاهی عظیم است <span class="pg">ص ۱۵</span>.</p><p>شیخ صدوق در مقدمهٔ کمال‌الدین گفته است شبی خواب بر من چیره شد؛ دیدم در مکه گرد خانهٔ خدا طواف می‌کردم و در شوط هفتم حجرالاسود را لمس کردم و بوسیدم و گفتم امانتم را ادا کردم و به میثاق خود عمل کردم؛ ناگاه مولایمان صاحب‌الزمان (ع) را بر درب کعبه ایستاده دیدم، به ایشان نزدیک شدم و سلام کردم و جواب سلامم را شنیدم <span class="pg">ص ۱۵</span>.</p></section><section id="t4"><div class="sec-head"><span class="sec-num">بخش 4</span><h2 class="sec-title">«چرا دربارهٔ غیبت کتابی نمی‌نویسی؟» و نتیجهٔ نویسنده</h2><span class="pages">ص ۱۶</span></div><p class="lede">انکار حجیت رؤیا، خدشه به شخصیت اولیا و ائمه (ع) است</p><p>سپس امام (ع) به شیخ صدوق فرمود چرا دربارهٔ غیبت کتابی نمی‌نویسی تا آنچه را برایش تلاش کرده‌ای کفایت کند؛ گفتم ای فرزند رسول خدا، دربارهٔ غیبت چیزهایی نوشته‌ام؛ فرمود نه به آن شکل، به تو امر می‌کنم الآن دربارهٔ غیبت کتابی بنویسی و در آن غیبت انبیا را ذکر کنی؛ سپس ایشان رفت و ناگهان بیدار شدم و تا طلوع فجر به دعا و گریه و شکوه شتافتم و وقتی صبح شد، پیرو امر ولی و حجت خدا و با استعانت از خدا و توکل بر او و استغفار از تقصیر و کوتاهی‌هایم، شروع به تألیف این کتاب کردم (کمال‌الدین و تمام النعمة، ج ۱، ص ۴ و ۵) <span class="pg">ص ۱۶</span>:</p><blockquote>«چرا دربارهٔ غیبت کتابی نمی‌نویسی، تا آن‌چه را برایش تلاش کرده‌ای کفایت کند؟»<span class="src">ص ۱۶</span></blockquote><p>داستان‌های بسیار دیگری نیز وجود دارد که به‌جهت اختصار از ذکرشان خودداری شده است؛ اما بیشتر انبیا و مرسلین نبوت‌شان از طریق رؤیا در خواب بوده است (اصول کافی، ج ۱، ص ۱۹۵ به بعد) و گفتن این‌که رؤیا حجت نیست، خدشه‌دار شدن شخصیت بسیاری از اولیایی را لازم خواهد گرداند که به‌سبب رؤیا ایمان آوردند و جان و مال و فرزندان را به‌خاطر دیدن رؤیا فدا کردند؛ آیا این‌ها بدون حجتی ایمان آورده و انسان‌های ساده‌لوحی بوده‌اند؟ هرگز چنین نیست. اعتقاد به حجیت نداشتن رؤیا حتی شخصیت رسول خدا و بقیهٔ ائمه (ع) را نیز خدشه‌دار می‌کند، زیرا آن‌ها در برابر کسانی که به‌سبب رؤیا ایمان آورده بودند سکوت کردند و به آن‌ها نفرمودند رؤیا حجت نیست و می‌دانیم گفتار و کردار معصوم حجت است <span class="pg">ص ۱۶</span>.</p></section><section id="t5"><div class="sec-head"><span class="sec-num">بخش 5</span><h2 class="sec-title">پاسخ به اشکال شیطان: «هرکس مرا در خواب ببیند، به‌راستی مرا دیده است»</h2><span class="pages">ص ۱۶–۱۸</span></div><p class="lede">رؤیای صادقه جزئی از هفتاد جزء نبوت و مبشرات پس از پیامبر (ص)</p><p>در پاسخ به کسانی که می‌گویند شیطان می‌تواند در عالم رؤیا به شکل شخصیت‌های معصومین (ع) ظاهر گردد، نویسنده می‌گوید برای شما بهتر است مذهبی غیر از مذهب محمد (ص) برگیرید، زیرا این کلامی از سر لجاجت و مخالفت صریح با کلام اهل‌بیت (ع) است. از امام رضا (ع) نقل شده است: پدرم از جدم از پدرش از رسول خدا (ص) به من فرمود هرکس مرا در خواب ببیند به‌راستی مرا دیده است، زیرا شیطان نه به صورت من ظاهر می‌شود، نه به صورت یکی از اوصیایم و نه به صورت یکی از شیعیانم؛ و به‌راستی رؤیای صادقه جزئی از هفتاد جزء نبوت است (دارالسلام، ج ۴، ص ۲۷۲؛ من لا یحضره الفقیه، ج ۳، ص ۵۸۵؛ بحارالانوار، ج ۴۹، ص ۲۸۴) <span class="pg">ص ۱۶–۱۷</span>:</p><blockquote>«هرکس مرا در خواب ببیند به‌راستی مرا دیده است؛ زیرا شیطان نه به‌صورت من ظاهر می‌شود، نه به‌صورت یکی از اوصیایم و نه به‌صورت یکی از شیعیانم»<span class="src">ص ۱۷</span></blockquote><blockquote>«رؤیای صادقه جزئی از هفتاد جزء نبوت است»<span class="src">ص ۱۷</span></blockquote><p>از رسول خدا (ص) نیز نقل شده است هرکس مرا در خواب دید قطعاً مرا دیده است، زیرا شیطان چه در خواب و چه در بیداری به صورت من یا یکی از اوصیای من تا روز قیامت جلوه‌گر نمی‌شود (دارالسلام، ج ۴، ص ۲۸۳). امام صادق (ع) فرموده است اگر بنده‌ای بر معصیت باشد و خدا برای او خیری خواسته باشد، در خواب رؤیایی به او نشان می‌دهد تا او را از آن معصیت دور کند (اختصاص، ص ۲۴۱). از رسول خدا (ص) روایت شده است بعد از من نبوتی نیست به‌جز مبشرات؛ گفتند مبشرات چیست؟ فرمود رؤیای صالحه (بحارالانوار، ج ۵۸، ص ۱۸۱). امام باقر (ع) «بشارت در زندگی دنیا» (یونس، ۶۴) را رؤیای صادقهٔ مؤمن دانست. ده‌ها حدیث دیگر نیز تأکید می‌کنند شیطان به صورت پیامبر یا ائمه (ع) یا حتی شیعیان مؤمن جلوه‌گر نمی‌شود (دارالسلام، ج ۴، ص ۲۷۳) و هرکس در این دنیا کور است، در آخرت نیز کور و از راه گمگشته‌تر است (اسراء، ۷۲) <span class="pg">ص ۱۷–۱۸</span>.</p></section><section id="t6"><div class="sec-head"><span class="sec-num">بخش 6</span><h2 class="sec-title">استخاره با قرآن؛ دلیل نخست: قضیه‌ای غیبی و استدلال سید صدر</h2><span class="pages">ص ۱۸</span></div><p class="lede">مضمون سخن سید صدر: خداوند که رحمان و رحیم است، کسی را که از او نصیحت می‌خواهد گمراه نمی‌کند</p><p>علاوه بر همهٔ این‌ها، اغلب کسانی که به این قضیه ایمان آورده‌اند برای ایمان آوردن خود با قرآن کریم استخاره گرفته‌اند و استخاره خوب آمده و بر این قضیه مهر تأیید زده است. چه‌بسا افراد کوردل و کسانی که ایمان ضعیفی دارند اعتراض کنند که استخاره حجتی برای صدق ادعای مدعی نیست؛ نویسنده سه پاسخ می‌دهد. نخست این‌که قضیهٔ احمدالحسن قضیه‌ای غیبی است و نمی‌توان برای آن استدلالی کافی و شافی آورد مگر از طریق غیب و استخاره از امور غیبی خارج از اختیار انسان است، همان‌طور که شهید سید محمد صادق صدر در کتاب «ماوراء الفقه» برای آن استدلال آورده و به این مضمون گفته است: یک انسان مؤمن امکان ندارد برادر مؤمن خود را، اگر از او برای کار معینی نصیحتی بخواهد، گمراه کند، پس چگونه ممکن است خداوند متعال که رحمان و رحیم است کسی را که از او نصیحت می‌خواهد گمراه نماید <span class="pg">ص ۱۸</span>:</p><blockquote>«قضیهٔ احمدالحسن قضیه‌ای غیبی است و نمی‌توان برای آن استدلالی کافی و شافی آورد، مگر از طریق غیب»<span class="src">ص ۱۸</span></blockquote><p>نویسنده توصیه می‌کند به بحث استخارهٔ سید صدر مراجعه شود، زیرا بحثی واقعاً نیکو و شگفت‌انگیز است و مهر خاموشی بر دهان کسانی می‌زند که به غیب ایمان ندارند <span class="pg">ص ۱۸</span>.</p></section><section id="t7"><div class="sec-head"><span class="sec-num">بخش 7</span><h2 class="sec-title">دلیل دوم: پناه بردن به خدا هنگام سرگردانی در ادعیه</h2><span class="pages">ص ۱۸–۱۹</span></div><p class="lede">«ای راهنمای من در زمان سرگردانی‌ام»؛ فصل‌های دعای جوشن کبیر</p><p>دوم این‌که اهل‌بیت (ع) در بسیاری از ادعیه مردم را در شرایط سرگردانی به پناه‌بردن به خداوند هدایت کرده‌اند. در دعای جوشن کبیر آمده است: فصل ۱ «ای راهنمای من در زمان سرگردانی‌ام، ای مایهٔ بی‌نیازی من در روز نیازمندی‌ام، ای پناه من در وقت اضطرار و پریشانی‌ام، ای دادرس من هنگام ترس و هراسم»؛ فصل ۱۴ «ای راهنمای سرگردانان، ای دادرس دادخواهان، ای فریادرس درماندگان…»؛ فصل ۳۰ «ای راهنمای کسی که از او راه بجوید، ای دادرس کسی که از او دادرسی بخواهد، ای کمک‌کار کسی که از او کمک بخواهد، ای فریادرس کسی که از او یاری بخواهد»؛ فصل ۴۳ «ای که هدایت‌کنندهٔ کسی هستی که از او هدایت بجوید»؛ فصل ۵۹ «ای راهنمای کسی که هدایتگری ندارد…»؛ فصل ۶۰ «ای هادی کسی که از او هدایت بخواهد»؛ فصل ۸۷ «ای هدایت‌کنندهٔ گمراهان… ای پناه ستمدیدگان» <span class="pg">ص ۱۸–۱۹</span>.</p><p>نویسنده مؤمنان را از کسانی برحذر می‌دارد که راه را بر مردم قطع می‌کنند و آنان را دربارهٔ راه هدایتی که خداوند برای‌شان مقرر داشته است به شک‌وتردید می‌اندازند؛ از واضح‌ترین این راه‌ها استخاره با قرآن کریم و رؤیای صادقه است و راه‌های دیگری نیز به تعداد خلایق هست <span class="pg">ص ۱۹</span>.</p></section><section id="t8"><div class="sec-head"><span class="sec-num">بخش 8</span><h2 class="sec-title">دلیل سوم: روایات استخاره و یقین صفوان بن یحیی به امامت امام رضا (ع)</h2><span class="pages">ص ۱۹–۲۱</span></div><p class="lede">«دو رکعت نماز خواندم، دعا کردم و استخاره گرفتم»</p><p>سوم این‌که روایات بسیاری از اهل‌بیت (ع) نقل شده است که هنگام سرگردانی و نشناختن راه درست و سردرگمی در مسائل، مردم را به پناه‌بردن به استخاره تشویق کرده‌اند. در وصیت امام علی (ع) به فرزندش حسن (ع) آمده است در مسائل برای پروردگارت اخلاص پیشه کن، زیرا بخشش و دریغ به دست اوست و بسیار استخاره بگیر (نهج‌البلاغه، ص ۳۹۳). از رسول خدا (ص) نقل شده است اگر خواستی با کتاب خدا استخاره بگیری سورهٔ اخلاص را سه مرتبه بخوان و سه بار بر محمد و آل‌محمد (ع) صلوات بفرست، سپس بگو «إنّي تفاءلت بکتابک و توکلت علیک، فأرني من کتابک ما هو مکتوم من برّک المکنون في غیبک»؛ به‌راستی من به کتاب تو تفأل زدم و بر تو توکل کردم، پس آنچه را از خیر ذخیره‌شده در غیبت در کتابت پنهان است به من نشان بده؛ سپس قرآن را باز کن بدون این‌که ورق بزنی و خط اول را از سمت راست بخوان (مفاتیح‌الجنان، باقیات الصالحات) <span class="pg">ص ۱۹–۲۰</span>.</p><p>روایت شده است صفوان بن یحیی جمّال برای امامت علی بن موسی رضا (ع) با استخاره استدلال کرد، در حالی که از بهترین صحابهٔ امام موسی کاظم (ع) و از نزدیکان وی بوده است؛ شیخ طوسی این ماجرا را در کتاب غیبت، صفحهٔ ۵۴ روایت کرده است. علی بن معاذ گفت به صفوان بن یحیی گفتم با چه چیزی به امامت علی بن موسی رضا (ع) یقین پیدا کردی؟ گفت دو رکعت نماز خواندم، دعا کردم و استخاره گرفتم <span class="pg">ص ۲۰</span>:</p><blockquote>«دو رکعت نماز خواندم، دعا کردم و استخاره گرفتم»<span class="src">ص ۲۰</span></blockquote><p>این‌ها گوشه‌ای از دلیل برای حجیت استخاره است، در حالی که کسانی که می‌گویند استخاره حجت نیست هیچ دلیل قاطعی در دست ندارند؛ حال چگونه می‌توان «دلیل» را بدون هیچ دلیلی رد کرد؟ و هرکسی که استخاره را فقط برای کاربردی خاص معتبر بداند، این تخصیصی خواهد بود بدون این‌که تخصیص‌زننده‌ای داشته باشد، در حالی که روایات برخلاف آن خبر می‌دهند؛ پس به چنین شخصی توجه نمی‌شود <span class="pg">ص ۲۰–۲۱</span>.</p></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ol><li>بُعد غیبی: خبرهای غیبی محقق‌شده، خواب‌های صادقه و مکاشفات ائمه (ع) احمدالحسن را تأیید می‌کند <span class="pg">ص ۱۳</span></li><li>ده‌ها مؤمن امام مهدی (ع) یا یکی از ائمه (ع) یا فاطمه زهرا (ع) را در خواب دیده‌اند <span class="pg">ص ۱۳</span></li><li>جندل، خالد بن سعید، نرگس و وهب با رؤیا ایمان آوردند یا جان و خانواده را فدا کردند <span class="pg">ص ۱۴–۱۵</span></li><li>شیخ صدوق «کمال‌الدین» را به امر امام مهدی (ع) در خواب نوشت <span class="pg">ص ۱۵–۱۶</span></li><li>شیطان به صورت پیامبر (ص) و اوصیا و شیعیانش ظاهر نمی‌شود؛ رؤیای صادقه جزئی از هفتاد جزء نبوت است <span class="pg">ص ۱۷</span></li><li>اغلب مؤمنان به این قضیه با قرآن استخاره گرفته‌اند و استخاره خوب آمده است <span class="pg">ص ۱۸</span></li><li>دعای جوشن کبیر خدا را راهنمای سرگردانان و پناه درماندگان می‌خواند <span class="pg">ص ۱۹</span></li><li>صفوان بن یحیی با نماز، دعا و استخاره به امامت امام رضا (ع) یقین کرد <span class="pg">ص ۲۰</span></li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p><div class="quiz" id="quizBox"><div class="q" data-right="0"><p class="qt">1. بُعد غیبی شامل چه چیزهایی است؟</p><div class="opts"><button type="button" class="opt">خبرهای غیبی، خواب‌های صادقه و مکاشفات</button><button type="button" class="opt">فقط معجزهٔ مادی</button><button type="button" class="opt">فقط روایات تاریخی</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">2. شیخ صدوق کتاب «کمال‌الدین» را چرا نوشت؟</p><div class="opts"><button type="button" class="opt">به درخواست مردم</button><button type="button" class="opt">به امر امام مهدی (ع) در خواب</button><button type="button" class="opt">برای پاسخ به مخالفان</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">3. رؤیای صادقه جزئی از چند جزء نبوت است؟</p><div class="opts"><button type="button" class="opt">چهل جزء</button><button type="button" class="opt">هفتاد جزء</button><button type="button" class="opt">صد جزء</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">4. «مبشرات» پس از پیامبر (ص) چیست؟</p><div class="opts"><button type="button" class="opt">وحی جدید</button><button type="button" class="opt">رؤیای صالحه</button><button type="button" class="opt">الهام شاعران</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">5. صفوان بن یحیی چگونه به امامت امام رضا (ع) یقین کرد؟</p><div class="opts"><button type="button" class="opt">با مناظره</button><button type="button" class="opt">با دو رکعت نماز، دعا و استخاره</button><button type="button" class="opt">با دیدن معجزه</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۱۳</span><b>بُعد غیبی</b><p>دومین بُعد بررسی قضیه؛ خبرهای غیبی، خواب‌های صادقه و مکاشفات</p></div><div class="term"><span class="p">ص ۱۷</span><b>رؤیای صادقه</b><p>خواب راست که جزئی از هفتاد جزء نبوت شمرده شده است</p></div><div class="term"><span class="p">ص ۱۳</span><b>مکاشفه</b><p>مشاهدهٔ ائمهٔ اطهار (ع) که تأکید کرده‌اند احمدالحسن بر حق و فرستاده‌ای از طرف امام مهدی (ع) است</p></div><div class="term"><span class="p">ص ۱۷</span><b>مبشرات</b><p>رؤیای صالحه؛ آنچه از نبوت پس از پیامبر (ص) باقی مانده است</p></div><div class="term"><span class="p">ص ۱۸</span><b>استخاره</b><p>پناه‌بردن به خدا و قرآن هنگام سرگردانی برای طلب خیر</p></div><div class="term"><span class="p">ص ۱۵</span><b>کمال‌الدین</b><p>کتاب شیخ صدوق دربارهٔ غیبت، نوشته‌شده به امر امام (ع) در خواب</p></div><div class="term"><span class="p">ص ۲۰</span><b>تفأل به کتاب خدا</b><p>گشودن قرآن پس از سورهٔ اخلاص و صلوات برای استخاره</p></div><div class="term"><span class="p">ص ۱۸</span><b>ماوراء الفقه</b><p>کتاب شهید سید محمد صادق صدر که بحث استخاره در آن آمده است</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «ابلاغ آشکار» نوشتهٔ شیخ ناظم عقیلی، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، جلد اول، کد کتاب ۷، چاپ اول ۱۴۰۱ (کتاب اصلی: البلاغ المبین، ۱۴۳۳ق / ۲۰۱۲م)، ۳۰ صفحهٔ چاپی؛ صفحات این درس: ۱۳ تا ۲۱.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های برجسته‌شده عین عبارت کتاب‌اند و بقیهٔ متن خلاصهٔ آن است؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پاورقی‌های مهم کتاب در متن گنجانده شده است.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script><script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>

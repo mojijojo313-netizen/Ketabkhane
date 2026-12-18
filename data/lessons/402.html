@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>شکست منتظران — بخش 5: شکست در همراهی با امام مهدی (ع)</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">شکست منتظران · شیخ ناظم العقیلی</span><h1>شکست منتظران — بخش 5: شکست در همراهی با امام مهدی (ع)</h1><p class="bookline">تدریس کتاب <b>«شکست منتظران»</b> نوشتهٔ <b>شیخ ناظم عقیلی</b>، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، شمارهٔ ۱۲، نوبت انتشار دوم ۱۴۰۴</p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>بسیاری از امت‌ها پس از شناخت انبیا در همراهی شکست خوردند و این روش با امام مهدی (ع) نیز تکرار می‌شود: حتی از سیصد و سیزده اصحاب خالص او، جز وزیر و یازده نقیب کسی نمی‌ماند <span class="pg">ص ۴۷–۴۸</span>.</b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>1. قائم با قضاوت آدم و داوود و ابراهیم (ع) قضاوت می‌کند و گروه‌هایی از جنگندگان در صفش آن را نمی‌پسندند <span class="pg">ص ۴۷</span></p><p>2. با بیرون آوردن عهدنامهٔ مهرشدهٔ رسول خدا (ص) از قبای قائم، اصحاب مانند گوسفندان وحشت‌زده از گردش می‌رمند <span class="pg">ص ۴۷–۴۸</span></p><p>3. معیار انتخاب مقتدا اخلاق قرآن و اهل‌بیت است، نه شهرت و منصب و بسیاری پیروان و اموال <span class="pg">ص ۵۱</span></p></div><div class="meta"><span class="chip">صفحات درس: <b>۴۷ تا ۵۲</b></span><span class="chip">تعداد بخش‌ها: <b>6</b></span><span class="chip">کتاب: <b>شکست منتظران</b></span><span class="chip">نویسنده: <b>شیخ ناظم العقیلی</b></span></div></header><nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">1) قضاوت‌های قائم</a><a href="#t2">2) عهدنامهٔ مهرشده</a><a href="#t3">3) امر و نهی به قائم</a><a href="#t4">4) معیار مقتدا</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش 1</span><h2 class="sec-title">قضاوت آدم و داوود و ابراهیم و محمد (ع)</h2><span class="pages">ص ۴۷</span></div><p class="lede">اعتراض جنگندگان در صف قائم به قضاوت او</p><p>بسیاری از امت‌ها پس از آن‌که انبیا را شناخته و به آنان ایمان آوردند در همراهی با آنان شکست خورده‌اند و این روش با امام مهدی نیز تکرار خواهد شد، به‌گونه‌ای که بسیاری از کسانی که به آن حضرت ایمان می‌آورند و او را تصدیق و یاری می‌کنند در امتحان ناکام شده و از او روی‌گردان خواهند شد. از امام باقر (ع) روایت شده است قائم به‌گونه‌ای قضاوت می‌کند که برخی از یارانش که در کنارش جنگیده‌اند آن را نمی‌پسندند و آن قضاوت آدم است؛ پس به سمت آنان می‌رود و گردنشان را می‌زند. سپس برای بار دوم قضاوت می‌کند و گروهی دیگر از آنان که در صفش جهاد کردند آن را نمی‌پسندند و آن قضاوت داوود است؛ پس به سمتشان می‌رود و گردن‌هایشان را می‌زند. سپس برای بار سوم قضاوت می‌کند که قضاوت ابراهیم است؛ باز گروهی از آنان که با شمشیر در راه او جنگیده بودند قضاوتش را نمی‌پسندند؛ پس به آنان رو می‌کند و همه را گردن می‌زند. سپس برای بار چهارم قضاوت می‌کند که قضاوت محمد است که کسی بر او اعتراض نمی‌کند (تاریخ مابعد الظهور، سید صدر، ص ۵۰۹) <span class="pg">ص ۴۷</span>.</p><p>اعتراض در این روایت از یاران جنگنده در صف قائم برمی‌خیزد و موضوع آن قضاوت اوست <span class="pg">ص ۴۷</span>. هر قضاوت، گروهی را جدا می‌کند تا قضاوت محمدی برسد که کسی بر آن اعتراض نمی‌کند. این همان نوع دوم شکست است که پیشگفتار تعریف کرده بود: شکست در همراهی پس از استقبال و شناخت <span class="pg">ص ۹، ۴۷</span>. نمونهٔ موسی (ع) نیز همین را نشان داده بود که شناخت و ایمان، همراهی در جنگ و اطاعت در غیبت را تضمین نکرد <span class="pg">ص ۲۰–۲۲</span>.</p><blockquote>«بسیاری از امت‌ها پس از آن‌که انبیا را شناخته و به آن‌ها ایمان آوردند، در همراهی با آن‌ها شکست خورده‌اند»<span class="src">ص ۴۷</span></blockquote></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش 2</span><h2 class="sec-title">سیصد و سیزده اصحاب و عهدنامهٔ رسول خدا (ص)</h2><span class="pages">ص ۴۷–۴۹</span></div><p class="lede">رمیدن اصحاب خالص و ماندن وزیر و یازده نقیب</p><p>از امام صادق (ع) روایت شده است گویی قائم را بر منبر کوفه می‌نگرم که گردش سیصد و سیزده مرد به تعداد یاران رسول خدا در جنگ بدر هستند، صاحبان ولایت و فرمانروایی و حاکمان خدا در زمینش بر خلقش، تا این‌که قائم از قبای خود نامه‌ای مهرشده با مهری طلایی بیرون آورد که وصیتی از سوی رسول خداست؛ سپس همانند گوسفندان وحشت‌زده از گردش می‌رمند و جز وزیر و یازده نقیب کسی باقی نمی‌ماند، همانند آنان که با موسی بن عمران باقی ماندند؛ آنان در زمین پراکنده می‌شوند و راهی برای برون‌رفت از او نمی‌یابند، پس به‌سوی او بازمی‌گردند؛ حقا که من می‌دانم او به آنان چه می‌گوید که آنان به آن کافر می‌شوند (تاریخ مابعد الظهور، ص ۵۱۰) <span class="pg">ص ۴۷–۴۸</span>. نویسنده می‌گوید شایسته است هنگامی که مؤمن این روایات را می‌خواند چهارستون بدنش به لرزه درآید، زیرا این کسانی که از امام مهدی روی می‌گردانند سیصد و سیزده نفر اصحاب خالص آن حضرت هستند و از خداوند می‌خواهد ما را از هر فتنه‌ای نجات بخشد و بر یاری امام و ثابت‌قدم ماندن و پیروزی و حسن عاقبت موفق گرداند <span class="pg">ص ۴۸</span>.</p><p>فضل از عبدالرحمان بن ابی‌هاشم از علی بن ابی‌حمزه از ابوبصیر از امام صادق (ع) روایت می‌کند یاران موسی با نهری آزموده شدند که همان سخن خداوند است که می‌فرماید: ﴿إِنَّ اللَّهَ مُبْتَلِيكُمْ بِنَهَرٍ﴾ (خداوند شما را به جوی آبی می‌آزماید) و اصحاب قائم نیز همانند آن آزموده می‌شوند. امام باقر (ع) فرمود تا به ثعلبیه می‌رسد که مردی از پشت پدرش و از همهٔ مردم نیرومندتر و شجاع‌تر، به غیر از صاحب این امر، در مقابلش می‌ایستد و می‌گوید فلانی، این چه کاری است که می‌کنی؟ به خدا قسم تو مردم را مانند چهارپایان فراری می‌دهی؛ آیا این کارها با عهدی از رسول خدا انجام می‌شود یا چیز دیگری؟ خدمتکاری که متصدی امر بیعت بود بر او بانگ می‌زند در جایت بنشین وگرنه سر از بدنت جدا می‌کنم؛ اما قائم می‌فرماید فلانی ساکت باش، آری به خدا سوگند عهدنامه‌ای از رسول خدا همراه من است؛ سپس صدا می‌زند فلانی، آن خورجین یا کیف یا صندوقچه را بیاور؛ عهدنامهٔ رسول خدا را می‌خواند و آن مرد می‌گوید خداوند مرا فدای تو گرداند، سر مبارکت را نزدیک بیاور تا بر آن بوسه زنم؛ سر را پیش می‌آورد و مرد میان چشمان حضرت را می‌بوسد و می‌گوید بار دیگر از ما بیعت بگیر و حضرت بیعت خود را تجدید می‌کند (غیبت طوسی، ص ۳۷۲؛ بحارالانوار، ج۵۲، ص ۳۳۲) <span class="pg">ص ۴۸–۴۹</span>. در این روایت، پس از خواندن عهدنامهٔ رسول خدا بیعت تجدید می‌شود <span class="pg">ص ۴۸–۴۹</span>.</p><blockquote>«همانند گوسفندان وحشتزده از گردش می‌رمند و جز وزیر و یازده نقیب کسی باقی نمی‌ماند»<span class="src">ص ۴۸</span></blockquote></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش 3</span><h2 class="sec-title">مردی که بالای سر قائم او را امر و نهی می‌کند</h2><span class="pages">ص ۴۹–۵۰</span></div><p class="lede">فتنهٔ لات و عزی شدیدتر از فتنهٔ گوساله و سامری</p><p>از امام صادق (ع) روایت شده است مردی بالای سر قائم به او امر و نهی می‌کند؛ ناگهان می‌فرماید بیاوریدش؛ او را پیش پاهایش می‌آورند و امر می‌کند گردنش را بزنند و کسی باقی نمی‌ماند مگر این‌که از او ترسان و خاشع باشد (غیبت نعمانی، ص ۲۴۶) <span class="pg">ص ۴۹</span>. از امام صادق از پدرانش از پیامبر (ص) روایت شده است هنگامی که مرا به آسمان بردند خداوند وحی فرمود سرم را بالا گرفتم و خود را در برابر نورهای علی و فاطمه و حسن و حسین و امامان تا حجت بن الحسن قائم دیدم که در وسط آنان همچون ستاره‌ای درخشان بود؛ عرض کردم پروردگارا اینان چه کسانی هستند؟ فرمود این‌ها امامان هستند و این قائمی است که حلالم را حلال و حرامم را حرام می‌کند و با او از دشمنانم انتقام می‌گیرم؛ او آرامش و آسودگی اولیای من است و قلب‌های شیعیان تو را از ظالمان و منکران و کافران بهبود می‌دهد، لات و عزی را تازه بیرون می‌آورد و می‌سوزاند که فتنهٔ مردم در آن روز با آن دو، شدیدتر از فتنهٔ گوساله و سامری است (بحارالانوار، ج۵۲، ص ۳۷۹) <span class="pg">ص ۴۹</span>.</p><p>از بشر نبال از امام صادق (ع) روایت شده است آیا می‌دانی اولین چیزی که قائم با آن شروع می‌کند چیست؟ عرض کردم خیر؛ فرمود این دو را همچون دو گیاه سبز و تازه بیرون می‌آورد (اولی و دومی)، آنان را آتش می‌زند و خاکسترشان را به باد می‌سپارد و مسجد را ویران می‌کند؛ سپس فرمود رسول خدا فرموده است سقفی چون سقف موسی و بیان فرمود آستانهٔ مسجد رسول خدا از گل بود و کناره‌هایش از شاخه‌های نخل (بحارالانوار، ج۵۲، ص ۳۸۶) <span class="pg">ص ۵۰</span>. از امام صادق (ع) روایت شده است قائم پیش می‌آید و به‌سرعت آماده می‌شود تا دیواری را که بر روی قبر است خراب کند (یعنی قبر اولی و دومی)؛ خداوند بادی شدید و رعدوبرق‌هایی برمی‌انگیزاند تا مردم گویند این‌ها به خاطر آن عمل است؛ یارانش از گردش پراکنده می‌شوند تا کسی باقی نمی‌ماند؛ پس کلنگ به دست می‌گیرد و خود اولین کسی است که با کلنگ ضربه می‌زند؛ سپس وقتی اصحابش می‌بینند او با دستان خودش کلنگ می‌زند به‌سویش بازمی‌گردند و در آن روز فضل و برتری برخی بر برخی دیگر به اندازهٔ مقدار پیشی گرفتنشان بر یکدیگر است؛ دیوار را خراب می‌کنند و آن دو نفر را همچون دو شاخهٔ تازه بیرون می‌آورند، لعنت می‌کند و از آنان دوری می‌جوید و به دارشان می‌کشد، سپس پایین می‌آورد و می‌سوزاندشان و خاکسترشان را بر باد می‌دهد (همان) <span class="pg">ص ۵۰</span>. پراکندگی یاران در این صحنه نیز از همان جنس است: حتی اصحاب، در برابر کاری که با تصورشان نمی‌خواند، از گرد او پراکنده می‌شوند و بازگشتشان پس از دیدن عمل خود اوست.</p><blockquote>«فتنهٔ مردم در آن روز با آن دو، شدیدتر از فتنهٔ گوساله و سامری است»<span class="src">ص ۴۹</span></blockquote></section><section id="t4"><div class="sec-head"><span class="sec-num">بخش 4</span><h2 class="sec-title">عبرت مؤمن و معیار انتخاب امام و مقتدا</h2><span class="pages">ص ۵۰–۵۲</span></div><p class="lede">اخلاق قرآن و اهل‌بیت، نه شهرت و منصب و پیروان</p><p>نویسنده می‌گوید جا دارد هر مؤمنی از این حوادث عبرت بگیرد، به خود بازگردد و با احتیاط تمام مراقب باشد که در دشمنی با اهل‌بیت قرار نگیرد و شبانه‌روز در راه رضای خداوند متعال عمل کند، باشد که خداوند بر او منت نهد و به شناخت حق و نصرت آن و شناخت باطل و دشمنی با آن توفیقش عطا فرماید. و شایسته است در انتخاب امام و مقتدای خود دقت عمل به خرج دهد که اگر آن شخص بر اخلاق قرآن کریم و اخلاق اهل‌بیت سازگار باشد از او پیروی و به او اقتدا کند؛ اما اگر آن شخص از دوستداران شهرت و منصب باشد و به دنبال بسیار شدن پیروان و اموال باشد و از کسانی باشد که همه را به‌سوی خودشان دعوت می‌کنند درحالی‌که دعوت به امام مهدی را ترک گفته‌اند، واجب است چنین اشخاصی را ترک کرده و از آنان تبعیت نکند و حتی دشمنی با آنان از جملهٔ واجبات خواهد بود، زیرا اینان جامعه را به دسته‌ها و حزب‌های مختلف پاره‌پاره می‌کنند به‌طوری که هر حزبی گروه دیگر را لعنت می‌کند و به دنبال آن، این اشخاص در آینده جامعه را به‌سوی دشمنی با امام مهدی و عدم یاری و نصرت ایشان سوق می‌دهند، زیرا اختلاف و چنددستگی هیچ‌گاه منجر به وحدت نمی‌شود <span class="pg">ص ۵۰–۵۱</span>.</p><p>مقتدای شایسته کسی است که بر اخلاق قرآن کریم و اخلاق اهل‌بیت سازگار باشد؛ و کسی که همه را به‌سوی خود دعوت می‌کند و دعوت به امام مهدی را ترک گفته است باید ترک شود <span class="pg">ص ۵۱</span>. صفحهٔ ۵۲ سفید است و بخش پایانی کتاب، ارشادات اهل‌بیت برای نجات از فتنه‌ها پیش از قیام قائم، از صفحهٔ ۵۳ آغاز می‌شود <span class="pg">ص ۵۲–۵۳</span>.</p><blockquote>«اختلاف و چنددستگی هیچ‌گاه منجر به وحدت نمی‌شود»<span class="src">ص ۵۱</span></blockquote><p>جمع‌بندی این بخش آن است که شکست در همراهی، خطری برای نزدیک‌ترین یاران نیز هست و هیچ سابقه‌ای ـ جنگیدن در صف قائم، بودن در شمار سیصد و سیزده اصحاب خالص، یا شهرت دینداری ـ جای تسلیم در برابر قضاوت و فرمان او را نمی‌گیرد. در روایات این بخش سه صحنهٔ جدایی دیده می‌شود: اعتراض به قضاوت، رمیدن از عهدنامهٔ مهرشده و پراکندگی هنگام خراب کردن دیوار قبر؛ و در برابر آن‌ها سه عامل بازگشت و ماندن نیز هست: خواندن عهدنامهٔ رسول خدا و تجدید بیعت، دیدن عمل خود قائم با کلنگ، و معیار اخلاق قرآن و اهل‌بیت در انتخاب مقتدا. نویسنده از همین رو مؤمن را به احتیاط کامل و مراقبت از قرار نگرفتن در دشمنی اهل‌بیت و عمل شبانه‌روزی در راه رضای خدا فرامی‌خواند تا به شناخت حق و نصرت آن و شناخت باطل و دشمنی با آن توفیق یابد <span class="pg">ص ۵۰</span>.</p></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ol><li>شکست در همراهی پس از شناخت، با امام مهدی (ع) نیز تکرار خواهد شد <span class="pg">ص ۴۷</span>.</li><li>قضاوت‌های آدم و داوود و ابراهیم (ع) گروه‌هایی از یاران جنگنده را جدا می‌کند <span class="pg">ص ۴۷</span>.</li><li>با عهدنامهٔ مهرشده، از ۳۱۳ اصحاب خالص جز وزیر و یازده نقیب نمی‌ماند <span class="pg">ص ۴۷–۴۸</span>.</li><li>اعتراض در ثعلبیه با خواندن عهدنامهٔ رسول خدا (ص) به تجدید بیعت انجامید <span class="pg">ص ۴۸–۴۹</span>.</li><li>فتنهٔ لات و عزی شدیدتر از فتنهٔ گوساله و سامری است و یاران پراکنده می‌شوند <span class="pg">ص ۴۹–۵۰</span>.</li><li>معیار مقتدا اخلاق قرآن و اهل‌بیت است، نه شهرت و منصب و بسیاری پیروان <span class="pg">ص ۵۱</span>.</li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p><div class="quiz" id="quizBox"><div class="q" data-right="2"><p class="qt">1. قضاوت چهارم قائم که کسی بر آن اعتراض نمی‌کند کدام است؟</p><div class="opts"><button type="button" class="opt">قضاوت آدم (ع)</button><button type="button" class="opt">قضاوت داوود (ع)</button><button type="button" class="opt">قضاوت محمد (ص)</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">2. پس از بیرون آوردن عهدنامهٔ مهرشده چه کسانی ماندند؟</p><div class="opts"><button type="button" class="opt">همهٔ ۳۱۳ نفر</button><button type="button" class="opt">وزیر و یازده نقیب</button><button type="button" class="opt">ده هزار نفر</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">3. اعتراض مرد ثعلبیه چگونه پایان یافت؟</p><div class="opts"><button type="button" class="opt">با جنگ</button><button type="button" class="opt">با خواندن عهدنامه و تجدید بیعت</button><button type="button" class="opt">با فرار او</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">4. فتنهٔ لات و عزی با چه مقایسه شده است؟</p><div class="opts"><button type="button" class="opt">فتنهٔ بلعم</button><button type="button" class="opt">شدیدتر از فتنهٔ گوساله و سامری</button><button type="button" class="opt">فتنهٔ قوم نوح</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">5. معیار انتخاب مقتدا در کتاب چیست؟</p><div class="opts"><button type="button" class="opt">شهرت و بسیاری پیروان</button><button type="button" class="opt">اخلاق قرآن و اهل‌بیت</button><button type="button" class="opt">ثروت و منصب</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۴۷</span><b>قضاوت آدم (ع)</b><p>نخستین قضاوت قائم که گروهی از یاران جنگنده‌اش آن را نمی‌پسندند</p></div><div class="term"><span class="p">ص ۴۷</span><b>عهدنامهٔ مهرشده</b><p>نامهٔ مهرشده با مهر طلایی در قبای قائم، وصیت رسول خدا (ص)</p></div><div class="term"><span class="p">ص ۴۸</span><b>نقیب</b><p>از یازده تنی که همراه وزیر، پس از رمیدن اصحاب باقی می‌مانند</p></div><div class="term"><span class="p">ص ۴۸–۴۹</span><b>ثعلبیه</b><p>جایی که مردی نیرومند به قائم اعتراض کرد و عهدنامه خوانده شد</p></div><div class="term"><span class="p">ص ۴۹–۵۰</span><b>لات و عزی</b><p>آن دو که قائم تروتازه بیرون می‌آورد و می‌سوزاند و در روایت بشر نبال «اولی و دومی» خوانده شده‌اند؛ فتنه‌شان شدیدتر از فتنهٔ گوساله و سامری است</p></div><div class="term"><span class="p">ص ۵۰</span><b>سقف موسی</b><p>وصف مسجد رسول خدا (ص) با آستانهٔ گلی و کناره‌های شاخهٔ نخل</p></div><div class="term"><span class="p">ص ۵۱</span><b>مقتدا</b><p>پیشوایی که باید اخلاقش اخلاق قرآن و اهل‌بیت باشد تا از او پیروی شود</p></div><div class="term"><span class="p">ص ۴۸</span><b>حسن عاقبت</b><p>فرجام نیکی که نویسنده پس از ثابت‌قدمی بر یاری امام از خدا می‌خواهد</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «شکست منتظران» نوشتهٔ شیخ ناظم عقیلی، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، شمارهٔ ۱۲، ویرایش دوم ترجمه، نوبت انتشار دوم ۱۴۰۴، ۶۳ صفحه؛ صفحات این درس: ۴۷ تا ۵۲.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پاورقی‌های مهم کتاب در متن گنجانده شده است.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script><script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>
