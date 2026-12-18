@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>شکست منتظران — بخش 1: دو نوع شکست در انتظار؛ آدم (ع) و نوح (ع)</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">شکست منتظران · شیخ ناظم العقیلی</span><h1>شکست منتظران — بخش 1: دو نوع شکست در انتظار؛ آدم (ع) و نوح (ع)</h1><p class="bookline">تدریس کتاب <b>«شکست منتظران»</b> نوشتهٔ <b>شیخ ناظم عقیلی</b>، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، شمارهٔ ۱۲، نوبت انتشار دوم ۱۴۰۴</p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>شکست در انتظار دو نوع است: شکست در پذیرفتن و شناختن فرستادهٔ الهی، و شکست در همراهی با او پس از شناخت؛ ابلیس نخستین شکست‌خورده و قوم نوح نمونهٔ شکست در شناخت‌اند <span class="pg">ص ۹–۱۶</span>.</b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>1. امت‌ها فرستادهٔ موعود را با نام و خصوصیات می‌شناختند و برای آمدنش دعا می‌کردند، اما چون آمد و تعالیمش مخالف هوای نفس بود، او را تکذیب کردند <span class="pg">ص ۹</span></p><p>2. ابلیس با شش هزار سال عبادت، در امتحان سجده بر آدم (ع) شکست خورد و نخستین شکست‌خورده در انتظار شد <span class="pg">ص ۱۱</span></p><p>3. شیعیان ادریس (ع) نسل‌اندرنسل منتظر قائم بودند، اما هنگام بعثت نوح (ع) بیشتر قومش او را تکذیب کردند و تنها اندکی ثابت ماندند <span class="pg">ص ۱۳–۱۶</span></p></div><div class="meta"><span class="chip">صفحات درس: <b>۱ تا ۱۶</b></span><span class="chip">تعداد بخش‌ها: <b>6</b></span><span class="chip">کتاب: <b>شکست منتظران</b></span><span class="chip">نویسنده: <b>شیخ ناظم العقیلی</b></span></div></header><nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">1) شناسنامه و تقدیم</a><a href="#t2">2) پیشگفتار</a><a href="#t3">3) آدم (ع)</a><a href="#t4">4) نوح (ع)</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش 1</span><h2 class="sec-title">شناسنامهٔ کتاب و تقدیم آن</h2><span class="pages">ص ۱–۶</span></div><p class="lede">«فشل المنتظرین»؛ تحقیقی در احوال امت‌های منتظر</p><p>«شکست منتظران» نوشتهٔ شیخ ناظم عقیلی و ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع) است؛ شمارهٔ ۱۲ از انتشارات، با نام اصلی «فشل المنتظرین»، تاریخ انتشار کتاب اصلی ۱۴۳۳ق / ۲۰۱۲م، ویرایش دوم ترجمه و نوبت انتشار دوم در سال ۱۴۰۴ <span class="pg">ص ۱–۲</span>. در صفحهٔ شناسنامه، برای کسب اطلاعات بیشتر دربارهٔ دعوت سید احمدالحسن (ع) دو تارنمای almahdyoon.co و almahdyoon.com معرفی شده است <span class="pg">ص ۲</span>. کتاب ۶۳ صفحهٔ چاپی دارد و فهرست آن مسیر بحث را از تقدیم و پیشگفتار، از آدم (ع)، نوح (ع)، صالح (ع)، موسی (ع)، دانیال (ع)، عیسی (ع) و محمد رسول‌الله (ص) تا امام مهدی (ع)، رنج امت در غیبت، ناکامی در شناخت و همراهی با ایشان و سرانجام ارشادات اهل‌بیت (ع) برای نجات از فتنه‌ها نشان می‌دهد <span class="pg">ص ۴</span>.</p><p>تقدیم کتاب به فاطمهٔ زهرا (ع) است: «به آن پهلو‌شکسته... به آن‌که جنینش سقط شد... به آن‌که حقش غصب شد... به ام‌ابی‌ها و شفاعت‌کنندهٔ دوستدارانش... به فاطمهٔ زهرا (ع)» و نویسنده این اندک‌تلاش را به امید شفاعت او در روزی تقدیم می‌کند که نه مال سودی می‌بخشد و نه فرزند، مگر آن‌که با قلبی سلیم به درگاه باری‌تعالی درآید <span class="pg">ص ۵</span>. صفحهٔ ۶ سفید است و پیشگفتار از صفحهٔ ۷ آغاز می‌شود <span class="pg">ص ۶–۷</span>.</p></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش 2</span><h2 class="sec-title">پیشگفتار: هوای نفس، ریشهٔ تکذیب فرستادگان</h2><span class="pages">ص ۷–۱۰</span></div><p class="lede">چرا بیشتر مردم فرستادهٔ موعود خود را تکذیب می‌کنند؟</p><p>پیشگفتار از هدف آفرینش آغاز می‌شود: خداوند جن و انس و تمام هستی را برای عبادت قلبی و شناخت و معرفت حقیقی خودش آفرید، نه عبادت ظاهری بی‌سود و بی‌زیان؛ و چون خداوند منزه از سخن گفتن مستقیم با همهٔ مخلوقات است، فرستادگان و انبیا را راهنمایان به‌سوی خودش و راه‌های روشن به رضامندی‌اش قرار داد. هر که فرستادگان را بشناسد و به ایشان اقتدا کند، به اندازهٔ استعداد و شفافیت آینهٔ فطرتش از کمال بهره می‌برد؛ و هر که هوای نفس و حب دنیا چشمش را کور کرده باشد، به جهنم درمی‌آید و گرفتار تاریکی‌هایی بر فراز یکدیگر می‌شود که دست بیرون‌آورده‌اش را نیز نمی‌بیند <span class="pg">ص ۷</span>. پرسش مهم کتاب همین‌جا طرح می‌شود: وضعیت مردم در رویارویی با فرستادگان چیست و چرا همواره بیشتر مردم تکذیب‌کننده‌اند؟ پاسخ را نویسنده در سخن حق‌تعالی می‌بیند که هرگاه فرستاده‌ای چیزی آورد که با خواهش نفس آنان موافق نبود، گروهی را تکذیب می‌کردند و گروهی را می‌کشتند (مائده، ۷۰) <span class="pg">ص ۷–۸</span>.</p><p>هوای نفس «شجرهٔ خبیثه‌ای» است که شاخه‌های بی‌شمارش در قلب‌های اهل شک و شبهه ریشه دوانده است؛ چنین مردمی جز نفس و خواهش‌های آن و منفعت خود چیزی نمی‌بینند و مصداق سخن شاعر شدند که در متن کتاب آمده است: پسرکم، برخی مردان چهارپایانی بیش نیستند که به‌ظاهر مردی شنوا و بیناست؛ برای هر زیانی در مالش هشیار است، اما اگر آسیبی به دینش برسد هیچ احساس نمی‌کند <span class="pg">ص ۸</span>. سنت خدا چنین است که وقتی امت از صراط مستقیم روی‌گردان شود و به حب نفس و مقام و پیروان فراوان بگراید، پیامبری با اخلاق آسمانی و احکام مخالف هوای نفس منحرفان ـ که اکثریت جامعه‌اند ـ می‌آید و آنان دعوت او را تکذیب و شخصیتش را با تهمت‌های سحر و جنون و دروغگویی هجمه می‌کنند؛ سنتی جاری در هر زمان و بر هر زبان <span class="pg">ص ۸</span>. نکتهٔ تأکیدشده این است که بسیاری از امت‌ها منتظر پیامبرانشان بودند، ایشان را با نام‌ها و خصوصیات می‌شناختند، ظلم و مصیبت تحمل می‌کردند و برای نجات از ذلت به درگاه الهی ناله می‌کردند؛ اما چون فرستادهٔ موعود با تعالیم مخالف خواسته‌های نفسانی مبعوث شد، به تکذیب و اتهام او شتافتند و برخی انبیا را کشتند، به دار آویختند و آواره کردند <span class="pg">ص ۸–۹</span>.</p><blockquote>«وعدهٔ آمدن ایشان به آن‌ها داده شده بود»<span class="src">ص ۹</span></blockquote><p>بلای بزرگ‌تر آن است که این سنت در رویارویی با امام مهدی (ع) تکرار شود و چون دین سلیم الهی و سنت صحیح نبوی مخالف هوای نفس ما را بیاورد، به او بگوییم: «ای پسر فاطمه، برگرد که ما را به تو نیازی نیست»، چنان‌که در روایات اهل‌بیت آمده است <span class="pg">ص ۹</span>. از همین رو نویسنده این اندک‌تحقیق را نوشت تا وضعیت امت‌های چشم‌انتظار و دلیل ناکامی و تکذیب و راندن فرستادگان را بشناسد؛ آنان می‌گفتند: «ما را به شما نیازی نیست. ما تنها آن‌چه را می‌پرستیم که پدران‌مان می‌پرستیدند و شما را جز عده‌ای دروغگو نمی‌بینیم» <span class="pg">ص ۹</span>. سپس دو نوع شکست را جدا می‌کند: شکست در پذیرفتن و شناختن فرستاده یا امام، و شکست در همراهی با او پس از استقبال و شناخت. قوم نوح (ع) در استقبال و شناخت شکست خوردند؛ قوم موسی (ع) او را شناختند اما در همراهی ناکام ماندند: در ساحل دریا گفتند گرفتار شدیم، در فرمان جنگ گفتند تو و پروردگارت بروید و بجنگید که ما همین‌جا می‌نشینیم (مائده، ۲۴) و در غیبت چهل‌شبه‌اش سامری را اطاعت کردند و گوساله پرستیدند <span class="pg">ص ۹–۱۰</span>. دربارهٔ امام مهدی (ع) هر دو نوع شکست رخ خواهد داد: اکثریت در شناخت و استقبال، و برخی از ایمان‌آورندگان در همراهی <span class="pg">ص ۱۰</span>. نوشتار دعوتی به تفکر در احوال امت‌های منتظر است تا در همراهی با امام مهدی (ع) چنین نکنیم و مانند پیشینیان در انتظار شکست نخوریم؛ و پیشگفتار با دعای توفیق شناخت حق و یاری بقیةالله حجت محمد بن الحسن عسکری (ع) پایان می‌یابد <span class="pg">ص ۱۰</span>.</p><blockquote>«باید بدانیم که شکست در انتظار بر دو نوع است»<span class="src">ص ۹</span></blockquote></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش 3</span><h2 class="sec-title">آدم (ع): ابلیس، نخستین شکست‌خورده در انتظار</h2><span class="pages">ص ۱۱</span></div><p class="lede">شش هزار سال عبادت، و یک امتحان</p><p>نخستین نمونه، آدم (ع) است. خداوند به فرشتگان وعدهٔ خلقت آدم و جانشین قرار دادن او در زمین را داده و فرموده بود: «من در زمین خلیفه‌ای قرار می‌دهم» (بقره، ۳۰). چون آدم را خلق کرد و فرمان سجده داد، همه سجده کردند جز ابلیس که امتناع کرد و تکبر ورزید و جملهٔ مشهورش را گفت: «من از او بهترم، مرا از آتش آفریده‌ای و او را از گل» (ص، ۷۶) <span class="pg">ص ۱۱</span>. ابلیس در شمار فرشتگان و میان آنان به «طاووس ملائکه» معروف بود و هیچ نقطه‌ای از زمین نبود مگر آن‌که بر آن سجده کرده باشد؛ روایت شده شش هزار سال خدا را عبادت کرد و دو رکعت نمازش ششصد سال طول کشید، ولی با همهٔ این اوصاف در امتحان الهی شکست خورد و نافرمانی کرد <span class="pg">ص ۱۱</span>.</p><p>نتیجهٔ نویسنده صریح است: پس اولین کسی که در انتظار شکست خورد، ابلیس بود. صفحهٔ ۱۲ سفید است و نمونهٔ دوم، نوح (ع)، از صفحهٔ ۱۳ آغاز می‌شود <span class="pg">ص ۱۲–۱۳</span>.</p><blockquote>«پس اولین کسی که در انتظار شکست خورد، ابلیس بود که لعنت خدای متعال بر او باد»<span class="src">ص ۱۱</span></blockquote></section><section id="t4"><div class="sec-head"><span class="sec-num">بخش 4</span><h2 class="sec-title">نوح (ع): نهصد سال دعوت و ریزش یک‌سوم، یک‌سوم</h2><span class="pages">ص ۱۳–۱۶</span></div><p class="lede">وعدهٔ ادریس (ع)، انتظار نسل‌ها و آزمون خرما</p><p>داستان نوح (ع) با غیبت ادریس نبی از شیعیانش آغاز می‌شود: کار شیعیان به تنگی خورد و خوراک، قتل و فقر و ترس به دست سلطان ستمکار رسید؛ سپس ادریس آشکار شد و وعدهٔ فرج و قیام قائمی از فرزندانش را داد که همان نوح بود. خداوند ادریس را بالا برد و شیعیانش سالیان پی‌درپی و نسل‌اندرنسل چشم‌انتظار قیام نوح بودند و بر عذاب خوارکنندهٔ طاغوتیان شکیبایی می‌کردند تا نبوت نوح آشکار شد (الزام الناصب، ص ۲۵۲) <span class="pg">ص ۱۳</span>. روشن است که شیعیان نوح به ظهور او وعده داده شده بودند و او قائمی بود که آنان را از ظلم نجات می‌داد؛ پرسش کتاب این است که هنگام ظهور، قومش او را تصدیق کردند یا تکذیب، و در انتظار پیروز شدند یا شکست خوردند <span class="pg">ص ۱۳</span>. پاسخ را نگارندهٔ «الزام الناصب» به نقل از «کمال‌الدین» شیخ صدوق آورده است: چون نبوت نوح آشکار شد و شیعیان به فرج یقین کردند، بلاها شدت گرفت؛ نوح را چنان می‌زدند که گاهی سه روز بیهوش می‌افتاد و خون از گوش‌هایش جاری می‌شد و این وضع تا سیصد سال پس از بعثت ادامه داشت؛ شبانه‌روز دعوت می‌کرد و از او فرار می‌کردند، مخفیانه دعوت می‌کرد و پاسخ نمی‌دادند، آشکارا فرامی‌خواند و روی برمی‌تافتند <span class="pg">ص ۱۳–۱۴</span>.</p><p>پس از سیصد سال، نوح خواست قومش را نفرین کند؛ سه فرشته از آسمان هفتم آمدند و خواستند نفرین را به تأخیر بیندازد، زیرا اولین انتقام الهی بر زمین است؛ او سیصد سال دیگر به تأخیر انداخت و دعوت را از سر گرفت، اما جز گریختن از حق نیفزود. در پایان سیصد سال دوم، سه فرشته از آسمان ششم همان درخواست را تکرار کردند و باز سیصد سال گذشت و نهصد سال تمام شد <span class="pg">ص ۱۴</span>. آنگاه شیعیان اندک او از رنج مردم و طاغوت‌ها شکایت کردند و خواستند برای فرج دعا کند؛ جبرئیل خبر اجابت دعا را آورد: خرما بخورند و دانه‌هایش را بکارند و مراقبت کنند تا میوه دهد؛ آنگاه فرج و عذاب کافران خواهد بود. شیعیان شادمان شدند، خرما خوردند و کاشتند و چون میوه داد، نزد نوح آمدند و تحقق وعده را خواستند؛ وحی آمد که باز خرما بخورند و دانه‌ها را بکارند. چون گمان خلف وعده بردند، یک‌سوم مرتد شدند و دوسوم ثابت ماندند؛ بار دوم نیز یک‌سوم دیگر مرتد شدند و یک‌سوم باقی ماندند؛ باز خرما خوردند و دانه‌ها را کاشتند و چون میوه داد، نزد نوح آمدند و گفتند جز عده‌ای اندک نمانده‌ایم و بیم هلاکت از تأخیر فرج داریم. نوح دعا کرد و وحی آمد: دعایت اجابت شد، اکنون کشتی را بساز؛ و میان اجابت دعا و طوفان پنجاه سال فاصله بود (الزام الناصب، ص ۲۴۱؛ کمال‌الدین، ص ۱۶۴) <span class="pg">ص ۱۴–۱۵</span>.</p><blockquote>«تنها دارندگان قلب‌ها و بصیرت‌ها در این انتظار موفق شدند»<span class="src">ص ۱۶</span></blockquote><p>نوح کشتی می‌ساخت و هر گروهی که از کنارش می‌گذشت او را به تمسخر می‌گرفت و او پاسخ قرآنی می‌داد که اگر ما را مسخره می‌کنید، به‌زودی ما هم همانند شما مسخره‌تان خواهیم کرد و خواهید دانست عذاب خوارکننده و جاوید بر که فرود می‌آید (هود، ۳۸–۳۹). طوفان آمد و تکذیب‌کنندگان را غرق کرد و آنان در انتظار شکست خوردند؛ در شناختن پیامبر موعودشان موفق نشدند و تنها دارندگان قلب‌ها و بصیرت‌ها موفق شدند، عده‌ای اندک و مستضعف که به روایت کتاب‌های تاریخ هشتاد نفر بودند <span class="pg">ص ۱۵–۱۶</span>.</p></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ol><li>شکست در انتظار دو نوع است: نشناختن فرستاده، و همراهی نکردن پس از شناخت <span class="pg">ص ۹</span>.</li><li>ریشهٔ تکذیب، هوای نفس و مخالفت تعالیم فرستاده با خواهش نفس اکثریت است <span class="pg">ص ۷–۹</span>.</li><li>ابلیس با شش هزار سال عبادت، در امتحان سجده بر آدم (ع) نخستین شکست‌خورده شد <span class="pg">ص ۱۱</span>.</li><li>قوم نوح (ع) پس از انتظار نسل‌ها، نهصد سال دعوت را با تکذیب و کتک پاسخ دادند <span class="pg">ص ۱۳–۱۴</span>.</li><li>در آزمون خرما، مؤمنان دو بار یک‌سوم یک‌سوم ریختند و ثابت‌قدمان اندک ماندند <span class="pg">ص ۱۵</span>.</li><li>دربارهٔ امام مهدی (ع) هر دو نوع شکست رخ خواهد داد؛ کتاب هشداری برای منتظران امروز است <span class="pg">ص ۹–۱۰</span>.</li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p><div class="quiz" id="quizBox"><div class="q" data-right="0"><p class="qt">1. دو نوع شکست در انتظار کدام است؟</p><div class="opts"><button type="button" class="opt">شکست در شناخت فرستاده و شکست در همراهی پس از شناخت</button><button type="button" class="opt">شکست در جنگ و شکست در صلح</button><button type="button" class="opt">شکست مالی و شکست جانی</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">2. نخستین شکست‌خورده در انتظار کیست؟</p><div class="opts"><button type="button" class="opt">قوم نوح (ع)</button><button type="button" class="opt">ابلیس</button><button type="button" class="opt">سامری</button></div><p class="fb"></p></div><div class="q" data-right="2"><p class="qt">3. ریشهٔ تکذیب فرستادگان در پیشگفتار چیست؟</p><div class="opts"><button type="button" class="opt">کمبود معجزه</button><button type="button" class="opt">ناآشنایی با نام پیامبر</button><button type="button" class="opt">هوای نفس و مخالفت تعالیم با خواهش نفس</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">4. در آزمون خرما چه رخ داد؟</p><div class="opts"><button type="button" class="opt">همه ثابت ماندند</button><button type="button" class="opt">دو بار یک‌سوم مؤمنان مرتد شدند</button><button type="button" class="opt">کشتی همان روز ساخته شد</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">5. ثابت‌قدمان قوم نوح (ع) چند نفر بودند؟</p><div class="opts"><button type="button" class="opt">هشتاد نفر</button><button type="button" class="opt">سیصد نفر</button><button type="button" class="opt">ده هزار نفر</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۹</span><b>شکست در انتظار</b><p>ناکامی منتظران در شناخت فرستادهٔ موعود یا در همراهی با او پس از شناخت</p></div><div class="term"><span class="p">ص ۸</span><b>شجرهٔ خبیثه</b><p>تعبیر کتاب از هوای نفس که در قلب‌های اهل شک ریشه دوانده است</p></div><div class="term"><span class="p">ص ۱۱</span><b>طاووس ملائکه</b><p>لقب ابلیس در میان فرشتگان پیش از نافرمانی او</p></div><div class="term"><span class="p">ص ۱۳</span><b>قائم</b><p>در داستان نوح (ع)، فرزند وعده‌داده‌شدهٔ ادریس (ع) که شیعیان منتظر قیامش بودند</p></div><div class="term"><span class="p">ص ۱۵</span><b>آزمون خرما</b><p>کاشتن دانه‌های خرما و انتظار میوه، آزمونی که در آن مؤمنان ریزش کردند</p></div><div class="term"><span class="p">ص ۲</span><b>فشل المنتظرین</b><p>نام اصلی عربی کتاب «شکست منتظران»</p></div><div class="term"><span class="p">ص ۵</span><b>قلب سلیم</b><p>در تقدیم کتاب: آن روز نه مال سودی می‌بخشد و نه فرزند، مگر آن‌که با قلبی سلیم به درگاه باری‌تعالی درآید</p></div><div class="term"><span class="p">ص ۷</span><b>آینهٔ فطرت</b><p>استعداد و شفافیت درونی انسان که بهره‌اش از کمال به اندازهٔ آن است</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «شکست منتظران» نوشتهٔ شیخ ناظم عقیلی، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، شمارهٔ ۱۲، ویرایش دوم ترجمه، نوبت انتشار دوم ۱۴۰۴، ۶۳ صفحه؛ صفحات این درس: ۱ تا ۱۶.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پاورقی‌های مهم کتاب در متن گنجانده شده است.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script><script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>

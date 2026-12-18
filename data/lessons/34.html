@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>نبوت خاتم — بخش ۴: حضرت محمد، ظهور خداوند در فاران</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero">
+<span class="kicker">نبوت خاتم · سید احمدالحسن</span>
+<h1>نبوت خاتم — بخش ۴: حضرت محمد، ظهور خداوند در فاران</h1>
+<p class="bookline">تدریس کتاب <b>«نبوت خاتم؛ نبوت حضرت محمد (ص)»</b> نوشتهٔ <b>سید احمدالحسن</b>، وصی و فرستادهٔ امام مهدی (ع) — ترجمهٔ فارسی کتاب «النبوة الخاتمة» (النبوة الخاتمة، نبوة محمد (ص))، انتشارات انصار امام مهدی (ع)، شمارهٔ ۵۳، چاپ دوم ۱۳۹۴</p>
+<div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>پرتو فروزان خدا به‌صورت حضرت عیسی (ع) و ظهور خدا در فاران به‌صورت حضرت محمد (ص) متمثل شده است؛ و حضرت محمد (ص) خلیفهٔ واقعی خدا بود: کسی که لاهوت در وجودش متجلی شده یا ذات الهی به کامل‌ترین صورتی که برای انسان ممکن است، در او متجلی شده است.</b></p><p><p>این درس روی <b>چهار پایه</b> ساخته شده است:</p></p><p><p>۱. <b>دعای سمات:</b> مجد بر طور سینا، طلوع در ساعیر، ظهور در جبل فاران <span class="pg">ص ۴۱</span>.</p></p><p><p>۲. <b>طلعت و ظهور:</b> طلعت، ظهور جزئی و تجلی در مرتبه‌ای پایین‌تر از ظهور است <span class="pg">ص ۴۲</span>.</p></p><p><p>۳. <b>خلیفهٔ واقعی:</b> کسی که آینهٔ وجودش، لاهوت را به‌شکلی کامل‌تر از سایر انبیا و اوصیا بازتاب دهد <span class="pg">ص ۴۲–۴۴</span>.</p></p><p><p>۴. <b>دو مثال:</b> کارگاه تولیدی و آتش؛ شناخت کامل، وقتی است که آتش همهٔ وجود را بسوزاند <span class="pg">ص ۴۴–۴۶</span>.</p></p></div>
+<div class="meta"><span class="chip">صفحات درس: <b>۴۱ تا ۴۶</b></span><span class="chip">تعداد بخش‌ها: <b>۵</b></span><span class="chip">کتاب: <b>نبوت خاتم</b></span><span class="chip">نویسنده: <b>سید احمدالحسن</b></span></div>
+</header>
+<nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#samat">۱) دعای سمات</a><a href="#talat">۲) طلعت و ظهور</a><a href="#khalifa">۳) خلیفهٔ واقعی خدا</a><a href="#miraj">۴) معراج و قاب قوسین</a><a href="#examples">۵) دو مثال: کارگاه و آتش</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون کوتاه</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="samat"><div class="sec-head"><span class="sec-num">بخش ۱</span><h2 class="sec-title">دعای سمات: سینا، ساعیر، فاران</h2><span class="pages">ص ۴۱–۴۲</span></div><p class="lede">در دعای سمات که از ائمه (ع) وارد شده، این عبارات آمده است.</p><blockquote>وَأَسْأَلُکَ اللَّهُمَّ ... وَبِمَجْدِکَ الَّذِی ظَهَرَ عَلَى طُورِ سِینَاءَ فَکَلَّمْتَ بِهِ عَبْدَکَ وَرَسُولَکَ مُوسَى بْنَ عِمْرَانَ وَبِطَلْعَتِکَ فِی سَاعِیرَ وَظُهُورِکَ فِی جَبَلِ فَارَانَ ...<span class="src">— دعای سمات؛ ص ۴۱ (و خدایا از تو می‌خواهم ... و به مجد تو (درخشش تو) که بر طور سینا نمایان شد، پس به‌وسیلهٔ آن با بنده و رسولت موسی بن عمران (ع) سخن گفتی، و به طلوع تو در ساعیر (محل تولد و بعثت عیسی (ع)) و به ظهور تو در فاران (کوهی نزدیک مکه و محل مناجات پیامبر (ص)).) — مصباح المتهجد، ص ۴۱۶؛ جمال الأسبوع، ص ۳۲۱؛ مصباح کفعمی، ص ۴۲۴؛ بحار الانوار، ج ۸۷، ص ۹۷</span></blockquote><p>پرتو فروزان خدا به‌صورت حضرت عیسی (ع) و ظهور خدا در فاران به‌صورت حضرت محمد (ص) متمثل شده است. در پاورقی کتاب آمده است که در احتجاج امام رضا (ع) با رأس‌الجالوت آمده است: .... حضرت به او فرمود: «آیا انکار می‌کنی که تورات به شما می‌گوید: نور از جانب طور سینا آمد و از کوه ساعیر برای ما پرتو افکند و از کوه فاران برای ما آشکار شد؟» رأس الجالوت گفت: این جملات را می‌دانم اما تفسیر آنها را نمی‌دانم. امام رضا (ع) فرمود: «من به تو می‌گویم. اما این که می‌گوید «نور از جانب طور سینا آمد» مقصود از آن نور، وحی خدای تبارک و تعالی است که خداوند در کوه طور سینا بر موسی (ع) نازل فرمود؛ و اینکه می‌گوید «و در کوه ساعیر برای مردم پرتو افکند»، مقصود همان کوهی است که وقتی عیسی بن مریم (ع) روی آن بود خدای عزوجل به او وحی فرستاد؛ و اینکه می‌گوید «و از کوه فاران برای ما آشکار شد»، مقصود کوهی است از کوه‌های مکه که میان آن کوه و مکه یک روز راه است. به گفتهٔ خود تو و یارانت، اشعیای نبی در تورات گفته است: دو سواره دیدم که زمین برای آنها درخشید: یکی سوار بر الاغی بود و دیگری سوار بر اشتری. آن الاغ‌سوار کیست و آن اشترسوار چه‌کسی است؟» رأس الجالوت گفت: نمی‌دانم. شما مرا از آن دو آگاه نما. حضرت فرمود: «آن الاغ‌سوار، عیسی (ع) است و آن اشترسوار محمد (ص). آیا منکر چنین چیزی در تورات هستی؟» گفت: نه، انکارش نمی‌کنم... . (توحید صدوق، ص ۴۷۷؛ عیون اخبار الرضا (ع)، ج ۲، ص ۱۴۸؛ بحار الانوار، ج ۱۰، ص ۳۰۸) <span class="pg">ص ۴۱–۴۲</span></p></section><section id="talat"><div class="sec-head"><span class="sec-num">بخش ۲</span><h2 class="sec-title">تفاوت طلعت و ظهور؛ ترتیب صعودی عبارات دعا</h2><span class="pages">ص ۴۲</span></div><p class="lede">عبارات دعا به‌طور تصاعدی مرتب شده است.</p><p>قابل ذکر است که عبارات دعا به‌طور تصاعدی مرتب شده است؛ به این صورت که از پیامبری که «خدا با او سخن گفت» یعنی حضرت موسی (ع) شروع شده و به پیامبری که تبلور «پرتوافشانی الهی» است یعنی حضرت عیسی (ع) و پیامبری که تبلور «ظهور خدا است» یعنی حضرت محمد (ص) رسیده است.</p><p>تفاوت بین طلعت و ظهور: «طلعت» همان پیدایش و ظهور جزئی است؛ به‌عبارت دیگر، طلعت نوعی تجلی در مرتبه‌ای پایین‌تر از ظهور است. در پاورقی کتاب آمده است که الجوهری می‌گوید: «طلعت یعنی دیدار و رؤیت.» (الصحاح، ج ۳، ص ۱۲۵۴)؛ همچنین ابن‌منظور می‌گوید: «فلانی از دور بر ما طلعت یافت، و طلعت یک فرد یعنی رؤیت او. گفته می‌شود حیّا الله طلعتک یعنی خدا دیدار یا چهره‌ات را باقی بدارد.» (لسان العرب، ج ۸، ص ۲۳۶) جوهری می‌گوید: «ظَهَر الشیء» با فتحه یعنی «نمایان شد» ... «اظهرت الشیء» یعنی «آن را نمایان ساخت». (الصحاح، ج ۲، ص ۷۳۲) ابن‌فارس می‌گوید: «ظَهَر» دلالت دارد بر قدرت و بروز و به این ترتیب «ظهر شیء یظهر ظهوراً» یعنی چیزی که منکشف و بارز است و ازاین‌روست که هنگام چاشت را ظهر و ظهیره می‌گویند که روشن‌ترین و ظاهرترین اوقات روز است. (معجم مقاییس اللغة، ج ۳، ص ۴۷۱) <span class="pg">ص ۴۲</span></p><p>هر دوی اینها یعنی حضرت عیسی (ع) و حضرت محمد، (ص) تبلور خدا در خلق بودند؛ ولی حضرت عیسی (ع) در مرتبه‌ای پایین‌تر از حضرت محمد (ص) قرار داشت و رسالت او برای مقدمه‌سازی ظهور و رسالت حضرت محمد (ص) که به‌مثابه خدای در خلق بود، ضروری بود؛ چراکه حضرت محمد (ص) خلیفهٔ واقعی خدا بود.</p></section><section id="khalifa"><div class="sec-head"><span class="sec-num">بخش ۳</span><h2 class="sec-title">خلیفهٔ واقعی: آینه‌ای که لاهوت را کامل بازتاب می‌دهد</h2><span class="pages">ص ۴۲–۴۳</span></div><p class="lede">اگر به خاستگاه و اصل آفرینش رجوع کنیم، می‌بینیم خدای سبحان و متعال خطاب به فرشتگان می‌فرماید...</p><blockquote>إِنِّي جَاعِلٌ فِي الْأَرْضِ خَلِيفَةً<span class="src">— سورهٔ بقره، آیهٔ ۳۰؛ ص ۴۲ (من در زمین خلیفه‌ای قرار می‌دهم.)</span></blockquote><p>حضرت آدم (ع) و دیگر انبیا و اوصیا (ع) خلیفهٔ خدا هستند، ولی هدف مدنظر، همان خلیفهٔ واقعی الهی است؛ یعنی شخصی که خلیفهٔ کامل برای خدای سبحان باشد و آینهٔ وجودش، لاهوت را به‌شکلی کامل‌تر از سایر انبیا و اوصیا (ع) بازتاب دهد. منظور، رسیدن به شخصی است که بین «انانیت و انسانیت» و «لاهوت و ذات الهی» در نوسان است.</p></section><section id="miraj"><div class="sec-head"><span class="sec-num">بخش ۴</span><h2 class="sec-title">معراج: دو بار، و فاصلهٔ «قاب قوسین أو أدنی»</h2><span class="pages">ص ۴۳–۴۴</span></div><p class="lede">ابوبصیر از امام صادق (ع) پرسید: رسول خدا (ص) چند بار به معراج رفت؟</p><p>ابوبصیر از امام صادق (ع) پرسید و گفت: جانم به قربانت! رسول خدا (ص) چند بار به معراج رفت؟ حضرت فرمود: «دو بار. جبرئیل او را در موقفی متوقف نمود و گفت بر جای خود (باش) ای محمد. در جایگاهی ایستاده‌ای که هیچ فرشته و پیامبری در آن نایستاده است. پروردگارت ندا می‌دهد. فرمود: ای جبرئیل، چگونه ندا می‌دهد؟ جبرئیل گفت: او می‌فرماید سبوح قدوس منم، پروردگار ملائکه و روح، رحمتم بر خشمم پیشی گرفته است. آنگاه پیامبر عرض کرد: خداوندا، از ما درگذر و بیامرز. فرمود: و همان‌طور که خدا فرموده است:</p><blockquote>قَابَ قَوْسَيْنِ أَوْ أَدْنَى<span class="src">— سورهٔ نجم، آیهٔ ۹؛ ص ۴۳ (تا به قدر (فاصلهٔ) دو کمان، یا نزدیک‌تر) فاصلهٔ پیامبر تا مقام ربوبی به‌اندازه (فاصلهٔ) دو کمان یا کمتر از آن بود.»</span></blockquote><p>ابوبصیر گفت: جانم به قربانت! مراد از فاصلهٔ دو کمان (قاب قوسین) یا نزدیک‌تر چیست؟ فرمود: «میان دو طرف کمان تا سر آن.» در پاورقی کتاب آمده است که ابن منظور می‌گوید: بین آنها «قاب قوس» و «قیب قوس» و «قاد قوس» و «قید قوس» یا «قدر قوس»؛ و «قاب»: بین قبضه و «سیّة» (دو سوی) آن؛ و هر کمانی دو قاب دارد که بین قبضه و سیة (دو سر) آن است (لسان العرب، ج ۱، ص ۶۹۳)؛ و «سیّة» کمان: آنچه به دو سو خم شده است. و فرمود: «میان این دو حجابی می‌درخشید و نوسان می‌کرد.» در پاورقی کتاب آمده است: «کان بینهما حجاب یتلألأ یخفق. الخفق: حرکت و جنبش.» این مطلب را نفهمیدم جز اینکه فرمود: «زبرجدی است. پیامبر گویی به ارادهٔ خدا از میان سوراخ سوزن به نور عظمت (الهی) نگریست.» در پاورقی کتاب آمده است: «فنظر فی سمّ الإبرة. سمّ الإبرة: سوراخ سوزن.» آنگاه خدا فرمود: ای محمد! حضرت عرض کرد: لبیک پروردگارم. خدا فرمود: پس از تو چه‌کسی برای امتت خواهد بود؟ عرض کرد: خدا داناتر است. فرمود: علی بن ابی‌طالب امیرالمؤمنین، و سرور مسلمانان و رهبر شرافتمندان. در پاورقی کتاب آمده است: «الغر المحجلین.» سپس امام صادق (ع) به ابوبصیر فرمود: «ای ابامحمد! به خدا سوگند ولایت علی (ع) از زمین برنخاست؛ بلکه به‌طور شفاهی از آسمان آمد.» (کافی، ج ۱، ص ۴۴۲؛ الجواهر السنیة، ص ۲۱۳؛ بحار الانوار، ج ۱۸، ص ۳۰۶؛ تفسیر صافی، ج ۵، ص ۸۷؛ تفسیر نور الثقلین، ج ۳، ص ۹۸) <span class="pg">ص ۴۳–۴۴</span></p><p>بنابراین آنگاه که حضرت محمد (ص) در ذات الهی فنا می‌شود، چیزی جز خدای یگانهٔ قهار و چیزی جز نوری که ظلمتی با آن نیست ـ که همان خداوند سبحان و متعال است ـ باقی نمی‌ماند. لذا برای این بنده، پرده کنار رفته و او خدا را آنچنان که بایسته است می‌شناسد و به او معرفت دارد؛ پس تنها اوست که می‌تواند خلق را به‌صورت تمام و کمال با خدا آشنا سازد؛ در نتیجه تنها او خلیفهٔ کامل الهی است؛ یعنی کسی که لاهوت در وجودش متجلی شده یا ذات الهی به کامل‌ترین صورتی که برای انسان ممکن است، در او متجلی شده است.</p></section><section id="examples"><div class="sec-head"><span class="sec-num">بخش ۵</span><h2 class="sec-title">برای روشن‌شدن بیشتر مطلب، دو مثال</h2><span class="pages">ص ۴۴–۴۶</span></div><p class="lede">مثال کارگاه تولیدی و مثال آتش.</p><p>برای روشن‌شدن بیشتر مطلب، مثالی می‌زنم: شخصی را فرض می‌گیریم که یک کارگاه تولیدی دارد و در آن، ماشین‌آلات و کارگران مشغول به کارند. اگر این شخص خودش مدیریت کارگاه را برعهده داشته باشد، میزان تولید و بهره‌وری، صددرصد خواهد بود. پس از چندی، این شخص تصمیم می‌گیرد فرد دیگری را جانشین خود کند و مدیریت کارگاه را به او بسپارد. وی فردی را می‌یابد که هرچند می‌تواند از پس مدیریت کارگاه بر بیاید، ولی اگر خودش بر او نظارت نمی‌کرد، میزان بهره‌وری به هشتاد درصد می‌رسید؛ لذا برای اینکه بهره‌وری کارگاه کامل (یعنی صددرصد) باشد، وی می‌بایست حتماً بر فردی که جانشین خود کرده بود، اشراف و نظارت داشته باشد. صاحب کارگاه پس از چندی فرد دیگری را می‌یابد که نسبت به قبلی باکفایت‌تر است، ولی او نیز نیازمند اشراف و نظارت است؛ زیرا در غیر این صورت خروجی کار به نود درصد می‌رسید. او را جانشین خود می‌کند در حالی که بر او و عملکردش نظارت می‌کند تا بازدهی به صددرصد برسد. سپس صاحب کارگاه، انسانی همچون خودش را می‌یابد که گویی بازتاب خود اوست. وی می‌تواند بدون اینکه نظارتی بر او باشد، کارگاه را به‌گونه‌ای اداره کند که میزان تولید به صددرصد برسد. او، این شخص را جانشین خود می‌کند و دستش را نیز باز می‌گذارد تا طبق صلاحدید خود عمل کند؛ زیرا وی همان چیزی را می‌خواهد که صاحب کارگاه خواهان است (بین ارادهٔ او و صاحب کارگاه تعارضی وجود ندارد). در چنین شرایطی، اشراف و نظارت بر این فرد که جانشین تمام و کمال صاحب کارگاه است، کاری عبث و بیهوده تلقی می‌شود. <span class="pg">ص ۴۴–۴۵</span></p><p>کسی که دربارهٔ آتش چیزی شنیده است، به مقدار همان شنیده‌هایش از آتش خبر دارد. کسی هم که آتش را دیده است به اندازهٔ دیده‌هایش از آتش می‌فهمد؛ ولی کسی که آتش قسمتی از بدنش را سوزانده، به شناخت یقینی رسیده؛ اما این شناخت هم به‌اندازهٔ همان مقداری است که آتش از او سوزانده است؛ اما کسی که آتش همهٔ وجودش را سوزانده و در برگرفته به‌صورتی که خودش تبدیل به آتش شده است، می‌تواند آتش را به‌طور تمام و کمال درک کند؛ به‌گونه‌ای که جداکردن او از آتش ممکن نیست، زیرا او جزئی از آتش شده است:</p><blockquote>بُورِكَ مَنْ فِي النَّارِ وَمَنْ حَوْلَهَا وَسُبْحَانَ اللَّهِ رَبِّ الْعَالَمِينَ<span class="src">— سورهٔ نمل، آیهٔ ۸؛ ص ۴۵ (برکت داده شده کسی که درون آتش است، و آنکه در کنار آن است، و منزه است خدای یکتا، پروردگار جهانیان.)</span></blockquote><blockquote>وَتِلْكَ الْأَمْثَالُ نَضْرِبُهَا لِلنَّاسِ وَمَا يَعْقِلُهَا إِلَّا الْعَالِمُونَ<span class="src">— سورهٔ عنکبوت، آیهٔ ۴۳؛ ص ۴۵–۴۶ (و این مثل‌ها را برای مردم می‌زنیم و آنها را جز دانایان درنمی‌یابند.)</span></blockquote></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div>
+<div class="conclusion"><h3>چیزهایی که از این بخش باید بماند</h3><ol><li><b>دعای سمات</b> به ترتیب صعودی است: مجد خدا بر طور سینا که با موسی (ع) سخن گفت؛ طلوع او در ساعیر (عیسی (ع))؛ و ظهور او در جبل فاران (محمد (ص)).</li><li><b>پرتو فروزان خدا به‌صورت عیسی (ع) و ظهور خدا در فاران به‌صورت محمد (ص) متمثل شده است؛</b> و در احتجاج امام رضا (ع) با رأس‌الجالوت، «نور از جانب طور سینا آمد و از کوه ساعیر برای ما پرتو افکند و از کوه فاران برای ما آشکار شد» تفسیر شد و الاغ‌سوار، عیسی (ع) و اشترسوار، محمد (ص) دانسته شد.</li><li><b>طلعت، پیدایش و ظهور جزئی است؛</b> نوعی تجلی در مرتبه‌ای پایین‌تر از ظهور؛ عیسی (ع) در مرتبه‌ای پایین‌تر از محمد (ص) بود و رسالتش مقدمه‌سازی ظهور محمد (ص) بود.</li><li><b>ولی هدف مدنظر، همان خلیفهٔ واقعی الهی است؛</b> یعنی شخصی که خلیفهٔ کامل برای خدای سبحان باشد و آینهٔ وجودش، لاهوت را کامل‌تر از سایر انبیا و اوصیا بازتاب دهد؛ کسی که بین «انانیت و انسانیت» و «لاهوت و ذات الهی» در نوسان است (بقره ۳۰).</li><li><b>در معراج، پیامبر (ص) دو بار رفت</b> و فاصلهٔ او تا مقام ربوبی به قدر دو کمان یا نزدیک‌تر بود (نجم ۹)؛ و خدا فرمود پس از تو علی بن ابی‌طالب، امیرالمؤمنین و سرور مسلمانان و رهبر شرافتمندان خواهد بود؛ و ولایت علی (ع) به‌طور شفاهی از آسمان آمد.</li><li><b>آنگاه که محمد (ص) در ذات الهی فنا می‌شود، چیزی جز خدای یگانهٔ قهار و نوری که ظلمتی با آن نیست باقی نمی‌ماند؛</b> پس تنها او خلیفهٔ کامل الهی است.</li><li><b>مثال کارگاه:</b> جانشینی که بازتاب صاحب کارگاه است، بدون نظارت هم صددرصد بهره‌وری می‌دهد و نظارت بر او عبث است.</li><li><b>مثال آتش:</b> کسی که آتش همهٔ وجودش را سوزانده و خودش تبدیل به آتش شده، می‌تواند آتش را به‌طور تمام و کمال درک کند (نمل ۸؛ عنکبوت ۴۳).</li></ol></div>
+<p class="final-quote">«پرتو فروزان خدا به‌صورت حضرت عیسی (ع) و ظهور خدا در فاران به‌صورت حضرت محمد (ص) متمثل شده است.»<br><span style="color:var(--muted);font-size:.9rem;font-weight:500">— بخش ۴، ص ۴۱؛ در بخش بعد، حضرت محمد (ص)، خاتِم‌النبیین و خاتَم آن‌ها می‌آید.</span></p></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">خودت را بسنج: 5 پرسش از این بخش</h2></div>
+<p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p>
+<div class="quiz" id="quizBox">
+<div class="q" data-right="0"><p class="qt">1. در دعای سمات، ترتیب عبارات چگونه است؟</p><div class="opts">
+<button type="button" class="opt">به‌طور تصاعدی: موسی (سخن گفتن)، عیسی (طلوع)، محمد (ظهور)</button>
+<button type="button" class="opt">به‌طور نزولی: محمد، عیسی، موسی</button>
+<button type="button" class="opt">بدون ترتیب خاص</button>
+</div><p class="fb"></p></div>
+<div class="q" data-right="0"><p class="qt">2. «طلعت» چه تفاوتی با «ظهور» دارد؟</p><div class="opts">
+<button type="button" class="opt">طلعت، پیدایش و ظهور جزئی و تجلی در مرتبه‌ای پایین‌تر از ظهور است</button>
+<button type="button" class="opt">طلعت همان ظهور کامل است</button>
+<button type="button" class="opt">طلعت بالاتر از ظهور است</button>
+</div><p class="fb"></p></div>
+<div class="q" data-right="0"><p class="qt">3. در احتجاج امام رضا (ع)، الاغ‌سوار و اشترسوار چه کسانی‌اند؟</p><div class="opts">
+<button type="button" class="opt">الاغ‌سوار عیسی (ع) و اشترسوار محمد (ص)</button>
+<button type="button" class="opt">الاغ‌سوار موسی (ع) و اشترسوار عیسی (ع)</button>
+<button type="button" class="opt">هر دو محمد (ص)</button>
+</div><p class="fb"></p></div>
+<div class="q" data-right="0"><p class="qt">4. خلیفهٔ واقعی خدا کیست؟</p><div class="opts">
+<button type="button" class="opt">کسی که آینهٔ وجودش، لاهوت را کامل‌تر از سایر انبیا و اوصیا بازتاب دهد</button>
+<button type="button" class="opt">هر خلیفه‌ای</button>
+<button type="button" class="opt">فقط آدم (ع)</button>
+</div><p class="fb"></p></div>
+<div class="q" data-right="1"><p class="qt">5. رسول خدا (ص) چند بار به معراج رفت؟</p><div class="opts">
+<button type="button" class="opt">یک بار</button>
+<button type="button" class="opt">دو بار</button>
+<button type="button" class="opt">سه بار</button>
+</div><p class="fb"></p></div>
+
+<p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div>
+<input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه">
+<div class="gloss" id="glossList">
+<div class="term"><span class="p">ص ۴۱</span><b>دعای سمات</b><p>دعایی از ائمه (ع) که در آن از مجد خدا بر طور سینا، طلوع او در ساعیر و ظهور او در جبل فاران یاد شده است.</p></div>
+<div class="term"><span class="p">ص ۴۱</span><b>فاران</b><p>کوهی نزدیک مکه و محل مناجات پیامبر (ص)؛ کوهی از کوه‌های مکه که میان آن کوه و مکه یک روز راه است.</p></div>
+<div class="term"><span class="p">ص ۴۱</span><b>ساعیر</b><p>محل تولد و بعثت عیسی (ع)؛ کوهی که وقتی عیسی بن مریم (ع) روی آن بود خدای عزوجل به او وحی فرستاد.</p></div>
+<div class="term"><span class="p">ص ۴۱</span><b>طور سینا</b><p>کوهی که وحی خدای تبارک و تعالی در آن بر موسی (ع) نازل شد.</p></div>
+<div class="term"><span class="p">ص ۴۲</span><b>طلعت</b><p>پیدایش و ظهور جزئی؛ نوعی تجلی در مرتبه‌ای پایین‌تر از ظهور؛ طلعت یعنی دیدار و رؤیت.</p></div>
+<div class="term"><span class="p">ص ۴۲</span><b>ظهور</b><p>نمایان‌شدن؛ «ظَهَر» دلالت دارد بر قدرت و بروز؛ چیزی که منکشف و بارز است.</p></div>
+<div class="term"><span class="p">ص ۴۲–۴۳</span><b>خلیفهٔ واقعی</b><p>کسی که خلیفهٔ کامل برای خدای سبحان باشد و آینهٔ وجودش، لاهوت را به‌شکلی کامل‌تر از سایر انبیا و اوصیا بازتاب دهد.</p></div>
+<div class="term"><span class="p">ص ۴۳</span><b>قاب قوسین</b><p>فاصلهٔ دو کمان؛ فاصلهٔ پیامبر (ص) تا مقام ربوبی در معراج، به قدر دو کمان یا نزدیک‌تر بود.</p></div>
+<div class="term"><span class="p">ص ۴۴</span><b>فنا در ذات الهی</b><p>آنگاه که محمد (ص) در ذات الهی فنا می‌شود، چیزی جز خدای یگانهٔ قهار و نوری که ظلمتی با آن نیست باقی نمی‌ماند.</p></div>
+<div class="term"><span class="p">ص ۴۴–۴۵</span><b>مثال کارگاه</b><p>مثال کتاب برای خلیفهٔ کامل: جانشینی که بازتاب صاحب کارگاه است، بدون نظارت هم صددرصد بهره‌وری می‌دهد.</p></div>
+</div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer>
+<p><b>منبع:</b> متن کامل کتاب «نبوت خاتم؛ نبوت حضرت محمد (ص)» نوشتهٔ سید احمدالحسن، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، چاپ دوم ۱۳۹۴؛ نسخهٔ رسمی PDF.</p>
+<p><b>دقت و محدودیت:</b> این صفحه فقط آنچه را در متن کتاب آمده است، با همان عبارت‌های کتاب می‌آورد؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. نقل‌قول‌های عربی و فارسی با شمارهٔ صفحهٔ کتاب مشخص شده‌اند و پاورقی‌های کتاب در متن گنجانده شده است.</p>
+<p>در بخش بعد، «حضرت محمد، خاتِم‌النبیین و خاتَم آنها» می‌آید: ارسال از جانب خدا خاتمه یافت و ارسال از جانب محمد (ص) گشوده شد.</p>
+</footer>
+</div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script>
+<script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body>
+</html>

@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>رساله‌ای دربارهٔ روایت اصبغ‌بن نباته — بخش 1: ادعای تحریف، متن روایت و تخریج آن در منابع معتبر</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">رساله‌ای دربارهٔ روایت اصبغ‌بن نباته · شیخ ناظم عقیلی</span><h1>رساله‌ای دربارهٔ روایت اصبغ‌بن نباته — بخش 1: ادعای تحریف، متن روایت و تخریج آن در منابع معتبر</h1><p class="bookline">تدریس کتاب <b>«رساله‌ای دربارهٔ روایت اصبغ‌بن نباته»</b> نوشتهٔ <b>شیخ ناظم عقیلی</b>، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی، کد کتاب ۱۳۱، چاپ اول ۱۴۰۵</p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>روایت اصبغ‌بن نباته در منابع معتبر با لفظ «من ظهر الحادي عشر من ولدي» آمده است؛ یعنی مهدی (ع) از نسل یازدهمین فرزند امیرالمؤمنین (ع) است، و اگر لفظ معتبر و موثقی وجود داشته باشد «من ظهر» است نه «من ظهري»، یا دست‌کم لفظ «من ظهر» از لحاظ منابع و دلالت این روایت، موثق‌تر و محکم‌تر است. <span class="pg">ص ۱۰ و ۱۳–۱۵</span></b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>1. متن روایت با دو سند از شیخ طوسی نقل شده و واسطهٔ حارث‌بن مغیره در سند دوم، که به نظر نویسنده حذف شده، میان دو قلاب قرار گرفته است <span class="pg">ص ۱۱</span></p><p>2. در متن روایت، حیرت و غیبت مهدی (ع) و مدت «شش روز، شش ماه، یا شش سال» آمده است <span class="pg">ص ۱۱–۱۲</span></p><p>3. تخریج روایت شش منبع را برمی‌شمارد: کافی، کمال الدین، الاختصاص، غیبت طوسی، دلائل الإمامة و الهدایة الكبرى <span class="pg">ص ۱۳–۱۵</span></p></div><div class="meta"><span class="chip">صفحات درس: <b>۱ تا ۱۶</b></span><span class="chip">تعداد بخش‌ها: <b>5</b></span><span class="chip">کتاب: <b>رساله‌ای دربارهٔ روایت اصبغ‌بن نباته</b></span><span class="chip">نویسنده: <b>شیخ ناظم عقیلی</b></span></div></header><nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">1) شناسنامه و فهرست</a><a href="#t2">2) مقدمه و ادعای تحریف</a><a href="#t3">3) متن روایت</a><a href="#t4">4) کافی و کمال الدین</a><a href="#t5">5) چهار منبع دیگر</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش 1</span><h2 class="sec-title">شناسنامهٔ کتاب و نقشهٔ بحث آن</h2><span class="pages">ص ۱–۷</span></div><p class="lede">از رساله‌ای دربارهٔ یک روایت تا پیوست اسکن منابع</p><p>«رساله‌ای دربارهٔ روایت اصبغ‌بن نباته» تألیف شیخ ناظم عقیلی و ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی است؛ نوبت انتشار اول، تاریخ انتشار ۱۴۰۵، تاریخ انتشار کتاب اصلی ۱۴۳۲ ق / ۲۰۱۱ م، کد کتاب ۱۳۱ و ویرایش ترجمه اول <span class="pg">ص ۱–۲</span>. نام کتاب اصلی «رسالة في روایة الأصبغ‌بن نباتة» است و در شناسنامه، نشانی‌های تارنمای دعوت سید احمدالحسن (ع) نیز آمده است <span class="pg">ص ۲</span>.</p><p>فهرست کتاب مسیر بحث را از آغاز روشن می‌کند: مقدمه، روایت اصبغ‌بن نباته، تخریج روایت، توثیق روایت، تحقیق متن روایت دربارهٔ لفظ «من ظهر الحادي عشر من ولدي»، بررسی متن روایت، نتیجه‌گیری و پیوست <span class="pg">ص ۵</span>. پس کتاب یک بحث حدیثی متمرکز است: نخست خود روایت و منابعش، سپس سند و راویانش، آنگاه لفظ مورد نزاع و سرانجام دلالت متن.</p><p>پیش از مقدمه، بر صفحهٔ آغازین بخشی از خود روایت آمده است: امیرالمؤمنین (ع) دربارهٔ مولودی فکر می‌کرد که از نسل یازدهمین فرزند اوست؛ همان مهدی که زمین را از عدل و داد پر می‌کند همان‌طور که از ظلم و جور پر شده است و حیرت و غیبتی خواهد داشت که گروهی در آن گمراه و گروهی هدایت می‌شوند <span class="pg">ص ۷</span>:</p><blockquote>«... ولكني تفكرت في مولود یكون من ظهر الحادي عشر من ولدي هو المهدي الذي یمألها عدل وقسطا کما ملئت ظلما وجورا، یكون له حیرة وغیبة تضل فیها أقوام ویهتدي فیها آخرون»...<span class="src">ص ۷</span></blockquote><p>همین عبارت کوتاه، موضوع تمام رساله است: افزودن یک «یاء» به «ظهر»، یعنی تفاوت «من ظهر» با «من ظهري»، معنای روایت را از «از نسل یازدهمین فرزندم» به «از نسل من، یازدهمین فرزندم» تغییر می‌دهد <span class="pg">ص ۹–۱۰</span>.</p></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش 2</span><h2 class="sec-title">مقدمه: افترای تحریف و پاسخ نویسنده</h2><span class="pages">ص ۹–۱۰</span></div><p class="lede">هدف کتاب، نشان دادن تدلیس افترازنندگان است</p><p>مقدمه با گلایه از کسانی آغاز می‌شود که به انصار امام مهدی (ع) افترا می‌زنند و آنان را متهم می‌کنند که با تحریف روایات قصد تأیید عقاید خود را دارند؛ نویسنده آنان را افترازنندگانی می‌خواند که از شدت کینه و حسادت زبانشان به بدگویی و دشنام و اتهام و افترا باز می‌شود <span class="pg">ص ۹</span>. او صفحات کتاب را به بررسی یکی از روایاتی اختصاص می‌دهد که این افترازنندگان ادعا کرده‌اند تحریف شده، یا بدون دلیل به انصار نسبت داده شده، یا برخلاف لفظ اصلی‌اش در منابع معتبر منتشر شده است؛ یعنی روایت اصبغ‌بن نباته از امیرالمؤمنین (ع) <span class="pg">ص ۹</span>:</p><blockquote>«دربارهٔ مولودی فكر می‌کردم که از نسل یازدهمین فرزندم است»<span class="src">ص ۹</span></blockquote><p>نویسنده تصریح می‌کند که قصد ندارد بگوید این روایت یکی از ارکان دعوت حق یمانی بوده و به همین دلیل دربارهٔ آن سخن گفته است؛ هدف او نشان دادن نمونه‌ای از تدلیس و فریبکاری و دروغگویی این حسودان و کینه‌توزان است تا کسانی که از حال‌وروز آنان اطلاع ندارند، آنان را بشناسند. در کنار آن می‌خواهد اندکی از حق این روایت را در بررسی‌هایش ادا کند، چراکه از سخنان گهربار امیرالمؤمنین (ع) است و راه را برای جویندگان حق و هدایت روشن می‌کند <span class="pg">ص ۹</span>.</p><p>ادعای طرف مقابل این است که لفظ معتبر و موثق روایت با توجه به منابع «تفكرت في مولود یكون من ظهري الحادي عشر من ولدي» است، یعنی با اضافهٔ «یاء» به کلمهٔ «ظهر: پشت»؛ و معنایش می‌شود دربارهٔ مولودی فکر می‌کردم که از نسل من، یازدهمین فرزندم است. نویسنده وعده می‌دهد که در صفحات پیش‌رو روشن خواهد شد واقعیت خلاف آن چیزی است که آنان ادعا کرده‌اند و اگر لفظ معتبر و موثقی وجود داشته باشد «من ظهر: از پشت» است نه «من ظهري: از پشتم»؛ یا دست‌کم لفظ «من ظهر» از لحاظ منابع و دلالت این روایت شریف، موثق‌تر و محکم‌تر است <span class="pg">ص ۹–۱۰</span>. مقدمه با درخواست توفیق و تسدید الهی از خداوند پایان می‌یابد <span class="pg">ص ۱۰</span>.</p></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش 3</span><h2 class="sec-title">متن روایت اصبغ‌بن نباته به نقل شیخ طوسی</h2><span class="pages">ص ۱۱–۱۲</span></div><p class="lede">دو سند، یک متن؛ حیرت و غیبت و بداء</p><p>روایت با دو سند از شیخ طوسی نقل می‌شود. سند نخست: عبدالله‌بن محمدبن خالد کوفی، از منذربن محمدبن قابوس، از نصربن سندی، از ابوداوود سلیمان‌بن سفیان مسترق، از ثعلبةبن میمون، از مالک جهنی، از حارث‌بن مغیره، از اصبغ‌بن نباته. سند دوم: سعدبن عبدالله، از محمدبن حسین‌بن ابی‌الخطاب، از حسن‌بن علی‌بن فضال، از ثعلبةبن میمون، از مالک جهنی، از حارث‌بن مغیره، از اصبغ‌بن نباته؛ و نویسنده در پاورقی می‌گوید به نظر می‌رسد واسطهٔ حارث‌بن مغیره از سند دوم حذف شده و او با استناد به سند اول شیخ طوسی و دیگر منابع، آن را میان دو قلاب قرار داده است <span class="pg">ص ۱۱</span>.</p><p>اصبغ می‌گوید روزی نزد امیرالمؤمنین (ع) آمد و دید ایشان متفکرانه با چوبی روی زمین چیزی می‌کشد؛ پرسید آیا به زمین تمایلی دارد؟ حضرت فرمود نه، به خدا سوگند نه به زمین و نه به دنیا هرگز تمایلی نداشته‌ام، ولی دربارهٔ مولودی فکر می‌کردم که از نسل فرزند یازدهم من است؛ او همان مهدی است که زمین را از قسط و عدل پر می‌کند همان‌طور که از جور و ظلم پر شده است و حیرت و غیبتی دارد که مردمانی در آن هدایت می‌شوند و دیگران گمراه می‌شوند <span class="pg">ص ۱۱</span>.</p><p>اصبغ مدت حیرت و غیبت را می‌پرسد و پاسخ می‌شنود <span class="pg">ص ۱۱</span>:</p><blockquote>«شش روز، شش ماه، یا شش سال»<span class="src">ص ۱۱</span></blockquote><p>سپس می‌پرسد آیا این اتفاق خواهد افتاد؟ حضرت می‌فرماید بله، طوری که گویی او هم‌اکنون خلق شده است؛ ولی ای اصبغ، تو را با این امر چه کار؟ آن‌ها نیکان این امت به‌همراه نیکان این عترت هستند. و در پاسخ «سپس بعد از آن چه می‌شود؟» می‌فرماید سپس خدا هرچه بخواهد انجام می‌دهد، که به‌راستی سرآغازها، اراده‌ها، غایت‌ها و نهایت‌ها از آن اوست <span class="pg">ص ۱۱–۱۲</span>. متن عربی روایت و منابع آن در پاورقی آمده است: غیبت شیخ طوسی، دلائل الإمامة طبری، الاختصاص شیخ مفید و الهدایة الكبرى خصیبی با اختلافی اندک <span class="pg">ص ۱۲</span>:</p><blockquote>«ولكني تفكرت في مولود يكون من ظهر الحادي عشر من ولدي هو المهدي الذي يملاها عدلا وقسطا كما ملئت ظلما وجورا، يكون له حيرة وغيبة تضل فيها أقوام ويهتدي فيها آخرون»<span class="src">ص ۱۲</span></blockquote></section><section id="t4"><div class="sec-head"><span class="sec-num">بخش 4</span><h2 class="sec-title">تخریج روایت: کافی و کمال الدین</h2><span class="pages">ص ۱۳–۱۴</span></div><p class="lede">نخستین دو منبع و لفظ هر یک</p><p>تخریج روایت یعنی استخراج و بررسی منابع اصلی روایت و سند آن و تطبیق با سایر منابع حدیثی، چنان‌که پاورقی مترجم توضیح می‌دهد <span class="pg">ص ۱۳</span>. نویسنده می‌گوید این روایت در منابع معتبر با لفظ «من ظهر» روایت شده است و منابع را یک‌به‌یک با سندشان برمی‌شمارد <span class="pg">ص ۱۳</span>.</p><p>منبع نخست کافی شیخ کلینی است، جلد ۱، باب فی الغیبة، حدیث ۷، صفحهٔ ۳۳۸، و لفظ در آن «من ظهر(ي) الحادي عشر من ولدی» است؛ یعنی یاء در پرانتز آمده است. سند کافی چنین است: علی‌بن محمد، از عبدالله‌بن محمدبن خالد، از منذربن محمدبن قابوس، از منصوربن سندی، از ابوداوود مسترق، از ثعلبةبن میمون، از مالک جهنی، از حارث‌بن مغیره، از اصبغ‌بن نباته <span class="pg">ص ۱۳</span>. پاورقی چاپ مورد استفادهٔ کافی را نیز مشخص می‌کند: اصول کافی، انتشارات کتابخانه اسلامی، تهران، چاپخانه اسلامی، سال ۱۳۸۸ هـ، تصحیح و مقابلهٔ شیخ نجم‌الدین آملی و مقدمه و توضیح علی‌اکبر غفاری <span class="pg">ص ۱۳</span>.</p><p>منبع دوم کمال الدین وتمام النعمة شیخ صدوق است، جلد ۱، باب ۲۶، حدیث ۱، صفحات ۲۷۳ و ۲۷۴، با لفظ «من ظهر الحادي عشر من ولدي» و با چند طریق: پدر صدوق و محمدبن حسن هر دو گفته‌اند: سعدبن عبدالله گفته است، و عبدالله‌بن جعفر حمیری و محمدبن یحیی عطار و احمدبن ادریس همه از محمدبن حسین‌بن ابی‌الخطاب، و احمدبن محمدبن عیسی و احمدبن محمدبن خالد برقی و ابراهیم‌بن هاشم همه از حسن‌بن علی‌بن فضال، از ثعلبةبن میمون، از مالک جهنی؛ و نیز محمدبن حسن‌بن احمدبن ولید گفته است: محمدبن حسن صفار و سعدبن عبدالله گفته‌اند: از عبدالله‌بن محمد طیالسی، از منذربن محمدبن قابوس، از نصربن ابوسری، از ابوداوود سلیمان‌بن سفیان مسترق، از ثعلبةبن میمون، از مالک جهنی، از حارث‌بن مغیره نصری، از اصبغ‌بن نباته <span class="pg">ص ۱۳–۱۴</span>.</p><p>پاورقی مهم این بخش می‌گوید این روایت با لفظ «من ظهر الحادي عشر من ولدي» در چندین چاپ کمال الدین آمده که نویسنده چهار چاپ آن را برشمرده و ذکرشان خواهد آمد، و او روایت را با لفظ «من ظهري» فقط در چاپی یافته که علی‌اکبر غفاری تصحیح کرده است و توضیح آن خواهد آمد <span class="pg">ص ۱۴</span>:</p><blockquote>«این روایت با لفظ «من ظهر الحادي عشر من ولدي» (از پشت یازدهمین فرزندم) در چندین چاپ کتاب کمال الدین آمده است»<span class="src">ص ۱۴</span></blockquote></section><section id="t5"><div class="sec-head"><span class="sec-num">بخش 5</span><h2 class="sec-title">تخریج روایت: الاختصاص، غیبت، دلائل الإمامة و الهدایة الكبرى</h2><span class="pages">ص ۱۴–۱۵</span></div><p class="lede">چهار منبع دیگر، همه با لفظ «من ظهر»</p><p>منبع سوم کتاب الاختصاص شیخ مفید، صفحهٔ ۲۰۹، با لفظ «من ظهر الحادي عشر من ولدي» است و دو طریق دارد: محمدبن قولویه از سعدبن عبدالله از محمدبن خالد طیالسی از منذربن محمد از نصربن سندی از ابوداوود سلیمان‌بن سفیان مسترق از ثعلبةبن میمون از مالک جهنی از حارث‌بن مغیره از اصبغ‌بن نباته؛ و سعدبن عبدالله از محمدبن حسین‌بن ابی‌الخطاب کوفی از حسن‌بن علی‌بن فضال از ثعلبةبن میمون از مالک جهنی از حارث‌بن مغیره از اصبغ‌بن نباته <span class="pg">ص ۱۴</span>.</p><p>منبع چهارم کتاب غیبت شیخ طوسی است، صفحات ۱۶۴ تا ۱۶۶ حدیث ۱۲۷ و صفحهٔ ۳۳۶ حدیث ۲۸۲ با اختصار، و در هر دو با لفظ «من ظهر الحادي عشر من ولدي»؛ با همان دو سندی که در آغاز فصل روایت آمده بود: عبدالله‌بن محمدبن خالد کوفی از منذربن محمدبن قابوس از نصربن سندی از ابوداوود سلیمان‌بن سفیان مسترق از ثعلبةبن میمون از مالک جهنی از حارث‌بن مغیره از اصبغ‌بن نباته، و سعدبن عبدالله از محمدبن حسین‌بن ابی‌الخطاب از حسن‌بن علی‌بن فضال از ثعلبةبن میمون از مالک جهنی از اصبغ‌بن نباته <span class="pg">ص ۱۴</span>.</p><p>منبع پنجم دلائل الإمامة محمدبن جریر طبری شیعه است، صفحات ۵۲۹ و ۵۳۰ حدیث ۵۰۴، با لفظ «من ظهر الحادي عشر» و سندی از ابوحسین محمدبن هارون از پدرش از ابوعلی محمدبن همام از عبدالله‌بن جعفر از حسن‌بن علی زبیری از عبدالله‌بن محمدبن خالد کوفی از منذربن محمدبن قابوس از نصربن سندی از ابوداوود از ثعلبةبن میمون از مالک جهنی از حارث‌بن مغیره از اصبغ‌بن نباته <span class="pg">ص ۱۴</span>.</p><p>منبع ششم الهدایة الكبرى حسین‌بن حمدان خصیبی است، باب ۱۴، صفحهٔ ۳۶۲، با لفظ «من ظهر الحادي عشر من ولدي» و سندی متفاوت: از موسی‌بن محمد، از حسن‌بن جمهور، از پدرش، از محمدبن عبدالله‌بن مهران کرخی، از ماهان ابلی، از جعفربن یحیی رهاوی، از سعیدبن مسیب، از اصبغ‌بن نباته <span class="pg">ص ۱۵</span>. تفاوت این سند با سندهای پیشین در واسطه‌های میانی است، اما راوی پایانی و لفظ مورد بحث همان است.</p><p>نتیجهٔ تخریج تا اینجا روشن است: از شش منبع معتبر، پنج منبع لفظ را بی‌یاء آورده‌اند و تنها کافی یاء را در پرانتز نشان داده است؛ و در کمال الدین نیز لفظ «من ظهري» فقط در یک چاپ تصحیح‌شده دیده شده است <span class="pg">ص ۱۳–۱۵</span>. پس از تخریج، فهرست کتاب توثیق روایت و سپس تحقیق متن روایت دربارهٔ همین لفظ را می‌آورد <span class="pg">ص ۵</span>.</p></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ol><li>کتاب رساله‌ای حدیثی دربارهٔ یک لفظ است: «من ظهر» در برابر «من ظهري» <span class="pg">ص ۵ و ۹–۱۰</span></li><li>هدف نویسنده نشان دادن تدلیس افترازنندگان و ادای حق روایت است، نه رکن دانستن آن برای دعوت <span class="pg">ص ۹</span></li><li>متن روایت: مهدی از نسل یازدهمین فرزند امیرالمؤمنین (ع) است و حیرت و غیبت دارد <span class="pg">ص ۱۱</span></li><li>مدت حیرت و غیبت «شش روز، شش ماه، یا شش سال» گفته شده است <span class="pg">ص ۱۱</span></li><li>تخریج، شش منبع معتبر را با سندهایشان برمی‌شمارد <span class="pg">ص ۱۳–۱۵</span></li><li>کافی یاء را در پرانتز آورده و بقیهٔ منابع لفظ را بی‌یاء نقل کرده‌اند <span class="pg">ص ۱۳–۱۵</span></li><li>در کمال الدین، «من ظهري» فقط در چاپ تصحیح علی‌اکبر غفاری یافته شده است <span class="pg">ص ۱۴</span></li><li>سند الهدایة الكبرى واسطه‌هایی متفاوت دارد ولی به اصبغ‌بن نباته می‌رسد <span class="pg">ص ۱۵</span></li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p><div class="quiz" id="quizBox"><div class="q" data-right="1"><p class="qt">1. ادعای طرف مقابل دربارهٔ لفظ روایت چیست؟</p><div class="opts"><button type="button" class="opt">لفظ درست «من ظهر» است</button><button type="button" class="opt">لفظ معتبر «من ظهري» با یاء است</button><button type="button" class="opt">روایت اصلاً سند ندارد</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">2. هدف نویسنده از نوشتن کتاب چیست؟</p><div class="opts"><button type="button" class="opt">اثبات این‌که روایت رکن دعوت است</button><button type="button" class="opt">نشان دادن تدلیس افترازنندگان و ادای حق روایت</button><button type="button" class="opt">گردآوری همهٔ روایات غیبت</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">3. مدت حیرت و غیبت در روایت چقدر گفته شده است؟</p><div class="opts"><button type="button" class="opt">شش روز، شش ماه، یا شش سال</button><button type="button" class="opt">هفت سال</button><button type="button" class="opt">چهل روز</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">4. در کدام منبع یاء در پرانتز آمده است؟</p><div class="opts"><button type="button" class="opt">الاختصاص شیخ مفید</button><button type="button" class="opt">کافی شیخ کلینی</button><button type="button" class="opt">دلائل الإمامة طبری</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">5. لفظ «من ظهري» در کمال الدین کجا یافته شده است؟</p><div class="opts"><button type="button" class="opt">در همهٔ چاپ‌ها</button><button type="button" class="opt">فقط در چاپ تصحیح علی‌اکبر غفاری</button><button type="button" class="opt">در هیچ چاپی</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۱۱</span><b>اصبغ‌بن نباته</b><p>راوی روایت از امیرالمؤمنین (ع) که کتاب دربارهٔ روایت اوست</p></div><div class="term"><span class="p">ص ۱۳</span><b>تخریج روایت</b><p>استخراج و بررسی منابع اصلی روایت و سند آن و تطبیق با سایر منابع حدیثی</p></div><div class="term"><span class="p">ص ۱۳</span><b>من ظهر الحادي عشر من ولدي</b><p>لفظ روایت در منابع معتبر: از نسل یازدهمین فرزندم</p></div><div class="term"><span class="p">ص ۱۰</span><b>من ظهري</b><p>لفظ ادعایی طرف مقابل با اضافهٔ یاء به «ظهر»</p></div><div class="term"><span class="p">ص ۱۱</span><b>حیرة و غیبة</b><p>حیرت و غیبتی که برای مهدی (ع) پیش می‌آید و گروهی در آن گمراه و گروهی هدایت می‌شوند</p></div><div class="term"><span class="p">ص ۱۲</span><b>بداءات و ارادات</b><p>سرآغازها و اراده‌هایی که در پایان روایت از آن خدا دانسته شده است</p></div><div class="term"><span class="p">ص ۱۴</span><b>دلائل الإمامة</b><p>کتاب محمدبن جریر طبری، از منابع تخریج روایت</p></div><div class="term"><span class="p">ص ۱۵</span><b>الهدایة الكبرى</b><p>کتاب حسین‌بن حمدان خصیبی، ششمین منبع تخریج</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «رساله‌ای دربارهٔ روایت اصبغ‌بن نباته» نوشتهٔ شیخ ناظم عقیلی، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی، کد کتاب ۱۳۱، چاپ اول ۱۴۰۵، ۱۲۱ صفحهٔ چاپی؛ صفحات این درس: ۱ تا ۱۶.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پاورقی‌های مهم کتاب در متن گنجانده شده است.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script><script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>

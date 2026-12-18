@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>بیدار کردن خفتگان — بخش 2: حق را بشناس تا اهلش را بشناسی؛ اطاعت معصوم و وصیت به والیان</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">بیدار کردن خفتگان · شیخ ناظم العقیلی</span><h1>بیدار کردن خفتگان — بخش 2: حق را بشناس تا اهلش را بشناسی؛ اطاعت معصوم و وصیت به والیان</h1><p class="bookline">تدریس کتاب <b>«بیدار کردن خفتگان»</b> نوشتهٔ <b>شیخ ناظم عقیلی</b>، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، شمارهٔ ۳، چاپ اول ۱۴۰۳</p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>حق را باید شناخت تا اهلش شناخته شوند و اطاعت فقط از معصوم واجب است و وصیت‌های امیرالمؤمنین (ع) معیار شناخت مدعی است <span class="pg">ص ۲۰–۲۷</span>.</b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>1. افراد را با ترازوی حق بشناس، نه حق را با توجه به افراد <span class="pg">ص ۲۰</span></p><p>2. جایگزین کردن حجت زمان با شخصی دیگر، تکمیل سقیفه و پذیرش بر اساس رأی در برابر نص است <span class="pg">ص ۲۳</span></p><p>3. حق یکی است و برخلاف باطل متعدد نمی‌شود <span class="pg">ص ۲۵</span></p></div><div class="meta"><span class="chip">صفحات درس: <b>۱۹ تا ۲۸</b></span><span class="chip">تعداد بخش‌ها: <b>12</b></span><span class="chip">کتاب: <b>بیدار کردن خفتگان</b></span><span class="chip">نویسنده: <b>شیخ ناظم العقیلی</b></span></div></header><nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">1) زمینه‌سازی و شناخت حق</a><a href="#t2">2) نامه به عثمان بن حنیف</a><a href="#t3">3) اطاعت معصوم و واقعیت امت</a><a href="#t4">4) مرجعیت‌ها و حق یکی است</a><a href="#t5">5) نامه به قثم بن عباس و وصیت</a><a href="#t6">6) واقعیت حوزه و فقرا</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش 1</span><h2 class="sec-title">وجوب زمینه‌سازی برای ظهور و شناخت حق پیش از اهل آن</h2><span class="pages">ص ۱۹–۲۱</span></div><p class="lede">«افراد را با ترازوی حق بشناس، نه حق را با توجه به افراد»</p><p>بیشتر مردم می‌دانند ما در زمان ظهور امام مهدی (ع) زندگی می‌کنیم و امام همان کسی است که در این عالم دخل‌وتصرف می‌کند تا به پیاده‌سازی عدالت برسد؛ پس بر هر شخصی واجب است با هرگونه رفتاری که عامل به تأخیر افتادن ظهور شود از امام (ع) پیشی نگیرد؛ بلکه بر مؤمنان به‌طور عام و علما به‌طور خاص واجب است برای ظهور صاحب‌الزمان (ع) زمینه‌سازی کنند و مردم را به‌سوی قضیهٔ امام مهدی (ع) گرد آورند و چگونگی زمینه‌سازی و مراحل ظهور را به مردم بیاموزند. بر همهٔ مردم، به‌ویژه علما، واجب است طبق سیرهٔ اهل‌بیت (ع) رفتار کنند، زیرا کوتاهی در پیاده‌سازی سیرهٔ اهل‌بیت (ع) به معنای مخالفت با آن‌هاست و جهل یعنی تاریکی و تاریکی هرگز به‌سوی حق راه نمی‌یابد، زیرا فاقد یک چیز نمی‌تواند اعطاکنندهٔ آن باشد <span class="pg">ص ۱۹–۲۰</span>.</p><p>پس حق و اهلش را هرجا باشند پیروی کنید و از باطل و اهلش هرجا باشند دوری کنید؛ قبل از هرچیز باید حق را بشناسیم تا اهلش را تشخیص دهیم، زیرا در احادیث روایت شده است افراد را با ترازوی حق بشناس، نه این‌که حق را با توجه به افراد بشناسی. حق از ولایت الهی که در رسول خدا و اهل‌بیت پاک و مطهرش (ع) متمثل می‌شود اقتباس می‌یابد: ولی و سرپرست شما فقط خدا و فرستاده‌اش و کسانی هستند که ایمان آوردند و نماز را به پا می‌دارند و در حالی که در رکوع هستند زکات می‌پردازند (مائده، ۵۵)؛ و نباید در حق هیچ شائبه‌ای از باطل وجود داشته باشد تا بتواند باطل را دفع کند: بلکه با حق بر باطل می‌کوبیم، پس آن را درهم می‌شکند و ناگهان باطل نابود شود (انبیاء، ۱۸). بنابراین حق با اهل‌بیت نبوت (ع) متجلی می‌شود و شناخت کسی که مدعی حق باشد از طریق عرضهٔ او بر سیرهٔ اهل‌بیت میسر می‌گردد <span class="pg">ص ۲۰–۲۱</span>:</p><blockquote>«افراد را با [ترازوی] حق بشناس، نه این‌که حق را با توجه به افراد بشناسی»<span class="src">ص ۲۰</span></blockquote></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش 2</span><h2 class="sec-title">نامهٔ امام علی (ع) به عثمان بن حنیف؛ معیار شناخت مدعی جایگاه امام</h2><span class="pages">ص ۲۱–۲۲</span></div><p class="lede">«آیا من سیر بخوابم در حالی که اطرافم شکم‌هایی از گرسنگی به پشت چسبیده؟»</p><p>در نامهٔ امام علی (ع) به عثمان بن حنیف آمده است اگر من می‌خواستم می‌توانستم از عسل پاک و مغز گندم و بافته‌های ابریشم برای خود غذا و لباس فراهم آورم، اما هیهات که هوای نفسم بر من چیره شود و حرص و طمع مرا وادارد طعام‌های لذیذ برگزینم، در حالی که شاید در حجاز یا یمامه کسی باشد که به قرص نانی نرسد یا هرگز شکمی سیر نخورده باشد؛ آیا من سیر بخوابم در حالی که اطرافم شکم‌هایی از گرسنگی به پشت چسبیده و جگرهایی سوخته باشد؟ آیا به این رضایت دهم که مرا امیرالمؤمنین بخوانند در حالی که در تلخی‌های روزگار با مردم شریک نباشم و در سختی‌های زندگی الگوی آنان نگردم؟ و فرمود من آفریده نشدم تا غذاهای لذیذ و پاکیزه مرا سرگرم سازد، چونان حیوان پرواری که تمام همتش علف است، یا چون حیوان رهاشده‌ای که شغلش چریدن و پر کردن شکم باشد، در حالی که از سرنوشتی که در انتظارش است بی‌خبر است؛ و شاعر گفته است این درد تو را بس که شب را با شکم سیر بخوابی در حالی که اطرافت شکم‌هایی گرسنه به پشت چسبیده باشند (نهج‌البلاغه، ج ۳، ص ۷۲) <span class="pg">ص ۲۱</span>:</p><blockquote>«آیا من سیر بخوابم درحالی‌که اطرافم شکم‌هایی از گرسنگی به پشت چسبیده»<span class="src">ص ۲۱</span></blockquote><p>نویسنده می‌پرسد این فرمایشات فقط بر بالای منبرها خوانده و در کتاب‌ها نوشته می‌شود، اما آیا تا به حال آن را به‌عنوان راه شناخت کسی که خود را در جایگاه امام علی (ع) منصوب می‌کند در نظر گرفته‌اند، کسی که اموال مسلمین را به دست می‌گیرد تا قوت فقیران و مسکینان و یتیمان و بیوه‌زنان را مهیا سازد؟ دوری از باطل و اهلش واجب است و هیچ‌کسی از این قاعده مستثنا نیست؛ هرکسی بر طریقت اهل‌بیت (ع) حرکت نکند باطل است و به‌اندازهٔ انحرافش از راه اهل‌بیت (ع) بیشتر به باطل وارد می‌شود و باید با این باطل و اهلش مبارزه کرد و در راه خدا از سرزنش ملامتگر هراسی به دل راه نداد؛ و این فرمایش عیسی (ع) به غربیان در زمان خودش بوده است و نویسنده در نهایت می‌گوید انا لله و انا الیه راجعون <span class="pg">ص ۲۱–۲۲</span>.</p></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش 3</span><h2 class="sec-title">اطاعت فقط از معصوم و واقعیت امت؛ وحدت در شعار، تفرقه در عمل</h2><span class="pages">ص ۲۲–۲۴</span></div><p class="lede">جایگزین کردن حجت زمان، تکمیل سقیفهٔ بنی‌ساعده است</p><p>رسول خدا (ص) راه‌های نجات بعد از خودش را روشن ساخته و آن‌ها امامان دوازده‌گانه (ع) هستند؛ پس اطاعت از ایشان بعد از رسول خدا (ص) واجب است، زیرا فقط شخصی باید اطاعت شود که از خطا و لغزش مصون باشد، چراکه اطاعت از غیرمعصوم احتمال گرفتار شدن در گمراهی و انحراف را به دنبال خواهد داشت و مصداق این فرموده است آیا به جای چیز بهتر خواهان پست‌ترید (بقره، ۶۱). جایگزین کردن حجت زمان با شخصی دیگر در واقع تکمیل سقیفهٔ بنی‌ساعده و استمرار روش پذیرفتن بر اساس رأی در برابر نص است و آخر و عاقبت آن این می‌شود که خداوند آن‌ها را به حال خودشان وامی‌گذارد و کارشان به گمراهی و گمراهگری منجر خواهد شد و مصداق آیهٔ کهف، ۱۰۳ و ۱۰۴ می‌شود: کسانی که تلاش‌هایشان در زندگی دنیا به هدر رفت، در حالی که گمان می‌کنند کارهای نیکو انجام می‌دهند <span class="pg">ص ۲۲–۲۳</span>.</p><p>موضوعی که ذهن بسیاری را درگیر می‌کند این است که امت اکنون امر امام مهدی (ع) را فراموش کرده‌اند و حتی در سطح حوزه‌های علمیه نیز کسی را نمی‌بینیم که به امر امام توجهی نشان دهد یا توجه مردم را به قضیهٔ ظهور جلب کند؛ دلیلش این است که آنچه در واقعیت بیرونی اتفاق می‌افتد قطعاً مخالف خواستهٔ امام است: امام به وحدت و هم‌بستگی دعوت می‌کند در حالی که واقعیت خارجی به تفرقه و نزاع گواهی می‌دهد و وحدت فقط در شعارها و بنرها دیده می‌شود تا آنجا که جامعه به جناح‌های پراکنده‌ای تبدیل شده است که هرکدام به‌سوی کسی که خودش برای راهبری مناسب می‌بیند دعوت می‌کند؛ امام به توجه به قرآن کریم و آموزه‌هایش دعوت می‌کند در حالی که اکنون تدریس قرآن در حوزهٔ علمیهٔ نجف تقریباً وجود ندارد؛ امام به توجه به ایتام و فقیران و بیوه‌زنان دعوت می‌کند در حالی که فقر فقرا را تحقیر کرده و یتیمان در بازارها و خیابان‌ها تباه شده و دست علی بن ابی‌طالب را نیافته‌اند، دست کسی که اگر نالهٔ یتیمی را می‌شنید کمرش خم می‌شد و اشک‌هایش قبل از اشک‌های یتیم جاری می‌شد <span class="pg">ص ۲۳–۲۴</span>.</p></section><section id="t4"><div class="sec-head"><span class="sec-num">بخش 4</span><h2 class="sec-title">مرجعیت‌های متعدد و این‌که حق یکی است و متعدد نمی‌شود</h2><span class="pages">ص ۲۴–۲۵</span></div><p class="lede">نور مفرد آمده و ظلمات جمع؛ حق یکی است و باطل متعدد</p><p>خطبهٔ فرقان، ۲۷ و ۲۸ در اینجا نیز تکرار می‌شود: ستمکار در روز قیامت می‌گوید ای کاش با رسول راهی برگرفته بودم و فلانی را به دوستی نگرفته بودم؛ نویسنده می‌گوید مقصود از رسول در زمان ما امام مهدی (ع) است؛ حال آیا ما راهی به‌سوی ایشان برگرفته‌ایم؟ چه‌بسا گفته شود علما راه به‌سوی امام هستند؛ نویسنده می‌گوید مرجعیت‌ها متعدد شده‌اند و آرا و نظراتشان ضد و نقیض و رودرروی یکدیگر قرار گرفته و واقعیت بیرونی گواه بر این کلام است و این را جز کسی که در برابر واقعیت لجاجت می‌کند انکار نمی‌کند. حال که مرجعیت‌ها دچار اختلاف و تضاد شده‌اند و هرکدام بر طبل خودش می‌کوبد، آیا ممکن است همهٔ آن‌ها راه رسیدن به‌سوی امام مهدی (ع) باشند؟ نویسنده می‌گوید این حتی مادر فرزندمرده را نیز به خنده وامی‌دارد؛ زیرا حق یکی است و برخلاف باطل متعدد نمی‌شود: خداوند سرور کسانی است که ایمان آورده‌اند، آنان را از تاریکی‌ها به‌سوی روشنایی خارج می‌کند (بقره، ۲۵۷)؛ نور را که حق است به‌صورت مفرد آورده، ولی ظلمات را که باطل است به‌صورت جمع آورده است <span class="pg">ص ۲۴–۲۵</span>:</p><blockquote>««حق» یکی است و برخلاف باطل ـ متعدد نمی‌شود»<span class="src">ص ۲۵</span></blockquote><p>حال اگر یکی از مرجعیت‌ها حق و راه به‌سوی امام مهدی باشد و بقیه باطل باشند، آیا امکان تشخیص این مرجعیت وجود دارد و آیا این وضعیت در جهت رضای امام مهدی (ع) حرکت می‌کند و تا هنگام ظهور امام در جهت رضایت او خواهد بود؟ در نهایت و هنگام ظهور امام و طلوع خورشید حقایق آشکار می‌شود و اگر بیشتر جامعه یکی از آن‌ها را به‌جای امام (ع) به دوستی برگرفته باشد، در آن روز پشیمانی دیگر نفعی به حال صاحبش ندارد؛ پس می‌گوید ای کاش فلانی را به دوستی نمی‌گرفتم که او مرا از امام مهدی (ع) گمراه ساخت، بعد از این‌که ندای امام (ع) به‌سویم آمده بود؛ پس آیا کسی که به حق هدایت می‌کند شایسته‌تر است پیروی شود یا کسی که هدایت نمی‌یابد مگر آن‌که خودش هدایت شود؟ (یونس، ۳۵) <span class="pg">ص ۲۵</span>.</p></section><section id="t5"><div class="sec-head"><span class="sec-num">بخش 5</span><h2 class="sec-title">نامه به قثم بن عباس و وصیت به حسن و حسین (ع)</h2><span class="pages">ص ۲۷–۲۸</span></div><p class="lede">اصلاح رابطهٔ میان مردم از نماز و روزهٔ یک سال برتر است</p><p>در نامهٔ امام علی (ع) به کارگزار خود در مکه، قثم بن عباس، آمده است نباید در میان مردم سفیری جز زبانت و همراهی جز چهره‌ات داشته باشی و کسی را که نیازی دارد از دیدار با خود محروم نساز، زیرا اگر او را در اولین مراجعه‌اش از درهای خود دور کنی بعداً برای برآورده کردن نیازش ستوده نخواهی شد؛ و در آنچه از مال خدا نزد تو جمع شده دقت کن، پس آنچه را نزدت هست به عیالوارها و گرسنگان و نیازمندان بده و هرچه بیشتر بود نزد ما بفرست تا میان کسانی که پیش روی‌مان هستند تقسیم کنیم (مستدرک‌الوسائل، ج ۱۳، ص ۱۷۳) <span class="pg">ص ۲۷</span>.</p><p>از وصایای امیرالمؤمنین (ع) به حسن و حسین (ع) هنگام ضربت ابن‌ملجم است: شما و تمام فرزندان و خاندانم و کسانی را که این وصیت به آن‌ها می‌رسد به ترس از خدا و نظم در امور زندگی و سازش با یکدیگر سفارش می‌کنم، زیرا از جد شما شنیدم می‌فرمود آشتی دادن بین مردم از نماز و روزهٔ یک سال برتر است؛ به آنان خوراک برسانید و با آن‌ها قطع رابطه نکنید و در میان شما تباه نگردند؛ بر شما باد پیوستن و بخشش به یکدیگر، مبادا از هم روی گردانید و پیوند میانتان را از بین ببرید؛ امر به معروف و نهی از منکر را ترک نکنید که اگر چنین کنید اشرار شما بر شما مسلط می‌گردند، آنگاه دعا می‌کنید ولی اجابت نمی‌شود (نهج‌البلاغه، ج ۳، ص ۷۶). نویسنده توضیح این وصیت را به خوانندهٔ فهیم وامی‌گذارد تا بداند آیا ارتباط و تبادل میان علمای شیعه وجود دارد و آیا برای اصلاح این بریدن رابطه‌ها و پشت کردن به یکدیگر تلاشی کرده‌اند؛ و واقعیت بیرونی بهترین شاهد اهمال امر به معروف و نهی از منکر و سستی در اجرای این فریضهٔ بزرگ است، حال آن‌که تقیه به شعار مردم تبدیل شده و از پدر و مادرشان هم برایشان عزیزتر شده است، درست به همان صورتی که در روایات اهل‌بیت (ع) آمده است؛ گویا با زبان حالشان می‌گویند «ز گهواره تا گور تقیه بجوی» <span class="pg">ص ۲۷–۲۸</span>:</p><blockquote>«امر به معروف و نهی از منکر را ترک نکنید، که [اگر چنین کنید] اشرار شما بر شما مسلط می‌گردند»<span class="src">ص ۲۷</span></blockquote></section><section id="t6"><div class="sec-head"><span class="sec-num">بخش 6</span><h2 class="sec-title">واقعیت حوزه‌های علمیه و فقرا در برابر خواستهٔ امام (ع)</h2><span class="pages">ص ۲۳–۲۴</span></div><p class="lede">امام به قرآن و ایتام دعوت می‌کند و واقعیت خلاف آن گواهی می‌دهد</p><p>نویسنده واقعیت بیرونی را با خواستهٔ امام (ع) می‌سنجد: امام به وحدت و هم‌بستگی دعوت می‌کند در حالی که واقعیت خارجی به تفرقه و نزاع گواهی می‌دهد و وحدت فقط در شعارها و بنرها دیده می‌شود تا جامعه به جناح‌های پراکنده‌ای تبدیل شده است که هرکدام به‌سوی کسی که خودش برای راهبری مناسب می‌بیند دعوت می‌کند؛ امام به توجه به قرآن کریم و آموزه‌هایش دعوت می‌کند در حالی که تدریس قرآن در حوزهٔ علمیهٔ نجف تقریباً وجود ندارد؛ امام به توجه به ایتام و فقیران و بیوه‌زنان دعوت می‌کند در حالی که فقر فقرا را تحقیر کرده و نیازمندی آنان را خوار و ذلیل ساخته و یتیمان در بازارها و خیابان‌ها تباه شده و اخلاق خود را از دست داده و از جادهٔ حق منحرف شده‌اند و دست علی بن ابی‌طالب را نیافته‌اند <span class="pg">ص ۲۳–۲۴</span>:</p><blockquote>«و دست علی بن ابی‌طالب را نیافته‌اند»<span class="src">ص ۲۴</span></blockquote><p>برخی از آنان می‌شنوند یا در کتاب‌ها می‌خوانند علی بن ابی‌طالب (ع) شب‌ها نمی‌خوابید و جویای حال فقیران و مسکینان و یتیمان می‌شد و نیازهایشان را به آنان می‌رساند، پس آرزو می‌کنند آنان در زمان علی بن ابی‌طالب (ع) خلق می‌شدند، زیرا از نبودن شخصیتی همانند او مطمئن هستند، چراکه اگر وجود داشت قطعاً مهر و عطوفتش به آنان می‌رسید و حسرت‌ها از وجودشان رخت برمی‌بست. و کتاب شناخت کسی را که مدعی حق باشد از طریق عرضهٔ او بر سیرهٔ اهل‌بیت میسر می‌داند <span class="pg">ص ۲۰–۲۱</span>.</p></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ol><li>زمینه‌سازی برای ظهور بر مؤمنان و به‌ویژه علما واجب است <span class="pg">ص ۱۹–۲۰</span></li><li>مدعی حق با عرضه بر سیرهٔ اهل‌بیت شناخته می‌شود <span class="pg">ص ۲۰–۲۱</span></li><li>نامهٔ عثمان بن حنیف معیار شناخت مدعی جایگاه امام است <span class="pg">ص ۲۱</span></li><li>وحدت در شعار است و واقعیت خارجی تفرقه و نزاع است <span class="pg">ص ۲۳</span></li><li>مرجعیت‌های متعدد و متضاد همه راه امام نیستند <span class="pg">ص ۲۴–۲۵</span></li><li>حاکم نباید نیازمند را از دیدار محروم کند <span class="pg">ص ۲۷</span></li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p><div class="quiz" id="quizBox"><div class="q" data-right="1"><p class="qt">1. افراد را با چه باید شناخت؟</p><div class="opts"><button type="button" class="opt">با شهرت آنان</button><button type="button" class="opt">با ترازوی حق</button><button type="button" class="opt">با تعداد پیروان</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">2. چرا اطاعت فقط از معصوم واجب است؟</p><div class="opts"><button type="button" class="opt">چون مشهورتر است</button><button type="button" class="opt">چون اطاعت غیرمعصوم احتمال گمراهی دارد</button><button type="button" class="opt">چون مردم چنین می‌خواهند</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">3. حق چگونه است؟</p><div class="opts"><button type="button" class="opt">متعدد و گوناگون</button><button type="button" class="opt">یکی است و متعدد نمی‌شود</button><button type="button" class="opt">نسبی و وابسته به افراد</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">4. جایگزین کردن حجت زمان چیست؟</p><div class="opts"><button type="button" class="opt">تکمیل سقیفهٔ بنی‌ساعده</button><button type="button" class="opt">زمینه‌سازی برای ظهور</button><button type="button" class="opt">اطاعت از اولی‌الامر</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">5. آشتی دادن میان مردم از چه برتر است؟</p><div class="opts"><button type="button" class="opt">از نماز و روزهٔ یک سال</button><button type="button" class="opt">از حج</button><button type="button" class="opt">از جهاد</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۲۰</span><b>ترازوی حق</b><p>معیار شناخت افراد، نه شناخت حق با توجه به افراد</p></div><div class="term"><span class="p">ص ۲۳</span><b>سقیفهٔ بنی‌ساعده</b><p>پذیرش بر اساس رأی در برابر نص که جایگزینی حجت تکمیل آن است</p></div><div class="term"><span class="p">ص ۲۵</span><b>نور و ظلمات</b><p>نور مفرد حق است و ظلمات جمع باطل در آیهٔ بقره</p></div><div class="term"><span class="p">ص ۲۷</span><b>قثم بن عباس</b><p>کارگزار امام علی (ع) در مکه که نامهٔ امام علی (ع) به او نوشته شد</p></div><div class="term"><span class="p">ص ۲۷</span><b>اصلاح ذات‌البین</b><p>آشتی دادن میان مردم که از نماز و روزهٔ یک سال برتر است</p></div><div class="term"><span class="p">ص ۲۷</span><b>امر به معروف</b><p>فریضه‌ای که ترکش مایهٔ تسلط اشرار می‌شود</p></div><div class="term"><span class="p">ص ۲۱</span><b>عثمان بن حنیف</b><p>مخاطب نامهٔ امام علی (ع) دربارهٔ سیر نخوابیدن با شکم‌های گرسنه</p></div><div class="term"><span class="p">ص ۱۹</span><b>زمینه‌سازی</b><p>گرد آوردن مردم به‌سوی قضیهٔ امام مهدی (ع) و آموختن مراحل ظهور</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «بیدار کردن خفتگان» نوشتهٔ شیخ ناظم عقیلی، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، شمارهٔ ۳، چاپ اول ۱۴۰۳ (کتاب اصلی: إیقاظ النائم لاستقبال القائم، ۱۴۳۳ق / ۲۰۱۲م)، ۱۱۱ صفحهٔ چاپی؛ صفحات این درس: ۱۹ تا ۲۸.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پاورقی‌های مهم کتاب در متن گنجانده شده است.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script><script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>

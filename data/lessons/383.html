@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>تواتر نوشته‌شدن وصیت — بخش ۱: پرسش اصلی کتاب و معنای تواتر</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">تواتر نوشته‌شدن وصیت · شیخ ناظم العقیلی</span><h1>تواتر نوشته‌شدن وصیت — بخش ۱: پرسش اصلی کتاب و معنای تواتر</h1><p class="bookline">تدریس کتاب <b>«تواتر نوشته‌شدن وصیت»</b> نوشتهٔ <b>شیخ ناظم العقیلی</b>، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، کد کتاب ۲۱۰، چاپ اول ۱۴۰۲ش</p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>خبر متواتر به‌تنهایی موجب علم و یقین به صدور روایت است و یقین منحصر در تواتر نیست؛ پس نوشته‌شدن وصیت پیامبر (ص) هم با تواتر و هم با قراین ثابت می‌شود. <span class="pg">ص ۷ و ۱۰–۱۲</span></b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>۱. پرسش کتاب این است که چه دلیلی هست وصیت پیامبر (ص) مکتوب بوده، نه شفاهی <span class="pg">ص ۷</span></p><p>۲. تواتر یعنی نقل گروهی که هم‌دستی‌شان بر دروغ معمولاً محال باشد و خبر متواتر یقین‌آور است <span class="pg">ص ۹–۱۰</span></p><p>۳. عدد معینی برای تواتر نیست و تواتر لفظی و معنوی هر دو علم قطعی می‌آورند <span class="pg">ص ۱۲–۱۵</span></p></div><div class="meta"><span class="chip">صفحات درس: <b>۱ تا ۱۵</b></span><span class="chip">تعداد بخش‌ها: <b>۷</b></span><span class="chip">کتاب: <b>تواتر نوشته‌شدن وصیت</b></span><span class="chip">نویسنده: <b>شیخ ناظم العقیلی</b></span></div></header><nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">۱) شناسنامه و فهرست</a><a href="#t2">۲) پرسش مقدمه</a><a href="#t3">۳) تعریف تواتر</a><a href="#t4">۴) یقین، نه فقط تواتر</a><a href="#t5">۵) عدد تواتر</a><a href="#t6">۶) شرط شنونده</a><a href="#t7">۷) لفظی و معنوی</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش ۱</span><h2 class="sec-title">شناسنامهٔ کتاب و نقشهٔ راه آن</h2><span class="pages">ص ۱–۶</span></div><p class="lede">سی روایت بر ثبت و مکتوب‌شدن وصیت رسول خدا (ص)</p><p>«تواتر نوشته‌شدن وصیت» از انتشارات انصار امام مهدی (ع) با شمارهٔ ۲۱۰ است و زیرعنوانش از آغاز مقصود را روشن می‌کند: سی روایت که بر ثبت و مکتوب‌شدن وصیت رسول خدا (ص) دلالت می‌کنند؛ به قلم شیخ ناظم العقیلی و ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع) <span class="pg">ص ۱</span>. نام اصلی کتاب «تواتر کتابة الوصیة» است، نوبت انتشار اول و تاریخ انتشار ۱۴۰۲ش، تاریخ انتشار کتاب اصلی ۱۴۳۸ق/۲۰۱۷م، کد کتاب ۲۱۰ و ویرایش ترجمه اول <span class="pg">ص ۳</span>.</p><p>فهرست کتاب چنین است: نخست مقدمه <span class="pg">ص ۷</span> و بحث «تواتر» با پنج نکته است؛ نکتهٔ اول تعریف تواتر، معنای لغوی و تواتر در اصطلاح <span class="pg">ص ۹</span>، نکتهٔ دوم <span class="pg">ص ۱۱</span>، نکتهٔ سوم <span class="pg">ص ۱۲</span>، نکتهٔ چهارم <span class="pg">ص ۱۳</span> و نکتهٔ پنجم <span class="pg">ص ۱۴</span>؛ سپس «تواتر نوشته‌شدن وصیت رسول خدا، محمد (ص) در شب وفاتش» از <span class="pg">ص ۱۶</span> آغاز می‌شود و پس از آن «روایات نوشته‌شدن وصیت مقدس» است: روایت اول <span class="pg">ص ۳۱</span> تا روایت سی‌ام <span class="pg">ص ۵۹</span>، با نشانی هر روایت در فهرست <span class="pg">ص ۴–۵</span>.</p></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش ۲</span><h2 class="sec-title">مقدمه: مکتوب یا شفاهی؟ پرسشی که کتاب برای پاسخش نوشته شد</h2><span class="pages">ص ۷–۸</span></div><p class="lede">وصیت مقدس خود می‌گوید پیامبر (ص) املا کرد و علی (ع) نوشت</p><p>مقدمه با حمد خدا و صلوات بر محمد و آل او، ائمه و مهدیین، آغاز می‌شود و می‌گوید بر انسان محقق، تواتر روایاتی که بر وصیت کردن در هنگام مرگ تأکید می‌کنند پوشیده نیست و نویسنده آنچه را از این روایات یافته در کتاب «وصیت و وصی» آورده است؛ اما شاید سؤالی در ذهن مخاطب مطرح شود: چنانچه وجوب وصیت در هنگام مرگ را بپذیریم، چه دلیلی وجود دارد که وصیت حتماً باید به‌صورت مکتوب و نوشته‌شده باشد، یا چه دلیلی وجود دارد که نوشتن وصیت بهتر و مناسب‌تر است؟ چه مانعی دارد وصیت شفاهی باشد نه نوشتاری؛ پس وصیت رسول خدا محمد (ص) نیز شفاهی بوده و ضرورتی ندارد حتماً نوشتاری بوده باشد؛ چه دلیلی ثابت می‌کند محمد (ص) وصیتش را به‌صورت مکتوب نوشته است؟ <span class="pg">ص ۷</span></p><blockquote>«چه دلیلی وجود دارد که ثابت کند محمد (ص) وصیتش را به‌صورت مکتوب نوشته است؟!»<span class="src">ص ۷</span></blockquote><p>مقدمه می‌گوید با وجود اینکه پاسخ این پرسش یا اشکال واضح است و خود روایت وصیت مقدس به‌صراحت بیان می‌کند پیامبر خدا محمد (ص) به امیرالمؤمنین (ع) املا کرد و ابوالحسن [علی] (ع) نیز آن را با دست مبارکش نوشت، و به‌جز این وصیت نوشته‌شده وصیت دیگری برای پیامبر خدا محمد (ص) در هنگام وفاتش وجود ندارد که عهده‌دار بیان تکلیف و هدایت امت تا روز قیامت باشد، و با توجه به تواتر مضمون وصیت مقدس و قراینی که آن را در برگرفته ـ به‌طوری که جایی برای شک‌وتردید در صحت آن باقی نمی‌گذارد ـ با وجود تمامی این‌ها، روایات متواتر زیادی وجود دارند که به‌صراحت بیان می‌کنند یا اشاره دارند بر اینکه رسول خدا محمد (ص) وصیتش را در هنگام وفاتش نوشت تا سندی برای تضمین هدایت امت تا روز قیامت باشد، به‌شرط آنکه از وصیت اطاعت و به آن عمل کنند <span class="pg">ص ۷</span>.</p><p>از این رو نویسنده بر آن شد این روایات را در کتابچه‌ای جداگانه مرتب کند تا مراجعه به آن‌ها و استفاده از آن‌ها آسان شود؛ و اصل موضوع پاسخی به پرسش یکی از سادات معمم بزرگوار بود که چند سال قبل پرسیده بود؛ وقتی به نویسنده اطلاع داد که در گفت‌وگو یا مناظره با یکی از اشخاص، از او خواسته است تا نوشته‌شدن وصیت رسول خدا محمد (ص) را در هنگام وفاتش با دلیل روایی اثبات کند، نویسنده این صفحات اندک را برایش نوشت. نویسنده مایل است این صفحات اندک در دسترس مؤمنان باشد تا در معرض فراموشی و ازبین‌رفتن قرار نگیرد؛ و خداوند در ورای نیت‌هاست و از او استواری و توفیق می‌خواهد. مقدمه با نام شیخ ناظم عقیلی، نجف اشرف، ۲۶ ذوالقعده ۱۴۳۸ق، برابر ۱۹/۸/۲۰۱۷م، و پانویس مترجم ۲۸ مرداد ۱۳۹۶ پایان می‌یابد <span class="pg">ص ۸</span>.</p></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش ۳</span><h2 class="sec-title">نکتهٔ اول: تعریف تواتر، لغت و اصطلاح</h2><span class="pages">ص ۹–۱۱</span></div><p class="lede">هم‌دستی بر دروغ از چنین جمعی معمولاً محال است</p><p>پیش از آنکه به تواتر نوشته‌شدن وصیت مقدس پرداخته شود، بهتر است برخی نکاتی که به تواتر ارتباط دارد بررسی شود. معنای لغوی تواتر «تتابع»، یعنی پشت‌سرهم و پی‌درپی بودن است؛ وقتی گفته می‌شود «واتر الشیء» یعنی به‌دنبال آن چیز آمد، چه با فاصلهٔ زمانی و چه بدون آن؛ مصدر آن «تواتر» از باب «تواتر یتواتر» و اصل آن «واتر» است. کلمهٔ «متواتر» به‌شکل اسم فاعل خوانده می‌شود ـ یعنی تاء دوم مکسور است ـ به این معنا که خود روایت تواتر دارد؛ همچنین به‌شکل اسم مفعول خوانده می‌شود ـ یعنی تاء دوم مفتوح است ـ به این معنا که این روایت پی‌درپی نقل شده است <span class="pg">ص ۹</span>.</p><p>تواتر در اصطلاح این است که گروهی از افراد چیزی را نقل کنند که از نظر عقلی و به‌طور معمول، هم‌دستی بر دروغ‌گویی از چنین جمعی هم در ابتدای سند، هم در وسط و هم آخر آن محال باشد <span class="pg">ص ۹</span>. از نظر محدثین شیعه تواتر به دو شکل مشهور شناخته می‌شود <span class="pg">ص ۹</span>: اول تعریف شهید ثانی که می‌گوید تواتر آن است که راویانش از نظر تعداد به حدی برسد که به‌طور معمول هم‌دستی‌شان بر دروغ‌گویی محال باشد؛ دوم تعریف شیخ بهایی که می‌گوید خبر جماعتی که به‌تنهایی یقین به راستی‌اش حاصل شود <span class="pg">ص ۱۰</span>.</p><blockquote>«تواتر آن است که راویانش از نظر تعداد به حدی برسد که به‌طور معمول همدستی‌شان بر دروغ‌گویی محال باشد»<span class="src">ص ۱۰</span></blockquote><p>بنابراین خبر متواتر به‌تنهایی موجب علم و یقین است، صرف‌نظر از احوال و صفات راویانش. ابن‌تیمیه می‌گوید علمی که از یک روایت به دست می‌آید گاه به‌واسطهٔ زیادی راویانش است و چنانچه تعداد آنان زیاد باشد روایت آنان موجب علم است اگرچه کافر بوده باشند؛ آلبانی می‌گوید در حدیث متواتر ضعیف‌نبودن راویانش ملاک نیست، چراکه ثبوت حدیث متواتر با همهٔ آن‌ها به دست می‌آید نه با یکی از آن‌ها؛ و دکتر صبحی صالح می‌گوید دربارهٔ حدیث متواتر احوال راویانش بررسی نمی‌شود، بلکه عمل به آن بدون بررسی احوال راویانش واجب است <span class="pg">ص ۱۰</span>. شیخ جعفر سبحانی نیز می‌گوید دلیلی برای ترک روایت متواتر یا مستفیض وجود ندارد اگرچه راویان آن ضعیف یا مجهول باشند، زیرا در روایت متواتر و مستفیض وثاقت راویان شرط نیست <span class="pg">ص ۱۱</span>.</p></section><section id="t4"><div class="sec-head"><span class="sec-num">بخش ۴</span><h2 class="sec-title">نکتهٔ دوم: هدف یقین به صدور است، نه خود تواتر</h2><span class="pages">ص ۱۱–۱۲</span></div><p class="lede">مخالف حق ندارد تنها تواتر را از ما درخواست کند</p><p>هدف از بررسی تواتر این است که موجب یقین به صدور لفظ حدیث یا مضمون آن می‌شود؛ بنابراین هدف، یقین به صدور نص شرعی است و یقین نیز منحصر در تواتر نیست، بلکه راه‌های دیگری نیز برای اثبات قطعی‌بودن صدور نص شرعی وجود دارد؛ مثل موافق‌بودن آن با آیات محکم قرآن کریم، یا موافقتش با سنت شریف که صدورش ثابت شده است، و دیگر قراینی که به‌تنهایی یا همراه یکدیگر موجب علم به صحت صدور حدیث می‌شود <span class="pg">ص ۱۱</span>.</p><p>بنابراین هنگامی که می‌خواهیم در خصوص یقینی بودن و صحیح‌بودن صدور وصیت مقدس صحبت کنیم، سخن را منحصر در تواتر نمی‌کنیم و مخالف ما حق ندارد برای اثبات یقینی بودن صدور وصیت تنها تواتر را از ما درخواست کند؛ بلکه ما می‌توانیم هر راهی را که صحت صدور وصیت مقدس را اثبات می‌کند برگزینیم، فرقی نمی‌کند به‌وسیلهٔ تواتر یا با قراین متعدد، زیرا آنچه از ما خواسته می‌شود اثبات یقینی بودن صدور است و می‌توانیم این را از هر راهی که مخالف را ملزم به پذیرش آن می‌کند به اثبات برسانیم <span class="pg">ص ۱۱</span>. خود تواتر خواسته نشده، بلکه از آن جهت خواسته می‌شود که موجب یقین به صدور روایت می‌شود و یقینی بودن نیز منحصر در تواتر نیست <span class="pg">ص ۱۲</span>.</p><blockquote>«خود تواتر، خواسته نشده، بلکه از آن جهت خواسته می‌شود که موجب یقین به صدور روایت می‌شود»<span class="src">ص ۱۲</span></blockquote></section><section id="t5"><div class="sec-head"><span class="sec-num">بخش ۵</span><h2 class="sec-title">نکتهٔ سوم: تواتر عدد معینی ندارد</h2><span class="pages">ص ۱۲–۱۳</span></div><p class="lede">گاهی با صد طریق حاصل نمی‌شود و گاهی با کمتر از پنج حاصل می‌شود</p><p>بنا بر قول مشهور و تأییدشده، تواتر همواره با یک عدد معین به دست نمی‌آید و بیشتر علمای شیعه و سنی در این خصوص هم‌نظرند؛ گاهی تواتر با صد طریق نقل یا صد روایت نیز محقق نمی‌شود و گاهی هم با کمتر از پنج طریق یا روایت محقق می‌شود؛ حتی ابن‌حزم از علمای سنی گفته است ممکن است تواتر تنها با دو روایت نیز محقق شود <span class="pg">ص ۱۲</span>. گفته‌اند حد پایین یا حد بالایی که با آن تواتر به دست می‌آید به دو عامل مهم بستگی دارد: احوال و اوصاف راویان از نظر راست‌گویی و نگهداری حدیث در ذهن، و مضمون خود روایت؛ و مضمون روایت نسبت به احوال راویان در تعدادی که با آن تواتر به دست می‌آید تأثیر بیشتری دارد. هرقدر حدیث با قرآن کریم و سنت شریف موافق باشد و معارض صریحی نداشته باشد، تعدادی که با آن تواتر به دست می‌آید کمتر است و هرقدر حدیث چنین ویژگی‌هایی نداشته باشد آن تعداد بیشتر خواهد بود. در خصوص راویان نیز اگر به عدالت و راست‌گویی توصیف شده باشند تعداد کمتر است و اگر مشهور به راست‌گویی و عدالت نباشند تعداد بیشتر خواهد بود <span class="pg">ص ۱۲</span>.</p><p>به‌علاوه تعدادی که با آن تواتر به دست می‌آید به میزان ارزش و اعتبار کتاب‌هایی که آن احادیث را نقل کرده‌اند نیز بستگی دارد. شهید ثانی می‌گوید بنا بر نظر صحیح‌تر تواتر منحصر در تعداد خاصی نیست، بلکه مهم تعدادی است که به‌وسیلهٔ آن تواتر به دست می‌آید؛ پس گاهی در برخی راویان با ده یا کمتر تواتر حاصل می‌شود و گاه نیز با صد هم حاصل نمی‌شود، به‌جهت میزان متصف‌بودن راویان به راستگو بودن یا نبودن. حر عاملی در خاتمهٔ وسائل الشیعه می‌گوید بنا بر نظر صحیح، تواتر با تعداد مشخصی به دست نمی‌آید و ممکن است با نقل جماعتی اندک به دست آید، زیرا تعداد با تغییر احوال راویان تغییر می‌کند و معیار این است که هم‌دستی آنان در دروغ‌گویی ـبه‌طور معمولـ محال باشد که گاهی با کمتر از پنج هم به دست می‌آید؛ همچنان‌که محققین به آن تصریح کرده‌اند و وجدان هم در بسیاری حالات به آن گواهی داده است <span class="pg">ص ۱۳</span>.</p></section><section id="t6"><div class="sec-head"><span class="sec-num">بخش ۶</span><h2 class="sec-title">نکتهٔ چهارم: شرط شنونده؛ شبهه و تقلید مانع یقین است</h2><span class="pages">ص ۱۳–۱۴</span></div><p class="lede">شنونده باید مثل آینه‌ای صاف باشد</p><p>از شروط تواتر این است که شنوندهٔ روایت متواتر قبلاً به شبهه یا تقلیدی که مانع از یقین به صدور خبر است دچار نشده باشد؛ چراکه اگر شنونده مقلد شخص یا اشخاصی باشد که مضمون روایت را رد می‌کنند، یا شبهه‌ای برای او پیش آمده باشد که سبب رد مضمون روایت باشد، این مانع از محقق‌شدن علم نزد شنوندهٔ روایت متواتر خواهد شد و در این صورت اشکالی به روایت متواتر وارد نیست، بلکه ایراد در شنونده است <span class="pg">ص ۱۳</span>. بنابراین هر شنونده‌ای سزاوار است ابتدا از هوای نفس و تعصب و تقلید جدا شود تا روایت را بپذیرد، مثل آینه‌ای صاف که هرچه را در مقابل خود دارد به همان صورتی که هست منعکس می‌کند؛ و چنانچه شنونده این کار را انجام ندهد، باید پیش از آنکه در خصوص متواتر بودن روایت معارض با شبهه یا تقلید بحث‌وبررسی شود، ابتدا شبهه یا تقلید وی بررسی و دربارهٔ حقیقت مسئله روشنگری شود <span class="pg">ص ۱۴</span>.</p><blockquote>«هر شنونده‌ای سزاوار است تا [ابتدا] از هوای نفس و تعصب و تقلید جدا شود تا روایت را بپذیرد»<span class="src">ص ۱۴</span></blockquote><p>شهید ثانی در خصوص این شرط می‌گوید پیش از شنیدن روایت شبهه‌ای یا تقلیدی برای شنونده وجود نداشته باشد که موجب نفی مضمون روایت شود، به‌گونه‌ای که شنونده به نفی و رد آن معتقد باشد؛ و با این شرط پاسخ به کسی که مخالف اسلام است و مدعی است دربارهٔ ادعای پیامبر ما (ص) در خصوص پیامبری و آشکارشدن معجزات توسط ایشان برایش تواتر حاصل نشده روشن می‌شود، چراکه مانع حاصل‌شدن علم و یقین برای آنان این است که پیش از آن شبهه‌ای در رد آن شنیده‌اند؛ و اگر چنین شرطی در تواتر وجود نداشته باشد ما پاسخی غیر از معجزهٔ قرآن به آنان نخواهیم داشت. شهید ثانی در همان نقل می‌آورد سید مرتضی نیز به مخالفینی که تواتر نص بر امامت علی (ع) را رد می‌کنند به همین طریق پاسخ می‌دهد و می‌گوید آنان نص را رد می‌کنند چون دچار شبهه شدند <span class="pg">ص ۱۴</span>.</p></section><section id="t7"><div class="sec-head"><span class="sec-num">بخش ۷</span><h2 class="sec-title">نکتهٔ پنجم: تواتر لفظی و تواتر معنوی</h2><span class="pages">ص ۱۴–۱۵</span></div><p class="lede">قدر متیقن مشترک، با الفاظ متفاوت</p><p>تواتر به دو نوع لفظی و معنوی تقسیم می‌شود. تواتر لفظی روایتی است که همهٔ راویان آن را نقل کنند و در همهٔ طبقات راویان عین همان الفاظی نقل شود که از گوینده صادر شده است <span class="pg">ص ۱۴</span>؛ برای آن حدیث شریفی را مثال می‌زنند که از پیامبر (ص) نقل شده است: هرکس از روی عمد به من دروغ ببندد، مقعد او از آتش پر می‌شود. برخی نیز می‌گویند تواتر لفظی بسیار کم است یا وجود ندارد؛ حتی ابن‌الصلاح گفته است تواتر لفظی بسیار کمیاب است تا آنجا که اصلاً یافت نمی‌شود و هرکس به‌دنبال مثالی برای آن بوده خواسته‌اش او را گرفتار سختی کرده است <span class="pg">ص ۱۵</span>. حتی گفته شده این احادیثی که برخی از علما به‌عنوان شاهد و نمونه برای تواتر لفظی می‌آورند در حقیقت تواتر معنوی هستند؛ اما استفاضه و مشهور بودن مضمون آن سبب شده است تا از تفاوت روایات در برخی الفاظ چشم‌پوشی شود <span class="pg">ص ۱۵</span>.</p><p>تواتر معنوی مضمونی است که از تکرارشدن یا اشاره به آن در روایاتی با الفاظ متفاوت به دست می‌آید و تعداد آن به‌قدری زیاد است که نمی‌توان تکذیبش کرد؛ مانند روایات ظهور مهدی (ع) که با وجود متفاوت‌بودن الفاظشان از همهٔ آن‌ها وجه مشترک یا «قدر متیقنی» به دست می‌آید و آن ظهور مهدی (ع) است. دکتر صبحی صالح می‌گوید در اینکه هم تواتر لفظی و هم معنوی موجب به‌دست‌آمدن علم قطعی و یقینی می‌شود اختلاف‌نظری وجود ندارد <span class="pg">ص ۱۵</span>.</p></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ol><li>کتاب سی روایت بر ثبت و مکتوب‌شدن وصیت رسول خدا (ص) می‌آورد <span class="pg">ص ۱</span></li><li>پرسش اصلی: چه دلیلی هست وصیت پیامبر (ص) مکتوب بوده نه شفاهی؟ <span class="pg">ص ۷</span></li><li>روایت وصیت مقدس خود می‌گوید پیامبر (ص) املا کرد و علی (ع) با دستش نوشت <span class="pg">ص ۷</span></li><li>تواتر یعنی نقل گروهی که هم‌دستی‌شان بر دروغ معمولاً محال باشد <span class="pg">ص ۹</span></li><li>خبر متواتر به‌تنهایی یقین‌آور است و احوال راویانش بررسی نمی‌شود <span class="pg">ص ۱۰</span></li><li>هدف یقین به صدور است و یقین منحصر در تواتر نیست <span class="pg">ص ۱۱–۱۲</span></li><li>تواتر عدد معینی ندارد؛ به راویان، مضمون و اعتبار کتاب‌ها بستگی دارد <span class="pg">ص ۱۲–۱۳</span></li><li>شنونده نباید پیش از شنیدن دچار شبهه یا تقلیدی باشد که مانع یقین شود <span class="pg">ص ۱۳–۱۴</span></li><li>تواتر لفظی عین الفاظ و تواتر معنوی مضمون مشترک روایات با الفاظ متفاوت است و هر دو موجب علم قطعی و یقینی می‌شوند <span class="pg">ص ۱۴–۱۵</span></li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه را می‌بینی.</p><div class="quiz" id="quizBox"><div class="q" data-right="1"><p class="qt">۱. پرسش اصلی مقدمه چیست؟</p><div class="opts"><button type="button" class="opt">آیا وصیت واجب است؟</button><button type="button" class="opt">چه دلیلی هست وصیت پیامبر (ص) مکتوب بوده نه شفاهی؟</button><button type="button" class="opt">وصیت چه کسی معتبر است؟</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">۲. تواتر در اصطلاح یعنی چه؟</p><div class="opts"><button type="button" class="opt">نقل یک راوی عادل</button><button type="button" class="opt">نقل گروهی که هم‌دستی‌شان بر دروغ معمولاً محال باشد</button><button type="button" class="opt">نقل در کتاب معتبر</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">۳. دربارهٔ خبر متواتر چه گفته شده است؟</p><div class="opts"><button type="button" class="opt">احوال راویانش باید بررسی شود</button><button type="button" class="opt">به‌تنهایی موجب علم و یقین است</button><button type="button" class="opt">فقط با راویان عادل معتبر است</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">۴. هدف از تواتر چیست؟</p><div class="opts"><button type="button" class="opt">خود تواتر</button><button type="button" class="opt">یقین به صدور روایت</button><button type="button" class="opt">زیاد شدن تعداد روایات</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">۵. تواتر معنوی چیست؟</p><div class="opts"><button type="button" class="opt">عین الفاظ در همهٔ طبقات</button><button type="button" class="opt">مضمون مشترک روایات با الفاظ متفاوت</button><button type="button" class="opt">روایت بدون سند</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۹</span><b>تواتر</b><p>تتابع؛ پشت‌سرهم و پی‌درپی بودن</p></div><div class="term"><span class="p">ص ۹</span><b>متواتر</b><p>اسم فاعل: خود روایت تواتر دارد؛ اسم مفعول: روایتی که پی‌درپی نقل شده است</p></div><div class="term"><span class="p">ص ۱۰</span><b>خبر متواتر</b><p>خبری که به‌تنهایی موجب علم و یقین است</p></div><div class="term"><span class="p">ص ۱۱</span><b>مستفیض</b><p>حدیثی با راویان بیش از سه نفر و کمتر از حد تواتر</p></div><div class="term"><span class="p">ص ۱۵</span><b>قدر متیقن</b><p>فرد یا حصه‌ای از مطلق که به یقین حکم شامل آن می‌شود (پانویس مترجم)</p></div><div class="term"><span class="p">ص ۱۴</span><b>تواتر لفظی</b><p>نقل عین الفاظ گوینده در همهٔ طبقات راویان</p></div><div class="term"><span class="p">ص ۱۵</span><b>تواتر معنوی</b><p>مضمونی که از تکرار یا اشاره به آن در روایات با الفاظ متفاوت به دست می‌آید و تعدادش چنان زیاد است که نمی‌توان تکذیبش کرد</p></div><div class="term"><span class="p">ص ۷</span><b>وصیت مقدس</b><p>وصیتی که پیامبر (ص) به امیرالمؤمنین (ع) املا کرد و علی (ع) با دست مبارکش نوشت</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «تواتر نوشته‌شدن وصیت» نوشتهٔ شیخ ناظم العقیلی، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، کد کتاب ۲۱۰، چاپ اول ۱۴۰۲ش، ۶۰ صفحه؛ صفحات این درس: ۱ تا ۱۵.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده عین عبارت کتاب‌اند و بریده‌شدن آن‌ها با نشانهٔ حذف معلوم است؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پانویس‌های توضیحی مهم در متن آمده و ارجاع‌های منبعی پانویس‌ها در متن کامل کتاب است.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script><script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>

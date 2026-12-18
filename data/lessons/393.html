@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>دفاع از وصیت — بخش 2: حجیت خبر معتبر و قرینه‌ها، نه فقط وثاقت راوی</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">دفاع از وصیت · شیخ ناظم عُقیلی</span><h1>دفاع از وصیت — بخش 2: حجیت خبر معتبر و قرینه‌ها، نه فقط وثاقت راوی</h1><p class="bookline">تدریس کتاب <b>«دفاع از وصیت»</b> نوشتهٔ <b>شیخ ناظم عُقیلی</b>، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی، کد کتاب ۵۷، چاپ اول ۱۴۰۱</p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>حجت خبری است که به صدور آن از معصوم اطمینان داشته باشیم، نه خبری که فقط از افراد ثقه نقل شده باشد؛ پس خبر معتبر با قرینه‌ها قوی‌تر از خبر فقط صحیح‌السند است و روایت وصیت از اخبار صحیحی است که علما به آن اعتماد می‌کردند. <span class="pg">ص ۱۴–۱۵ و ۱۶–۱۷</span></b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>1. میان وثاقت راوی و قابل‌اعتماد بودن صدور خبر هیچ ملازمتی وجود ندارد و وثاقت راوی یکی از شواهد صدور است <span class="pg">ص ۱۴</span></p><p>2. چه‌بسا همهٔ رجال سند ثقه باشند ولی به‌دلیل شاذ بودن یا تعارض با متواتر یا مخالفت با قرآن نتوان به خبر عمل کرد <span class="pg">ص ۱۵</span></p><p>3. به هر خبر معتبری می‌توان عمل کرد ولی عمل به هر خبری که سندش درست باشد مجاز نیست <span class="pg">ص ۱۶–۱۷</span></p></div><div class="meta"><span class="chip">صفحات درس: <b>۱۴ تا ۲۱</b></span><span class="chip">بخش: <b>۲ از ۶</b></span><span class="chip">کتاب: <b>دفاع از وصیت</b></span><span class="chip">نویسنده: <b>شیخ ناظم عُقیلی</b></span></div></header><nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">1) غیبت شیخ طوسی</a><a href="#t2">2) وثاقت صدور</a><a href="#t3">3) اشتباه واضح</a><a href="#t4">4) مجلسی و نتیجه</a><a href="#t5">5) خبر مخالف مذهب</a><a href="#t6">6) خبر ضعیف مشهور</a><a href="#t7">7) محقق همدانی</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش 1</span><h2 class="sec-title">استناد شیخ طوسی به روایت وصیت در کتاب غیبت</h2><span class="pages">ص ۱۴</span></div><p class="lede">همین یک قرینه به‌تنهایی برای اعتماد کافی است</p><p>گفتهٔ شیخ طوسی نشان می‌دهد او در کتاب‌های استدلالی خود در فقه و عقاید به خبر ضعیف و غیرقابل‌اعتماد استدلال نمی‌کرده است و پوشیده نیست کتاب غیبت از مطمئن‌ترین کتاب‌های استدلالی در زمینهٔ اعتقادات است و وی در آن به روایت وصیت استناد کرده است که نشان می‌دهد آن را از کتاب‌های قابل‌اعتماد برگرفته است و همین یک قرینه به‌تنهایی برای صحت اعتماد به حدیث وصیت با چشم‌پوشی از سند آن کافی است، با توجه به این‌که سند این حدیث هیچ راوی مجروحی ندارد که توضیح آن خواهد آمد <span class="pg">ص ۱۴</span>.</p><blockquote>«حجت، خبری است که به صدور آن از معصوم (ع) اطمینان داشته باشیم نه این‌که خبر از افراد ثقه (قابل‌اعتماد) نقل شده باشد»<span class="src">ص ۱۴</span></blockquote><p>شیخ جعفر سبحانی نیز این گفته را نقل کرده و پذیرفته است: وجه سومی در توثیفات متأخرین وجود دارد، این‌که حجت خبری است که به صدور آن از معصوم اطمینان داشته باشیم نه این‌که خبر از افراد ثقه نقل شده باشد و تفاوت میان این دو بسیار است؛ اگر بگوییم حجت سخن افراد ثقه است محل اعتماد ما وثاقت رجال خواهد بود حتی اگر خبر از نظر صدور قابل‌اعتماد نبوده باشد <span class="pg">ص ۱۴</span>.</p></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش 2</span><h2 class="sec-title">وثاقت صدور خبر و سیرهٔ عاقلان</h2><span class="pages">ص ۱۴–۱۵</span></div><p class="lede">وثاقت راوی یکی از شواهد صدور است، نه خود حجیت</p><p>میان وثاقت راوی و این‌که خبر از نظر صدور قابل‌اعتماد بوده باشد هیچ ملازمتی وجود ندارد، بلکه چه‌بسا راوی ثقه باشد ولی قرینه‌ها و شواهد به صادرنشدن خبر از امام گواهی بدهند و امر بر راویان ثقه مشتبه شده باشد؛ این برخلاف آن است که مالک قابل‌اعتماد بودن صدور خبر است که در این صورت وثاقت راوی یکی از شواهد و نشانه‌هایی است که نشان می‌دهد آیا صدور خبر قابل‌اعتماد بوده است یا خیر و حجیت به خبر افراد ثقه منحصر نمی‌شود، بلکه اگر وثاقت راوی احراز نشود و قرینه‌ها و شواهد به راستی و درستی خبر دلالت کنند می‌توان خبر را پذیرفت <span class="pg">ص ۱۴–۱۵</span>.</p><p>این گفته با توجه به سیرهٔ عاقلان بعید نیست؛ سیره و روش آن‌ها مبتنی بر پذیرفتن خبری بوده که صدورش قابل‌اعتماد بوده باشد حتی اگر وثاقت خبردهنده احراز نشده باشد، زیرا وثاقت خبردهنده راهی برای احراز راستی خبر است و اگر قرائنی وجود داشته باشد که به وثاقت صدور خبر گواهی بدهند همین وثاقت صدور برای پذیرفتن خبر کافی خواهد بود. نویسنده آنچه شیخ جعفر سبحانی بیان کرده را بسیار محکم می‌داند و می‌گوید نشان می‌دهد بسیاری از متأخرین در چگونگی برگرفتن اخبار از روش گذشتگان پیروی کرده‌اند و در نتیجه تقسیم‌بندی چهارگانهٔ نوظهور موضوعیتی نخواهد داشت <span class="pg">ص ۱۵</span>.</p></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش 3</span><h2 class="sec-title">اعتماد فقط بر رجال سند، اشتباهی واضح</h2><span class="pages">ص ۱۵–۱۶</span></div><p class="lede">خبر صحیح‌السندِ شاذ و خبر ضعیف‌سندِ قرینه‌دار</p><p>حقیقت این است که اعتماد به صحت و درستی یک خبر فقط با توجه به رجال سند اشتباهی واضح است، زیرا چه‌بسا همهٔ رجال سند از افراد ثقه و مطمئن باشند ولی به دلایلی نتوان به آن خبر عمل کرد؛ دلایلی مثل شاذ بودن و معتل بودن یا معارض بودن با خبر متواتر و آشفته و مضطرب بودن متن و مخالفت با قرآن یا دیگر موضوعاتی که باعث می‌شود از عمل به خبری که طبق قوانین درایه سند درست دارد منع شویم. و چه‌بسا رجال سند حدیثی مجروح یا مجهول باشد ولی عمل به آن خبر واجب باشد، زیرا با قرینه‌ای همراه است که صدور آن از معصوم را یقینی می‌کند که در این صورت به ضعف سند توجهی نمی‌شود، چراکه در چنین حالت‌هایی سند اعتباری ندارد <span class="pg">ص ۱۵</span>.</p><blockquote>«اعتماد به صحت و درستی یک خبر فقط با توجه به رجال سند، اشتباهی واضح است»<span class="src">ص ۱۵</span></blockquote><p>کتاب‌های اربعه در ارائهٔ سند روایات خود به بسیاری از رجال مجروح یا مجهول می‌رسند ولی مؤلفان این کتاب‌ها عمل به آن خبرها را ضروری دانسته‌اند و این حجتی میان آن‌ها و خدای‌شان بوده و تمام کسانی که بعدها آمدند، به‌جز افرادی شاذ و نادر که هیچ دلیلی در دست نداشتند، به آن‌ها اعتماد می‌کرده‌اند؛ حتی محقق نائینی با این‌که از بارزترین چهره‌های علمای اصولی است به صحت تمامی روایات کافی تصریح کرده و مناقشه در سند روایات کافی را دست‌وپا زدن شخصی درمانده و عصای زیر بغل فرد لنگ خوانده است. در کافی طبق قواعد متأخرین ۹۴۸۵ حدیث ضعیف و فقط ۵۰۷۲ حدیث صحیح ـ همان‌طور که شیخ جعفر سبحانی گفته است ـ از مجموع ۱۶۱۹۹ حدیث هست و اگر اعتماد محقق نائینی فقط بر اساس وثاقت رجال سند بود هرگز به درست‌بودن تمامی روایات کافی حکم نمی‌کرد، زیرا بر اساس این قواعد از اسم و دین و شریعت نه اسمی باقی می‌ماند و نه رسمی مگر اندکی و هیچ عاقلی چنین چیزی را قبول نمی‌کند <span class="pg">ص ۱۵–۱۶</span>.</p></section><section id="t4"><div class="sec-head"><span class="sec-num">بخش 4</span><h2 class="sec-title">علامه مجلسی و نتیجه: قرینه‌ها قوی‌تر از سند تنها</h2><span class="pages">ص ۱۶–۱۷</span></div><p class="lede">صحت سند یکی از بیش از بیست قرینه است</p><p>علامه مجلسی در اعتماد به کتاب‌های معتبر با چشم‌پوشی از سند آن، مگر در هنگام وجود تعارض در اخبار که بسیار نادر است، گفته است از نظر بنده واقعیت این است که اگر خبری در امثال چنین اصول معتبری وجود داشته باشد جواز عمل به آن را می‌رساند، ولی در صورت بروز تعارض برای ترجیح بعضی روایات نسبت به برخی دیگر ناگزیر باید به سند آن‌ها مراجعه کنیم. در نتیجه روشن می‌شود صحت و درستی حدیث تنها به درستی رجال سند آن خلاصه نمی‌شود، بلکه صحت سند یکی از قرینه‌هایی است که صحت حدیث را آشکار می‌کند، قرینه‌هایی که بیش از بیست قرینه را شامل می‌شود <span class="pg">ص ۱۶</span>.</p><blockquote>«از نظر بنده واقعیت آن است که اگر خبری در امثال چنین اصول معتبری وجود داشته باشد جواز عمل به آن را می‌رساند؛ ولی در صورت بروز تعارض، برای ترجیح بعضی از روایات نسبت به برخی دیگر ناگزیر باید به سند آن‌ها مراجعه کنیم»<span class="src">ص ۱۶</span></blockquote><p>به این ترتیب برگرفتن خبر معتبر از طریق قرینه‌ها قوی‌تر از خبری است که فقط از طریق سند قابل‌اعتماد شمرده شده باشد و درست آن است که بگوییم به هر خبر معتبری می‌توان عمل کرد ولی عمل به هر خبری که سندش درست باشد مجاز نیست، زیرا ممکن است با خبری قوی‌تر از خودش مثل خبر متواتر در تعارض باشد یا متنی مضطرب و آشفته داشته باشد و به دلایل دیگری که طبق قواعد علم درایه از پذیرفتن و عمل به خبر صحیح‌السند بازمی‌دارد. اما در هر حالتی می‌توان به خبر معتبر عمل کرد، زیرا اگر روایت معارض یا متنی آشفته داشته باشد معتبر شمرده نمی‌شود؛ و خواهد آمد که روایت وصیت معتبر است، زیرا با قرینه‌هایی همراه است که صدور آن را از معصوم قطعی می‌کند و دیگر انگیزه‌ای برای بررسی آن از نظر سندی وجود نخواهد داشت، پس چه سند آن درست باشد و چه نباشد وصیت از جمله اخبار صحیحی است که علما در استدلال به آن اعتماد می‌کردند، از جمله رئیس‌الطائفه شیخ طوسی <span class="pg">ص ۱۶–۱۷</span>.</p></section><section id="t5"><div class="sec-head"><span class="sec-num">بخش 5</span><h2 class="sec-title">عمل به خبر مخالف مذهب و مرسل نزد شیخ طوسی</h2><span class="pages">ص ۱۷–۱۸</span></div><p class="lede">اگر معارضی نباشد عمل به آن واجب است</p><p>شیخ طوسی وجوب عمل به خبری را که از طریق اهل‌سنت نقل شده باشد بیان کرده است، البته اگر از طریق راویان ثقهٔ شیعه روایت معارض با آن بیان نشده باشد: دربارهٔ راوی‌ای که اعتقادی مخالف با اصل مذهب داشته باشد از ائمه روایت شده است که باید در آنچه روایت می‌کند نگریست و اگر از طرق قابل‌اعتماد آن‌ها روایت مخالفی با آن وجود داشته باشد باید آن خبر را به کنار نهاد، ولی اگر چیزی نباشد که باعث به‌کنارنهادن آن خبر بشود و چیزی موافق با آن نیز وجود داشته باشد واجب است به آن عمل شود و اگر از طریق فرقه‌های حقه خبری موافق با آن وجود داشته باشد و مخالفتی هم با آن نکنند و هیچ نظری از آن‌ها دربارهٔ آن نیز نباشد باز عمل به آن واجب است <span class="pg">ص ۱۷</span>.</p><blockquote>«اما در هر حالتی می‌توان به خبر معتبر عمل کرد؛ زیرا اگر روایت معارض، یا متنی آشفته داشته باشد در این صورت معتبر شمرده نمی‌شود»<span class="src">ص ۱۷</span></blockquote><p>یعنی حتی اگر خبری از نظر سند ضعیف باشد و خبرهایی از ائمه با سند درست در موافقت با آن وجود داشته باشد یا هیچ روایت معارض یا موافق با آن پیدا نشود عمل به آن واجب است؛ و روایت وصیت با این‌که ضعف سند ندارد و موافق با تعدادی از روایات صحیح‌السند است و هیچ روایت مخالفی نیز ندارد از جمله اخباری خواهد بود که طبق سخن شیخ طوسی باید به آن عمل شود و لازم نیست برای بررسی سند آن خود را به زحمت بیندازیم، زیرا به‌هیچ‌وجه روایتی که مخالفش باشد وجود ندارد. علاوه بر این شیخ طوسی مدعی عمل طائفه به اخبار مرسل بوده است، درست مثل عمل به خبر صحیح‌السند، اگر احادیث با سندهای صحیح با آن‌ها مخالفتی نداشته باشند؛ بنابراین حجیت مرسل به‌طور کلی به شرط عدم معارضه مطابق روایت صحیح‌السند است. این در حالی است که در حق شیخ طوسی گفته شده است کسی همچون شیخ طوسی جز از ثقه روایت نمی‌آورد، پس دربارهٔ روایتی مثل روایت وصیت که او در مطمئن‌ترین کتاب‌های خود به آن استناد و استدلال کرده است چه می‌توان گفت؟ <span class="pg">ص ۱۸</span></p></section><section id="t6"><div class="sec-head"><span class="sec-num">بخش 6</span><h2 class="sec-title">شهید دوم و محقق حلی: عمل به خبر ضعیفِ مشهورالمضمون (مشهور بودن مضمون)</h2><span class="pages">ص ۱۸–۱۹</span></div><p class="lede">مضمون وصیت مشهور و متواتر معنوی است</p><p>شهید دوم در کتاب درایهٔ خود حتی عمل به خبر ضعیف را با شرط مشهور بودن مضمون آن مجاز می‌داند و می‌گوید جماعت بسیاری جواز عمل به خبر ضعیف را صادر کرده‌اند، البته با این شرط که مضمون آن در کتاب‌های فقه مشهور بوده باشد، به‌دلیل این‌که مشهور بودن مضمون آن قوت ظن را برای درست‌بودن آن روایت لازم می‌گرداند حتی اگر طرق آن ضعف داشته باشد؛ در نتیجه یک خبر در صورتی که مضمونش مشهور باشد حتی با وجود طریق ضعیف نیز اثبات می‌شود. محقق حلی نیز چنین نظری را برگزیده و گفته است میانه‌روی درست‌تر است، پس به چیزی که اصحاب پذیرفته باشند یا قرینه‌ها بر درستی آن دلالت داشته باشند عمل می‌شود ولی آنچه اصحاب از آن رویگردان بوده باشند یا شاذ و نادر بوده باشد باید کنار گذاشته شود؛ و هنگام ذکر روایتی که آن را به محمد بن احمد بن یحیی رسانده گفته است این خبر هرچند مرسل است فضلای اصحاب ما به صحت مضمون آن فتوا داده‌اند <span class="pg">ص ۱۸–۱۹</span>.</p><blockquote>«به چیزی که اصحاب پذیرفته باشند یا قرینه‌ها بر درستی آن دلالت داشته باشند عمل می‌شود»<span class="src">ص ۱۹</span></blockquote><p>دربارهٔ روایت وصیت، حتی اگر کوتاه بیاییم و قائل به ضعف سند آن باشیم، مضمون آن مشهور و حتی در میان روایات رسول خدا و اهل‌بیت ایشان متواتر است؛ به این ترتیب از نظر معنایی متواتر و در نتیجه با چشم‌پوشی از سند پذیرفتنش لازم می‌گردد <span class="pg">ص ۱۹</span>.</p></section><section id="t7"><div class="sec-head"><span class="sec-num">بخش 7</span><h2 class="sec-title">اختلاف علما و محقق همدانی: ترک جست‌وجو در احوال رجال</h2><span class="pages">ص ۱۹–۲۱</span></div><p class="lede">حتی یک روایت را هم از راه رجال نمی‌توان اثبات کرد</p><p>سخنان علمای درایه و رجال متضاد و مختلف است و جز در موارد نادر حتی بر یک قاعده متفق‌القول نمی‌شوند؛ هرکدام دلایل خود را دارد و دلایلش از کمبودهایی رنج می‌برد و تا امروز جاری بوده است و بیشتر نظراتشان مبتنی بر متنی از معصوم نیست؛ چه‌بسا یکی از مبانی آن‌ها درست باشد و چه‌بسا تمامی‌شان نادرست باشند، ولی امکان ندارد کل مبانی ضدونقیض آن‌ها درست باشد؛ تکیه به کتاب‌های رجال با اشکالات بغرنج و موضع‌گیری‌های ضدونقیض دربارهٔ راویان بهره‌ای ندارد و موفق‌ترین راه تکیه بر دانشمندان متقدم نزدیک به عصر تشریع است که اخبار را از اصول معتبر نقل کرده‌اند، همچون نگارندگان کتاب‌های چهارگانه <span class="pg">ص ۱۹–۲۰</span>.</p><blockquote>«از طریق کتاب‌های رجال و تحقیق و بررسی رجال سند، حتی یک روایت را هم نمی‌توان اثبات کرد»<span class="src">ص ۲۱</span></blockquote><p>محقق همدانی به همین نتیجه رسیده و گفته است روش ما در جایز بودن عمل به روایت بر این اساس نیست که به درستی اصطلاحات متصف شده باشد، که در غیر این صورت اگر بنا بر مسامحه و آسان‌گیری در طریقه‌ها و واسطه‌های روایت و عمل به گمان‌هایی که حجیتشان ثابت نشده است نبود حتی یک روایت هم باقی نمی‌ماند که ما بتوانیم عدالت راویانش را به‌طور دقیق اثبات کنیم، بلکه اصل بر وثاقت راوی یا اطمینان به صدور روایت از معصومین است هرچند با واسطهٔ قرینه‌های خارجی که بیشتر آن‌ها در کتاب‌های اربعه تدوین یا از اصول معتبر برگرفته شده‌اند حاصل شود، با توجه به این‌که اصحاب به آن توجه داشته و از آن رویگردان نبوده باشند؛ و روش بنده بر ترک جست‌وجو دربارهٔ احوال رجال بوده است و بسنده‌کردن به توصیف روایت به‌عنوان روایت صحیح در صورتی که بر زبان مشایخ گذشتهٔ ما به صحیح توصیف شده باشند، همان مشایخی که دربارهٔ وضعیت آن راویان تحقیق کرده‌اند. سخن محقق همدانی صراحت دارد که از طریق کتاب‌های رجال و تحقیق و بررسی رجال سند حتی یک روایت را هم نمی‌توان اثبات کرد و او تحقیق و تفحص دربارهٔ احوال رجال را به‌دلیل بی‌فایده بودنش رها کرده است؛ به این ترتیب میزان ضعف و سستی استدلال کسانی که ضعف روایت وصیت را در خیال خود پرورانده‌اند مشخص می‌شود و در ادامه قرینه‌هایی بیان خواهد شد که نشان‌دهندهٔ صحت روایت وصیت است و حتی یک یا دو قرینه نیز برای این منظور کافی است <span class="pg">ص ۲۰–۲۱</span>.</p></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ol><li>استناد شیخ طوسی به وصیت در غیبت به‌تنهایی قرینهٔ اعتماد به آن است <span class="pg">ص ۱۴</span></li><li>حجت خبرِ مطمئن‌الصدور از معصوم است، نه فقط خبر افراد ثقه <span class="pg">ص ۱۴</span></li><li>میان وثاقت راوی و وثاقت صدور ملازمه‌ای نیست و سیرهٔ عاقلان پذیرش خبر مطمئن‌الصدور است <span class="pg">ص ۱۴–۱۵</span></li><li>اعتماد فقط بر رجال سند اشتباهی واضح است؛ خبر صحیح‌السند شاذ عمل نمی‌شود و خبر قرینه‌دار عمل می‌شود <span class="pg">ص ۱۵</span></li><li>محقق نائینی همهٔ روایات کافی را صحیح دانسته، با این‌که طبق قواعد متأخرین بیشتر آن‌ها ضعیف‌اند <span class="pg">ص ۱۶</span></li><li>به هر خبر معتبری می‌توان عمل کرد ولی به هر خبر صحیح‌السندی نه <span class="pg">ص ۱۶–۱۷</span></li><li>شیخ طوسی عمل به خبر مخالف مذهب و مرسلِ بی‌معارض را واجب دانسته و وصیت موافق و بی‌معارض است <span class="pg">ص ۱۷–۱۸</span></li><li>مضمون وصیت مشهور و متواتر معنوی است و محقق همدانی جست‌وجو در احوال رجال را ترک کرده است <span class="pg">ص ۱۹–۲۱</span></li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p><div class="quiz" id="quizBox"><div class="q" data-right="1"><p class="qt">1. حجت از نظر شیخ جعفر سبحانی چیست؟</p><div class="opts"><button type="button" class="opt">فقط سخن افراد ثقه</button><button type="button" class="opt">خبری که به صدور آن از معصوم اطمینان داشته باشیم</button><button type="button" class="opt">خبر واحد بدون قرینه</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">2. چرا به خبر صحیح‌السند گاهی عمل نمی‌شود؟</p><div class="opts"><button type="button" class="opt">شاذ بودن یا تعارض با متواتر یا مخالفت با قرآن</button><button type="button" class="opt">طولانی بودن متن</button><button type="button" class="opt">عربی بودن آن</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">3. محقق نائینی دربارهٔ روایات کافی چه گفت؟</p><div class="opts"><button type="button" class="opt">بیشتر آن‌ها ضعیف‌اند</button><button type="button" class="opt">به صحت تمامی روایات کافی تصریح کرد</button><button type="button" class="opt">فقط در فقه معتبرند</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">4. عمل به خبر مخالف مذهب نزد شیخ طوسی چه حکمی دارد؟</p><div class="opts"><button type="button" class="opt">هرگز جایز نیست</button><button type="button" class="opt">اگر معارضی نباشد واجب است</button><button type="button" class="opt">فقط با سند صحیح جایز است</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">5. محقق همدانی دربارهٔ تحقیق در احوال رجال چه کرد؟</p><div class="opts"><button type="button" class="opt">آن را تنها راه دانست</button><button type="button" class="opt">آن را به‌دلیل بی‌فایده بودن ترک کرد</button><button type="button" class="opt">فقط در کافی به کار برد</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۱۴</span><b>وثاقت صدور</b><p>قابل‌اعتماد بودن صدور خبر از معصوم که مالک حجیت است</p></div><div class="term"><span class="p">ص ۱۵</span><b>شاذ</b><p>مخالف معمول و نامتعارف؛ از دلایل عمل نکردن به خبر صحیح‌السند</p></div><div class="term"><span class="p">ص ۱۵</span><b>معتل</b><p>دارای ضعف و اشکال</p></div><div class="term"><span class="p">ص ۱۵ و ۲۰</span><b>کتاب‌های اربعه</b><p>کافی و من لا یحضره الفقیه و تهذیب و استبصار که مؤلفانشان عمل به اخبارشان را ضروری دانسته‌اند</p></div><div class="term"><span class="p">ص ۱۷</span><b>خبر معتبر</b><p>خبری که قرینه‌ها صدور آن از معصوم را قطعی می‌کند و همیشه می‌توان به آن عمل کرد</p></div><div class="term"><span class="p">ص ۱۸</span><b>مرسل</b><p>خبری که حجیتش به شرط عدم معارضه مطابق روایت صحیح‌السند است</p></div><div class="term"><span class="p">ص ۱۸</span><b>مشهور بودن مضمون</b><p>خبر ضعیفی که مضمونش در کتاب‌های فقه مشهور است و عمل به آن جایز است</p></div><div class="term"><span class="p">ص ۲۰</span><b>اصول معتبر</b><p>منابعی که دانشمندان متقدم نزدیک به عصر تشریع اخبار را از آن‌ها نقل کرده‌اند</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «دفاع از وصیت» نوشتهٔ شیخ ناظم عُقیلی، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی، کد کتاب ۵۷، چاپ اول ۱۴۰۱، نام کتاب اصلی «دفاعاً عن الوصیة» (۱۴۳۲ق/۲۰۱۱م)، ۵۷ صفحهٔ چاپی؛ صفحات این درس: ۱۴ تا ۲۱.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پاورقی‌های مهم کتاب در متن گنجانده شده است.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script><script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>

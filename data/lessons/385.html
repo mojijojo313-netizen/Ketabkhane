@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>تواتر نوشته‌شدن وصیت — بخش ۳: راحتی مرگ، تجدید وصیت و قراین پایانی</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">تواتر نوشته‌شدن وصیت · شیخ ناظم العقیلی</span><h1>تواتر نوشته‌شدن وصیت — بخش ۳: راحتی مرگ، تجدید وصیت و قراین پایانی</h1><p class="bookline">تدریس کتاب <b>«تواتر نوشته‌شدن وصیت»</b> نوشتهٔ <b>شیخ ناظم العقیلی</b>، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، کد کتاب ۲۱۰، چاپ اول ۱۴۰۲ش</p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>خداوند برای وصیت فرصت راحتی مرگ قرار داده و وصیت باید نوشته‌شده نزد مسلمان باشد و در هنگام مرگ تجدید شود. <span class="pg">ص ۲۲–۲۸</span></b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>۱. راحتی مرگ فرصت الهی برای وصیت کردن است <span class="pg">ص ۲۲–۲۳</span></p><p>۲. وصیت در آخرین لحظات ادعای تغییر وصیت را باطل می‌کند <span class="pg">ص ۲۴</span></p><p>۳. این روایات معارض ندارند و در کتاب‌های معتبر نقل شده‌اند <span class="pg">ص ۲۹</span></p></div><div class="meta"><span class="chip">صفحات درس: <b>۲۲ تا ۳۰</b></span><span class="chip">تعداد بخش‌ها: <b>5</b></span><span class="chip">کتاب: <b>تواتر نوشته‌شدن وصیت</b></span><span class="chip">نویسنده: <b>شیخ ناظم العقیلی</b></span></div></header><nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t6">قرینهٔ ۶</a><a href="#t7">قرینهٔ ۷</a><a href="#t8">قرینهٔ ۸</a><a href="#t9">قرینه‌های ۹ تا ۱۴</a><a href="#t10">۵) پیوند قراین</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="t6"><div class="sec-head"><span class="sec-num">بخش ۱</span><h2 class="sec-title">قرینهٔ ۶: راحتی مرگ؛ فرصت الهی برای وصیت</h2><span class="pages">ص ۲۲–۲۴</span></div><p class="lede">خدا چشم و گوش و خرد او را بازمی‌گرداند تا وصیت کند</p><p>قرینهٔ ششم این است که به‌دلیل اهمیت وصیت در هنگام مرگ، خداوند پیش از مرگ برای آن مهلت و فرصتی قرار داده است، به‌طوری که انسان محتضر یا بیمار قبل از جداشدن روحش به هوش می‌آید و جان می‌گیرد تا بتواند عهد و وصیتش را انجام دهد؛ این فرصت «راحة الموت» و نزد عامهٔ مردم «صحوة الموت» نامیده شده و روایات بر این مطلب تصریح کرده‌اند. پانویس‌ها حالت احتضار را زمان پیش از مرگ که شخص هوشیاری کامل ندارد، راحة الموت را راحتی و آرامش هنگام مرگ و صحوة الموت را هوشیاری قبل از مرگ معنا می‌کنند <span class="pg">ص ۲۲</span>.</p><p>حماد بن عثمان گوید شخصی به امام صادق (ع) عرض کرد من به‌همراه مردی در کجاوه‌ای به مکه رفتم، همسفرم در میانهٔ راه به‌شدت بیمار شد و من از او پرستاری کردم؛ چیزی نگذشت که به هوش آمد تا آنجا که گفتم خطر رفع شده است، ولی بعد از آنکه به هوش آمد ناگاه از دنیا رفت، راز این موضوع چیست؟ فرمود هیچ‌کس به حال مرگ نمی‌افتد مگر آنکه خدای عزوجل چشم و گوش و خرد او را به او بازمی‌گرداند تا وصیت کند، خواه از فرصت الهی استفاده کند یا استفاده نکند؛ این همان راحتی و آسایشی است که نام آن را راحتی قبل از مرگ نهاده‌اند، زیرا بر عهدهٔ هر مسلمانی است پیش از مرگ وصیت کند <span class="pg">ص ۲۳</span>. ولید بن صبیح نیز می‌گوید یکی از موالیان امام صادق (ع) به نام اعین مدتی بیمار شد و دوباره بهبود یافت سپس از دنیا رفت؛ با او دوست شد و تمام اثاثیه و اموال او را نزد امام (ع) آورد و خبر داد که آن غلام مدتی بیمار شد، سپس بهبود یافت و پس از آن فوت کرد؛ فرمود این راحتی مرگ است؛ آگاه باش کسی از این دنیا نمی‌رود مگر اینکه خداوند قدرت شنوایی، بینایی و عقلش را برای وصیت کردن برمی‌گرداند، چه او وصیت بکند چه وصیت نکند <span class="pg">ص ۲۳–۲۴</span>.</p><p>از برخی ائمه (ع) روایت شده خداوند بلندمرتبه می‌فرماید ای فرزند آدم، با سه چیز به تو احسان و محبت کردم: گناهانی را بر تو پوشاندم که اگر خاندانت از آن آگاه می‌شدند بر تو نمی‌پوشانیدند؛ در ثروت و مال به تو گشایش و وسعت دادم و خواستم بخشی از آن را از تو قرض بگیرم ولی تو هیچ خیری نفرستادی؛ در هنگام مرگ به تو مهلتی دادم تا در ثلث مالت وصیت کنی ولی تو برای خود خیری نفرستادی <span class="pg">ص ۲۴</span>.</p><blockquote>«این راحتی مرگ است»<span class="src">ص ۲۴</span></blockquote></section><section id="t7"><div class="sec-head"><span class="sec-num">بخش ۲</span><h2 class="sec-title">قرینهٔ ۷: تجدید وصیت در آخرین لحظات و ادعای تغییر امر</h2><span class="pages">ص ۲۴–۲۶</span></div><p class="lede">تو غایب شدی و ما حاضر بودیم</p><p>قرینهٔ هفتم این است که وصیت کردن در آخرین لحظات زندگی میت موجب می‌شود هر ادعایی در خصوص تغییر دادن وصیت از سوی شخص پیش از وفاتش باطل شود؛ بنابراین حتی اگر شخص وصیت کرد یا وصیتش را در زمان حیاتش و پیش از وفاتش مکتوب کرد، لازم است پیش از وفات وصیتنامه‌اش را تجدید کند یا آن را یادآوری و به آن اقرار نماید تا کسی ادعا نکند میت وصیتش را تغییر داده یا عوض کرده است؛ و امیرالمؤمنین (ع) فرمود کسی که مرگ را حس کرد سزاوار است عهدش را بنویسد و وصیتش را تجدید کند <span class="pg">ص ۲۴–۲۵</span>.</p><blockquote>«کسی که مرگ را حس کرد سزاوار است عهدش را بنویسد و وصیتش را تجدید کند»<span class="src">ص ۲۵</span></blockquote><p>این همان چیزی است که دربارهٔ پیامبر محمد (ص) نیز رخ داد و با آنکه برای علی بن ابی‌طالب (ع) در غدیر خم بیعت عمومی گرفت، ابوبکر و گروهش گمان کردند امر تغییر کرده است: بریده به شام رفته بود و وقتی برگشت مردم با ابوبکر بیعت کرده بودند؛ بر مجلس ابوبکر وارد شد و گفت ای ابوبکر، آیا فراموش کردی پذیرش امیرالمؤمنینی علی از جانب خداوند و رسولش بر ما واجب است؟ ابوبکر گفت ای بریده، تو غایب شدی و ما حاضر بودیم و خداوند امر دیگری را بعد از آن امر واقع ساخت و خداوند برای اهل این خانه نبوت و حکومت را به‌همراه هم قرار نداده است <span class="pg">ص ۲۵</span>. سلیم بن قیس نیز روایت کرده بریده برخاست و گفت ای عمر، آیا شما دو نفر نبودید که رسول خدا (ص) به شما گفت به‌سوی علی بروید و به او با عنوان امیرالمؤمنین سلام کنید و شما گفتید آیا دستور خداوند و رسول اوست و رسول خدا فرمود بله؟ پس ابوبکر گفت این‌چنین بود ای بریده، اما تو غایب شدی و ما حاضر بودیم و بعد از این امر، امری دیگر رخ داد <span class="pg">ص ۲۵–۲۶</span>.</p><p>همچنین روایت شده هنگامی که با ابوبکر بیعت شد مالک بن نویره، بزرگ قبیلهٔ بنی‌حنیف، وارد مدینه و وارد مسجد شد تا ببیند چه کسی جانشین پیامبر (ص) شده است و روز جمعه بود؛ ابوبکر از منبر رسول خدا (ص) بالا رفت تا خطبه بخواند و مالک پرسید آیا این مرد از قبیلهٔ تیم است؟ گفتند بله؛ گفت پس وصی رسول خدا (ص) که رسول خدا (ص) مرا به پیروی از او و موالات او امر کرد چه شد؟ مغیرة بن شعبه به او گفت تو غایب شدی و ما حاضر بودیم و بعد از این امر، امری دیگر رخ داد. ابوبکر و مغیرة بن شعبه گمان کردند پس از بیعت غدیر چیزی رخ داده است که آن را نقض می‌کند یا تغییر می‌دهد و نسخ می‌کند <span class="pg">ص ۲۶</span>.</p><blockquote>«تو غایب شدی و ما حاضر بودیم و بعد از این امر، امری دیگر رخ داد»<span class="src">ص ۲۶</span></blockquote></section><section id="t8"><div class="sec-head"><span class="sec-num">بخش ۳</span><h2 class="sec-title">قرینهٔ ۸: وصیت باید نوشته‌شده نزد مسلمان باشد</h2><span class="pages">ص ۲۶–۲۸</span></div><p class="lede">دو شب نخوابد مگر آنکه وصیتش نوشته‌شده نزدش باشد</p><p>قرینهٔ هشتم روایاتی است که بر مکتوب‌بودن وصیت پیش از وفات تصریح دارد: علی بن ابی‌طالب (ع) فرمود رسول خدا (ص) فرمود برای مسلمان شایسته نیست دو شب بخوابد مگر آنکه وصیتش به‌صورت نوشته‌شده نزدش باشد؛ بخاری و مسلم در صحیح خود از عبدالله بن عمر نقل کرده‌اند شایسته نیست مسلمان چیزی درخور وصیت داشته باشد و دو شب بخوابد مگر اینکه وصیتش نوشته‌شده نزدش باشد؛ و مسلم نیز از عبدالله بن عمر چنین نقل کرده است که چیزی داشته باشد که بخواهد در آن وصیت کند <span class="pg">ص ۲۷</span>. پس در اینجا بر نوشتن وصیت تصریح شده است؛ با وجود آنکه شخص می‌تواند به‌صورت شفاهی وصیت کند و فرد یا افرادی را بر وصیتش شاهد بگیرد، بر مکتوب‌بودن وصیت تأکید شده است به‌دلیل وجود آثاری چون ثبت‌شدن، دقت و قابل احتجاج‌بودن در نوشتن، تا از تهمت سهو و نسیان و اشتباهی که ممکن است در وصیت غیرمکتوب رخ دهد در امان بماند <span class="pg">ص ۲۷</span>.</p><blockquote>«برای مسلمان شایسته نیست که دو شب بخوابد، مگر آن‌که وصیتش [به‌صورت] نوشته‌شده نزدش باشد»<span class="src">ص ۲۷</span></blockquote><p>چنین گفته نشود روایات فوق اختصاص دارد به وصیت قبل از وفات به‌دلیل ترس از مرگ ناگهانی یا کشته‌شدن یا آتش‌سوزی و دیگر وقایعی که در آن‌ها انسان فرصتی برای وصیت کردن ندارد؛ چراکه وصیت قبل از وفات تفاوت چندانی با وصیت هنگام وفات ندارد، همچنان‌که شخصی که در حالت احتضار است در هنگام وفات می‌تواند به‌صورت شفاهی وصیت کند قبل از آن نیز می‌تواند به فرد یا افرادی به‌صورت شفاهی وصیت کند؛ بنابراین وقتی نوشتن مخصوص وصیت قبل از وفات نباشد، تأکید بر نوشتن به‌طور کلی «وصیت» را شامل می‌شود چه قبل از وفات و چه در هنگام وفات و اثبات این نکته همان مطلوب ماست. پس انسان از این دو حالت خارج نیست: یا وصیتش را در زمان حیاتش و پیش از فرارسیدن وفاتش می‌نویسد یا آن را نمی‌نویسد؛ اگر نوشته باشد و در زمان وفاتش نیاز به تغییر و اصلاحش ببیند آن را تغییر می‌دهد یا عوض می‌کند و اگر نیاز به تغییر یا اصلاح آن نبیند آن را همان‌گونه که هست باقی می‌گذارد و به خویشان و نزدیکانش اطلاع می‌دهد؛ و اگر وصیتش را ننوشته بود در هنگام وفاتش آن را می‌نویسد و اطلاع می‌دهد. روایت امیرالمؤمنین (ع) که فرمود کسی که مرگ را احساس کند سزاوار است عهدش را بنویسد و وصیتش را تجدید کند، با کلام «وصیتش را تجدید کند» اشاره می‌کند کسی که از قبل وصیت کرده شایسته است در هنگام وفاتش آن را تجدید کند <span class="pg">ص ۲۸</span>.</p></section><section id="t9"><div class="sec-head"><span class="sec-num">بخش ۴</span><h2 class="sec-title">قرینه‌های ۹ تا ۱۴: بی‌معارض، معتبر، حکیمانه و مطمئن‌تر</h2><span class="pages">ص ۲۹–۳۰</span></div><p class="lede">نوشتار بازدارنده از گمراهی تا ابد</p><p>قرینهٔ نهم این روایات هیچ معارضی ندارند، یعنی روایتی وجود ندارد که نفی‌کنندهٔ نوشتن وصیت توسط پیامبر (ص) در هنگام وفاتش باشد و این نیز از نقاط قوت برای هر حدیثی است که به آن استدلال می‌شود. قرینهٔ دهم این روایات در کتاب‌های معتبر نقل شده است، مثل کافی، غیبت شیخ طوسی، کتاب سلیم بن قیس و غیبت نعمانی <span class="pg">ص ۲۹</span>.</p><p>قرینهٔ یازدهم این روایات موافق حکمت و منزه‌دانستن پیامبر (ص) از کوتاهی در خیرخواهی برای امتش هستند؛ پیامبر (ص) وصیت هنگام وفاتش را به «نوشتار بازدارنده از گمراهی تا ابد» توصیف فرمود، همچنان‌که در واقعهٔ روز پنجشنبه دیده می‌شود که شیعه و اهل‌سنت نیز بر درستی آن هم‌نظر هستند؛ پس چگونه پیامبر (ص) نوشتن این نوشتار را صرفاً به‌دلیل اعتراض عمر و همقطارانش ترک می‌گوید در حالی که تا روز دوشنبه زنده بوده است؟ قرینهٔ دوازدهم مخالف‌بودن این روایات با مبانی و سخنان اهل‌سنت است؛ روایت شده است که «رشد»، راستی و درستی در راه حق، در مخالفت با آن‌هاست <span class="pg">ص ۲۹</span>.</p><p>قرینهٔ سیزدهم مشخص است نوشتن از لحاظ ثبت‌شدن مطمئن‌تر است و این مسئله در وصیت‌ها و قراردادها و پیمان‌ها نیز معمول است؛ علاوه‌بر اینکه نوشتن وصیت موجب نیکویی و استواری آن است و امام صادق (ع) فرمود کسی که به‌هنگام مرگ وصیتش را به‌خوبی انجام ندهد در جوانمردی و عقلش نقص و کاستی است؛ همچنین فرمود همانا رسول خدا (ص) به علی (ع) وصیت کرد و علی (ع) به حسن و حسن به حسین و حسین به علی فرزند حسین و علی فرزند حسین به محمد باقر فرزند علی (ع) وصیت کرد <span class="pg">ص ۲۹–۳۰</span>. قرینهٔ چهاردهم کنار هم قرار گرفتن قراینی که برای تأیید روایات ذکر شد قرینهٔ دیگری برای تأیید آن است <span class="pg">ص ۳۰</span>.</p></section><section id="t10"><div class="sec-head"><span class="sec-num">بخش ۵</span><h2 class="sec-title">پیوند قراین این درس: فرصت، ثبت و بی‌معارضی</h2><span class="pages">ص ۲۲–۳۰</span></div><p class="lede">کنار هم قرار گرفتن قراین، قرینهٔ دیگری است</p><p>قراین این درس از فرصت وصیت آغاز می‌شود: خداوند پیش از مرگ مهلت و فرصتی قرار داده تا محتضر یا بیمار به هوش آید و عهد و وصیتش را انجام دهد و روایات راحتی مرگ تصریح می‌کنند چشم و گوش و خرد او برای وصیت کردن بازگردانده می‌شود، چه وصیت بکند چه وصیت نکند <span class="pg">ص ۲۲–۲۴</span>. سپس نوبت ثبت است: وصیت در آخرین لحظات ادعای تغییر وصیت را باطل می‌کند و کسی که از قبل وصیت کرده لازم است پیش از وفات آن را تجدید کند یا یادآوری و به آن اقرار نماید؛ در ماجرای بریده و مالک بن نویره ادعا شد «تو غایب شدی و ما حاضر بودیم و بعد از این امر، امری دیگر رخ داد» <span class="pg">ص ۲۴–۲۶</span>.</p><p>قرینهٔ هشتم روایاتی است که بر مکتوب‌بودن وصیت پیش از وفات تصریح دارد: وصیت نوشته‌شده نزد مسلمان باشد، با آثاری چون ثبت‌شدن، دقت و قابل احتجاج‌بودن و در امان ماندن از تهمت سهو و نسیان و اشتباه؛ و این تأکید بر نوشتن به وصیت قبل از وفات اختصاص ندارد، بلکه وصیت را چه قبل از وفات و چه در هنگام وفات شامل می‌شود <span class="pg">ص ۲۷–۲۸</span>. قراین پایانی این است که روایات معارض ندارند، در کتاب‌های معتبر مثل کافی و غیبت طوسی و کتاب سلیم بن قیس و غیبت نعمانی نقل شده‌اند، موافق حکمت و منزه‌دانستن پیامبر (ص) از کوتاهی در خیرخواهی برای امتش هستند و نوشتن از لحاظ ثبت‌شدن مطمئن‌تر است <span class="pg">ص ۲۹</span>. قرینهٔ چهاردهم این است که کنار هم قرار گرفتن قراینی که برای تأیید روایات ذکر شد قرینهٔ دیگری برای تأیید آن است <span class="pg">ص ۳۰</span>.</p></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ol><li>راحتی مرگ فرصت الهی برای وصیت کردن است <span class="pg">ص ۲۲–۲۴</span></li><li>وصیت در آخرین لحظات ادعای تغییر وصیت را باطل می‌کند <span class="pg">ص ۲۴</span></li><li>مسلمان دو شب نخوابد مگر آنکه وصیتش نوشته‌شده نزدش باشد <span class="pg">ص ۲۷</span></li><li>این روایات معارض ندارند و در کتاب‌های معتبر نقل شده‌اند <span class="pg">ص ۲۹</span></li><li>نوشتن از لحاظ ثبت‌شدن مطمئن‌تر است <span class="pg">ص ۲۹</span></li><li>وصیت پیامبر (ص) نوشتار بازدارنده از گمراهی تا ابد است <span class="pg">ص ۲۹</span></li><li>کنار هم قرار گرفتن قراین، قرینهٔ دیگری برای تأیید آن است <span class="pg">ص ۳۰</span></li><li>رسول خدا (ص) به علی (ع) وصیت کرد و علی (ع) به حسن و حسن به حسین و حسین به علی فرزند حسین و او به محمد باقر (ع) <span class="pg">ص ۳۰</span></li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه را می‌بینی.</p><div class="quiz" id="quizBox"><div class="q" data-right="1"><p class="qt">۱. «راحة الموت» چیست؟</p><div class="opts"><button type="button" class="opt">خواب پیش از مرگ</button><button type="button" class="opt">راحتی و آرامش هنگام مرگ که محتضر برای وصیت به هوش می‌آید</button><button type="button" class="opt">فراموشی هنگام مرگ</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">۲. چرا وصیت باید در آخرین لحظات تجدید شود؟</p><div class="opts"><button type="button" class="opt">برای زیاد شدن مال</button><button type="button" class="opt">تا ادعای تغییر وصیت باطل شود</button><button type="button" class="opt">برای شاهد گرفتن</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">۳. روایت دو شب چه می‌گوید؟</p><div class="opts"><button type="button" class="opt">وصیت شفاهی کافی است</button><button type="button" class="opt">وصیت نوشته‌شده نزد مسلمان باشد</button><button type="button" class="opt">وصیت فقط در سفر لازم است</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">۴. چرا نوشتن مطمئن‌تر است؟</p><div class="opts"><button type="button" class="opt">چون کوتاه‌تر است</button><button type="button" class="opt">از لحاظ ثبت‌شدن مطمئن‌تر است</button><button type="button" class="opt">چون شاهد نمی‌خواهد</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">۵. قرینهٔ چهاردهم چیست؟</p><div class="opts"><button type="button" class="opt">نقل در کتاب معتبر</button><button type="button" class="opt">کنار هم قرار گرفتن قراین، قرینهٔ دیگری است</button><button type="button" class="opt">مخالفت با اهل‌سنت</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۲۲</span><b>راحة الموت</b><p>راحتی و آرامش هنگام مرگ</p></div><div class="term"><span class="p">ص ۲۲</span><b>صحوة الموت</b><p>هوشیاری قبل از مرگ</p></div><div class="term"><span class="p">ص ۲۲</span><b>احتضار</b><p>حالت زمان پیش از مرگ که شخص هوشیاری کامل ندارد</p></div><div class="term"><span class="p">ص ۲۹</span><b>نوشتار بازدارنده از گمراهی</b><p>توصیف پیامبر (ص) از وصیت هنگام وفاتش</p></div><div class="term"><span class="p">ص ۲۴</span><b>تجدید وصیت</b><p>تجدید وصیتنامه پیش از وفات؛ یا یادآوری و اقرار به آن</p></div><div class="term"><span class="p">ص ۲۵</span><b>عهد</b><p>آنچه کسی که مرگ را حس کرد سزاوار است بنویسد</p></div><div class="term"><span class="p">ص ۲۷</span><b>وصیت مکتوب</b><p>وصیت نوشته‌شده نزد مسلمان</p></div><div class="term"><span class="p">ص ۲۹</span><b>معارض</b><p>روایتی که نفی‌کنندهٔ نوشتن وصیت توسط پیامبر (ص) در هنگام وفاتش باشد</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «تواتر نوشته‌شدن وصیت» نوشتهٔ شیخ ناظم العقیلی، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، کد کتاب ۲۱۰، چاپ اول ۱۴۰۲ش، ۶۰ صفحه؛ صفحات این درس: ۲۲ تا ۳۰.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده عین عبارت کتاب‌اند و بریده‌شدن آن‌ها با نشانهٔ حذف معلوم است؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پانویس‌های توضیحی مهم در متن آمده و ارجاع‌های منبعی پانویس‌ها در متن کامل کتاب است.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script><script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>
