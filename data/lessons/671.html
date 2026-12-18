@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>رسالت (جلد ۱) — بخش ۳: آماده‌سازی برای طرح رسالتی؛ زبان، مهاجرت و آفرینش آدم</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">رسالت (جلد ۱) · شیخ علاء سالم</span><h1>رسالت (جلد ۱) — بخش ۳: آماده‌سازی برای طرح رسالتی؛ زبان، مهاجرت و آفرینش آدم</h1><p class="bookline">تدریس کتاب <b>«رسالت (جلد ۱)»</b> نوشتهٔ <b>شیخ علاء سالم</b>، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، کد کتاب ۲۳۸، چاپ اول ۱۴۰۵</p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>پیدایش زندگی اجتماعی، زبان و اندیشه و مهاجرت به درهٔ حاصلخیز، آماده‌سازی زمین برای طرح رسالتی بود و آفرینش آدم و نفس انسانی و دو آزمون الهی در همین مسیر معنا می‌یابد. <span class="pg">ص ۱۲۷–۱۸۶</span></b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>۱. (۲) آماده‌سازی برای طرح رسالتی <span class="pg">ص ۱۲۷</span></p><p>۲. مهاجرت از آفریقا و سکونت در دره حاصلخیز <span class="pg">ص ۱۵۵</span></p><p>۳. بیان معنای رفع <span class="pg">ص ۱۸۳</span></p></div><div class="meta"><span class="chip">صفحات درس: <b>۱۲۷ تا ۱۸۶</b></span><span class="chip">بخش ۳ از ۱۱ بخش این جلد</span><span class="chip">کتاب: <b>رسالت (جلد ۱)</b></span><span class="chip">نویسنده: <b>شیخ علاء سالم</b></span></div></header><nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">۱) آماده‌سازی برای طرح رسالتی</a><a href="#t2">۲) زندگی اجتماعی عمومی و زبان</a><a href="#t3">۳) دو جریان غالب؛ تحولات زیستی؛ حرکت زبان</a><a href="#t4">۴) تأثیر دین الهی بر زبان انسانی</a><a href="#t5">۵) مهاجرت از آفریقا و سکونت در درهٔ حاصلخیز</a><a href="#t6">۶) آفرینش آدم و نفس انسانی</a><a href="#t7">۷) آفرینش نفس‌ها و آزمون نخست؛ آزمون دوم</a><a href="#t8">۸) بیان معنای رفع</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش ۱</span><h2 class="sec-title">(۲) آماده‌سازی برای طرح رسالتی</h2><span class="pages">ص ۱۲۷–۱۳۳</span></div><p class="lede">مقدمه؛ شکل‌گیری خانوادهٔ پایدار</p>
+<p>انسان خردمند حدود ۲۰۰ تا ۳۰۰ هزار سال پیش پدیدار و حدود ۱۰۰ هزار سال پیش کامل شد؛ جهان ۱۳٫۸ میلیاردساله به هدفش، ناظری خردمند، رسید. زمین ۴٫۵۴ میلیاردساله و حیاتِ حدود ۳٫۵ تا ۳٫۷ میلیارد سال پیش انسانی اندیشنده در آفرینش خدا پدید آوردند. <span class="pg">ص ۱۲۷–۱۲۸</span></p>
+<p>سهم انسان کامل‌شده تنها ۱ بخش از ۱۳۸٬۰۰۰ بخش عمر جهان است و ۱۳۷٬۹۹۹ بخش پیشین زمینه‌ساز او بودند؛ همهٔ پیش از انسان مقدمهٔ ارادهٔ الهی برای حامل رسالت بر زمین، موطن دوم آزمون پس از «ذر»، بود. <span class="pg">ص ۱۲۸–۱۲۹</span></p>
+<p>مغزِ حدود ۱۴۰۰ میلی‌لیتری حاصل جهش‌های ژنتیکی میلیون‌ها سال بود. مغز بزرگ‌تر لگن گسترده‌تر و راست‌قامتی می‌طلبید و راست‌قامتی دست‌ها را برای آفرینندگی و صیقل ژن‌های هوشمندی آزاد کرد. <span class="pg">ص ۱۲۹–۱۳۰</span></p>
+<p>سه موضوع زمینه‌ساز زندگی اجتماعی، زبان و اندیشه است. سید احمدالحسن نظریهٔ پیدایش خانواده در حدود ۱۰ هزار سال پیش پیرامون مادر را نقد و خانواده را بسیار کهن‌تر، حتی پیش از کامل‌شدن هوموساپینس، دانسته است: تکامل بر «بقای برتر» است، تولیدمثل جنسی بقا را بهتر تضمین می‌کند و نزدیکی زن و مرد نخستین گام بود. لباس حدود ۱۷۰ هزار سال پیش، برای سرما و دفاع چون زره، رابطه را پیوسته کرد و شاید انقراض برخی هوموها را توضیح دهد. او می‌فرماید: <span class="pg">ص ۱۳۰–۱۳۳</span></p>
+<blockquote>«به این ترتیب با شیوه علمی اثبات نمودیم خانواده از زمان‌های بسیار دور و پیش از خروج هوموساپینس‌ها از آفریقا شکل گرفته است؛ زیرا به‌طور کلی تاریخ لباس پوشیدن هومو‌ها تقریباً به ۱۷۰ هزار سال پیش بازمی‌گردد.»<span class="src">ص ۱۳۳</span></blockquote></section>
+<section id="t2"><div class="sec-head"><span class="sec-num">بخش ۲</span><h2 class="sec-title">زندگی اجتماعی عمومی و زبان</h2><span class="pages">ص ۱۳۳–۱۴۱</span></div><p class="lede">انسان، زبان و اندیشه؛ ۱. زبان، محصول تکامل است؛ ۲. زبان، پدیده و محصولی اجتماعی تحت سیطرهٔ تکامل است؛ ۳. آیا زبان «توقیفی» است یا «وضعی (قراردادی)»؟</p>
+<p>زبان بهترین راه تفاهم و ضرورتی اجتناب‌ناپذیر در نخستین زندگی جمعی بود. مغز پرهزینه غذای بیشتر می‌طلبید و هوموها گروهی آسان‌تر غذا می‌یافتند و از خطر می‌رستند و گروه به تفاهم نیاز داشت؛ پس زندگی جمعی و زبان هم‌زاد شدند و زبان از سادگی به پیچیدگی رفت. <span class="pg">ص ۱۳۳–۱۳۵</span></p>
+<p>سید احمدالحسن می‌فرماید ارتباط بهینه محور نجات نیاکان بود؛ هر نسل واژه‌های بیشتری حفظ می‌کرد، اشاره و اصوات پیچیده‌تر شد و انتخاب طبیعی جهش‌های بهبود مغز را تثبیت کرد. رابطهٔ مغز و زبان دوسویه بود تا «قالب زبانی» کامل شد. <span class="pg">ص ۱۳۵–۱۳۶</span></p>
+<p>زبان توان اندیشیدن و انتزاع است و به‌کارگیری‌اش خود اندیشیدن است. شامپانزه و مورچه و زنبور نیز زندگی اجتماعی و تفاهم دارند (نمل: ۱۸، ۲۰، ۲۲؛ انعام: ۳۸)، اما تفاوت انسان کیفی است، نه فقط کمی. <span class="pg">ص ۱۳۶–۱۳۷</span></p>
+<p>زبان محصول تکامل است، از اشاره و صدای اندک تا واژگان فزاینده، چون رشد زبان کودک؛ و پدیده‌ای اجتماعی و خودجوش و ساختهٔ عقل جمعی است. هیچ زبانی بر دیگری برتری ندارد. <span class="pg">ص ۱۳۷–۱۳۹</span></p>
+<p>«توقیف» زبان را موهبت دفعی الهی و «وضع» آن را توافق انسان‌ها می‌داند. قائلان به توقیف، ازجمله ابن‌فارس، به این آیه استناد کرده‌اند: <span class="pg">ص ۱۳۹</span></p>
+<blockquote>﴿وَعَلَّمَ آدَمَ الْأَسْمَاءَ كُلَّهَا﴾<span class="src">ص ۱۳۹</span></blockquote>
+<p>پرسش «آدم کدام زبان را آموخت؟» تعصب‌های سریانی و یونانی و عبری و عربی و اختلاف‌های سیوطی را بی‌دلیل قطعی آشکار کرد؛ قائلان به وضع آیه را عطای توان نام‌گذاری دانستند. قرارداد بی‌دلیل است، توافقی در تاریخ نقل نشده و فقط زبان تخصصی محدود را توضیح می‌دهد. <span class="pg">ص ۱۳۹–۱۴۱</span></p></section>
+<section id="t3"><div class="sec-head"><span class="sec-num">بخش ۳</span><h2 class="sec-title">۴. دو جریان غالب بر عرصهٔ علمی؛ ۵. تحولات زیستی که در پیدایش و تکامل زبان نقش داشته‌اند؛ ۶. حرکت زبان از سادگی به‌سوی پیچیدگی</h2><span class="pages">ص ۱۴۲–۱۴۷</span></div>
+<p>زبان اجتماعی و خودجوش است، نه قرارداد؛ چامسکی و پینکر شاهدند و «ماکس مولر» (Max Müller) در یافتن منشأ مشترک زبان‌ها ناکام ماند. رفتارگرایی زبان را رفتار زیر تأثیر عوامل بیرونی می‌دانست تا «دستور زبان زایشی» چامسکی آن را ساختاری زیستی‌ذهنی دانست که کودک با آن زبان مادری را تولید می‌کند. <span class="pg">ص ۱۴۲–۱۴۳</span></p>
+<p>چامسکی فراگیری را فطری و ژنتیکی، قالب‌ها را بی‌تعلق به زبان خاص و جمله‌های تازه را دلیل ناکافی‌بودن تجربه می‌داند؛ اما زبان را تابع تکامل نمی‌داند و ناگهانی‌اش می‌شمارد. پینکر در فطری‌بودن هم‌نظر است، ولی آن را تابع انتخاب طبیعی و ساختار ژنتیکی مغز می‌داند. هر دو نقش محیط را می‌پذیرند: کودک جداشده لال و نظام بی‌واژگان غیرفعال است و زبان ایستا نیست. <span class="pg">ص ۱۴۳–۱۴۴</span></p>
+<p>هفت عامل زیستی تدریجی: افزایش حجم مغز، مراکز زبان در قشر مخ، تخصصی‌شدن دو نیمکره، تسلط بر تنفس، تکامل حنجره و حلق، دستگاه عصبی و دستگاه گفتار؛ و با کامل‌شدن انسان در حدود ۱۰۰ هزار سال پیش بستر رشد زبان شد. <span class="pg">ص ۱۴۴–۱۴۵</span></p>
+<p>واژگان انباشت نسل‌هاست؛ به گفتهٔ پینکر «هرگز هیچ قبیلهٔ لالی کشف نشده است». مهاجران ۷۰ هزار سال پیش زبان ساده داشتند؛ پس از طوفان ۱۵ تا ۸ هزار سال پیش از میلاد و کوچ به سومر و چین و شمال آفریقا، با کشاورزی زبان تکامل یافت و «درخت زبان‌ها» و بقای قوی‌تر شکل گرفت. زبان نه توقیف است و نه قرارداد و تأثیر دین و تعلیم اسم‌ها معنای دیگری دارد. <span class="pg">ص ۱۴۵–۱۴۷</span></p></section>
+<section id="t4"><div class="sec-head"><span class="sec-num">بخش ۴</span><h2 class="sec-title">تأثیر دین الهی بر زبان انسانی</h2><span class="pages">ص ۱۴۸–۱۵۵</span></div>
+<p>انسان دو بعد دارد: زمینیِ ژنتیکی و نفس آسمانیِ شایستهٔ تکلیف رسالتی. پنج نیرو دارد: شهوت و قدرت (قوت) و حیات (مدرج) زمینی و روح‌القدس و روح ایمان آسمانی (واقعه: ۷–۱۱؛ روایت امام صادق (ع) در کافی)؛ نفس هر دو را تدبیر می‌کند. <span class="pg">ص ۱۴۸–۱۴۹</span></p>
+<p>زبان قالب زیستیِ کامل‌شده در حدود ۱۰۰ هزار سال پیش و بی‌ارتباط با دین، و واژگان اکتسابیِ متأثر از دین است. منظومهٔ ژنتیکی خوراک و جنسیت و دفع خطر و منظومهٔ آسمانی مبدأ و معاد و عبادت و کتاب‌ها و انبیا و فرمان‌ها و صفات الهی و عدالت و ایثار را پوشش می‌دهد. <span class="pg">ص ۱۴۹–۱۵۰</span></p>
+<p>سه نیروی زمینی مشترک با جانداران و تمایز انسان روح‌القدس و روح ایمان است؛ زبانِ فقط جسمانی «نیمه‌انسانی» و حیوانی و محدود به گرسنگی و غریزه و بقاست و جنگ هسته‌ای پرتگاه آن است. <span class="pg">ص ۱۵۰–۱۵۱</span></p>
+<p>با بعثت آدم واژگان دین و فلسفه و پرسش‌های «از کجا آمده‌ایم؟ در کجا هستیم؟ به کجا خواهیم رفت؟» افزوده شد؛ پیوند زبان و اندیشه به تمدن سومر انجامید، جهشش انباشت تلاش آدم و رسولان تا نوح و ابراهیم بود و هدف اجتماع به یاری و آموزش و هدایت بدل شد. <span class="pg">ص ۱۵۱–۱۵۴</span></p>
+<p>سید احمدالحسن می‌فرماید بی‌دین و در محیط مادی، زبان به خوردن و تولیدمثل و بقا محدود می‌شد و واژگان فلسفی و اخلاقی نبود؛ وجودشان نشانهٔ ورود دین است: <span class="pg">ص ۱۵۴</span></p>
+<blockquote>«از‌اینرو تردیدی نیست که دین، زبان انسان را غنا بخشید و آن را گسترش داد.»<span class="src">ص ۱۵۴</span></blockquote>
+<p>مردم برای حقایق دین واژگان یافتند؛ آغازش بعثت آدم بود. <span class="pg">ص ۱۵۴–۱۵۵</span></p></section>
+<section id="t5"><div class="sec-head"><span class="sec-num">بخش ۵</span><h2 class="sec-title">مهاجرت از آفریقا و سکونت در درهٔ حاصلخیز</h2><span class="pages">ص ۱۵۵–۱۶۴</span></div>
+<p>سید احمدالحسن می‌فرماید مهاجرت موفق حدود ۷۰ هزار سال پیش گروه منتخب را از باب‌المندبِ کم‌آب و ساحل یمن و عمان به درهٔ گرم و پررود خلیج رساند؛ گرما در عصر یخبندان مهم بود. <span class="pg">ص ۱۵۵–۱۵۶</span></p>
+<p>در ادامهٔ نقل‌قول او، ماندگان پس از پرشدن خلیج، ۸ تا ۱۵ هزار سال پیش از میلاد، به جنوب عراق و ایران رفتند؛ ساکنان دره صاحبان نخستین تمدن و سازندگان روستاهای سومری و اکدی و تمدن مصر بودند و غیرآفریقاییان از همان گروه‌اند. <span class="pg">ص ۱۵۶–۱۵۸</span></p>
+<p>مهاجرت‌های پیشین هومو «پراکندگی ناموفق» و منقرض بودند. علت مهاجرت فقط ژنتیک و اقلیم نیست: گروه گزینش‌شده و اندک، بی‌ابزار و با زنان و کودکان از دریا گذشت و علتش قطعی نیست؛ سید احمدالحسن گزینش غیبی یا دست‌کم انتخاب طبیعی را مطرح می‌کند و نویسنده دخالت غیب برای ظهور آدم را محتمل می‌داند. <span class="pg">ص ۱۵۸–۱۶۲</span></p>
+<p>خلیج با دجله و فرات و کارون سکونتگاه دائمی و جای نخستین روستاهای کشاورزی شد، بر خلاف اقامت موقت یمن و عمان. سید احمدالحسن می‌فرماید هوموساپینس از ۳۰۰ هزار سال پیش شکل گرفت و ۱۰۰ هزار سال پیش کامل شد و خروج موفق پیشین نداشت، هرچند هومو ارکتوس‌ها مهاجرت کردند؛ پوست تیره در محیط سایه‌دار برای ویتامین D روشن‌تر شد و آدم از همین گروه زاده شد. <span class="pg">ص ۱۶۲–۱۶۴</span></p></section>
+<section id="t6"><div class="sec-head"><span class="sec-num">بخش ۶</span><h2 class="sec-title">آفرینش آدم و نفس انسانی</h2><span class="pages">ص ۱۶۴–۱۷۰</span></div><p class="lede">عالم نفس‌ها؛ ۱. حقیقت نفس انسانی و آزمون الهی که برایش مقدر شده است</p>
+<p>آیهٔ ۱۲ طلاق از هفت آسمان و فرود فرمان خدا می‌گوید: <span class="pg">ص ۱۶۴–۱۶۵</span></p>
+<blockquote>﴿بَيْنَهُنَّ لِتَعْلَمُوا أَنَّ اللَّهَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ وَأَنَّ اللَّهَ قَدْ أَحَاطَ بِكُلِّ شَيْءٍ عِلْمًا﴾<span class="src">ص ۱۶۵</span></blockquote>
+<p>هفت عالم رابطهٔ طولی دارند: از آسمان هفتم (عقل) تا آسمان دوم (ارواح) و نخست (نفس‌ها)؛ جهان جسمانی وابسته به عالم نفس‌هاست که اجسام را چون نفس بدن را تدبیر می‌کند. ارواح پیش از بدن‌ها و نفس‌ها در ذر آزموده شدند. <span class="pg">ص ۱۶۵–۱۶۶</span></p>
+<p>امام صادق (ع) پیمان ذر را آزمون دانسته؛ ﴿أَلَسْتُ بِرَبِّكُمْ قَالُوا بَلَى شَهِدْنَا﴾ (اعراف: ۱۷۲) آزمون نفس‌ها بود. عالمان دینی آفرینش آدم را زمینی پنداشتند و لغزیدند؛ دیدگاه سید احمدالحسن دو آزمون ذر و زمین و آفرینش نفس‌ها در آسمان نخست است و نفس میان دو جاذبه انتخاب می‌کند. <span class="pg">ص ۱۶۶–۱۶۸</span></p>
+<p>نفس آمیزهٔ مادیِ «مرفوع» و روحانیِ «فرودآورده‌شده» و مدیر پنج نیروست؛ «تسویه» و «نفخ» نمایندهٔ ارواح و «طینت» نمود اجسام است. سید احمدالحسن می‌فرماید نفس از گل نیروهای مادی و از نفخ روح ایمان و روح‌القدس را می‌گیرد و گل رفع شد تا بازگردد و ارتقا یابد. «گل مرفوع» صورت بی‌تراکم مادی بر در بهشت دنیوی بود. <span class="pg">ص ۱۶۸–۱۷۰</span></p></section>
+<section id="t7"><div class="sec-head"><span class="sec-num">بخش ۷</span><h2 class="sec-title">۲. آفرینش نفس‌ها و انجام آزمون نخست در آسمان نخست و عالم ذر؛ ۳. آزمون دوم در زمین و عالم اجسام</h2><span class="pages">ص ۱۷۱–۱۸۳</span></div>
+<p>تسویه با «روح ایمان» و نفخ با «روح‌القدس» آدم را آفرید؛ فرشتگان سجده کردند و آفریدگان مقرب و رانده‌شده شدند. حوا اشتقاقی از آدم و فرزندان از آن دو پدید آمدند (نساء: ۱) و آزمون ذر انجام شد؛ پیشی‌گرفته زودتر پاسخ می‌دهد. <span class="pg">ص ۱۷۱–۱۷۳</span></p>
+<p>آزمون دوم نخست در بهشت دنیوی آسمان نخست بود (بقره: ۳۵؛ طه: ۱۱۷–۱۲۱)؛ سید احمدالحسن لباس کنده‌شده را لباس تقوا (اعراف: ۲۶–۲۷) و هبوط را نزول به زمین می‌داند (بقره: ۳۸) و امام صادق (ع) از بازگشت به همان بهشت خبر داده است. <span class="pg">ص ۱۷۳–۱۷۷</span></p>
+<p>سپس نفس‌ها با فرود مقدماتی به بدن زمینی پیوستند. تجسد مستقیم و بدن دفعی از گل هر دو رد شدند؛ فرض سوم اتصال نفس در رحم و تولد آدم و حوا از پدر و مادری از گروه خلیج در چارچوب تکامل است. <span class="pg">ص ۱۷۷–۱۷۹</span></p>
+<p>سید احمدالحسن نقشهٔ ژنتیکی را شکل‌دهندهٔ جسم برای اتصال نفس در رحم می‌داند؛ نوح ۱۴ تا ۱۷ «رویاندن (کاشتن)» از بذر را می‌گوید: ﴿وَاللَّهُ أَنْبَتَكُمْ مِنَ الْأَرْضِ نَبَاتًا﴾. هبوط به بدن آماده با تکامل سازگار و توضیح جهش سومر است و موجود زنده با نفس آدم به انسانیت نبوی رسید. <span class="pg">ص ۱۷۹–۱۸۱</span></p>
+<p>در ذریه، تجلی روح ایمان و روح‌القدس کمال و بسنده به ارواح حیوانی سقوط است. آدم و حوا پس از شعائری از نشأهٔ نخست غافل شدند (واقعه: ۶۲) و از انسان‌نماها زاده شدند؛ پذیرفتن گل و نپذیرفتن موجود زنده شگفت است. ازدواجشان نخستین خانوادهٔ حامل رسالت بود. <span class="pg">ص ۱۸۱–۱۸۳</span></p></section>
+<section id="t8"><div class="sec-head"><span class="sec-num">بخش ۸</span><h2 class="sec-title">بیان معنای رفع</h2><span class="pages">ص ۱۸۳–۱۸۶</span></div>
+<p>سید احمدالحسن رفع را فیزیکی توضیح می‌دهد: پس از انفجار بزرگ انرژی ذرات و هسته و هیدروژن و عناصر سبک تا آهن و طلا را ساخت و فروپاشی سیاه‌چاله می‌سازد. <span class="pg">ص ۱۸۳</span></p>
+<p>سیاه‌چاله خورشید را فشرده و فاصلهٔ اجزای ماده را کم می‌کند؛ انرژی برعکس با فاصله‌انداختن اجزا آزاد می‌شود و اینشتین هم‌ارزی را E = mc² گفت. <span class="pg">ص ۱۸۴–۱۸۵</span></p>
+<p>سیاه‌چاله و انرژی دو سر طیف و ماده (ما) در میان است؛ آغاز آسمان نخست تبدیل ماده به انرژی و حجاب دو عالم و برزخ زمین‌های پایینی سیاه‌چاله است. <span class="pg">ص ۱۸۵–۱۸۶</span></p>
+<p>تعریف نهایی سید احمدالحسن: <span class="pg">ص ۱۸۶</span></p>
+<blockquote>«یک چیز مادی برای آن‌که ارتقا یابد و رفع شود نخستین فرایندی که برایش حاصل می‌شود این است که مادیت جسدش از آن گرفته می‌شود، تا پس از آن بتواند حجاب آسمان نخست را پشت‌سر بگذارد؛ و با ورود به آن، حالتش به چیزی "فراتر از انرژی" تغییر می‌کند»<span class="src">ص ۱۸۶</span></blockquote>
+<p>انرژی فقط آغاز ارتقاست و همین رفع برای گل آدم رخ داد. <span class="pg">ص ۱۸۶</span></p></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ol><li>آماده‌سازی برای طرح رسالتی و خانوادهٔ پایدار <span class="pg">ص ۱۲۷–۱۳۳</span></li><li>زبان اجتماعی و تکاملی، نه توقیف و نه قرارداد <span class="pg">ص ۱۳۳–۱۴۱</span></li><li>دو جریان غالب، هفت عامل زیستی، درخت زبان‌ها <span class="pg">ص ۱۴۲–۱۴۷</span></li><li>دین منظومهٔ واژگانی آسمانی و روحانی را افزود <span class="pg">ص ۱۴۸–۱۵۵</span></li><li>مهاجرت گروه منتخب به درهٔ حاصلخیز <span class="pg">ص ۱۵۵–۱۶۴</span></li><li>عالم نفس‌ها، حقیقت نفس و دو آزمون <span class="pg">ص ۱۶۴–۱۷۰</span></li><li>آزمون ذر؛ بهشت دنیوی و سپس زمین <span class="pg">ص ۱۷۱–۱۸۳</span></li><li>رفع: گذشتن از حجاب آسمان نخست به «فراتر از انرژی» <span class="pg">ص ۱۸۳–۱۸۶</span></li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><p class="lede">روی پاسخ درست بزن؛ نتیجه را همان لحظه می‌بینی.</p><div class="quiz" id="quizBox">
+<div class="q" data-right="2"><p class="qt">۱. چرا زندگی جمعی و زبان تقریباً هم‌زاد و همراه شدند؟</p><div class="opts"><button type="button" class="opt">زبان یکباره از راه وحی بخشیده شد و انسان‌ها را گرد هم آورد.</button><button type="button" class="opt">خردمندان بر وضع لفظ‌ها توافق کردند و سپس جامعه شکل گرفت.</button><button type="button" class="opt">مغز پرهزینه انسان را به زندگی گروهی سوق داد و گروه به تفاهم، یعنی زبان، نیاز داشت.</button></div><p class="fb"></p></div>
+<div class="q" data-right="0"><p class="qt">۲. تأثیر دین بر زبان در کدام بعد آن رخ داد؟</p><div class="opts"><button type="button" class="opt">در واژگان اکتسابی، با افزودن منظومهٔ آسمانی و روحانی.</button><button type="button" class="opt">در قالب زیستی، که دین آن را ۱۰۰ هزار سال پیش کامل کرد.</button><button type="button" class="opt">در منظومهٔ ژنتیکی خوراک و جنسیت و دفع خطر.</button></div><p class="fb"></p></div>
+<div class="q" data-right="1"><p class="qt">۳. آفرینش نفس‌ها و آزمون نخست چگونه بود؟</p><div class="opts"><button type="button" class="opt">آدم در زمین آفریده شد و بهشتش بهشتی زمینی بود.</button><button type="button" class="opt">نفس‌ها، نخست آدم، در آسمان نخست آفریده و در عالم ذر آزموده شدند.</button><button type="button" class="opt">بدنی دفعی از گل و آب ساخته شد و نفس در آن وارد گردید.</button></div><p class="fb"></p></div>
+<div class="q" data-right="2"><p class="qt">۴. چرا علت مهاجرت ۷۰ هزار سال پیش فقط ژنتیک و اقلیم نیست؟</p><div class="opts"><button type="button" class="opt">مهاجران اکثریت جمعیت بودند و با ابزار از دریا گذشتند.</button><button type="button" class="opt">مهاجرت را هومو ارکتوس‌ها انجام دادند و بشر از تبار آنان است.</button><button type="button" class="opt">گروهی گزینش‌شده و اندک، بی‌ابزار و با زنان و کودکان، از دریا گذشتند.</button></div><p class="fb"></p></div>
+<div class="q" data-right="0"><p class="qt">۵. «رفع» در تعریف نهایی سید احمدالحسن یعنی چه؟</p><div class="opts"><button type="button" class="opt">گرفته‌شدن مادیت جسد، گذشتن از حجاب آسمان نخست و تبدیل به «فراتر از انرژی».</button><button type="button" class="opt">فشرده‌شدن ماده و کم‌شدن فاصلهٔ اجزایش در سیاه‌چاله.</button><button type="button" class="opt">بالابردن جسم با همان تراکم مادی به آسمان نخست.</button></div><p class="fb"></p></div>
+<p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList">
+<div class="term"><span class="p">ص ۱۳۶</span><b>قالب زبانی</b><p>نظام زیستی زبان انسان که با کامل‌شدن ابزار هوشمندی، حدود ۱۰۰ هزار سال پیش، به کمال رسید.</p></div>
+<div class="term"><span class="p">ص ۱۳۹</span><b>توقیف</b><p>زبان موهبتی الهی است که دفعی و یکباره از راه وحی و الهام بخشیده شده است.</p></div>
+<div class="term"><span class="p">ص ۱۳۹</span><b>وضع (قرارداد)</b><p>توافق انسان‌ها برای وضع الفاظ و معانی؛ کتاب آن را بی‌دلیل و ناتوان از توضیح منشأ زبان می‌داند.</p></div>
+<div class="term"><span class="p">ص ۱۵۰</span><b>منظومهٔ زبانی آسمانی و روحانی</b><p>واژگان مبدأ و معاد، عبادت و اطاعت خدا، کتاب‌ها و انبیا و ارزش‌هایی چون عدالت و ایثار.</p></div>
+<div class="term"><span class="p">ص ۱۵۶</span><b>درهٔ حاصلخیز</b><p>حوضهٔ خلیج کنونی در آن دوران؛ دره‌ای گرم و پررود و جنگل و محل استقرار مهاجران.</p></div>
+<div class="term"><span class="p">ص ۱۶۵</span><b>عالم نفس‌ها</b><p>آسمان نخست؛ عالم اجسام به آن وابسته است و آن عالم اجسام را تدبیر می‌کند.</p></div>
+<div class="term"><span class="p">ص ۱۷۰</span><b>گل مرفوع (مثالی)</b><p>صورت گل بی‌تراکم مادی جسمانی در آسمان نخست، که نفس آدم از آن و نفخ آفریده شد.</p></div>
+<div class="term"><span class="p">ص ۱۸۶</span><b>رفع</b><p>گرفته‌شدن مادیت جسد، گذشتن از حجاب آسمان نخست و تبدیل به «فراتر از انرژی».</p></div>
+</div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «رسالت (جلد ۱)» نوشتهٔ شیخ علاء سالم، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، کد کتاب ۲۳۸، چاپ اول ۱۴۰۵، ۶۶۹ صفحه؛ صفحات این درس: ۱۲۷ تا ۱۸۶.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی متوسط و پیوستهٔ همین صفحات است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه عین عبارت کتاب‌اند و سخن سید احمدالحسن با انتساب روشن آمده است؛ نه داوری مستقل و نه نتیجه‌گیری شخصی.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script>
+<script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>
