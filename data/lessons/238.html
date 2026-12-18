@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>آن که شما را شناخت خدا را شناخت — بخش 1: «خدا را از طریق خدا بشناس»؛ شبهه و آغاز پاسخ</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">آن که شما را شناخت خدا را شناخت · شیخ ناظم العقیلی</span><h1>آن که شما را شناخت خدا را شناخت — بخش 1: «خدا را از طریق خدا بشناس»؛ شبهه و آغاز پاسخ</h1><p class="bookline">تدریس کتاب <b>«آن که شما را شناخت خدا را شناخت»</b> نوشتهٔ <b>شیخ ناظم عقیلی</b>، ترجمهٔ یوسف الأنصار، انتشارات انصار امام مهدی (ع) عدد ۷۶، چاپ اول اسفند ۱۳۹۱</p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>خداوند سبحان جز از طریق حجت‌هایش بر خلق شناخته نمی‌شود؛ آنان درب و وجه خدا هستند و شناخت امام مهدی (ع) در این زمان راه شناخت خداست <span class="pg">ص ۵–۶</span>.</b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>1. معنای «خدا را با خدا بشناس» شناخت خداوند از طریق خدای در خلق، امام مهدی (ع)، تجلی اسماء و کمالات الهی است <span class="pg">ص ۵</span></p><p>2. اگر شناخت خدا بدون حجت ممکن بود، فرستادن انبیاء و اوصیاء و کتاب‌هایشان بیهوده می‌شد <span class="pg">ص ۶</span></p><p>3. زیارت جامعه صریح است: هر که آنان را شناخت خدا را شناخته و هر که نشناخت خدا را نشناخته است <span class="pg">ص ۷–۸</span></p></div><div class="meta"><span class="chip">صفحات درس: <b>۱ تا ۸</b></span><span class="chip">تعداد بخش‌ها: <b>3</b></span><span class="chip">کتاب: <b>آن که شما را شناخت خدا را شناخت</b></span><span class="chip">نویسنده: <b>شیخ ناظم العقیلی</b></span></div></header><nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">1) شناسنامه</a><a href="#t2">2) سخن سید احمد الحسن</a><a href="#t3">3) درب و وجه خدا</a><a href="#t4">4) بیهودگی ارسال رسل</a><a href="#t5">5) شبههٔ بغدادی</a><a href="#t6">6) قاعدهٔ جمع روایات</a><a href="#t7">7) روایت اول: زیارت جامعه</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش 1</span><h2 class="sec-title">شناسنامهٔ کتاب و موضوع آن</h2><span class="pages">ص ۱–۵</span></div><p class="lede">پاسخ به شبهه‌ای دربارهٔ سخن سید احمد الحسن در «متشابهات»</p><p>«آن که شما را شناخت خدا را شناخت» نوشتهٔ شیخ ناظم عقیلی و ترجمهٔ یوسف الأنصار است؛ انتشارات انصار امام مهدی (ع) عدد ۷۶، با تاریخ ۱۴۲۸ هـ.ق / ۱۳۸۶ هـ.ش بر صفحهٔ عنوان و چاپ اول در اسفند ماه ۱۳۹۱ هجری شمسی <span class="pg">ص ۱–۲</span>. کتاب رساله‌ای کوتاه و یک‌موضوعی است: پاسخ به شبهه و اعتراضی که بر سخن سید احمد الحسن، وصی و فرستادهٔ امام مهدی (ع)، در جزء اول کتاب «متشابهات» دربارهٔ معنای «خدا را از طریق خدا بشناس» وارد شده است. نویسنده روش خود را از آغاز روشن می‌کند: برای هر منصفی، نخست کلام سید احمد الحسن، سپس خلاصهٔ شبهه و آنگاه پاسخ آن را با روشنی بیان، از طریق محمد و عترت پاک او (ع) ذکر می‌کند <span class="pg">ص ۵</span>. پس ساختار کتاب سه لایه دارد: متن مورد اعتراض، اعتراض مخالف و پاسخ مستند به روایات؛ و عنوان کتاب خود خلاصهٔ نتیجه است: شناخت آنان راه شناخت خداست.</p><p>نکتهٔ مهم در خواندن این رساله آن است که نویسنده بحث را از همان ابتدا به یک اصل کلی برمی‌گرداند: شناخت خدا از راه حجت‌های او. بنابراین هر روایتی که در ادامه می‌آید برای اثبات همین اصل است و اعتراض مخالف نیز دقیقاً همین اصل را انکار می‌کند. فهم این محور، فهم همهٔ صفحات بعدی را آسان می‌کند: پرسش اصلی کتاب این نیست که خدا شناخته می‌شود یا نه، بلکه این است که از چه راهی و به‌واسطهٔ چه کسی شناخته می‌شود <span class="pg">ص ۵–۶</span>.</p></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش 2</span><h2 class="sec-title">کلام سید احمد الحسن: خدای در خلق</h2><span class="pages">ص ۵</span></div><p class="lede">امام مهدی (ع) تجلی و ظهور اسماء پاک خداوند در خلق است</p><p>پرسش در «متشابهات» چنین است: «خدا را با خدا یعنی (از طریق خدا) بشناس، یعنی چه؟» و پاسخ سید احمد الحسن این است که خداوند منزه و متعال را از طریق خدای در خلق، که حضرت امام مهدی (ع) است، بشناس؛ زیرا او تجلی و ظهور خداوند در خلق است، یعنی تجلی و ظهور شهر کمالات الهی و به عبارت دیگر تجلی و ظهور اسماء پاک خداوند در خلق. پس او وجه الله سبحانه و تعالی است که به‌وسیلهٔ آن با خلق خود مواجه می‌شود و هر کس شناخت خداوند را می‌خواهد به‌ناچار باید حضرت امام مهدی (ع) را بشناسد <span class="pg">ص ۵</span>:</p><blockquote>«خداوند منزه و متعال را از طریق خدای در خلق که حضرت امام مهدی (ع) است بشناس»<span class="src">ص ۵</span></blockquote><p>در این بیان، «خدای در خلق» به معنای تجلی اسماء و کمالات الهی در حجت خداست، نه هم‌ذات بودن مخلوق با خالق؛ و «وجه الله» بودن امام یعنی رویی که خدا با آن با خلق مواجه می‌شود. نتیجهٔ عملی سخن نیز روشن است: راه شناخت خدا در این زمان از شناخت امام زمان می‌گذرد و کسی که او را نشناسد، به شناخت خدا نمی‌رسد. همین نتیجه است که مخالف بر آن اعتراض کرده و نویسنده در سراسر کتاب از آن دفاع می‌کند <span class="pg">ص ۵</span>.</p></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش 3</span><h2 class="sec-title">حجت‌ها درب و وجه خدا هستند</h2><span class="pages">ص ۵–۶</span></div><p class="lede">از غیر درب خانه وارد شدن، کار دزد است</p><p>نویسنده سخن خود را با «می‌گویم» آغاز می‌کند: هیچ شکی نیست که خداوند سبحان را نمی‌توان شناخت مگر از طریق حجت‌های بر خلقش؛ و اگر چنین نبود، لازم می‌آمد آنان راهنمایان رسیدن به خدا و سفیران او برای خلق و صراط مستقیمش نباشند، صراطی که هر کس از آن دوری کرد در آتش شرک و تجسید و کفر واقع خواهد شد. پس ایشان درب خدا هستند که از آن وارد می‌شوند و وجه او که با آن با خلق مواجه شد؛ و آیا می‌توان از غیر درب خانه وارد آن شد؟ هر کس از غیر درب خانه وارد شود دزد نامیده می‌شود <span class="pg">ص ۵</span>:</p><blockquote>«خداوند سبحان را نمی‌توان شناخت مگر از طریق حجت‌های بر خلقش»<span class="src">ص ۵</span></blockquote><p>سپس مقصود از «درب» و «وجه» را توضیح می‌دهد: درب شناخت و معرفت و هدایت به توحید خداوند بلندمرتبه و عبادت و منزه کردن او از صفات مخلوقاتش است؛ چنان‌که قرآن می‌فرماید پاک و منزه است از آنچه می‌گویند، بسی والاتر است. یعنی حجت خدا فقط واسطهٔ یک شناخت نظری نیست؛ او راه توحید درست و عبادت درست و تنزیه خدا از صفات مخلوق است و دوری از او به شرک و تجسید و کفر می‌انجامد <span class="pg">ص ۵–۶</span>.</p></section><section id="t4"><div class="sec-head"><span class="sec-num">بخش 4</span><h2 class="sec-title">اگر شناخت بدون حجت ممکن بود، ارسال رسل بیهوده می‌شد</h2><span class="pages">ص ۶</span></div><p class="lede">بین خلق و خالق سفیری باید باشد</p><p>دلیل عقلی کتاب چنین است: اگر شناخت و معرفت خدا بدون حجت‌های بر خلق ممکن باشد، فرستادن انبیاء و اوصیاء بیهوده می‌بود و هیچ نیازی به کتاب‌هایی که با آنان از جانب خدا آمدند نبود؛ و در آن صورت هر فردی برای خود حجت بود و تعداد حجت‌ها به تعداد خلق می‌شد، و این را شخص عاقل و دانا نمی‌گوید. بنابراین بین خلق و خالق سفیری باید باشد تا دست‌های آنان را بگیرد و به راه مستقیم، از جمله شناخت خدا و یکتاپرستی و عبادت واقعی، هدایت کند؛ و روایات بسیاری به این مورد اشاره کرده‌اند که نویسنده آن‌ها را ذکر خواهد کرد، بلکه این امری بدیهی است که نیاز به بیان بسیار ندارد <span class="pg">ص ۶</span>:</p><blockquote>«اگر شناخت و معرفت خدا بدون حجت‌های بر خلق ممکن است، پس فرستادن انبیاء و اوصیاء بیهوده می‌بود»<span class="src">ص ۶</span></blockquote><p>این استدلال ستون فقرات رساله است: وجود پیامبران و کتاب‌های آسمانی خود دلیل آن است که شناخت درست خدا بدون واسطهٔ حجت حاصل نمی‌شود؛ وگرنه بعثت و کتاب لغو بود. از همین رو نویسنده موضوع را «بدیهی» می‌خواند و روایات بعدی را تأکید و تصریح همین بداهت می‌داند، نه اثبات امری ناشناخته <span class="pg">ص ۶</span>.</p></section><section id="t5"><div class="sec-head"><span class="sec-num">بخش 5</span><h2 class="sec-title">شبههٔ شیخ احمد بغدادی و نتیجهٔ او</h2><span class="pages">ص ۶–۷</span></div><p class="lede">«خدای پاک و منزه به‌واسطهٔ بندگانش شناخته نمی‌شود»</p><p>نویسنده از مطلبی که از شیخ احمد بغدادی، یکی از پیروان سید محمد صرخی، خوانده اظهار تعجب می‌کند: او این امر را انکار می‌کند و می‌گوید خدای متعال توسط هیچ‌کس، حتی انبیاء و اوصیاء (ع)، شناخته نمی‌شود و بر سخن سید احمد الحسن اعتراض کرده است که مراد از «خدا را با خدا بشناس» شناخت خدا به‌واسطهٔ امام مهدی (ع) در این زمان است. بغدادی سخن طولانی در این باره گفته که به نظر نویسنده از بداهت مردود است و ارزش پاسخ طولانی ندارد؛ ولی به اختصار، به نتیجهٔ گفته‌های او پاسخ می‌دهد. نتیجهٔ بغدادی این است که از روایات می‌فهمیم خدای پاک و منزه به‌واسطهٔ بندگانش شناخته نمی‌شود، حتی اگر آن بنده شخصاً امام مهدی (عجل الله تعالی فرجه الشریف) باشد <span class="pg">ص ۶</span>:</p><blockquote>«خدای پاک و منزه به‌واسطهٔ بندگانش شناخته نمی‌شود»<span class="src">ص ۶</span></blockquote><p>بغدادی برای این نتیجه به برخی روایات عترت پاک (ع) استدلال کرده است. نویسنده وعده می‌دهد همهٔ آن روایات را بحث و بررسی کند و آن‌ها را با روایاتی جمع ببندد که به صراحت و روشنی کامل می‌گویند خدای متعال از طریق محمد و آل محمد (ص) در هر زمان شناخته می‌شود؛ و کسی که شناخت خداوند را از غیر آنان بخواهد، نتیجه‌ای جز جهل و گمراهی و گمراه کردن نخواهد داشت <span class="pg">ص ۶–۷</span>. پس روش پاسخ، جمع میان دو دسته روایت است، نه رد کردن یک دسته.</p></section><section id="t6"><div class="sec-head"><span class="sec-num">بخش 6</span><h2 class="sec-title">قاعدهٔ جمع: قطعی بر ظنی و متواتر بر آحاد مقدم است</h2><span class="pages">ص ۷</span></div><p class="lede">«آنان را ملزم کنید به آنچه بر خود ملزم کردند»</p><p>پیش از آوردن روایات، نویسنده قاعدهٔ روش‌شناختی خود را بیان می‌کند: نتیجهٔ بغدادی را نمی‌توان پذیرفت، چون با روایات متواتری مخالف است که اشاره دارند خداوند متعال به‌واسطهٔ ائمه (ع) به حق شناخته می‌شود؛ و صراحت آن روایات ممکن نیست با روایات مورد استدلال او در تضاد باشد، زیرا جمع بین دو دسته ممکن است. آنچه بغدادی از روایات ذکر کرده، در برابر روایات صریح متواتر، ضعیف‌ترین دلالت را دارد؛ به‌ویژه در تعارض ظنی‌الدلاله با قطعی‌الدلاله، قطعی مقدم است و در تعارض متواتر با آحاد، دلالت متواتر مقدم و آحاد به‌گونه‌ای تأویل می‌شود که با متواتر توافق کند. و از ائمه (ع) وارد شده است: «الزموهم بما ألزموا به أنفسهم»؛ آنان را ملزم کنید به آنچه بر خود ملزم کردند <span class="pg">ص ۷</span>.</p><p>این قاعده در سراسر کتاب به کار می‌رود: روایات صریح و متواترِ شناخت خدا به‌واسطهٔ ائمه (ع) اصل قرار می‌گیرند و هر روایتی که ظاهرش خلاف آن باشد، چنان تفسیر می‌شود که با آن‌ها سازگار شود. نمونهٔ اصلی این جمع، دعای «اللهم عرفنی نفسک» در بخش سوم کتاب است. نویسنده سپس روایاتی را می‌آورد که به انحصار شناخت حقیقی خداوند متعال از طریق فقط آل محمد (ع) اشاره دارند و آن‌ها را یک‌یک شماره‌گذاری می‌کند <span class="pg">ص ۷</span>.</p></section><section id="t7"><div class="sec-head"><span class="sec-num">بخش 7</span><h2 class="sec-title">روایت اول: زیارت جامعه؛ «هر که آنان را شناخت خدا را شناخته»</h2><span class="pages">ص ۷–۸</span></div><p class="lede">محال معرفت خدا و راهنمایان به سوی او</p><p>روایت اول از زیارت جامعه از امام رضا (ع) است: سلام بر اولیای خدا و برگزیدگانش، سلام بر امینان خدا و دوستانش، سلام بر یاران خدا و خلیفه‌هایش، سلام بر جایگاه‌های معرفت خدا، سلام بر خانه‌های ذکر خدا، سلام بر آشکارکنندگان امر و نهی خدا، سلام بر دعوت‌کنندگان به سوی خدا، سلام بر استقرار یافتگان در عرصهٔ رضایت خدا، سلام بر مخلصان در طاعت خدا، سلام بر راهنمایان به سوی خدا، سلام بر آنان که هر که دوستشان داشته خدا را دوست داشته و هر که دشمنشان داشته خدا را دشمن داشته و هر که آنان را شناخت خدا را شناخته و هر که آنان را نشناخت خدا را نشناخته و هر که به آنان چنگ زد در حقیقت به خدا چنگ زده و هر که آنان را ترک گفت همان خدای عز و جل را ترک گفته است؛ و خدا را گواه می‌گیرم که من در صلحم با هر که شما با او در صلح هستید و در جنگم با هر که شما با او در جنگید. منبع روایت اصول کافی، ج ۴، ص ۲۷۸–۲۷۹ است <span class="pg">ص ۷–۸</span>:</p><blockquote>«ومن عرفهم فقد عرف الله ومن جهلهم فقد جهل الله»<span class="src">ص ۷</span></blockquote><blockquote>«هر که آنان را شناخت، خدا را شناخته، و هر که آنان را نشناخت، خدا را نشناخته»<span class="src">ص ۸</span></blockquote><p>نویسنده این متن را صریح و روشن می‌داند که شناخت واقعی خداوند متعال جز از طریق حجت‌های او به دست نمی‌آید و ممکن نیست کسی که نسبت به آنان شناختی نداشته باشد خدا را بشناسد؛ و با تعجب می‌پرسد چنین کسی در میدان جنگ و کارزار چگونه بدون سلاح از خود دفاع می‌کند؟ سپس از زیارت جامعهٔ کبیره از امام علی هادی (ع) می‌آورد: پدر و مادر و جان و خانواده و مالم فدای شما؛ هر که آهنگ خدا کند، به‌وسیلهٔ شما آغاز می‌کند و هر که او را یکتا بداند از شما می‌پذیرد و هر که او را قصد کند به شما روی می‌آورد. منبع این فراز مفاتیح الجنان است <span class="pg">ص ۸</span>.</p></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ol><li>کتاب پاسخ به شبهه بر سخن سید احمد الحسن در جزء اول «متشابهات» دربارهٔ «خدا را از طریق خدا بشناس» است <span class="pg">ص ۵</span></li><li>معنای آن سخن: شناخت خداوند از طریق خدای در خلق، امام مهدی (ع)، تجلی اسماء و کمالات الهی و وجه الله <span class="pg">ص ۵</span></li><li>حجت‌ها درب و وجه خدا هستند؛ از غیر درب خانه وارد شدن کار دزد است <span class="pg">ص ۵</span></li><li>اگر شناخت خدا بدون حجت ممکن بود، فرستادن انبیاء و اوصیاء و کتاب‌ها بیهوده می‌شد <span class="pg">ص ۶</span></li><li>نتیجهٔ شیخ احمد بغدادی انکار شناخت خدا به‌واسطهٔ بندگان، حتی امام مهدی (ع)، بود <span class="pg">ص ۶</span></li><li>قاعدهٔ جمع روایات: قطعی بر ظنی و متواتر بر آحاد مقدم است <span class="pg">ص ۷</span></li><li>زیارت جامعه: هر که آنان را شناخت خدا را شناخته و هر که نشناخت خدا را نشناخته است <span class="pg">ص ۷–۸</span></li><li>هر که آهنگ خدا کند به‌وسیلهٔ آنان آغاز می‌کند؛ زیارت جامعهٔ کبیره <span class="pg">ص ۸</span></li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p><div class="quiz" id="quizBox"><div class="q" data-right="0"><p class="qt">1. موضوع کتاب پاسخ به چه شبهه‌ای است؟</p><div class="opts"><button type="button" class="opt">شبهه بر معنای «خدا را از طریق خدا بشناس» در «متشابهات»</button><button type="button" class="opt">شبهه دربارهٔ نماز جمعه</button><button type="button" class="opt">شبهه دربارهٔ خمس</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">2. «خدای در خلق» در سخن سید احمد الحسن کیست؟</p><div class="opts"><button type="button" class="opt">فرشتهٔ وحی</button><button type="button" class="opt">حضرت امام مهدی (ع)</button><button type="button" class="opt">هر انسان مؤمن</button></div><p class="fb"></p></div><div class="q" data-right="2"><p class="qt">3. اگر شناخت خدا بدون حجت ممکن بود، چه لازم می‌آمد؟</p><div class="opts"><button type="button" class="opt">کتاب‌ها بیشتر می‌شد</button><button type="button" class="opt">حجت‌ها بیشتر می‌شدند</button><button type="button" class="opt">فرستادن انبیاء و اوصیاء بیهوده می‌بود</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">4. نتیجهٔ شیخ احمد بغدادی چه بود؟</p><div class="opts"><button type="button" class="opt">خدا به‌واسطهٔ بندگانش شناخته نمی‌شود</button><button type="button" class="opt">خدا فقط به‌واسطهٔ امام شناخته می‌شود</button><button type="button" class="opt">شناخت خدا ممکن نیست</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">5. در تعارض متواتر با آحاد، چه مقدم است؟</p><div class="opts"><button type="button" class="opt">خبر آحاد</button><button type="button" class="opt">دلالت متواتر و تأویل آحاد</button><button type="button" class="opt">هیچ‌کدام</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۵</span><b>خدای در خلق</b><p>امام مهدی (ع)، تجلی و ظهور اسماء پاک خداوند در خلق</p></div><div class="term"><span class="p">ص ۵</span><b>وجه الله</b><p>رویی که خدا به‌وسیلهٔ آن با خلق خود مواجه می‌شود</p></div><div class="term"><span class="p">ص ۵</span><b>درب خدا</b><p>حجت‌هایی که از آن‌ها وارد می‌شوند؛ غیر آن کار دزد است</p></div><div class="term"><span class="p">ص ۶</span><b>سفیر</b><p>واسطهٔ میان خلق و خالق برای هدایت به راه مستقیم</p></div><div class="term"><span class="p">ص ۷</span><b>ظنی‌الدلاله</b><p>روایتی که دلالتش گمانی است و در برابر قطعی کنار می‌رود</p></div><div class="term"><span class="p">ص ۷</span><b>قطعی‌الدلاله</b><p>روایتی که دلالتش قطعی است و بر ظنی مقدم می‌شود</p></div><div class="term"><span class="p">ص ۷</span><b>محال معرفة الله</b><p>جایگاه‌های معرفت خدا؛ وصف ائمه (ع) در زیارت جامعه</p></div><div class="term"><span class="p">ص ۷</span><b>الأدلاء علی الله</b><p>راهنمایان به سوی خدا؛ وصف ائمه (ع) در زیارت جامعه</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «آن که شما را شناخت خدا را شناخت» نوشتهٔ شیخ ناظم عقیلی، ترجمهٔ یوسف الأنصار، انتشارات انصار امام مهدی (ع) عدد ۷۶، چاپ اول ۱۴۳۴ هـ.ق / اسفند ۱۳۹۱، ۲۱ صفحه؛ صفحات این درس: ۱ تا ۸.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پاورقی‌های مهم کتاب در متن گنجانده شده است.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script><script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>

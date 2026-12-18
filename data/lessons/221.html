@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>داستان ایمان شیخ ناظم العقیلی — بخش ۱: پیوستن به حوزه و اعتراض به بی‌عدالتی مالی</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">داستان ایمان شیخ ناظم العقیلی · شیخ ناظم العقیلی</span><h1>داستان ایمان شیخ ناظم العقیلی — بخش ۱: پیوستن به حوزه و اعتراض به بی‌عدالتی مالی</h1><p class="bookline">تدریس کتاب <b>«داستان ایمان شیخ ناظم العقیلی»</b>؛ گفت‌وگویی داستانی با <b>شیخ ناظم العقیلی</b>، از نمایندگان مکتب سید احمدالحسن (ع) در نجف اشرف، دربارهٔ نحوهٔ آشنایی و ایمان او به دعوت مبارک مهدوی</p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>شیخ ناظم در اواخر ۱۹۹۹ از راه پیروی از سید صدر به حوزهٔ نجف پیوست، سختی اسکان و فقر طلبه‌ها و بی‌عدالتی مالی را از نزدیک دید و در حرکت اصلاح مالی سید احمدالحسن، بی‌آنکه هنوز او را بشناسد، اعلام حضور کرد <span class="pg">ص ۲–۴</span>.</b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>۱. سه ماه بی‌خوابگاه و رؤیای «سفارش مخصوص» او را به نجف برگرداند <span class="pg">ص ۲–۳</span></p><p>۲. پس از سید صدر، به هیچ‌یک از سه حزب حوزه نپیوست <span class="pg">ص ۳</span></p><p>۳. اعتراض مسجد هندی و شرط داوری امام مهدی (ع) به اصلاحات مالی انجامید <span class="pg">ص ۴–۶</span></p></div><div class="meta"><span class="chip">صفحات درس: <b>۱ تا ۶</b></span><span class="chip">تعداد بخش‌ها: <b>۶</b></span><span class="chip">کتاب: <b>داستان ایمان شیخ ناظم العقیلی</b></span><span class="chip">نویسنده: <b>شیخ ناظم العقیلی</b></span></div></header><nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">۱) شناسنامه و آغاز</a><a href="#t2">۲) ترک مدرسه</a><a href="#t3">۳) رؤیای بازگشت</a><a href="#t4">۴) اعتراض مالی</a><a href="#t5">۵) مسجد هندی</a><a href="#t6">۶) اصلاحات مالی</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش ۱</span><h2 class="sec-title">شناسنامهٔ کتاب و آغاز گفت‌وگو</h2><span class="pages">ص ۱–۲</span></div><p class="lede">نمایندهٔ مکتب سید احمدالحسن (ع) در نجف اشرف</p><p>روی جلد کتاب آمده است: «داستان ایمان شیخ ناظم عقیلی (حفظه‌الله)، از نمایندگان مکتب سید احمدالحسن (ع) در نجف اشرف، به دعوت مبارک مهدوی» <span class="pg">ص ۱</span>. آغاز متن می‌گوید شیخ ناظم العقیلی یکی از نمایندگان مکتب سید احمدالحسن در نجف اشرف است که در مسیر بازگشت به‌سوی خدا با چالش‌های فراوانی روبه‌رو شده و نحوهٔ آشنایی و ایمانش به دعوت مبارک مهدوی را در قالب گفت‌وگویی داستانی و جذاب بیان نموده و ترجمهٔ آن در چهار قسمت تقدیم خوانندگان خواهد شد <span class="pg">ص ۲</span>. پس کتاب گفت‌وگویی داستانی است: پرسشگر می‌پرسد و شیخ نحوهٔ آشنایی و ایمانش به دعوت مبارک مهدوی را بازگو می‌کند <span class="pg">ص ۲</span>.</p><p>پرسش نخست این است که شیخ ناظم چطور تصمیم گرفت به حوزهٔ علمیه بپیوندد و پاسخ، سرآغاز همهٔ داستان است: پیوستن او به حوزه در اواخر سال ۱۹۹۹ بود، در برهه‌ای که از پیروان سید شهید محمد محمد صادق صدر بود و از این طریق وارد حوزه شد <span class="pg">ص ۲</span>:</p><blockquote>«پیوستن من به حوزهٔ علمیه در اواخر سال ۱۹۹۹ بود»<span class="src">ص ۲</span></blockquote></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش ۲</span><h2 class="sec-title">از انقلاب دینی جوانان صدر تا ترک مدرسه</h2><span class="pages">ص ۲</span></div><p class="lede">حوزهٔ نجف، با همهٔ مشکلاتش</p><p>در آن زمان در استان‌های عراق یک انقلاب دینی رخ داده بود و مجموعه‌هایی از جوانان پیرو سید صدر برای پیاده‌سازی دین و احکام اسلامی به تکاپو درآمدند؛ شیخ با تعدادی از اهل دین ملاقات داشت و به حوزه علاقه‌مند شد. او در آن هنگام در سال سوم مدرسهٔ ادبیات تحصیل می‌کرد؛ تحصیلات مدرسه را در همان اعدادیه، دبیرستان، رها کرد و به حوزه پیوست و از این رو با مشکلات فراوانی روبه‌رو شد: اگر از مدرسه ترک تحصیل می‌کرد باید به خدمت سربازی می‌رفت و حزب بعث مشکلات فراوانی برای او ایجاد کرد. بالاخره به حوزهٔ علمیهٔ نجف پیوست <span class="pg">ص ۲</span>.</p><p>به‌عنوان طلبهٔ تازه‌وارد جایی برای خواب نداشت و مسئلهٔ اسکان از بزرگ‌ترین معضلات طلبه‌ها بود؛ سه ماه بدون خوابگاه، شب‌ها را گاهی پیش دوست و آشنا و بیشتر شب‌ها در میان بلوار مقابل ضریح حضرت علی (ع) می‌گذراند. این شرایط سخت از یک طرف و سنگین بودن هزینه‌ها، از جمله هزینهٔ تهیهٔ کتب، کار را برای او غیرممکن کرد و با ناراحتی به زادگاه خود برگشت <span class="pg">ص ۲</span>.</p></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش ۳</span><h2 class="sec-title">رؤیای بازگشت؛ «دربارهٔ شما سفارش مخصوص شده است»</h2><span class="pages">ص ۲–۳</span></div><p class="lede">اسم حیدر در خواب، معنی خاصی داشت</p><p>پس از گذشت چند شب از بازگشت به زادگاه، در رؤیا دید که به نجف برگشته است. یکی از دوستانش به نام «حیدر» منزلی داشت؛ از کنار منزلش رد می‌شد، در حالی که او دوستش را بدرقه می‌کرد. وقتی به نزدیک آنان رسید، در را به روی او بست؛ با ناراحتی از کنارشان رد می‌شد که ناگهان تبسمی کرده، صدایش زد و گفت بفرما بفرما، دربارهٔ شما سفارش مخصوص شده است. وارد منزلش شد و رؤیا تمام شد و اسم حیدر در خواب برای او معنی خاصی داشت <span class="pg">ص ۲</span>:</p><blockquote>«دربارهٔ شما سفارش مخصوص شده است»<span class="src">ص ۲</span></blockquote><p>پس از این رؤیا به نجف برگشت و این بار از طریق مدرسهٔ لبنانی به خوابگاه دست یافت و در حوزه ماند تا اینکه در سال ۲۰۰۲ دعوت امام مهدی (ع) به او رسید. در این مدت، از ۱۹۹۹ تا ۲۰۰۲، حوزهٔ علمیه در حال متلاشی شدن بود؛ به‌خصوص حوزهٔ علمیهٔ شهید سید محمد محمد صادق صدر که دفتر آن از هم پاشید و به سه حزب تقسیم شد: حوزهٔ سید مقتدی صدر، قاسم طائی و شیخ یعقوبی. او به هیچ‌یک از آن‌ها نپیوست؛ بعضی‌ها حق را به جانب مقتدی صدر و بعضی طائی و بعضی یعقوبی دیده و به آن‌ها پیوستند، اما او انحرافاتی از آن‌ها دیده بود و ترجیح داد به هیچ‌یک از سه حزب ملحق نشود <span class="pg">ص ۳</span>:</p><blockquote>«الحمد لله من به هیچ‌یک از آن‌ها نپیوستم»<span class="src">ص ۳</span></blockquote><p>تا اینکه دعوت یمانی مبارک به او رسید؛ در همان هنگام از مدرسهٔ لبنانی خارج شد و خانواده‌اش را به نجف اشرف آورد و در منطقهٔ «حی‌النصر» مسکن گزید و همین زمان بود که سید احمدالحسن به همراه دو طلبه به منزل او آمدند و دعوت را به او رساندند؛ شرح آن دیدار در بخش دوم تدریس می‌آید <span class="pg">ص ۳</span>.</p></section><section id="t4"><div class="sec-head"><span class="sec-num">بخش ۴</span><h2 class="sec-title">اعتراض به بی‌عدالتی مالی؛ آنچه شنید و آنچه نشنید</h2><span class="pages">ص ۳–۴</span></div><p class="lede">قرآن با خون صدام، و نظام مالی حوزه</p><p>پیش از شرح آمدن سید احمدالحسن به منزل او، پرسشگر می‌پرسد وقتی به نجف رفتید مصادف بود با شروع حرکت سید احمدالحسن در نجف؛ از اعتراض او دربارهٔ نجس کردن قرآن توسط صدام و نوشتن کلام الله با خون نجسش چیزی شنیدید؟ و آیا شنیدید که چنین شخصیتی در حوزه به نظام مالی و نبود عدالت و انحرافاتی که همه از آن مطلع بودند اعتراض کند؟ شیخ پاسخ می‌دهد آن زمان دربارهٔ ماجرای اعتراض به نوشته شدن قرآن با خون نجس صدام چیزی نشنید؛ اما دربارهٔ قضیهٔ عدالت مالی، خودش نیز پیگیر مسئله بود، ولی سید احمدالحسن را نمی‌شناخت و بیشتر مسئله را از طریق طلبه‌ها پیگیری می‌کرد. شیخ حیدر مشتت، که در آن زمان از دوستان سید احمدالحسن بود، بیشترین اطلاعات را از دعوت به اصلاح و عدالت مالی به او رساند <span class="pg">ص ۳</span>.</p><p>یکی از مسائل مهم برای محقق شدن این دعوت، حضور حداکثری طلبه‌هایی بود که از سید سیستانی حقوق می‌گرفتند؛ شیخ نیز که به‌تازگی کارت حقوق، شهریه، خود را که مهر رسمی داشت از دفتر سید سیستانی گرفته بود، برای این دعوت اعلام حضور کرد، چون در حقیقت این بی‌عدالتی را می‌دید <span class="pg">ص ۳</span>. در آن میان او از مقلدین سید صدر بود و طلبه‌ها از مقلدین سیستانی، سید حکیم، بشیر النجفی، سید صدر و دیگران بودند؛ طلبه‌های مقلد سید سیستانی از نظر حقوق و کتاب‌های چاپ بیروت در رفاه بودند، ولی اکثر کتاب‌های گروه او دست‌نویس و کپی‌شده بود که بعضی سطرهایش از قلم افتاده و در جاهایی بعضی کلماتش پاک شده بود و در پایان هر ترم بین طلبه‌ها دست‌به‌دست می‌شد. امرار معاش نیز خیلی سخت بود؛ حقوقشان حتی برای زندگی با نان خالی و گوجه، که در عراق معروف به ارزانی است، کفایت نمی‌کرد و میزان اجحاف و بی‌عدالتی مالی را همهٔ طلاب می‌دانستند <span class="pg">ص ۴</span>.</p></section><section id="t5"><div class="sec-head"><span class="sec-num">بخش ۵</span><h2 class="sec-title">روز اعتراض در مسجد هندی که او در آن حاضر نبود</h2><span class="pages">ص ۴–۵</span></div><p class="lede">چهل نفر حاضر نشدند؛ فقط حلقهٔ فاضل بدیری متوقف شد</p><p>به‌محض مطرح شدن جریان عدالت مالی، شیخ همراه دوستش اسعد از شهر سماوه اعلام موافقت کرد و در انتظار روز اعتراض به سید سیستانی نشستند که طبق توافق قرار بود در مسجد هندی انجام شود؛ بسیاری از دروس حوزه در آنجا تشکیل می‌شد و در نجف معروف بود بیشترین اجتماع حوزوی‌ها در مسجد هندی است و اکثریت نیز از پیروان سید سیستانی هستند؛ اتفاق نظر بر این بود که اگر تعداد مطلوبی از طلاب اعلام آمادگی کنند و جمع شوند، با رهبری سید احمدالحسن تمام حلقه‌های تدریس موجود در مسجد را متوقف کرده و به جریان فساد مالی اعتراض کنند. تا اینجا شیخ با سید احمدالحسن دیداری نداشت و او را نمی‌شناخت، اما با دوستان ایشان در حوزه آشنا بود <span class="pg">ص ۴</span>.</p><p>روزی در مسجد سبزواری در کلاس درس بود که دوستش شیخ اسعد وارد شد و گفت خبر داری امروز چه اتفاقی افتاد؟ شیخی همراه شیوخ دیگر وارد مسجد هندی شده و به‌سمت مقبرهٔ هندی، محل دفن پیروان حکیم و فضای بزرگی که کلاس‌های حوزه در آن تشکیل می‌شوند، رفت؛ فاضل بدیری، از وکلای معروف سید سیستانی، در آنجا تدریس می‌کرد؛ بر کلاس او وارد شدند و کلاسش را متوقف کرده و بر سیاست مالی سیستانی اعتراض کردند و به او ابلاغ شد موضوع را به سیستانی برساند و بحث بالا گرفت و شیخی که با بدیری دربارهٔ فساد مالی بحث می‌کرد، بدیری را بدجور ساکت کرد؛ این شیخ خیلی مسلط بود و عمامهٔ سفیدی هم بر سر داشت، و سید احمدالحسن عمامهٔ سفید می‌پوشید. شیخ به اسعد گفت قرار بود من نیز در این امر شرکت کنم، اما به من اطلاع ندادند؛ گفت دیگر من حاضر شدم و این امر به‌یکباره اتفاق افتاد <span class="pg">ص ۴</span>.</p><p>بعدها متوجه شد سید احمدالحسن آن روز در صحن مسجد هندی ایستاده و منتظر حضور چهل نفر بوده‌اند، نظر به اینکه در این عدد اسراری نهفته است، تا تمام حلقه‌های تدریس مسجد را قطع کنند؛ اما چون چهل نفر حاضر نشدند، فرمودند فقط حلقهٔ درس فاضل بدیری را متوقف می‌کنیم، زیرا او از بزرگ‌ترین وکلای سیستانی و صاحب بزرگ‌ترین حلقهٔ درس مسجد است. شیخ از شیوخ مرتبط، از جمله شیخ حیدر مشتت، پرسید چرا به من اطلاع ندادید؟ حیدر مشتت گفت مسئله به‌یکباره اتفاق افتاد. از شیوخ همراه سید، از بصره شیخ اسعد بصری را می‌شناخت و شیخ احمد ساعدی از منطقهٔ زبیر را که به سید ایمان آورد و بعدها مرتد شد و حتی بعد از ارتدادش او را در مسجدی دید و از او پرسید؛ به او گفت احمد روح من است؛ شیخ پرسید پس چرا رفتی؟ گفت نمی‌دانم چه اتفاقی افتاد، اما به او گفت از احمدالحسن نگو که او روح من است. از دیگر همراهان، شیخ عماد ساعدی از بصره و شیخ حیدر مشتت بودند و در نهایت همهٔ آن‌ها را نشناخت، چون در روز اجتماعشان حاضر نشد <span class="pg">ص ۴–۵</span>.</p></section><section id="t6"><div class="sec-head"><span class="sec-num">بخش ۶</span><h2 class="sec-title">تحت‌الحنک، شرط داوری امام مهدی (ع) و اصلاحات مالی</h2><span class="pages">ص ۵–۶</span></div><p class="lede">از ۱۵۰۰ تا ۲۰۰۰ متقاضی، حداکثر ۱۵۰ تا ۲۰۰ نفر قبول می‌شدند</p><p>بعد از این اعتراض، در حوزه صداهایی بلند شد و سید احمدالحسن و پیروانش تهدید کردند اگر عدالت مالی حاصل نشود، تحت‌الحنک خواهند بست، که در آن زمان بستن تحت‌الحنک به معنی اعتراض بود؛ در نتیجه وکلای سید سیستانی و شیخ یعقوبی وارد شدند و گفتند دست بردارید، چون حاصل این اتفاق تفرقه و شکاف در مذهب است. در نهایت بعضی شخصیت‌ها با سید احمدالحسن نشستند و بحث کردند و سید به آن‌ها فرمود به یک شرط ساکت می‌شوم که حکم بین ما و شما امام مهدی (ع) باشد و آن‌ها نیز به این تصور که امام مهدی (ع) نیستند قبول کردند، چون مسئله را دور می‌بینند؛ و سید بعد از این قضیه ساکت شدند <span class="pg">ص ۵</span>.</p><p>پس از این اتفاق مکتب سید سیستانی بعضی اصلاحات مالی را انجام داد: تا آن روز هرساله تقریباً بین ۱۵۰۰ تا ۲۰۰۰ طلبه اسمشان را برای دریافت حقوق معرفی می‌کردند و از این تعداد حداکثر بین ۱۵۰ تا ۲۰۰ نفر را قبول می‌کردند؛ اما از آن پس تعداد قبولی‌ها زیاد شد و سید سیستانی در خیابان علوی دفتری افتتاح کرد و مسئولیت آن را به شیخ محمد حسین عمیدی سپرد که هم نزد پیروان صدر و هم نزد پیروان سیستانی چهرهٔ محبوبی بود و خود شیخ نیز چند درس نزد او انتخاب کرد. سپس غیر از حقوق، کمک‌هایی برای طلبه‌ها تعیین کردند؛ هر طلبه یک بار در ماه حق داشت از دفتر کمک بگیرد و در حالت‌های ضروری به طلبه‌های در مضیقه جای سکونت می‌دادند؛ اما تبعیض در کمک‌رسانی باقی ماند و مثلاً بین طلبه‌های پیرو مکتب سید صدر با پیروان سید سیستانی فرق قائل می‌شدند؛ اما در مجموع اصلاحات خوبی انجام شد و از آن روز طلبه‌ها وضعیت معیشتی به‌مراتب بهتری پیدا کردند، آن هم به سبب حرکت سید احمدالحسن؛ اما متأسفانه امروزه می‌بینیم آن‌ها بزرگ‌ترین دشمنان او هستند <span class="pg">ص ۵–۶</span>.</p><p>جمع‌بندی شیخ از آن روزگار یک جمله است: اموال خمس در نجف اشرف به فقرا و حتی طلبه‌های حوزهٔ علمیه نمی‌رسید و همین، نقطهٔ شروع سید احمدالحسن در اصلاح امور مالی بود <span class="pg">ص ۶</span>:</p><blockquote>«اموال خمس در نجف اشرف به فقرا و حتی طلبه‌های حوزه علمیه نمی‌رسید»<span class="src">ص ۶</span></blockquote></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ol><li>پیوستن به حوزه در اواخر سال ۱۹۹۹ و از راه پیروی از سید صدر بود <span class="pg">ص ۲</span></li><li>سه ماه بدون خوابگاه، بیشتر شب‌ها در بلوار مقابل ضریح حضرت علی (ع) گذشت <span class="pg">ص ۲</span></li><li>رؤیای حیدر و «سفارش مخصوص» او را به نجف و خوابگاه مدرسهٔ لبنانی رساند <span class="pg">ص ۲–۳</span></li><li>به هیچ‌یک از سه حزب پس از سید صدر نپیوست <span class="pg">ص ۳</span></li><li>در روز اعتراض مسجد هندی حاضر نبود و چهل نفر هم حاضر نشدند <span class="pg">ص ۴–۵</span></li><li>شرط سکوت سید، داوری امام مهدی (ع) میان دو طرف بود <span class="pg">ص ۵</span></li><li>پس از اعتراض، قبولی حقوق طلبه‌ها زیاد شد و دفتر خیابان علوی گشوده شد <span class="pg">ص ۵</span></li><li>اموال خمس به فقرا و حتی طلبه‌ها نمی‌رسید و همین نقطهٔ شروع اصلاح مالی بود <span class="pg">ص ۶</span></li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p><div class="quiz" id="quizBox"><div class="q" data-right="0"><p class="qt">۱. شیخ ناظم در چه سالی به حوزهٔ علمیه پیوست؟</p><div class="opts"><button type="button" class="opt">اواخر سال ۱۹۹۹</button><button type="button" class="opt">سال ۲۰۰۲</button><button type="button" class="opt">سال ۲۰۰۳</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">۲. سه ماه بی‌خوابگاهی را بیشتر کجا گذراند؟</p><div class="opts"><button type="button" class="opt">در مدرسهٔ لبنانی</button><button type="button" class="opt">در بلوار مقابل ضریح حضرت علی (ع)</button><button type="button" class="opt">در منزل حیدر</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">۳. پس از ازهم‌پاشیدن دفتر سید صدر، حوزه به چند حزب تقسیم شد؟</p><div class="opts"><button type="button" class="opt">دو حزب</button><button type="button" class="opt">سه حزب</button><button type="button" class="opt">چهار حزب</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">۴. در مسجد هندی، سید احمدالحسن منتظر حضور چند نفر بود؟</p><div class="opts"><button type="button" class="opt">چهل نفر</button><button type="button" class="opt">هفتاد نفر</button><button type="button" class="opt">صد نفر</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">۵. شرط سید احمدالحسن برای سکوت در قضیهٔ عدالت مالی چه بود؟</p><div class="opts"><button type="button" class="opt">افزایش حقوق طلبه‌ها</button><button type="button" class="opt">داوری امام مهدی (ع) بین دو طرف</button><button type="button" class="opt">بستن دفتر سیستانی</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۲</span><b>اعدادیه</b><p>دبیرستان؛ شیخ تحصیلات مدرسه را در همان مرحله رها کرد و به حوزه پیوست</p></div><div class="term"><span class="p">ص ۳</span><b>حی‌النصر</b><p>منطقه‌ای در نجف که شیخ خانواده‌اش را به آنجا آورد و دعوت به منزلش رسید</p></div><div class="term"><span class="p">ص ۳</span><b>شهریه</b><p>حقوق طلبه‌ها؛ کارت آن را با مهر رسمی از دفتر سید سیستانی گرفته بود</p></div><div class="term"><span class="p">ص ۴</span><b>مسجد هندی</b><p>محل قرار اعتراض به فساد مالی و محل بیش‌ترین اجتماع حوزوی‌ها در نجف</p></div><div class="term"><span class="p">ص ۵</span><b>تحت‌الحنک</b><p>بستن آن در آن زمان به معنی اعتراض بود</p></div><div class="term"><span class="p">ص ۵</span><b>فاضل بدیری</b><p>از وکلای معروف سید سیستانی و صاحب بزرگ‌ترین حلقهٔ درس مسجد هندی</p></div><div class="term"><span class="p">ص ۶</span><b>اموال خمس</b><p>اموالی که در نجف به فقرا و حتی طلبه‌ها نمی‌رسید و نقطهٔ شروع اصلاح مالی بود</p></div><div class="term"><span class="p">ص ۳</span><b>حیدر مشتت</b><p>دوست سید احمدالحسن که بیشترین اطلاعات اصلاح مالی را به شیخ رساند</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «داستان ایمان شیخ ناظم العقیلی» شیخ ناظم العقیلی، ۲۳ صفحهٔ چاپی؛ صفحات این درس: ۱ تا ۶.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script><script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>

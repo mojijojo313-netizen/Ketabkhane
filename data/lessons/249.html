@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>فرمان‌روایی از آن کیست — بخش ۱: عبادت یعنی اطاعت؛ فرمان‌روایی حقیقی از آن خداست</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">فرمان‌روایی از آن کیست · شیخ ناظم العقیلی</span><h1>فرمان‌روایی از آن کیست — بخش ۱: عبادت یعنی اطاعت؛ فرمان‌روایی حقیقی از آن خداست</h1><p class="bookline">تدریس کتاب «فرمان‌روایی از آن کیست؟ خدا یا شیطان؟ مهدی یا آمریکا؟» نوشتهٔ شیخ ناظم عقیلی، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، کد کتاب ۱۳، ۳۶ صفحهٔ چاپی.</p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>فرمان‌روایی حقیقی از آن خداست و عبادت، در صورت عملی خود، اطاعت است؛ پس حق انتخاب امام و حاکم فقط از آن خداوند است و واگذاری امر و نهی به بندگان، تفویضی باطل است.</b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>۱. عبادت در اطاعت معنا می‌شود و اطاعت از حاکم، تعیین می‌کند که عبادت از آن خداست یا شیطان (ص ۷–۹).</p><p>۲. مِلک یعنی صاحب سیاست و تدبیر؛ فرمان‌روایی خدا حقیقی و از آن دیگران اعتباری است و حکم باید در اختیار خلفای خدا باشد (ص ۱۱).</p><p>۳. تفویض امر و نهی به بندگان باطل است؛ مثال غلام و مثال قریش نشان می‌دهد اختیار فقط به دست خداست (ص ۱۲–۱۴).</p></div><div class="meta"><span class="chip">صفحات درس: <b>ص ۱ تا ۱۴</b></span><span class="chip">تعداد بخش‌ها: <b>۷</b></span><span class="chip">کتاب: <b>فرمان‌روایی از آن کیست</b></span><span class="chip">نویسنده: <b>شیخ ناظم العقیلی</b></span></div></header><nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">۱) شناسنامه و تقدیم</a><a href="#t2">۲) عبادت و اطاعت</a><a href="#t3">۳) حاکم خدا یا مردم</a><a href="#t4">۴) معنای مِلک</a><a href="#t5">۵) پیراهن سلطنت</a><a href="#t6">۶) تفویض باطل</a><a href="#t7">۷) قریش و جدایی دین از سیاست</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش ۱</span><h2 class="sec-title">شناسنامهٔ کتاب، فهرست و تقدیم</h2><span class="pages">ص ۱–۶</span></div><p class="lede">کتاب با پرسشی سه‌گانه آغاز می‌شود و نقشهٔ چهار فصل آن از همین فهرست روشن است.</p><p>روی جلد کتاب، عنوان اصلی «فرمان‌روایی از آن کیست؟» با دو پرسش پی‌درپی آمده است: «خدا یا شیطان؟ مهدی یا آمریکا؟» <span class="pg">ص ۱</span> نویسنده شیخ ناظم عقیلی و مترجم، گروه مترجمان انتشارات انصار امام مهدی (ع) است؛ نام کتاب اصلی «لمن الملک؟»، کد کتاب ۱۳، نوبت انتشار اول، تاریخ انتشار ترجمه ۱۴۰۲ و تاریخ انتشار کتاب اصلی ۱۴۲۵ق/۲۰۰۷م ثبت شده است <span class="pg">ص ۲</span>. فهرست کتاب مقدمه و چهار فصل دارد: مقدمه از ص ۷، «مقصود از مِلک (فرمانروا) چیست؟» از ص ۱۱، «نزاع بر سر حکومت» از ص ۲۱، «انتخاب از آنِ خداست یا مردم؟!» از ص ۲۳ و «فق‌های درباری» از ص ۳۱ <span class="pg">ص ۴</span>.</p><p>تقدیم کتاب به «ذخیرهٔ انبیا و فرستادگان»، «خلیفهٔ خدا در زمینش»، «آن مظلوم ستمدیده»، «آن کسی که حقش غصب شد» و «سرور و مولی‌ام صاحب‌الزمان (خداوند در زمین مکنتش دهد)» است و نویسنده این اندک سطرهای ساده را متواضعانه به او تقدیم می‌کند <span class="pg">ص ۵</span>. صفحهٔ ۶ خالی است و متن اصلی از مقدمهٔ ص ۷ آغاز می‌شود.</p></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش ۲</span><h2 class="sec-title">مقدمه: هدف خلقت، عبادت است و عبادت در اطاعت معنا می‌شود</h2><span class="pages">ص ۷–۸</span></div><p class="lede">نویسنده از مالکیت خدا بر مُلک به این نتیجه می‌رسد که اطاعت، صورت عملی عبادت است.</p><p>مقدمه با حمد خداوند، «مالک سلطنت و جاری‌کنندهٔ کشتی‌های وجود»، و صلوات بر محمد و آل محمد آغاز می‌شود و سه آیه را کنار هم می‌نشاند: «بگو بارخدایا، ای دارندهٔ فرمان‌فرمایی، هرکس را بخواهی فرمان‌روایی می‌بخشی» (آل‌عمران: ۲۶)، «آنان که طبق آنچه خدا نازل کرده است داوری نکرده‌اند آنان کافران‌اند» (مائده: ۴۴) و «جن و انس را نیافریدم، مگر برای اینکه مرا عبادت کنند» (ذاریات: ۵۶) <span class="pg">ص ۷</span>.</p><p>سپس نویسنده می‌گوید عبادت اقسامی دارد و یکی از آن‌ها «عبادت در اطاعت» است؛ اگر کسی چیزی را اطاعت کند، در واقع آن را عبادت کرده است. شاهد او آیهٔ یس: ۶۰ است که در آن خداوند از بنی‌آدم عهد گرفته شیطان را نپرستند، و نویسنده توضیح می‌دهد منظور از عبادت شیطان، اطاعت از او و پیروی از امر و نهی‌های اوست <span class="pg">ص ۷–۸</span>. از اینجا مسئلهٔ حکومت وارد بحث می‌شود: در دنیا، اطاعت عملاً از آن کسی است که زمام حکومت مردم را در اختیار دارد، زیرا لازمهٔ حاکم بودن، اطاعت مردم از او در سیاست‌گذاری، مدیریت، دستورها و نهی‌هاست <span class="pg">ص ۸</span>.</p><blockquote>«﴿قُلِ اللَّهُمَّ مَالِكَ الْمُلْكِ تُؤْتِي الْمُلْكَ مَنْ تَشَاءُ﴾»<span class="src">آل‌عمران: ۲۶؛ ص ۷ کتاب</span></blockquote></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش ۳</span><h2 class="sec-title">حاکم منصوب خدا یا حاکم منتخب مردم</h2><span class="pages">ص ۸–۹</span></div><p class="lede">اگر حاکم از سوی خدا باشد حکم خدا اجرا می‌شود؛ انتخاب مردم، به گفتهٔ نویسنده، به اختلاف آرا و ناتوانی می‌انجامد.</p><p>نویسنده دو صورت را روبه‌روی هم می‌گذارد. اگر حاکم از سوی خداوند تعیین شده باشد، حکم خدا را در زمین اجرا می‌کند و در نتیجه اطاعت، داوری، سیاست‌گذاری و تدبیر از آن خداوند خواهد بود. اما اگر حاکم از سوی مردم تعیین شده باشد، آرا و نظرات مردم متفاوت می‌شود و نمی‌تواند بر واقعیت منطبق شود <span class="pg">ص ۸</span>. برای ناتوانی انسان در انتخاب درست، مثال موسی (ع) را می‌آورد: موسی از پیامبران اولوالعزم بود و هفتاد نفر از قومش را برای میقات با پروردگار انتخاب کرد، اما آنان خواستند خداوند را آشکارا ببینند و در امتحان الهی شکست خوردند؛ پس چگونه ما می‌توانیم کسی را انتخاب کنیم که حکم خدا را بر زمین اجرا کند؟ و اگر منتخب از اجرای حکم خدا ناتوان باشد، امت از اطاعت خدا روی گردانده و گام در راه اطاعت شیطان نهاده است <span class="pg">ص ۸</span>.</p><p>نتیجهٔ مقدمه صریح است: تنها خداوند حق انتخاب امام و حاکم را دارد و کسی که غیر او را برگزیند، به خداوند شرک ورزیده و از شیطان پیروی کرده است؛ و شیطان جز بر سرکشی و طغیان نمی‌افزاید. نویسنده برای این معنا روایت امام صادق (ع) دربارهٔ آیهٔ یوسف: ۱۰۶ را می‌آورد که بیشتر مردم به خدا ایمان نمی‌آورند مگر اینکه برای او شریک قرار می‌دهند، و امام فرمود مقصود، شرک در اطاعت است نه شرک در عبادت <span class="pg">ص ۸–۹</span>. سپس می‌گوید هر اندیشمندی که تاریخ را ورق بزند می‌بیند تمام ظلم‌ها و ستم‌ها، بلاها و فجایع و مصیبت‌ها به‌سبب غصب منصب امامت و حاکمیت از اهلش بوده است؛ یعنی از کسانی که خداوند معین کرده است، زیرا خدا بهتر می‌داند رسالت خود را کجا قرار دهد؛ او خالق مردم است و به مصلحت و فساد آنان از خودشان داناتر است. اگر صلاح مردم در انتخاب حاکم به دست خودشان بود، خدا این اختیار را به خودشان واگذار می‌کرد؛ اما چون می‌داند مردم از انجام آن ناتوان‌اند، شرط گذاشت که «حکم» تنها از آن خودش باشد، که یگانه است و هیچ شریکی ندارد؛ و آیهٔ مائده: ۴۴ را دوباره می‌آورد که کسانی که طبق آنچه خدا نازل کرده داوری نکرده‌اند، کافران‌اند <span class="pg">ص ۹</span>.</p><blockquote>«بنابراین خداوند یگانه تنها کسی است که از حق انتخاب امام و حاکم برخوردار است»<span class="src">ص ۸ کتاب</span></blockquote><blockquote>«مقصود شرک در اطاعت است، نه در عبادت»<span class="src">روایت امام صادق (ع)؛ ص ۹ کتاب</span></blockquote></section><section id="t4"><div class="sec-head"><span class="sec-num">بخش ۴</span><h2 class="sec-title">مقصود از «مِلک» (فرمانروا) چیست؟</h2><span class="pages">ص ۱۱</span></div><p class="lede">فرمان‌روایی خدا حقیقی است و فرمان‌روایی دیگران اعتباری؛ حکم باید در اختیار خلفای خدا باشد.</p><p>فصل «مقصود از مِلک (فرمانروا) چیست؟» از ص ۱۱ آغاز می‌شود؛ ص ۱۰ خالی است. نویسنده می‌گوید مِلک از نظر لغوی به کسی گفته می‌شود که قدرت و توانایی وسیعی داشته باشد، یعنی سیاست و تدبیر از آن اوست. این فرمان‌روایی دربارهٔ خدا حقیقی و برای دیگران اعتباری است. قرآن و سنت این معنا را تأیید می‌کنند و همهٔ آیاتی که دربارهٔ حکم، داوری و فرمان‌روایی سخن می‌گویند اشاره دارند که «حکم» حتماً باید در اختیار خلفا و جانشینان خداوند در زمین باشد و او باید حجت بر خلقش باشد <span class="pg">ص ۱۱</span>.</p><p>دربارهٔ سنت نیز نویسنده می‌گوید از رسول خدا (ص) و اهل‌بیت ایشان به‌طور مستفیض، یعنی به دفعات بسیار، نقل شده است که حاکمیت، فرمان‌روایی و تدبیر شئون مردم باید از طریق دستور آسمانی الهی صورت گیرد؛ اقرار و گردن نهادن در برابر قوانین وضعی، که دستاورد آرا و نظرات ناقص ذهن بشری است، جایز نیست و اقرار به مشروعیت نظام وضعی، شرک به خداوند محسوب می‌شود <span class="pg">ص ۱۱</span>. او اعلام می‌کند در ادامه آیات و احادیث را با توضیحی مختصر فهرست می‌کند تا کسانی که به مشروعیت انتخابات و تعیین حاکم بر سرزمین‌ها اقرار کرده‌اند آگاه شوند و بدانند کدام سنت را پیروی کرده‌اند و با کدام دلیل فتوا داده‌اند؛ و بدانند چنین فتواهایی در واقع به ریشخند گرفتن رجال است؛ کسانی که از این انحراف آشکار غفلت کرده‌اند یا خود را به غفلت زده‌اند، و این با ننگ و عار در صفحات سیاه تاریخ نوشته خواهد شد. سپس آیهٔ آل‌عمران: ۲۶ را به‌طور کامل می‌آورد: خدا مالک فرمانروایی است، به هرکه بخواهد فرمانروایی می‌بخشد و از هرکه بخواهد می‌ستاند، هرکه را بخواهد عزت می‌دهد و هرکه را بخواهد خوار می‌کند؛ همهٔ خوبی‌ها به دست اوست و او بر هرچیز تواناست <span class="pg">ص ۱۱</span>.</p></section><section id="t5"><div class="sec-head"><span class="sec-num">بخش ۵</span><h2 class="sec-title">سلطنت بنی‌امیه: پیراهنی که برداشته شد</h2><span class="pages">ص ۱۲</span></div><p class="lede">تصرف سلطنت، مالکیت آن را ثابت نمی‌کند؛ سلطنت از آن اهل‌بیت است و بنی‌امیه آن را به تصرف درآوردند.</p><p>نخستین روایت این فصل، پاسخ امام صادق (ع) به عبدالعلی غلام آل سام است. او پرسید آیا سلطنت به بنی‌امیه داده نشده بود؟ امام فرمود چنین نیست که فکر می‌کنی؛ خداوند سلطنت را به ما داده است اما بنی‌امیه آن را به تصرف خود درآوردند، درست مثل شخصی که پیراهنی دارد و شخص دیگری آن را برمی‌دارد؛ پیراهن از آن کسی نیست که آن را برداشته است <span class="pg">ص ۱۲</span>. این مثال، میان «داشتن قدرت» و «حق فرمان‌روایی» فرق می‌گذارد: تصرف، حق نمی‌آورد.</p><p>روایت دوم از محمد بن موسی الرضا دربارهٔ آیهٔ بقره: ۱۰۷ است: فرمان‌روایی آسمان‌ها و زمین از آن خداست و شما جز خدا سرور و یاریگری ندارید؛ او به تدبیر و مصالح فرمان‌روایی آگاه است و شما را با علم خویش تدبیر می‌کند؛ «جز خدا سرور و یاریگری ندارید» برای اصلاحشان است، اگر دانای به مصالح فقط خداوند باشد نه هیچ شخص دیگری؛ و اگر او اراده کند پیشامد ناگواری یا عقوبتی بر شما جاری کند، هیچ یاریگری نخواهید داشت. سپس آیهٔ ملک: ۱ آمده است: خجسته است آن که فرمان‌روایی به دست اوست و او بر هرچیز تواناست <span class="pg">ص ۱۲</span>. در شرح این آیه، از اهل‌بیت (ع) آمده است که «عالم» بعد از کلامی طولانی دربارهٔ تفویضی که امام صادق (ع) باطل کرده و کسی را که به آن گردن نهد خطاکار برشمرده، سخن گفته است و همین، پل ورود به بحث بعدی است.</p><blockquote>«خداوند متعال سلطنت را به ما داده است، اما بنی‌امیه آن را به تصرف خود در آوردند»<span class="src">روایت امام صادق (ع)؛ ص ۱۲ کتاب</span></blockquote></section><section id="t6"><div class="sec-head"><span class="sec-num">بخش ۶</span><h2 class="sec-title">تفویض باطل و مثال غلام</h2><span class="pages">ص ۱۲–۱۴</span></div><p class="lede">واگذاری امر و نهی به بندگان، یا عجز خدا را لازم می‌آورد یا باطل شدن امر و نهی او را؛ پس اختیار فقط از آن خداست.</p><p>تفویض باطل، به نقل کتاب، گفتار کسی است که بگوید خداوند اختیار امر و نهی خود را به بندگان سپرده و آنان را آزاد گذاشته است. این کلامی دقیق است که جز ائمهٔ هدایتگر از عترت رسول خدا (ص) کسی به مغز و عمق آن دست نیافته است. استدلال چنین است: اگر خداوند با بی‌اعتنایی و سهل‌انگاری امور خود را به بندگان واگذارده باشد، لازم می‌شود آنچه آنان انتخاب کرده‌اند بپذیرد و مردم به‌خاطر انتخابشان مستوجب پاداش شوند؛ و اگر واقعاً چنین سهل‌انگاری‌ای بود، دیگر به‌خاطر گناهانشان عقوبت نمی‌شدند. این گفته دو پیامد دارد: یا بندگان در برابر خدا اظهار وجود کرده‌اند و او را با آرا و نظرات خود ضرورتاً ملزم به قبول اختیارشان می‌کنند، چه او آن را خوش داشته باشد و چه ناخوشایند بداند، که سستی و ناتوانی برای او لازم می‌شود؛ یا خداوند از متعبد کردن آنان بر ارادهٔ خود ناتوان بوده و امر و نهی را به آنان واگذار کرده است و آنان نیز هرطور خود می‌خواهند آن را اجرا می‌کنند، که برایشان در کفر و ایمان اختیار قائل شده است <span class="pg">ص ۱۲–۱۳</span>.</p><p>مثال غلام این استدلال را روشن می‌کند: شخصی غلامی خریده تا به او خدمت کند و فضیلت ولایت خود را به او بشناساند و آن غلام به امر و نهی او گوش جان بسپارد؛ سرور ادعا کرده قادر، عزیز و حکیم است، به غلام امر و نهی کرده و برای اطاعت وعدهٔ پاداش بزرگ و برای نافرمانی وعدهٔ مجازات دردناک داده است. اما غلام با ارادهٔ صاحب خود مخالفت می‌کند و اوامر و نواهی او را به جا نمی‌آورد؛ پس این چه امری است که او را امر کرده و چه نهیی است که او را نهی کرده؟ بلکه بنده فقط خواست و ارادهٔ خودش را دنبال کرده است. مولی او را برای انجام برخی نیازهایش فرستاده بود، اما او برخلاف خواست مولی‌اش به قصد دیگری غیر از برآوردن آن نیاز عمل کرد و خواست و ارادهٔ خودش را دنبال کرد. وقتی نزد مولی بازمی‌گردد و مولی دستاوردش را خلاف فرمان خود می‌بیند، غلام می‌گوید چون تو امر خود را به من واگذار کردی، من خواست و ارادهٔ خودم را انجام دادم؛ زیرا اگر امر به شخصی واگذار شود، به‌سبب عدم اجتماع «منع و واگذاری»، این شخص کار نادرستی نکرده است <span class="pg">ص ۱۳</span>.</p><p>نتیجه این است که هرکس ادعا کند خداوند قبول امر و نهی خود را به بندگان واگذار کرده، عجز و ناتوانی را برای خدا ثابت کرده، پذیرفتن هرچه بندگان از خیر و شر انجام داده‌اند را بر خدا واجب کرده و امر و نهی خداوند را باطل کرده است؛ در حالی که اختیار امر و نهی فقط از آن خداست، هرچه بخواهد اختیار می‌کند، به هرچه بخواهد دستور می‌دهد و از آنچه ناپسند بدارد نهی می‌کند، و بندگان را به‌خاطر توانایی پیروی از امرش و اجتناب از نهی‌اش پاداش یا مجازات می‌دهد، زیرا او خود عدل است و امر و داوری و حجت بالغه برای پذیرفتن عذر و انذار از آن اوست و اختیار فقط به دست اوست تا هرکدام از بندگان را بخواهد برگزیند <span class="pg">ص ۱۴</span>.</p><blockquote>«اختیار امر و نهی فقط از آن خداست»<span class="src">ص ۱۴ کتاب</span></blockquote></section><section id="t7"><div class="sec-head"><span class="sec-num">بخش ۷</span><h2 class="sec-title">انتخاب خدا و مثال قریش؛ جدایی دین از سیاست</h2><span class="pages">ص ۱۴</span></div><p class="lede">اگر اختیار به بندگان واگذار شده بود، قریش می‌توانستند دیگران را بر رسول خدا ترجیح دهند؛ نویسنده این راه را جدایی دین از سیاست می‌داند.</p><p>پایان این بخش از ص ۱۴، مثال قریش است: خداوند محمد (ص) و خاندان پاکش (ع) را برگزید و او را با رسالت خود به سوی خلق مبعوث کرد. اگر اختیار امور خود را به بندگان واگذار کرده بود، قطعاً قریش می‌توانستند «امیه بن ابی‌صلت» و «مسعود ثقفی» را که در نظرشان از رسول خدا (ص) و خاندانش برتر بودند انتخاب کنند؛ همان هنگام که گفتند چرا این قرآن بر مردی بزرگ از آن دو شهر نازل نشده است (زخرف: ۳۱) <span class="pg">ص ۱۴</span>. پس برگزیدن پیامبر و خاندانش، کار خداست نه نتیجهٔ رأی مردم.</p><p>نویسنده در پایان می‌گوید کسی که در این کلام تأمل کند، بزرگ‌ترین دلیل را برای عدم جواز تسلط کسی که خداوند او را برای ادارهٔ شئون زندگی مردم، دینی یا دنیوی، انتخاب نکرده است مشاهده می‌کند. اما کسانی که آن را جایز دانسته‌اند یا به انتخاب رئیس و حاکمی توسط مردم اقرار داشته‌اند تا شئون دینی، سیاسی، اقتصادی و دیگر جوانب زندگی را مدیریت کند، در واقع از جدایی دین از سیاست دم می‌زنند و پیرو قیل‌وقال‌های ناشی از افکار منحرف شرقی و غربی شده‌اند؛ درست مثل حال و روز کلیسا در غرب کافر که دین را فقط تشریفاتی مذهبی برمی‌شمارد و هیچ ارتباطی با سیاست‌گذاری امور دنیوی انسان‌ها ندارد. بخش با «لا حول و لا قوة إلا بالله العلی العظیم» بسته می‌شود <span class="pg">ص ۱۴</span>.</p></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ol><li>هدف خلقت عبادت است و عبادت در اطاعت صورت عملی پیدا می‌کند؛ عبادت شیطان یعنی اطاعت از امر و نهی او (ص ۷–۸).</li><li>حاکم منصوب خدا حکم خدا را اجرا می‌کند؛ حاکم منتخب مردم به اختلاف آرا و ناتوانی در اجرای حکم خدا می‌انجامد (ص ۸).</li><li>تنها خداوند حق انتخاب امام و حاکم را دارد و برگزیدن غیر او شرک در اطاعت است (ص ۸–۹).</li><li>مِلک صاحب سیاست و تدبیر است؛ فرمان‌روایی خدا حقیقی و دیگران اعتباری است و اقرار به مشروعیت نظام وضعی شرک شمرده شده است (ص ۱۱).</li><li>تصرف سلطنت حق نمی‌آورد؛ بنی‌امیه پیراهن سلطنت را برداشتند و پیراهن از آن بردارنده نیست (ص ۱۲).</li><li>تفویض امر و نهی به بندگان یا عجز خدا را لازم می‌آورد یا امر و نهی او را باطل می‌کند؛ اختیار فقط از آن خداست (ص ۱۲–۱۴).</li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p><div class="quiz" id="quizBox"><div class="q" data-right="0"><p class="qt">۱. هدف خلقت از نگاه مقدمهٔ کتاب چیست؟</p><div class="opts"><button type="button" class="opt">عبادت</button><button type="button" class="opt">حکومت مردم بر مردم</button><button type="button" class="opt">جمع‌آوری مال دنیا</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">۲. منظور از عبادت شیطان در مقدمه چیست؟</p><div class="opts"><button type="button" class="opt">سجده کردن بر بت</button><button type="button" class="opt">اطاعت از او و پیروی از امر و نهی‌هایش</button><button type="button" class="opt">خواندن نام او</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">۳. امام صادق (ع) دربارهٔ آیهٔ یوسف: ۱۰۶ چه فرمود؟</p><div class="opts"><button type="button" class="opt">مقصود شرک در عبادت است</button><button type="button" class="opt">مقصود شرک در اطاعت است، نه در عبادت</button><button type="button" class="opt">مقصود شرک در مال است</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">۴. مثال پیراهن در روایت امام صادق (ع) چه را نشان می‌دهد؟</p><div class="opts"><button type="button" class="opt">سلطنت بنی‌امیه حق آنان بود</button><button type="button" class="opt">بنی‌امیه سلطنت را به تصرف درآوردند و تصرف، حق نمی‌آورد</button><button type="button" class="opt">پیراهن نشانهٔ خلافت است</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">۵. نتیجهٔ بحث تفویض در ص ۱۴ چیست؟</p><div class="opts"><button type="button" class="opt">امر و نهی به بندگان واگذار شده است</button><button type="button" class="opt">اختیار امر و نهی فقط از آن خداست</button><button type="button" class="opt">مردم حاکم را انتخاب می‌کنند</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۱۱</span><b>مِلک</b><p>صاحب قدرت و توانایی وسیع که سیاست و تدبیر از آن اوست؛ دربارهٔ خدا حقیقی و برای دیگران اعتباری است.</p></div><div class="term"><span class="p">ص ۷–۸</span><b>عبادت در اطاعت</b><p>صورتی از عبادت که در آن اطاعت از امر و نهی، عبادت شمرده می‌شود.</p></div><div class="term"><span class="p">ص ۹</span><b>شرک در اطاعت</b><p>تفسیر امام صادق (ع) از آیهٔ یوسف: ۱۰۶؛ شریک قرار دادن برای خدا در اطاعت.</p></div><div class="term"><span class="p">ص ۱۱</span><b>قوانین وضعی</b><p>قوانینی که دستاورد آرا و نظرات ناقص ذهن بشری است و اقرار به مشروعیت نظام آن شرک شمرده شده است.</p></div><div class="term"><span class="p">ص ۱۲–۱۴</span><b>تفویض باطل</b><p>این ادعا که خداوند اختیار امر و نهی خود را به بندگان سپرده و آنان را آزاد گذاشته است.</p></div><div class="term"><span class="p">ص ۱۳</span><b>مثال غلام</b><p>مثالی برای نشان دادن اینکه واگذاری امر و نهی، منع و مجازات را بی‌معنا می‌کند.</p></div><div class="term"><span class="p">ص ۱۴</span><b>جدایی دین از سیاست</b><p>توصیف نویسنده از راه کسانی که انتخاب حاکم توسط مردم را جایز می‌دانند.</p></div><div class="term"><span class="p">ص ۵</span><b>صاحب‌الزمان</b><p>کسی که کتاب به او تقدیم شده است؛ ذخیرهٔ انبیا و خلیفهٔ خدا در زمینش.</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «فرمان‌روایی از آن کیست» شیخ ناظم العقیلی، ۳۶ صفحهٔ چاپی؛ صفحات این درس: ص ۱ تا ۱۴.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script><script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>

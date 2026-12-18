@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>مختار ثقفی — بخش ۱: آغاز مباحثه؛ نه اتهام و معیار عاقبت بخیری</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">مختار ثقفی · دکتر شیخ ناظم العقیلی</span><h1>مختار ثقفی — بخش ۱: آغاز مباحثه؛ نه اتهام و معیار عاقبت بخیری</h1><p class="bookline">تدریس کتاب <b>«مختار ثقفی»</b>؛ مباحثه‌ای از <b>دکتر شیخ ناظم العقیلی</b> دربارهٔ شخصیت و عاقبت مختار ثقفی، به مناسبت چهاردهم رمضان، سالروز شهادت مختار ثقفی</p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>در این مباحثه، پرسش اصلی عصمت مختار یا درستی تک‌تک مواضع تاریخی او نیست؛ عاقبت بخیری اوست بر اساس تطهیر، مدح و رحمت فرستادن ائمه و سخن احمدالحسن (ع) که فصل‌الخطاب دانسته می‌شود <span class="pg">ص ۷–۸</span>.</b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>۱. قیام مختار در تفسیر آیات ابتدایی اسراء تحقق نخستین وعدهٔ خداوند و او و سربازانش «العباد المرسلین» معرفی شده‌اند <span class="pg">ص ۳</span></p><p>۲. اتهام‌ها از تحویل امام حسن (ع) و بیعت با ابن زبیر تا بیعت گرفتن با وجود امام سجاد (ع) و نکشتن همهٔ قاتلان فهرست می‌شود <span class="pg">ص ۶–۷</span></p><p>۳. روایات مدح به دو دلیل تقیه و احتمال جعل، بر روایات مذمت مقدم است و داوری بر ظاهر است، نه باطن <span class="pg">ص ۸</span></p></div><div class="meta"><span class="chip">صفحات درس: <b>۱ تا ۱۱</b></span><span class="chip">تعداد بخش‌ها: <b>۶</b></span><span class="chip">کتاب: <b>مختار ثقفی</b></span><span class="chip">نویسنده: <b>دکتر شیخ ناظم العقیلی</b></span></div></header><nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">۱) شناسنامه و آغاز</a><a href="#t2">۲) اعتراض و پاسخ</a><a href="#t3">۳) نه اتهام</a><a href="#t4">۴) پاسخ چهارگانه</a><a href="#t5">۵) پاسخ متقابل</a><a href="#t6">۶) قانون اهل‌بیت</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش ۱</span><h2 class="sec-title">شناسنامهٔ کتاب و نقطهٔ آغاز مباحثه</h2><span class="pages">ص ۱–۳</span></div><p class="lede">از تفسیر سورهٔ اسراء تا پنج شبههٔ نخست</p><p>کتاب «مختار ثقفی» مباحثه‌ای از دکتر شیخ ناظم العقیلی دربارهٔ شخصیت و عاقبت مختار ثقفی است که به مناسبت چهاردهم رمضان، سالروز شهادت مختار ثقفی است <span class="pg">ص ۱</span>. صفحهٔ دوم کتاب با «بسم الله الرحمن الرحیم» آغاز می‌شود و سپس، پیش از آنکه گفت‌وگوی دو طرف شروع شود، یک مقدمهٔ کوتاه خواننده را با اصل مسئله و با شبهه‌هایی که قرار است در مباحثه پاسخ داده شوند آشنا می‌کند <span class="pg">ص ۲–۳</span>.</p><p>نقطهٔ شروع مقدمه، توضیح کوتاهی از امام احمدالحسن (ع) در تفسیر آیات ابتدایی سورهٔ اسراء است. در آن توضیح، قیام مختار تحقق نخستین وعده از دو وعدهٔ خداوند دانسته شده و مختار و سربازانش مصداق «العباد المرسلین»، یعنی بندگان فرستاده‌شدهٔ خداوند، معرفی شده‌اند؛ همان بندگانى که قرآن از آن‌ها یاد کرده است. مقدمه برای این سخن به کتاب «متشابهات»، جلد اول، صفحهٔ ۲۳ ارجاع می‌دهد <span class="pg">ص ۳</span>:</p><blockquote>«قیام مختار را تحقق نخستین وعده از دو وعدۀ خداوند»<span class="src">ص ۳</span></blockquote><p>در برابر این جایگاه، برخی از مخالفان مختار شبهاتی علیه او مطرح می‌کنند و مقدمه پنج نمونهٔ آن‌ها را برمی‌شمارد: اینکه مختار می‌خواست امام حسن (ع) را به معاویه تحویل دهد؛ با عبدالله بن زبیر بیعت کرد؛ مسلم بن عقیل را یاری نکرد؛ با وجود حضور امام سجاد (ع) برای خود بیعت گرفت؛ و قیام توابین را یاری نداد و موجب شد شیعیان کوفه دو دسته شوند. مقدمه خواننده را دعوت می‌کند برای آگاهی از پاسخ این شبهات تا پایان بخش همراه باشد <span class="pg">ص ۳</span>. همین پنج شبهه، در ادامهٔ مباحثه به فهرستی بلندتر از اتهام‌ها تبدیل می‌شود و پاسخ شیخ ناظم العقیلی نیز نه بر انکار تک‌تک رویدادهای تاریخی، بلکه بر معیار داوری دربارهٔ عاقبت مختار بنا می‌شود؛ نکته‌ای که از همان بخش‌های نخست، محور اصلی گفت‌وگوست <span class="pg">ص ۶–۸</span>.</p></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش ۲</span><h2 class="sec-title">بخش اول: اعتراض به تصویر مختار و پاسخ شیخ</h2><span class="pages">ص ۴–۵</span></div><p class="lede">شهید و دوستدار اهل‌بیت یا تن‌آسا در یاری حسین (ع)؟</p><p>مباحثه از اعتراضی آغاز می‌شود که شخصی با نام مستعار حیدر سلمان المجابی، که به تعبیر کتاب به دروغ وانمود می‌کرد از انصار امام مهدی (ع) است، به نشر تصویر مختار توسط شیخ ناظم العقیلی کرد. او نوشت مختار ثقفی از جام یاری نکردن امام حسین (ع) نوشیده و یاری نکردن، از تن‌آسایی و راحت‌طلبی است و سخن خود را با حمد خدا و اینکه او سرپرست او و صالحان است به پایان برد <span class="pg">ص ۴</span>. در ادامهٔ کتاب، سخن میان همین دو نفر رفت‌وبرگشت می‌شود: حیدر سلمان المجابی و شیخ ناظم العقیلی <span class="pg">ص ۴–۲۱</span>.</p><p>پاسخ شیخ از همان جملهٔ اول موضع او را روشن می‌کند: مختار از شهیدان و دوستداران اهل‌بیت است و بنی‌امیه و بنی‌عباس حملهٔ گسترده‌ای علیه او ترتیب دادند تا او را بدنام کنند و تاریخ نورانی‌اش را وارونه جلوه دهند. در افتخارات مختار همین بس که از حسین (ع) خون‌خواهی نمود و موجب شادی دل ائمه و علویون شد؛ خالص‌ترین علما و فرماندهان شیعهٔ اهل‌بیت در آن زمان زیر بیرق او پیکار کردند و ائمه بر او رحمت فرستادند و بسیار از او تمجید کردند <span class="pg">ص ۴</span>:</p><blockquote>«او از شهیدان و دوستداران اهل‌بیت است»<span class="src">ص ۴</span></blockquote><p>شیخ سپس سخن را به خود و خواننده برمی‌گرداند: اینان دوستان و پیروان اهل‌بیت هستند که زندگانی خود را با خیر و بر ولایت اهل‌بیت به اتمام رساندند؛ ما نیز باید به حال خود بپردازیم، زیرا اکنون در عالم امتحان و غربال هستیم و باید دید آیا یاری‌دهندهٔ حجت خداوند هستیم یا یاریگر نفس و هوای نفس خودمان. او می‌گوید به شخصه برایش شرافت و افتخار است که از یاوران و مدافعان مختار باشد و با «درود بر همه» سخن نخست خود را می‌بندد <span class="pg">ص ۴–۵</span>. همین جملهٔ «شرافت و افتخار» بعدها، در بخش پنجم، دوباره موضوع اعتراض طرف مقابل می‌شود <span class="pg">ص ۱۵</span>.</p></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش ۳</span><h2 class="sec-title">بخش دوم: نه اتهام تاریخی علیه مختار</h2><span class="pages">ص ۵–۷</span></div><p class="lede">فهرست کامل شبهه‌ها از زبان حیدر سلمان المجابی</p><p>حیدر سلمان المجابی در بخش دوم، نخست می‌گوید آنچه به سود مختار است به سود اوست و آنچه به ضد اوست بر ضد اوست و ان‌شاءالله شفاعت علی (ع) شامل او خواهد شد؛ اما تاریخی که شیخ با استناد به آن مدعی است بنی‌امیه و بنی‌عباس برای تخریب و بدنام‌سازی مختار تلاش کرده‌اند، از همان تاریخ نقل می‌شود که مختار خون‌خواه حسین (ع) بوده و برخی از قاتلان او را به قتل رسانده است و تأکید می‌کند زیر کلمهٔ «برخی» خط بکشید؛ پس چرا یک بام و دو هوا؟ او می‌گوید منکر نیست که در برخی صفحات تاریخ، دوستان آل محمد به دست دشمنانشان بدنام شده‌اند، ولی می‌خواهد توجه شیخ را به آنچه دربارهٔ مختار می‌گوید جلب کند <span class="pg">ص ۵</span>.</p><p>چهار اتهام نخست او چنین است: اول، مختار برای تحویل امام حسن (ع) به معاویه تلاش نمود و این مطلب را به عموی خود مسعود ثقفی، استاندار مدائن، اشاره کرد و این از مسلمات تاریخ است و حتی سید خویی هم تلاش کرده تا مستنداتی برای این مطلب فراهم کند. دوم، مختار با عبدالله بن زبیر بیعت کرد و زیر بیرق او جنگید. سوم، هنگامی که مسلم بن عقیل در خانهٔ مختار بود، مختار او را بیرون انداخت و مدعی شد به دنبال جمع نمودن یار برای اوست، اما او را یاری نکرد. چهارم، مختار هنگامی که از حرکت حسین (ع) به سمت عراق آگاه شد، خودش را تسلیم حکومت ابن زیاد نمود <span class="pg">ص ۶</span>.</p><p>پنج اتهام دیگر: پنجم، مختار پس از شهادت امام حسین (ع) به واسطهٔ نسبتی که با عبدالله بن عمر داشت و با دستور یزید بن معاویه از زندان آزاد شد. ششم، سلیمان بن صرد خزاعی و نهضت توابین را یاری نکرد و موجب شد شیعیان کوفه میان او و سلیمان تقسیم شوند. هفتم، ابتدا حاکمیت عبدالله بن زبیر در عراق را پذیرفت و سپس بیعتش با او را شکست. هشتم، از مردم کوفه برای خود بیعت گرفت، آن هم در حالی که امام واجب‌الاطاعه، امام سجاد (ع)، حضور داشت. نهم، بسیاری از قاتلان امام حسین (ع) مانند شبث بن ربعی را نکشت و فقط کسانی را کشت که با حکومت او در کوفه مقابله نمودند <span class="pg">ص ۶–۷</span>.</p><p>او این‌ها را برخی از مواردی می‌داند که خودش دربارهٔ آن‌ها تحقیق کرده و نتیجه می‌گیرد بر ما واجب است همهٔ شخصیت فرد را با همهٔ نکاتی که به سود یا ضرر اوست بیان کنیم؛ اما مبرا و پاک کردن او تنها کار خداوند است و او برای هیچ‌کس بهشت را ضمانت نمی‌کند و شیخ هم نمی‌تواند برای کسی جهنم را تضمین کند. دربارهٔ تصریحات ائمه دربارهٔ مختار نیز می‌گوید نسبت به آن اشکالاتی وجود دارد <span class="pg">ص ۷</span>.</p></section><section id="t4"><div class="sec-head"><span class="sec-num">بخش ۴</span><h2 class="sec-title">پاسخ چهارگانهٔ شیخ: عصمت نه، عاقبت بخیری آری</h2><span class="pages">ص ۷–۸</span></div><p class="lede">معیار داوری، تطهیر و رحمت ائمه است</p><p>پاسخ شیخ به این فهرست، چهار نکته دارد و نکتهٔ اول مرز بحث را مشخص می‌کند: اعتقاد به درستی و عاقبت بخیری مختار به معنای اعتقاد به عصمت او نیست. دوم، دربارهٔ چیزهایی که مختار پیش از وفاتش انجام داده، هر آنچه گفته شده یا نقل می‌شود محکوم به تطهیر نمودن ائمه و رحمت فرستادن آنان برای مختار است؛ زیرا عاقبت و انتهای کارها مالک است و اساس هر انسانی آخرین آجری است که می‌گذارد <span class="pg">ص ۷</span>:</p><blockquote>«اعتقاد به درستی و عاقبت بخیری مختار به معنای اعتقاد به عصمت او نیست»<span class="src">ص ۷</span></blockquote><blockquote>«زیرا عاقبت و انت‌های کار‌ها مالک است»<span class="src">ص ۷</span></blockquote><p>سوم، روایاتی که از مختار تمجید کرده به دو دلیل بر روایات مذمت‌کننده مقدم است. دلیل اول اینکه روایات مذمت‌کننده را می‌توان مشمول تقیه دانست؛ هر روایتی که موافق عقیدهٔ اهل سنت باشد از روی تقیه و مانند آن گفته شده، مخصوصاً وقتی تعارض رخ دهد. دلیل دوم اینکه در روایات ضد مختار، احتمال دسیسه و جعل وجود دارد و بلکه این احتمال رجحان دارد، خصوصاً پس از حملهٔ شدیدی که مختار به خاطر قصاص دشمنان اهل‌بیت با آن روبه‌رو شد. بدین ترتیب روایات مذمت‌کننده به وجوه متعددی متهم است و نمی‌توان در برابر روایات مدح‌کننده و مؤیدات و شواهدشان بر آن‌ها تکیه کرد، چه رسد به اینکه واقعیت به نفع روایات مدح گواهی دهد <span class="pg">ص ۸</span>.</p><p>از همین جا نتیجهٔ روش‌شناختی شیخ بیرون می‌آید: نمی‌توانیم نیت مختار را متهم کنیم، زیرا مکلف هستیم بر اساس ظاهر قضاوت کنیم، نه باطن، و ظاهر مختار نیز به‌وسیلهٔ نصوص شرعی معتبر تأیید می‌شود. چهارم، کلام سید احمدالحسن (ع) موافق روایات اجدادش که مدح‌کنندهٔ مختار هستند می‌باشد و این فصل‌الخطاب است. شیخ پاسخ خود را با خواستن توفیق از خداوند برای طرف مقابل به پایان می‌برد <span class="pg">ص ۸</span>:</p><blockquote>«ما مکلف هستیم که بر اساس ظاهر قضاوت کنیم، نه باطن»<span class="src">ص ۸</span></blockquote></section><section id="t5"><div class="sec-head"><span class="sec-num">بخش ۵</span><h2 class="sec-title">بخش سوم: پاسخ متقابل حیدر</h2><span class="pages">ص ۹–۱۰</span></div><p class="lede">مدح از باب پاسخ خوبی با خوبی، یا میزان شرعی؟</p><p>حیدر در بخش سوم چهار پاسخ می‌دهد. اول، درستی و عاقبت بخیری مختار جای بحث دارد و به مورد هشتم، یعنی بیعت گرفتن برای خود با وجود امام سجاد (ع)، ارجاع می‌دهد. دوم، از بیانات ائمه تطهیر نمودن مختار فهمیده نمی‌شود؛ همهٔ روایاتی که در مدح مختار صادر شده از این باب است که اهل‌بیت از حیث اخلاقی خوبی را با خوبی پاسخ می‌دهند، اما روایات مذمت مختار طبق میزان شرعی است. سوم، تابع کردن نصوص به «قوانین وضع‌شده برای بحث» و معیار پذیرش و رد هر نص قرار دادن آن، تحکم و زورگویی است و مباحثه‌کنندگان را به جدل می‌کشاند و چون موضوع مقدس نیست، هر مباحثه‌کننده‌ای می‌تواند قانونی برای خود درست کند و این مسئله بابی برای نظرات دلبخواهی و عدم رعایت دقت و انصاف می‌گشاید <span class="pg">ص ۹</span>.</p><p>چهارم، کلام احمدالحسن (ع) همان کلام اجدادش و از باب «پاسخ دادن خوبی با خوبی» است؛ احمدالحسن خودش را به‌عنوان یک محقق اندیشمند قرار داده و آنچه را موجب خروج از حق و ورود به باطل نمی‌شود معتبر می‌داند و حیدر معتقد است اعتقاد یقینی به حال مختار و اینکه طالب دنیا بوده، موجب خروج از حق و ورود به باطل نمی‌شود. او سپس بنی‌عباس را مثال می‌زند که در اول زمان شعار دنیاطلبی‌شان «یا لثارات الحسین» بود و به فردی از آل محمد فراخواندند و بنگر که عاقبت‌شان چه شد؛ و می‌پرسد دربارهٔ مردی که ابوبکر و عمر را افرادی صالح می‌دانست چگونه فکر می‌کنی؟ به جان خودم سوگند همین نکته برای زیر سؤال بردن دین مختار کافی است <span class="pg">ص ۹–۱۰</span>.</p></section><section id="t6"><div class="sec-head"><span class="sec-num">بخش ۶</span><h2 class="sec-title">رد شیخ: قانون اهل‌بیت در تعامل با روایات</h2><span class="pages">ص ۱۰–۱۱</span></div><p class="lede">زرارهٔ بن اعین هم از مذمت در امان نبود</p><p>شیخ پاسخ می‌دهد که قانونی برای بحث ذکر نکرده، بلکه کلامش به قانون اهل‌بیت در تعامل با روایات تکیه دارد؛ حتی زرارهٔ بن اعین نیز از روایات مذمت‌کننده در امان نبوده و این روایات از روی تقیه از اهل‌بیت (ع) صادر شده و ما نسبت به آن‌ها متعبد نیستیم، خصوصاً در هنگام تعارض با روایات دیگر. اگر طرف مقابل تمایل دارد اهل‌بیت (ع) را ارشاد و هدایت کند و به تأویل و توجیه و استنتاج خودش تکیه کند، به خودش مربوط است؛ چقدر تأویل‌ها و استنتاج‌ها در طول مسیر زیادند <span class="pg">ص ۱۰</span>.</p><p>دوم، هر آنچه قبلاً و اکنون دربارهٔ مواضع مختار گفته شده با چهار نکتهٔ پاسخ قبلی رد می‌شود؛ وقتی روایات صادرشده از اهل‌بیت یارای مقابله با روایات مدح‌کننده را ندارد، روایات دیگران و نصوص تاریخی دیگر چه وضعی خواهند داشت؟ شیخ می‌گوید حتی اگر هزاران نص تاریخی در مذمت مختار برسد، اگر با یک روایت از روایات اهل‌بیت متعارض بود، همهٔ آن نصوص تاریخی را به دیوار خواهد کوبید؛ معمولاً تاریخ را طواغیت و فقهای بد و پیروانشان نوشته‌اند. حتی اگر چیزی از روایات مذمت‌کننده ثابت شود، سخن در اثبات عصمت مختار نیست، بلکه در اثبات عاقبت بخیری او بر حسب ظاهر و بر اساس مدح نمودن و رحمت فرستادن ائمه بر مختار است و رحمت فرستادن معصوم مثل رحمت فرستادن دیگران نیست و مالک، انتها و عاقبت کارهاست <span class="pg">ص ۱۰–۱۱</span>:</p><blockquote>«حتی اگر هزاران نص تاریخی در مذمت مختار رسید»<span class="src">ص ۱۱</span></blockquote><p>سوم، این سخن که مدح اهل‌بیت برای مختار ناشی از «خوبی را با خوبی پاسخ دادن» است، طعنه و خدشهٔ بزرگی در حق اهل‌بیت است و دلیلی هم ندارد؛ آیا ائمه (ع) دروغ می‌گویند یا به ما می‌خندند یا در دین خداوند با ملاطفت و خوش‌رفتاری عمل می‌کنند؟ این رفتارها از آنان به دور است؛ این اعتقاد طرف مقابل است و اعتقاد اهل‌بیت (ع) و احمدالحسن (ع) نیست. چهارم، اینکه احمدالحسن خودش را مانند یک محقق اندیشمند قرار داده، فقط عقیدهٔ طرف مقابل است؛ عقیدهٔ ما این است که احمدالحسن (ع) امامی معصوم و واجب‌الاطاعه است که در دین خداوند سبحان از روی هوا و دلخواه سخن نمی‌گوید <span class="pg">ص ۱۱</span>. ادامهٔ همین نکته در آغاز بخش بعد می‌آید <span class="pg">ص ۱۲</span>.</p></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ol><li>کتاب مباحثهٔ شیخ ناظم العقیلی دربارهٔ شخصیت و عاقبت مختار است <span class="pg">ص ۱</span></li><li>مختار و سربازانش مصداق «العباد المرسلین» در تفسیر اسراء معرفی شده‌اند <span class="pg">ص ۳</span></li><li>پنج شبههٔ مقدمه در مباحثه به نه اتهام تاریخی گسترش می‌یابد <span class="pg">ص ۳ و ۶–۷</span></li><li>شیخ مختار را شهید و دوستدار اهل‌بیت و خون‌خواه حسین (ع) می‌داند <span class="pg">ص ۴</span></li><li>عاقبت بخیری مختار به معنای عصمت او نیست <span class="pg">ص ۷</span></li><li>عاقبت و انتهای کارها مالک است و اساس انسان آخرین آجر اوست <span class="pg">ص ۷</span></li><li>روایات مذمت یا تقیه‌ای است یا احتمال جعل در آن‌ها رجحان دارد <span class="pg">ص ۸</span></li><li>داوری بر اساس ظاهر است، نه باطن، و سخن احمدالحسن (ع) فصل‌الخطاب است <span class="pg">ص ۸</span></li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p><div class="quiz" id="quizBox"><div class="q" data-right="0"><p class="qt">۱. مقدمه کتاب، مختار و سربازانش را در تفسیر آیات ابتدایی اسراء چه معرفی می‌کند؟</p><div class="opts"><button type="button" class="opt">مصداق «العباد المرسلین»، بندگان فرستاده‌شدهٔ خداوند</button><button type="button" class="opt">توابین کوفه</button><button type="button" class="opt">یاران عبدالله بن زبیر</button></div><p class="fb"></p></div><div class="q" data-right="2"><p class="qt">۲. کدام مورد در فهرست نه اتهام حیدر نیست؟</p><div class="opts"><button type="button" class="opt">بیعت با عبدالله بن زبیر</button><button type="button" class="opt">یاری نکردن توابین</button><button type="button" class="opt">ساختن حسینیه در نجف</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">۳. نکتهٔ اول پاسخ چهارگانهٔ شیخ چیست؟</p><div class="opts"><button type="button" class="opt">مختار معصوم است</button><button type="button" class="opt">عاقبت بخیری مختار به معنای عصمت او نیست</button><button type="button" class="opt">همهٔ روایات مذمت جعلی است</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">۴. دو دلیل مقدم بودن روایات مدح بر روایات مذمت چیست؟</p><div class="opts"><button type="button" class="opt">کثرت راویان و قدمت نسخه‌ها</button><button type="button" class="opt">تقیه بودن مذمت‌ها و احتمال دسیسه و جعل در آن‌ها</button><button type="button" class="opt">موافقت با تاریخ بنی‌امیه</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">۵. از نظر شیخ، داوری دربارهٔ مختار بر چه اساسی است؟</p><div class="opts"><button type="button" class="opt">نیت پنهان او</button><button type="button" class="opt">ظاهر او که نصوص شرعی معتبر تأییدش می‌کند</button><button type="button" class="opt">نظر اکثریت مورخان</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۳</span><b>العباد المرسلین</b><p>بندگان فرستاده‌شدهٔ خداوند؛ در مقدمه، مختار و سربازانش مصداق آن معرفی شده‌اند</p></div><div class="term"><span class="p">ص ۴</span><b>خون‌خواهی از حسین (ع)</b><p>افتخاری که شیخ برای مختار کافی می‌داند و موجب شادی دل ائمه و علویون شد</p></div><div class="term"><span class="p">ص ۶</span><b>توابین</b><p>نهضت سلیمان بن صرد خزاعی که در اتهام ششم، مختار به یاری نکردنش متهم است</p></div><div class="term"><span class="p">ص ۷</span><b>عاقبت بخیری</b><p>محور بحث شیخ؛ به معنای عصمت مختار نیست</p></div><div class="term"><span class="p">ص ۸</span><b>تقیه</b><p>دلیل اول کنار گذاشتن روایات مذمت‌کنندهٔ مختار در هنگام تعارض</p></div><div class="term"><span class="p">ص ۸</span><b>فصل‌الخطاب</b><p>جایگاه کلام سید احمدالحسن (ع) در این مباحثه از نظر شیخ</p></div><div class="term"><span class="p">ص ۹</span><b>پاسخ خوبی با خوبی</b><p>توجیه حیدر برای روایات مدح مختار که شیخ آن را خدشه در حق اهل‌بیت می‌داند</p></div><div class="term"><span class="p">ص ۱۰</span><b>زرارهٔ بن اعین</b><p>کسی که او هم از روایات مذمت‌کننده در امان نبود و مذمتش از روی تقیه دانسته شد</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «مختار ثقفی» دکتر شیخ ناظم العقیلی، ۲۱ صفحهٔ چاپی؛ صفحات این درس: ۱ تا ۱۱.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script><script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>

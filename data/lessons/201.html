@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>پیک صفحه (جلد ۱) — بخش 1: آغاز صفحه در دسامبر ۲۰۱۲؛ از بشری مثل شما تا توقفگاه‌های سومر و اکد</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">پیک صفحه (جلد ۱) · سید احمدالحسن</span><h1>پیک صفحه (جلد ۱) — بخش 1: آغاز صفحه در دسامبر ۲۰۱۲؛ از بشری مثل شما تا توقفگاه‌های سومر و اکد</h1><p class="bookline">تدریس کتاب <b>«پیک صفحه»</b>، مجموعهٔ پیام‌های منتشرشده در صفحهٔ رسمی فیس‌بوک سید احمدالحسن (ع) در سال‌های ۲۰۱۲ تا ۲۰۱۷، <b>جلد ۱</b>، گردآوری و تنظیم انصار امام مهدی (ع)، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، کد کتاب ۱۳۵/۱، انتشار کتاب اصلی ۱۴۳۹ق-۲۰۱۸م، تاریخ انتشار ۱۳۹۹، نوبت انتشار اول</p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>پیام‌های نخست صفحه از ۱۲ دسامبر ۲۰۱۲ هم‌زمان سه محور را می‌گشاید: احمدالحسن بشری است که خدا او را برای شناساندن حق فرستاد، عقیدهٔ وجوب تقلید دلیل ندارد، و میراث سومر و اکد و گیلگمش از دین الهی و حاکمیت خدا سرچشمه گرفته است.</b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>1. آغاز صفحه و پیام‌های ۱۲ تا ۲۰ دسامبر ۲۰۱۲ (ص ۲۱–۴۳).</p><p>2. مباهله و اعلام موضوعات علمی خلقت و اثبات خدا (ص ۳۲–۴۱).</p><p>3. ده توقفگاه سومر و اکد تا حاکمیت خدا (ص ۴۴–۹۷).</p></div><div class="meta"><span class="chip">صفحات درس: <b>ص ۱ تا ۹۷</b></span><span class="chip">تعداد بخش‌ها: <b>10</b></span><span class="chip">کتاب: <b>پیک صفحه، جلد ۱</b></span><span class="chip">نویسنده: <b>سید احمدالحسن (ع)</b></span></div></header><nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">1) شناسنامه و آغاز</a><a href="#t2">2) بشری مثل شما</a><a href="#t3">3) تقلید</a><a href="#t4">4) صفین و شام</a><a href="#t5">5) مباهله</a><a href="#t6">6) موضوعات علمی</a><a href="#t7">7) سومر و اکد ۱</a><a href="#t8">8) دموزی و حسین</a><a href="#t9">9) گیلگمش</a><a href="#t10">10) حاکمیت خدا</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش 1</span><h2 class="sec-title">شناسنامهٔ جلد اول و آغاز صفحه</h2><span class="pages">ص ۱–۲۳</span></div><p class="lede">پیام‌های ۱۲ دسامبر ۲۰۱۲</p><p>«پیک صفحه» جلد اول مجموعهٔ منتشرشده در صفحهٔ رسمی فیس‌بوک سید احمدالحسن (ع) در سال‌های ۲۰۱۲ تا ۲۰۱۷ است؛ گردآوری و تنظیم انصار امام مهدی (ع)، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، انتشار کتاب اصلی ۱۴۳۹ق-۲۰۱۸م، تاریخ انتشار ۱۳۹۹، نوبت انتشار اول و کد کتاب ۱۳۵/۱ <span class="pg">ص ۱–۲</span>. فهرست کتاب از «این کتاب» و پیام‌های دسامبر ۲۰۱۲ آغاز می‌شود و تا پیام‌های نوامبر و دسامبر ۲۰۱۷ پیش می‌رود <span class="pg">ص ۵–۲۰</span>.</p><p>پیام «این کتاب» می‌گوید مجموعه از زمان افتتاح صفحه در ۱۲/۱۲/۲۰۱۲ تا پایان سال ۲۰۱۷ منتشر شده و عنوان‌های متنوع دینی، علمی، اجتماعی، سیاسی و اخلاقی دارد <span class="pg">ص ۲۱</span>:</p><blockquote>«مجموعه‌ای است از آن‌چه سید احمدالحسن (ع) در صفحهٔ شخصی خود در فیس‌بوک از زمان افتتاح این صفحه در تاریخ ۱۲/۱۲/۲۰۱۲ تا پایان سال ۲۰۱۷ منتشر فرموده است»<span class="src">ص ۲۱</span></blockquote><p>نخستین پیام، «وفات ابراهیم مغربی» در ۱۲ دسامبر ۲۰۱۲، تسلیت وفات عالم فاضل شیخ ابراهیم مغربی است؛ او را جویای حق می‌خواند که مذاهب سنی و ادیان را بررسی کرد، سپس شیعه‌بودن محمد و آل محمد (ع) را شناخت و به دوازده امام ایمان آورد <span class="pg">ص ۲۳</span>.</p></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش 2</span><h2 class="sec-title">احمدالحسن بشری است مثل شما</h2><span class="pages">ص ۲۴–۲۶</span></div><p class="lede">۱۲ و ۱۴ دسامبر ۲۰۱۲</p><p>پیام ۱۲ دسامبر ۲۰۱۲ فقط آیات لقمان است: عمل هم‌وزن دانهٔ خردل نزد خدا حاضر است، نماز و امر به معروف و نهی از منکر و صبر و فروتنی و میانه‌روی در راه‌رفتن و آهسته‌کردن صدا <span class="pg">ص ۲۴</span>. سپس پیام یگانهٔ ۱۴ دسامبر ۲۰۱۲ (ص ۲۴–۲۶) با آیهٔ کهف ۱۱۰ «بگو من بشری هم‌چون شما هستم که به من وحی می‌شود» می‌گوید احمدالحسن بشری هم‌چون شماست که خدا خواست حقیقت را بشناسد و او را فرستاد تا حق را به مردم بشناساند <span class="pg">ص ۲۴–۲۵</span>:</p><blockquote>«احمدالحسن، بشری هم‌چون شماست که خدا خواست حقیقت را بشناسد؛ سپس او را فرستاد تا حق را به مردم بشناس‌اند»<span class="src">ص ۲۵</span></blockquote><p>در همان پیام ۱۴ دسامبر آرزو می‌کند همهٔ مردان و زنان مؤمن بهتر از او باشند، این «درب» برای رسیدن به علیون و هم‌چون انبیا و فرستادگان شدن برای همه باز است، پس مدح و ستایش اضافه را رها کنند؛ آمده است تا شالودهٔ باطل و شیطان را نابود کند و همهٔ کارهای طاغوت‌ها و متکبران از نظر او مردود است <span class="pg">ص ۲۵</span>. در پایان همان پیام می‌گوید افتخار می‌کند آن‌چه را می‌نویسند مطالعه کند و تلاش می‌کند نوشته‌هایشان را بخواند، ولی در پاسخ‌دادن به‌دلیل کمبود وقت عذرخواه است و به واکنش از راه سرفصل‌هایی که طرح خواهد نمود بسنده می‌کند <span class="pg">ص ۲۶</span>.</p></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش 3</span><h2 class="sec-title">درخواست از مراجع برای دفاع از عقیدهٔ واجب‌بودن تقلید</h2><span class="pages">ص ۲۶–۲۸</span></div><p class="lede">۱۴ دسامبر ۲۰۱۲</p><p>در پیام ۱۴ دسامبر ۲۰۱۲ می‌گوید حجت خود را با دلیل شرعی و عقلی ثابت کرده و دلایل در کتاب‌ها منتشر شده و آخرین آن‌ها «وصیت مقدس» است؛ مخالفان ردیه‌ای جز دروغ و اشکال به سند وصیت ندارند <span class="pg">ص ۲۶</span>. آن‌ها از ارائهٔ دلیل شرعی یا عقلی بر وجوب تقلید عاجزند؛ زیرا هیچ آیهٔ محکم‌الدلاله و روایت قطعی‌الصدور و قطعی‌الدلاله و دلیل عقلی تامی برای این عقیده ندارند <span class="pg">ص ۲۷</span>:</p><blockquote>«از ارائهٔ دلیل شرعی یا عقلی بر عقیده‌شان مبنی بر وجوب تقلید که دین مرجعگرای خود را بر پایهٔ آن بنا می‌کنند عاجزند»<span class="src">ص ۲۷</span></blockquote><p>قاعدهٔ وجوب مراجعه به عالم بر ایشان منطبق نیست، چون در بهترین حالت عرضه‌کنندهٔ ظن و گمان‌اند نه عالمِ دارای یقین؛ و گاه فقط اوهام و خیالات خود را ارائه می‌کنند، مثل احکام نماز در مناطق نزدیک به قطب. برخی که خود را مرجع می‌نامند حتی قادر به درک آنچه به آن‌ها گفته می‌شود نیستند <span class="pg">ص ۲۷–۲۸</span>. در همین روزها حدیث «ای فرزند آدم! وقتی خشمگین می‌شوی مرا یاد کن» نیز آمده است: به یاری و انتقام خدا برای خود راضی باش، که یاری خدا بهتر از یاری خودت برای خودت است <span class="pg">ص ۲۸</span>.</p></section><section id="t4"><div class="sec-head"><span class="sec-num">بخش 4</span><h2 class="sec-title">صفین، اسیران شام و فراخوان گرد پرچم حق</h2><span class="pages">ص ۲۸–۳۲</span></div><p class="lede">۱۵ دسامبر ۲۰۱۲</p><p>پیام «یادآوری معرکهٔ صفین و ورود اسیران به شام» (۱۵ دسامبر ۲۰۱۲) دو واقعهٔ اول صفر را یادآوری می‌کند: اول صفر سال ۳۷ ه.ق کارزار صفین میان سپاه مسلمانان به رهبری امام علی‌بن ابی‌طالب (ع) و سپاه معاویه، و اول صفر سال ۶۱ ه.ق ورود قافلهٔ اسیران خاندان پیامبر اسلام محمد (ص) به شام و کاخ یزید <span class="pg">ص ۲۸</span>. همان گناهکارانی که ذریهٔ پیامبر را اسیر کردند امروز در سوریه ویرانی و کشتار و آزار سنی و شیعه به بار آورده‌اند، مسجدها و حسینیه‌ها را ویران می‌کنند و جوانان را سر می‌برند و در عین حال ادعای مسلمانی می‌کنند؛ مثل پیشینیان خود، قاتلان حسین (ع) <span class="pg">ص ۲۹</span>.</p><p>پیام «یادآوری ورود دختر اسیرشدهٔ علی (ع) زینب به شام» و «فراخوان مسلمانان به جمع‌شدن گرد پرچم حق مهدوی» (۱۵ دسامبر ۲۰۱۲) دعوت را متوجه مسلمانان هر مکان، به‌خصوص عراق، می‌کند تا گرد پرچم حق جمع شوند؛ و در نقد وهابیت، اوصاف هبل و گفته‌های بن‌باز و ابن‌عثیمین و ابن‌جبرین را شاهد می‌آورد که این همان عبادت هبل با اسم اسلام است <span class="pg">ص ۳۰–۳۲</span>. آمریکا و غرب پشتیبان اینان‌اند، همان‌طور که پیش‌تر در افغانستان از القاعده و بن‌لادن حمایت می‌کردند <span class="pg">ص ۲۹</span>.</p></section><section id="t5"><div class="sec-head"><span class="sec-num">بخش 5</span><h2 class="sec-title">مباهلهٔ مدعی کذاب ناصر محمد</h2><span class="pages">ص ۳۲–۳۶</span></div><p class="lede">۱۷ دسامبر ۲۰۱۲</p><p>پیام «مباهلهٔ مدعی کذاب ناصر محمد» (۱۷ دسامبر ۲۰۱۲) شرط خود ناصر محمد را نقل می‌کند: «پس از این‌که مباهله کردیم در عرض یک ثانیه بعد از مباهله اگر خداوند تو را به‌صورت خوک مسخ نکند، من مهدی منتظر حقیقی نیستم» <span class="pg">ص ۳۲–۳۳</span>؛ و این‌که خدا در شأن محمد حسن عسکری و احمدالحسن عراقی، همان که خودش را یمانی می‌نامد، دلیل آشکاری نازل نفرموده است <span class="pg">ص ۳۳</span>. متن مباهلهٔ نویسنده با «بارخدایا! ای پروردگار آسمان‌های هفتگانه و زمین‌های هفتگانه» آغاز می‌شود و شرط «اگر حقی را انکار و باطلی را ادعا کرده است» در همین متن مباهله آمده است <span class="pg">ص ۳۴</span>، نه در شرط ناصر محمد.</p><p>پس از مباهله، نویسنده می‌گوید در نعمت و روزی خدا بهره‌مند است و برای ناصر محمد و فریب‌خوردگانش معلوم شد که او حق است و ناصر محمد طبق شرط خودش کذابی خودخواه است؛ هر کس پس از این دلیل قطعی از او پیروی کند حجتی نزد خدا نخواهد داشت. او دروغ وهابیت و ابن‌تیمیه را نیز تکرار می‌کند <span class="pg">ص ۳۵–۳۶</span>:</p><blockquote>«پس از مباهله با این کذاب، در نعمت و روزی خداوند بهرهمند هستم»<span class="src">ص ۳۵</span></blockquote></section><section id="t6"><div class="sec-head"><span class="sec-num">بخش 6</span><h2 class="sec-title">موضوعات علمی خلقت و اثبات وجود خدا؛ ملا ابوحیه</h2><span class="pages">ص ۳۶–۴۳</span></div><p class="lede">۱۷ و ۲۰ دسامبر ۲۰۱۲</p><p>پیام ۱۷ دسامبر ۲۰۱۲ اعلام می‌کند به‌زودی موضوعات علمی مرتبط با آفرینش و اثبات وجود یا عدم وجود خدا را مطرح خواهد کرد؛ مباحثی بسیار مهم که در عرصهٔ علمی پیروزی علمی الحاد (بی‌خدایی) را با برتری بسیار زیاد بر مدعیان نمایندگی ادیان می‌بیند <span class="pg">ص ۳۷</span>:</p><blockquote>«به‌زودی تلاش خواهم کرد موضوعات علمی مرتبط با آفرینش و اثبات وجود یا عدم وجود خدا را مطرح کنم»<span class="src">ص ۳۷</span></blockquote><p>پرسش‌های مورد بحث: نظر علمای شیعه و سنی و وهابی و مسیحی دربارهٔ دو نظریهٔ پیدایش و دگرگونی گونه‌ها، نظریهٔ پوسته‌ها یا نظریهٔ ام، بیش از چهار بعد و یازده بعد شناسایی‌شده، و سخنان هاوکینگ؛ و اگر طوفان همهٔ زمین را درنوردیده، توجیه حیوانات جزیره‌های جداافتاده مانند کیسه‌داران استرالیا چیست؟ ردیه‌های آنان کسی را که جدی زیست‌شناسی تکاملی و ژنتیک و فیزیک می‌داند قانع نمی‌کند <span class="pg">ص ۳۷–۴۰</span>. این مطالب را شاید بتوان مناظرهٔ علمی با داوکینز و هاوکینگ دانست <span class="pg">ص ۴۱</span>. سپس «ماجرای ملا ابوحیه» (۱۷ دسامبر ۲۰۱۲) داستان فریب مردم و ترس از خواندن و نوشتن آموختن آنان است <span class="pg">ص ۴۱–۴۲</span>. دعای «يَا شَدِيدَ الْقُوَى وَيَا شَدِيدَ الْمِحَالِ» پیام جداگانهٔ ۱۷ دسامبر ۲۰۱۲ است <span class="pg">ص ۴۲–۴۳</span> و تسلیت شهادت امام حسن‌بن علی (ع) پیام جداگانهٔ ۲۰ دسامبر ۲۰۱۲ است <span class="pg">ص ۴۳</span>.</p></section><section id="t7"><div class="sec-head"><span class="sec-num">بخش 7</span><h2 class="sec-title">توقفگاه‌های سومر و اکد: حماسه‌ها و دین الهی</h2><span class="pages">ص ۴۴–۵۴</span></div><p class="lede">۲۰ دسامبر ۲۰۱۲</p><p>«توقفگاه‌هایی برگزیده از چشم‌اندازهای سومر و اکد» (۲۰ دسامبر ۲۰۱۲) سومر و اکد را برگزید چون از نظر باستانی و تاریخی و دینی ثابت شده نوح و ابراهیم (ع) از ایشان‌اند و اصل و ریشه‌اند <span class="pg">ص ۴۴</span>:</p><blockquote>«سومر و اکد را برگزیدم؛ چراکه از نظر باستانی، تاریخی و دینی ثابت‌شده است که نوح و ابراهیم (ع) از ایشان هستند»<span class="src">ص ۴۴</span></blockquote><p>توقفگاه اول «حماسه‌های سومر و اکد و دین الهی» نظریهٔ الوهیت مؤنث مادر و پیکره‌های ایشتار را فاقد دلایل علمی استوار می‌داند و می‌گوید سلفی‌ها و وهابی‌ها بت‌پرست و وارثان بت‌پرستان‌اند <span class="pg">ص ۴۴–۴۹</span>. میراث نوح و آدم (ع) و آرمان‌های مقدس در داستان‌هایی گرچه تحریف‌شده نسل‌به‌نسل به آیندگان رسید. توقفگاه دوم «دین سومر و اکد و ادیان سه‌گانه» دو حکم را پیش می‌نهد: حکم اول این‌که خاستگاه دین تألیفات انسان سومری است و تورات و انجیل و قرآن فقط بازماندهٔ دین سومری است، رد می‌شود؛ حکم دوم موضع خود نویسنده است: دین سومری همان دین آدم و نوح (ع) است که به‌صورت تحریف‌شده انتقال یافته است ــ «این همان چیزی است که من می‌خواهم بیان کنم» <span class="pg">ص ۵۰–۵۲</span>. توقفگاه سوم می‌پرسد آیا داستان ایوب را سومریان پیش از وقوعش روایت می‌کنند و می‌گوید الواح گلی سومری از پیامبران و فرستادگانی خبر می‌دهد که بعدها خواهند آمد، مانند قصهٔ ایوب (ع) پیش از آمدنش و پیش از درج ماجرایش در تورات و قرآن؛ یعنی پیشگویی غیبی <span class="pg">ص ۵۳–۵۴</span>.</p></section><section id="t8"><div class="sec-head"><span class="sec-num">بخش 8</span><h2 class="sec-title">سرزمین سومر و اکد بر دموزی گریست و اکنون بر حسین (ع) می‌گرید</h2><span class="pages">ص ۵۵–۶۹</span></div><p class="lede">توقفگاه چهارم</p><p>توقفگاه چهارم مرثیه‌های سومری بر دموزی (تموز) را می‌آورد: دشت‌ها باید غم و اشک‌ریختن را فرا بگیرند و با مادر دموزی نوحه سر دهند؛ همراهان دموزی موجوداتی بودند که نه نان می‌شناختند و نه آب <span class="pg">ص ۵۵–۶۳</span>. گریه و زاری بین‌النهرین بر دموزی تا زمان حزقیال نبی ادامه یافت. سومریان به بشریت نوشتن را آموختند، قوانین و مبانی علوم را بنیان نهادند و نخستین کسانی بودند که چرخ را ساختند و ریاضیات و جبر و هندسه را پایه‌گذاری کردند <span class="pg">ص ۶۵</span>.</p><p>پیوند این گریه با حسین (ع) با روایت‌هایی از لغزیدن اسب و جاری‌شدن خون پا در همان مکان قتل حسین و سخن ابراهیم (ع) با اسبش نشان داده می‌شود؛ آنچه ارائه شد خوانندهٔ آگاه را مطمئن می‌سازد که حماسه‌های سومر و اکد از دین الهی سرچشمه گرفته و داستان گیلگمش که روزی خواهد آمد تا عدالت را تحقق بخشد از همین میراث است <span class="pg">ص ۶۷–۶۹</span>:</p><blockquote>«واقعیت آن است که سومریان کسانی هستند که به بشریت نوشتن را آموختند؛ قوانین و مبانی علوم را بنیان نهادند»<span class="src">ص ۶۵</span></blockquote></section><section id="t9"><div class="sec-head"><span class="sec-num">بخش 9</span><h2 class="sec-title">گیلگمش پسر نانسونا؛ شخصیتی دینی و جهانی</h2><span class="pages">ص ۷۰–۸۴</span></div><p class="lede">توقفگاه‌های پنجم تا هفتم</p><p>توقفگاه پنجم «گیلگمش پسر نانسونا، مادر گریان بر دموزی» آیهٔ مثل سگ را می‌آورد و می‌گوید معقول نیست مراد از قطعه‌های حماسه دست‌درازی گیلگمش به ناموس مردم یا ستم‌ورزی او باشد؛ بخش بعدی حماسه گیلگمش را با صفاتی والا معرفی می‌کند و بزرگ‌ترین تخریب حماسه پایین‌آوردن سطح شخصیت‌های آن است <span class="pg">ص ۷۰–۷۵</span>. گیلگمش صرفاً عادل یا پادشاه نیست، شخصیتی جهانی و الگویی است که قهرمانان ملت‌ها از او برگرفته‌اند <span class="pg">ص ۷۷</span>.</p><p>توقفگاه ششم «گیلگمش شخصیتی دینی» (۲۱ دسامبر ۲۰۱۲) حماسه را آکنده از نمادها و رازها می‌داند؛ انلیل او را برتر از مردم قرار داد و پادشاهی بر مردمان را برایش مقدر ساخت <span class="pg">ص ۷۹</span>. پایان توقفگاه ششم کلمهٔ «اله» را به پیامبران و صالحان، دنیا یا منیت تبدیل می‌کند و گیلگمش که دو سومش خداگونه است خواست از یک‌سوم تاریکی‌اش خلاص شود و به‌سوی جدش نوح (ع) برود <span class="pg">ص ۸۰–۸۱</span>. سپس توقفگاه هفتم «گیلگمش و یوسف (ع)» (۲۱ دسامبر ۲۰۱۲) از پیروزی بر هومبابا و جنگ دوم با دنیا (ایشتار) و خواستن گاو آسمانی از انو برای نابودی گیلگمش می‌گوید <span class="pg">ص ۸۱–۸۴</span>:</p><blockquote>«حماسهٔ گیلگمش آکنده از نماد‌ها و راز‌ها است»<span class="src">ص ۷۹</span></blockquote></section><section id="t10"><div class="sec-head"><span class="sec-num">بخش 10</span><h2 class="sec-title">سفر جاودانگی، جدش نوح (ع) و حاکمیت خدا</h2><span class="pages">ص ۸۴–۹۷</span></div><p class="lede">دعای عرفه و توقفگاه‌های هشتم تا دهم</p><p>دعای عرفه پیام مستقل ۲۲ دسامبر ۲۰۱۲ است: «کور باد چشمی که تو را نبیند که تو بر آن مراقب هستی» <span class="pg">ص ۸۴–۸۵</span>. پس از آن توقفگاه هشتم «کسانی هستند که در سفر جاودانگی سقوط می‌کنند یا می‌لغزند» در ۲۳ دسامبر ۲۰۱۲ آغاز می‌شود <span class="pg">ص ۸۵–۸۷</span>. توقفگاه نهم سفر گیلگمش به سمت جدش نوح (ع) است: هیچ بشری از مسیر کوه‌ها عبور نکرده، مسافت دوبرابر دوازده ساعت تاریکی بر آن سایه افکنده، تا به اوتناپیشتیم (نوح (ع)) می‌رسد و جدش قصهٔ طوفان را برای او حکایت می‌کند <span class="pg">ص ۸۷–۹۱</span>.</p><p>توقفگاه دهم «سومریان و حاکمیت خدا» مجمع سومری را مانند پارلمان‌های امروزی از دو مجلس شیوخ و عوام می‌داند و می‌گوید در سیستم حکومت الهی پادشاه از سوی خداوند تعیین می‌شود؛ کیش سلطنت را بلافاصله پس از طوفان از آسمان دریافت کرده بود. با گذشت زمان تحریف دین الهی و غصب حکمرانی الهی و مقهورساختن حاکم تعیین‌شده از سوی خدا رخ داد، همان‌طور که در ماجرای ابراهیم (ع) شد <span class="pg">ص ۹۲–۹۷</span>:</p><blockquote>«همان چیزی اتفاق افتاد که همیشه رخ می‌دهد و آن تحریف دین الهی، غصب حکمرانی الهی و مقهورساختن حاکم تعیین‌شده از سوی خداوند است»<span class="src">ص ۹۷</span></blockquote></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ol><li>جلد اول پیام‌های صفحهٔ رسمی فیس‌بوک از ۱۲/۱۲/۲۰۱۲ تا پایان ۲۰۱۷ است (ص ۲۱).</li><li>نخستین پیام تسلیت وفات شیخ ابراهیم مغربی در ۱۲ دسامبر ۲۰۱۲ است (ص ۲۳).</li><li>احمدالحسن بشری هم‌چون شماست که خدا او را فرستاد تا حق را بشناساند؛ مدح اضافه را رها کنید (ص ۲۵).</li><li>مراجع دلیل شرعی یا عقلی بر وجوب تقلید از غیرمعصوم ندارند (ص ۲۷).</li><li>صفین و اسیران شام با کشتار امروز سوریه و پشتیبانی آمریکا و غرب پیوند خورده است (ص ۲۸–۲۹).</li><li>مباهلهٔ ناصر محمد طبق شرط خودش کذب او را ثابت کرد (ص ۳۵).</li><li>موضوعات علمی خلقت و اثبات خدا از ۱۷ دسامبر ۲۰۱۲ اعلام شد (ص ۳۷).</li><li>سومر و اکد اصل نوح و ابراهیم (ع) و میراث دین الهی است (ص ۴۴).</li><li>گیلگمش شخصیتی دینی و جهانی و حماسه‌اش آکنده از نماد و راز است (ص ۷۹).</li><li>تحریف دین و غصب حاکمیت خدا الگوی تکرارشوندهٔ تاریخ است (ص ۹۷).</li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p><div class="quiz" id="quizBox"><div class="q" data-right="0"><p class="qt">1. صفحهٔ رسمی در چه تاریخی افتتاح شد؟</p><div class="opts"><button type="button" class="opt">۱۲/۱۲/۲۰۱۲</button><button type="button" class="opt">۱/۱/۲۰۱۳</button><button type="button" class="opt">۱۲ دسامبر ۲۰۱۷</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">2. نخستین پیام جلد اول دربارهٔ وفات چه کسی است؟</p><div class="opts"><button type="button" class="opt">شیخ ابراهیم مغربی</button><button type="button" class="opt">سید محمد صدر</button><button type="button" class="opt">شیخ نمر</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">3. دربارهٔ تقلید چه گفته شد؟</p><div class="opts"><button type="button" class="opt">مراجع دلیل شرعی یا عقلی بر وجوب آن ندارند</button><button type="button" class="opt">تقلید واجب است</button><button type="button" class="opt">فقط تقلید از اعلم واجب است</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">4. چرا سومر و اکد برگزیده شد؟</p><div class="opts"><button type="button" class="opt">نوح و ابراهیم (ع) از ایشان‌اند</button><button type="button" class="opt">قدیمی‌ترین تمدن‌اند</button><button type="button" class="opt">گیلگمش پادشاه آن بود</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">5. گیلگمش در سفرش به سوی چه کسی رفت؟</p><div class="opts"><button type="button" class="opt">جدش نوح (ع)</button><button type="button" class="opt">انکیدو</button><button type="button" class="opt">ایشتار</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۲۱</span><b>پیک صفحه</b><p>مجموعهٔ پیام‌های صفحهٔ رسمی فیس‌بوک سید احمدالحسن (ع).</p></div><div class="term"><span class="p">ص ۲۷</span><b>تقلید از غیرمعصوم</b><p>عقیده‌ای که برای وجوبش دلیل شرعی یا عقلی نیست.</p></div><div class="term"><span class="p">ص ۲۸</span><b>صفین</b><p>کارزار سپاه امام علی (ع) و معاویه در اول صفر ۳۷ هجری.</p></div><div class="term"><span class="p">ص ۳۴</span><b>مباهله</b><p>نفرین متقابل برای آشکارشدن دروغ‌گو؛ اینجا با ناصر محمد.</p></div><div class="term"><span class="p">ص ۴۴</span><b>سومر و اکد</b><p>سرزمین اصل نوح و ابراهیم (ع) و میراث دین الهی.</p></div><div class="term"><span class="p">ص ۵۵</span><b>دموزی</b><p>تموز؛ سرزمین سومر و اکد بر او گریست.</p></div><div class="term"><span class="p">ص ۷۰</span><b>نانسونا</b><p>مادر گیلگمش، مادر گریان بر دموزی.</p></div><div class="term"><span class="p">ص ۹۲</span><b>حاکمیت خدا</b><p>تعیین حاکم از سوی خداوند در برابر غصب حکمرانی الهی.</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «پیک صفحه» (جلد ۱)، مجموعهٔ پیام‌های منتشرشده در صفحهٔ رسمی فیس‌بوک سید احمدالحسن (ع) در سال‌های ۲۰۱۲ تا ۲۰۱۷، گردآوری و تنظیم انصار امام مهدی (ع)، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، کد کتاب ۱۳۵/۱، انتشار کتاب اصلی ۱۴۳۹ق-۲۰۱۸م، تاریخ انتشار ۱۳۹۹، نوبت انتشار اول، ۷۵۲ صفحه؛ صفحات این درس: ص ۱ تا ۹۷.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پاورقی‌های مهم کتاب در متن گنجانده شده است.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script><script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>

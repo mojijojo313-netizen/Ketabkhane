@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>مختار ثقفی — بخش ۲: از خط امام تا «عباد المرسلون» و پایان مباحثه</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">مختار ثقفی · دکتر شیخ ناظم العقیلی</span><h1>مختار ثقفی — بخش ۲: از خط امام تا «عباد المرسلون» و پایان مباحثه</h1><p class="bookline">تدریس کتاب <b>«مختار ثقفی»</b>؛ مباحثه‌ای از <b>دکتر شیخ ناظم العقیلی</b> دربارهٔ شخصیت و عاقبت مختار ثقفی، به مناسبت چهاردهم رمضان، سالروز شهادت مختار ثقفی</p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>شیخ تا پایان بر همان مرز می‌ایستد: بحث توجیه اعمال مختار نیست، عاقبت بخیری و مرگ او با ولایت است، و در برابر موضع بنی‌امیه و بنی‌عباس، موضع اهل‌بیت و احمدالحسن (ع) را برمی‌گزیند <span class="pg">ص ۱۳ و ۲۱</span>.</b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>۱. سخن احمدالحسن (ع) موافق اجدادش و فصل‌الخطاب است و پس از آن اجتهاد نمی‌شود <span class="pg">ص ۱۲</span></p><p>۲. دو نظر دربارهٔ مختار هست: نظر مخالفان اهل‌بیت و نظر اهل‌بیت که تطهیر و ستایش و رحمت است <span class="pg">ص ۱۵–۱۶</span></p><p>۳. مصداق «عباد المرسلون» در دفعهٔ اول مختار و لشکریان او هستند <span class="pg">ص ۱۷</span></p></div><div class="meta"><span class="chip">صفحات درس: <b>۱۲ تا ۲۱</b></span><span class="chip">تعداد بخش‌ها: <b>۵</b></span><span class="chip">کتاب: <b>مختار ثقفی</b></span><span class="chip">نویسنده: <b>دکتر شیخ ناظم العقیلی</b></span></div></header><nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">۱) خط امام</a><a href="#t2">۲) شرافت دفاع</a><a href="#t3">۳) عباد المرسلون</a><a href="#t4">۴) پاسخ پایانی حیدر</a><a href="#t5">۵) پایان مباحثه</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش ۱</span><h2 class="sec-title">ادامهٔ بخش سوم و بخش چهارم: پایبندی به خط امام</h2><span class="pages">ص ۱۲–۱۴</span></div><p class="lede">موضوع بحث عاقبت است، نه توجیه همهٔ مواضع</p><p>شیخ سخن خود را چنین کامل می‌کند که سخن احمدالحسن (ع) موافق نظر اجدادش، ائمه (ع)، است که مختار را مدح نمودند و این پاسخی است بر کسی که نسبت به مختار هجمه کند و او را از ولایت خارج کند. در نزد ما کلام احمدالحسن (ع) فصل‌الخطاب است و از غیر او نصی نمی‌خواهیم و پس از سخن او نظر نمی‌دهیم و اجتهاد نمی‌کنیم؛ افسار نفست را در تأویل کلام و مواضع اهل‌بیت (ع) و احمدالحسن (ع) رها نکن <span class="pg">ص ۱۲</span>:</p><blockquote>«در نزد ما کلام احمدالحسن (ع) فصل الخطاب است»<span class="src">ص ۱۲</span></blockquote><p>در بخش چهارم، حیدر پرسش را به شکل دیگری طرح می‌کند: آیا مختار ثقفی نسبت به خط و مشی امامش امام زین‌العابدین (ع) پایبند بوده است، البته اگر اصلاً به امامت ایشان معتقد بوده باشد؟ اگر پاسخ «بله» باشد باید دلیل یقینی آورد و جز مطالب تاریخی چیز دیگری برای تکیه پیدا نمی‌شود. حال اگر دلیل دیگری پیدا نشد، آیا می‌توانیم به هر کسی اجازه دهیم به بهانهٔ یاری دادن امامش سپاهی درست کند، حتی اگر به خط و مشی او پایبند نباشد؟ پس اگر کار مختار توجیه شود، کار دیگران هم توجیه شده است. او می‌افزاید از کی تا به حال احمدالحسن به ما یاد داده که به بهانهٔ مطرح شدن موضوعی از سوی او، خود را نسبت به حقایق به غفلت بزنیم؛ بلکه او همان کسی است که فرمود بخوانید و جست‌وجو و دقت کنید و بیاموزید. احمدالحسن در برابر کسی که می‌خواست او را بشناسد خودش را نشان داد و دیگران نمی‌توانند ادعا کنند او را بهتر می‌شناسند. تمسک به ظاهر کلام امام خوب است اما نمی‌توان به آن تکیه کرد و خودت را با بحث خسته نکن <span class="pg">ص ۱۲–۱۳</span>.</p><p>پاسخ شیخ این است که مباحثه این‌گونه نیست و چند مرتبه گفته در مقام توجیه اعمال مختار ثقفی نیست، بلکه سخنش تنها در رابطه با عاقبت به خیری او و اینکه با ولایت از دنیا رفت است؛ آن هم به دلیل مدح‌های اهل‌بیت و رحمت فرستادن‌شان بر او و موافقت سید احمدالحسن با تطهیر نمودن مختار توسط اهل‌بیت. او در رابطه با مواضع مختار و سخنان او در زمان حیاتش بحثی نکرده، بلکه سخن، تکرار می‌کند، در رابطه با عاقبت به خیری او به دلیل نصوص اهل‌بیت (ع) است <span class="pg">ص ۱۳</span>:</p><blockquote>«من در مقام توجیه اعمال مختار ثقفی (ع) نیستم»<span class="src">ص ۱۳</span></blockquote><p>شخصیت مختار در معرض بدنامی قرار گرفت، همان‌طور که شخصیت زید بن علی (ع) در معرض بدنامی قرار گرفت؛ همیشه افراد ترسو برای بدنام نمودن انقلابیون و پهلوانانی که مدافع حق اهل‌بیت هستند تلاش می‌کنند. شیخ تکرار می‌کند در صدد بحث در رابطه با مواضع مختار و حتی زید بن علی (ع) نیست، بلکه تنها در خصوص عاقبت بخیری او و مرگ با ولایت اهل‌بیت بحث می‌کند؛ پس موضوع را تغییر نده و وقت ما را با چیزهای بیهوده تلف نکن. سید احمدالحسن از عاقبت بخیری مختار و اینکه او با ولایت از دنیا رفت سخن می‌گوید و عجیب است که کلام احمدالحسن هیچ تغییری در موضع طرف مقابل ایجاد نمی‌کند <span class="pg">ص ۱۴</span>.</p></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش ۲</span><h2 class="sec-title">بخش پنجم: شرافت دفاع از مختار</h2><span class="pages">ص ۱۴–۱۷</span></div><p class="lede">دو نظر دربارهٔ مختار: نظر مخالفان اهل‌بیت و نظر اهل‌بیت</p><p>حیدر در بخش پنجم می‌گوید از مسیر امامش خارج نشده و گفته است مختار، آنچه به سود اوست به سود اوست و آنچه به ضد اوست بر ضد اوست و ان‌شاءالله شفاعت علی (ع) شامل او خواهد شد. اما شیخ گفته برایش شرافت و افتخار است که از یاوران و مدافعان مختار باشد؛ آیا از کسی شرافت می‌گیرد که دیگران با او بیعت کردند و او با امامش بیعت نکرد و در این حال نیز از دنیا رفت؟ حیدر می‌گوید مانند آقای خود خواهان آمرزش مختار است و اگر در برابر قبر او بایستد از خداوند می‌خواهد گناهش را بیامرزد و شفاعت امیرالمؤمنین (ع) را شامل حال او کند و برایش شرافت نیست که از یاوران و مدافعان مختار باشد، مگر در مواضع حق <span class="pg">ص ۱۴–۱۵</span>.</p><p>شیخ پاسخ می‌دهد مواضع شخصی او و اینکه دفاع از مختار برایش شرافت است به طرف مقابل ارتباطی ندارد و موضوع ما نیست و او یک بار دیگر موضوع بحث را عوض کرده است. موضوع ما عاقبت بخیری مختار و اینکه او از شیعیان است. به‌طور مختصر، دربارهٔ مختار یک نظر متعلق به مخالفان اهل‌بیت (ع) است که مختار را دروغ‌گو و منحرف و مدعی نبوت و جادوگر می‌داند و این اعتقاد بنی‌امیه و بنی‌عباس و شیعیان آن‌هاست؛ نظر دیگری متعلق به اهل‌بیت (ع) است و آن تطهیر نمودن مختار و مبالغه در ستایش او و رحمت فرستادن بر اوست و شیعیان آن‌ها نیز بر همین روش عمل کرده‌اند <span class="pg">ص ۱۵–۱۶</span>:</p><blockquote>«موضوع ما عاقبت بخیری مختار است و این‌که او از شیعیان است»<span class="src">ص ۱۵</span></blockquote><p>وجود روایاتی که مختار را مذمت نموده با روایات مدح‌کننده تعارضی ندارد؛ اهل‌بیت از عمد و به خاطر تقیه و ترس از ظالمان، برخی شیعیانشان را مذمت می‌کردند و نزدیک‌ترین حواریون آن‌ها مثل زراره (ع) هم از این مذمت شدن در امان نمانده است. امر مختار نیز به خاطر نهضت و جهادش بسیار حساس بود، پس طبیعی است روایاتی در مذمت او از اهل‌بیت (ع) صادر شود تا اذیت و شر ظالمین از او دفع شود. فصل‌الخطاب این است که اهل‌بیت (ع) دستور داده‌اند روایاتی را که شبیه مواضع و سخنان مخالفینشان است به حساب تقیه بگذاریم و بی‌شک مذمت مختار ثقفی موافق نظر دشمنان و مخالفان اهل‌بیت (ع) است. بنابراین روایات مدح‌کننده بدون معارض باقی می‌ماند و بلکه مخالفت این روایات با نظر دشمنان، قرینه‌ای است که آن‌ها را تأیید می‌کند؛ پس این مرد بر اساس ظاهر ایمان و موالاتش باقی می‌ماند، بنابر اصل ایمان که نقض نمی‌شود مگر با دلیل قطعی و یقینی <span class="pg">ص ۱۶</span>.</p><p>شیخ می‌پرسد جز تاریخ بنی‌امیه و بنی‌عباس و شیعیانشان چه مستندی داری، که حتی امام علی بن ابی‌طالب (ع) هم از آن‌ها در امان نبوده است؟ بالاتر از همهٔ این‌ها موضع احمدالحسن (ع) قرار دارد که طرف مقابل با شرمندگی تلاش دارد از آن فرار کند. نصیحت او این است که به خود برگرد و بر اشتباه اصرار نورز؛ اعتراف به اشتباه فضیلت است. و تکرار می‌کند برایش شرافت و افتخار است که از مدافعان پهلوان انقلابی، مختار ثقفی (ع)، باشد در برابر کسانی که به او دشنام می‌دهند و بدون دلیلی او را بدنام می‌کنند و از خداوند برایت آرزوی موفقیت دارم <span class="pg">ص ۱۷</span>.</p></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش ۳</span><h2 class="sec-title">بخش ششم: «عباد المرسلون» در تفسیر اسراء</h2><span class="pages">ص ۱۷–۱۹</span></div><p class="lede">مختار و لشکریانش، بندگان فرستاده‌شدهٔ خداوند</p><p>در بخش ششم، شیخ سخن سید احمدالحسن (ع) در تفسیر آیات ۴ و ۵ سورهٔ اسراء در کتاب «متشابهات» جلد اول را نقل می‌کند: مصداق «عباد المرسلون»، بندگان مرسل، در دفعهٔ اول، مختار و لشکریان او هستند که خداوند آنان را بر قاتلان حسین مسلط نمود و آنان را کشتند <span class="pg">ص ۱۷</span>:</p><blockquote>«مصداق "عباد المرسلون" (بندگان مرسل) در دفعه اول، مختار و لشکریان او هستند»<span class="src">ص ۱۷</span></blockquote><p>حیدر پاسخ می‌دهد درست نقل کردی و همان‌طور که از تو به یاد داشتم در نقل نمودن پرهیزکار و امانتدار هستی؛ اما در این چیزی که از کتاب «متشابهات» نقل کردی کجا سید احمدالحسن فرموده مختار با ولایت مرده است و عاقبت بخیری او را از کجا استنباط کردی؟ شیخ چهار نکته می‌آورد: اول، کلام اهل‌بیت (ع) در خصوص مدح کردن مختار ثقفی و بلکه دفاع از او در برابر منتقدانش واضح است و پیش‌تر دربارهٔ اثبات کلام آن‌ها سخن گفته است. دوم، شکی نیست که در خصوص مختار اصل این است که او در ظاهر ایمان و ولایت دارد و تنها با دلیل صریح و ثابت می‌توان از این اصل صرف نظر نمود، که چنین دلیلی وجود ندارد <span class="pg">ص ۱۸</span>.</p><p>سوم، در همان تفسیر آیات ۴ و ۵ اسراء، خداوند سبحان مختار و سپاهش را این‌طور توصیف می‌کند: «بعثنا ... عبادا لنا»، بندگان‌مان را مبعوث کردیم؛ و این دلالت دارد که آن‌ها از جانب خداوند فرستاده شدند و بندگان خداوند بودند. سید احمدالحسن (ع) می‌فرماید بندگان فرستاده‌شده در این آیه مختار و لشکریان او هستند؛ حال آیا آن‌ها از جانب خداوند فرستاده شده‌اند یا از سوی شیطان؟ مطلب بسیار واضح است. چهارم، کلام سید احمدالحسن در خصوص تطهیر نمودن مختار و دفاع از او مربوط به گفت‌وگویی است که بین شیخ و سید احمدالحسن (ع) در خصوص حملهٔ محمود صرخی به مختار در جلساتش در کربلا رخ داد؛ البته اگر طرف مقابل نسبت به نقل شیخ اطمینان داشته باشد، همان‌طور که گفته اطمینان دارد. شیخ دوباره نصیحت می‌کند به ورطهٔ حمله به مختار ثقفی نیفتد <span class="pg">ص ۱۸–۱۹</span>.</p></section><section id="t4"><div class="sec-head"><span class="sec-num">بخش ۴</span><h2 class="sec-title">بخش هفتم: پاسخ پایانی حیدر</h2><span class="pages">ص ۱۹–۲۰</span></div><p class="lede">«عبادا لنا» عام است یا خاص؟</p><p>حیدر در بخش هفتم می‌گوید اگر بردهٔ حبشی کارهایی را که مختار انجام داده انجام می‌داد، آل محمد (ص) او را ستایش می‌کردند همان‌طور که مختار را ستایش نمودند، چون سزاوار آن‌هاست مردی را که بعضی از قاتلان پدرانشان را به قتل رسانده مدح و ستایش کنند، زیرا آن‌ها اهل جود و کرامت هستند. مختار، امیرالمؤمنین و حسن و حسین و زین‌العابدین (ع) را از نزدیکان پیامبر به شمار می‌آورد و مانند دیگر مسلمانان به آن‌ها احترام می‌گذاشت و حداقل در ظاهر پیرو اهل‌بیت نبود و قضیهٔ پیروی او از اهل‌بیت یا عدم آن به احمدالحسن (ع) واگذار می‌شود <span class="pg">ص ۱۹–۲۰</span>.</p><p>دربارهٔ آیه نیز می‌گوید عبارت «عبادا لنا»، بندگان ما، در این آیه عام و کلی است و خاص نیست؛ مثل آیهٔ «تِلْکَ الْجَنَّةُ الَّتِی نُورِثُ مِنْ عِبَادِنَا مَنْ کَانَ تَقِیًّا»، این همان بهشتی است که از میان بندگان‌مان به پرهیزگاران می‌دهیم، در سورهٔ مریم، آیهٔ ۶۳، که در آن از عباد و بندگانی صحبت شده که بهشت نصیب‌شان نمی‌شود. مسلط شدن الهی نیز ممکن است از طاغوتی بر طاغوت دیگر باشد و دلایل در این باره زیاد است؛ اما ارسال و فرستاده شدن از سوی خدا، مثل فرستادن تندباد بی‌باران، «الریح العقیم»، است که برای عذاب نمودن قوم لوط فرستاده شد و بی‌شک مذموم است <span class="pg">ص ۲۰</span>.</p><p>با این همه، حیدر می‌گوید حمله بر مختار یا دیگران کاملاً غیر قابل قبول است، مخصوصاً اگر آن شخص خدمتی هم به اهل‌بیت ارائه کرده باشد لازم است برای او محاسبه شود و به پرهیزکاری شیخ در نقل نمودن اعتماد دارد، اما گاهی فهم و برداشت‌ها متفاوت است. نصیحت شیخ نزد او در نظر گرفته می‌شود و نصیحت او این است: مطالعه کن و نفست را قربانی کن و در آنچه برایت گفتم تأمل کن؛ مختار همان‌طور که گفتم آنچه به سود اوست به سود اوست و آنچه به ضد اوست بر ضد اوست. سخن او با «از خداوند عافیت می‌خواهیم» تمام می‌شود <span class="pg">ص ۲۰</span>.</p></section><section id="t5"><div class="sec-head"><span class="sec-num">بخش ۵</span><h2 class="sec-title">پایان مباحثه: موضع اهل‌بیت یا موضع بنی‌امیه و بنی‌عباس</h2><span class="pages">ص ۲۱</span></div><p class="lede">بحث به پایان رسید</p><p>پاسخ پایانی شیخ کوتاه و قاطع است: هیچ چیز جدیدی در سخن طرف مقابل نبود، تنها عناد و لجبازی بود و لاغیر. اکنون صاحب اختیاری و آنچه گذشت برای فرد منطقی و هدفمند کافی است. خواهش می‌کنم بار دیگر در اینجا ننویس و بحث را ادامه نده، زیرا دوست ندارم وقتم را با مراء و جدال بیهوده هدر دهم، زیرا ما از این کار نهی شده‌ایم <span class="pg">ص ۲۱</span>:</p><blockquote>«آن‌چه گذشت برای فرد منطقی و هدفمند کافی است»<span class="src">ص ۲۱</span></blockquote><p>جملهٔ پایانی، دو موضع روبه‌روی هم را در یک قاب می‌گذارد: تو در برابر مختار ثقفی موضع و نگرش بنی‌امیه و بنی‌عباس را داشته باش و من در برابر او موضع اهل‌بیت و موضع فرزندشان احمدالحسن (ع) را دارم. بحث به پایان رسید و حرف دیگری را در اینجا از تو نمی‌پذیرم. در پایان کتاب، منبع مباحثه نیز آمده است: صفحهٔ فیسبوک شیخ ناظم العقیلی، قسمت نظرات <span class="pg">ص ۲۱</span>:</p><blockquote>«من در برابر او موضع اهل‌بیت و موضع فرزند‌شان احمدالحسن (ع) را دارم»<span class="src">ص ۲۱</span></blockquote><p>به این ترتیب، کتاب از پنج شبههٔ مقدمه آغاز شد و با همان معیاری که شیخ از پاسخ نخست بر آن ایستاد به پایان رسید: داوری دربارهٔ مختار نه با فهرست اتهام‌های تاریخی و نه با ادعای عصمت او، بلکه با تطهیر و مدح و رحمت ائمه، اصل ایمان و ظاهر موالات او، و سخن احمدالحسن (ع) دربارهٔ «عباد المرسلون» سنجیده می‌شود و روایات مذمت، موافق موضع دشمنان اهل‌بیت، به حساب تقیه گذاشته می‌شود <span class="pg">ص ۳ و ۸ و ۱۶–۱۷</span>.</p></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ol><li>کلام احمدالحسن (ع) فصل‌الخطاب است و پس از سخن او اجتهاد نمی‌شود <span class="pg">ص ۱۲</span></li><li>شیخ در مقام توجیه اعمال مختار نیست؛ سخن او عاقبت به خیری اوست <span class="pg">ص ۱۳</span></li><li>بدنام شدن مختار مانند بدنام شدن زید بن علی (ع) کار افراد ترسو دانسته شد <span class="pg">ص ۱۴</span></li><li>موضوع بحث عاقبت بخیری مختار و شیعه بودن اوست <span class="pg">ص ۱۵</span></li><li>روایات مذمت موافق دشمنان اهل‌بیت است و به حساب تقیه گذاشته می‌شود <span class="pg">ص ۱۶</span></li><li>اصل ایمان نقض نمی‌شود مگر با دلیل قطعی و یقینی <span class="pg">ص ۱۶</span></li><li>مختار و لشکریانش مصداق «عباد المرسلون» در دفعهٔ اول‌اند <span class="pg">ص ۱۷</span></li><li>پایان کتاب: موضع اهل‌بیت و احمدالحسن (ع) در برابر موضع بنی‌امیه و بنی‌عباس <span class="pg">ص ۲۱</span></li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p><div class="quiz" id="quizBox"><div class="q" data-right="0"><p class="qt">۱. پرسش بخش چهارم حیدر چه بود؟</p><div class="opts"><button type="button" class="opt">آیا مختار به خط و مشی امام زین‌العابدین (ع) پایبند بود؟</button><button type="button" class="opt">آیا مختار در کوفه حکومت کرد؟</button><button type="button" class="opt">آیا مختار قاتلان حسین (ع) را کشت؟</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">۲. شیخ بدنام شدن مختار را به بدنام شدن چه کسی مانند کرد؟</p><div class="opts"><button type="button" class="opt">مسلم بن عقیل</button><button type="button" class="opt">زید بن علی (ع)</button><button type="button" class="opt">سلیمان بن صرد</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">۳. دو نظر دربارهٔ مختار از نظر شیخ چیست؟</p><div class="opts"><button type="button" class="opt">نظر کوفیان و نظر شامیان</button><button type="button" class="opt">نظر مخالفان اهل‌بیت و نظر اهل‌بیت</button><button type="button" class="opt">نظر مورخان قدیم و جدید</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">۴. مصداق «عباد المرسلون» در دفعهٔ اول در تفسیر اسراء کیست؟</p><div class="opts"><button type="button" class="opt">توابین</button><button type="button" class="opt">مختار و لشکریان او</button><button type="button" class="opt">یاران ابن زبیر</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">۵. منبع مباحثه در پایان کتاب چه آمده است؟</p><div class="opts"><button type="button" class="opt">صفحهٔ فیسبوک شیخ ناظم العقیلی، قسمت نظرات</button><button type="button" class="opt">کتاب متشابهات</button><button type="button" class="opt">مجلس درس نجف</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۱۲</span><b>فصل‌الخطاب</b><p>جایگاه کلام احمدالحسن (ع)؛ پس از سخن او نظر و اجتهاد نمی‌شود</p></div><div class="term"><span class="p">ص ۱۳</span><b>عاقبت به خیری</b><p>موضوع واقعی بحث از نظر شیخ، نه توجیه اعمال مختار</p></div><div class="term"><span class="p">ص ۱۴</span><b>زید بن علی (ع)</b><p>شخصیتی که مانند مختار در معرض بدنامی قرار گرفت</p></div><div class="term"><span class="p">ص ۱۶</span><b>اصل ایمان</b><p>اصلی که نقض نمی‌شود مگر با دلیل قطعی و یقینی</p></div><div class="term"><span class="p">ص ۱۷</span><b>عباد المرسلون</b><p>بندگان مرسل در آیات ۴ و ۵ اسراء؛ مصداق نخست آن مختار و لشکریان او</p></div><div class="term"><span class="p">ص ۱۸</span><b>بعثنا ... عبادا لنا</b><p>توصیف خداوند از مختار و سپاهش در تفسیر اسراء: بندگان‌مان را مبعوث کردیم</p></div><div class="term"><span class="p">ص ۲۰</span><b>الریح العقیم</b><p>تندباد بی‌بارانی که حیدر آن را مثال فرستاده شدن مذموم از سوی خدا آورد</p></div><div class="term"><span class="p">ص ۲۱</span><b>مراء و جدال بیهوده</b><p>کاری که شیخ به سبب نهی از آن، مباحثه را به پایان برد</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «مختار ثقفی» دکتر شیخ ناظم العقیلی، ۲۱ صفحهٔ چاپی؛ صفحات این درس: ۱۲ تا ۲۱.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script><script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>

@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>پیک صفحه (جلد ۲) — بخش 1: آغاز جلد دوم ۲۰۱۸؛ بیمارستان‌ها، رمضان و دعای افتتاح</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">پیک صفحه (جلد ۲) · سید احمدالحسن</span><h1>پیک صفحه (جلد ۲) — بخش 1: آغاز جلد دوم ۲۰۱۸؛ بیمارستان‌ها، رمضان و دعای افتتاح</h1><p class="bookline">تدریس کتاب <b>«پیک صفحه»</b>، مجموعهٔ پیام‌های منتشرشده در صفحهٔ رسمی فیس‌بوک سید احمدالحسن (ع) در سال‌های ۲۰۱۸ تا ۲۰۲۲، <b>جلد ۲</b>، گردآوری و تنظیم انصار امام مهدی (ع)، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، کد کتاب ۲۱۶/۱، انتشار کتاب اصلی ۱۴۴۴ق / ۲۰۲۳م، تاریخ انتشار ۱۴۰۲، نوبت انتشار اول</p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>جلد دوم از ۱ ژانویهٔ ۲۰۱۸ با محکوم‌کردن احزاب مدعی اسلام سیاسی برای سیاهی بیمارستان‌های عراق آغاز می‌شود، فتوا به کشتن مرتد و ملحد را رد می‌کند و با نزدیک‌شدن رمضان و دعای افتتاح و زندگی علی پس از فاطمه (ع) پیش می‌رود.</b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>1. شناسنامه، سال نو، بیمارستان‌ها و توهم بی‌خدایی (ص ۱–۱۸).</p><p>2. علی و زینب و حسین (ع) و پاسخ مرتد و رؤیا (ص ۱۸–۳۳).</p><p>3. رمضان، نظارت عالی و دعای افتتاح (ص ۳۳–۸۲).</p></div><div class="meta"><span class="chip">صفحات درس: <b>ص ۱ تا ۸۲</b></span><span class="chip">تعداد بخش‌ها: <b>5</b></span><span class="chip">کتاب: <b>پیک صفحه، جلد ۲</b></span><span class="chip">نویسنده: <b>سید احمدالحسن (ع)</b></span></div></header><nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">1) شناسنامه و سال نو</a><a href="#t2">2) علی و زینب و حسین</a><a href="#t3">3) مرتد و رؤیا</a><a href="#t4">4) رمضان و نظارت عالی</a><a href="#t5">5) دعای افتتاح</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش 1</span><h2 class="sec-title">شناسنامهٔ جلد دوم و تبریک سال نو و بیمارستان‌های عراق</h2><span class="pages">ص ۱–۱۷</span></div><p class="lede">۱ ژانویه تا ۲۵ مارس ۲۰۱۸</p><p>«پیک صفحه» جلد دوم مجموعهٔ پیام‌های منتشرشده در صفحهٔ رسمی فیس‌بوک سید احمدالحسن (ع) در سال‌های ۲۰۱۸ تا ۲۰۲۲ است؛ گردآوری و تنظیم انصار امام مهدی (ع)، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، انتشار کتاب اصلی ۱۴۴۴ق / ۲۰۲۳م، تاریخ انتشار ۱۴۰۲، نوبت انتشار اول و کد کتاب ۲۱۶/۱ <span class="pg">ص ۱–۲</span>. مقدمه می‌گوید مجموعه از ۰۱/۰۱/۲۰۱۸ تا پایان سال ۲۰۲۲ منتشر شده و توضیحات سید در پایین پیام‌های مربوطه قرار گرفته است <span class="pg">ص ۱۳</span>:</p><blockquote>«مجموعه‌ای است از آن‌چه سید احمدالحسن (ع) در صفحهٔ شخصی خود در فیس‌بوک از تاریخ ۰۱/۰۱/۲۰۱۸ تا پایان سال ۲۰۲۲ منتشر فرموده است»<span class="src">ص ۱۳</span></blockquote><p>«تبریک سال نو» (۱ ژانویهٔ ۲۰۱۸) سال نو را با خیر و عافیت مبارک می‌گوید <span class="pg">ص ۱۵</span>. «بیمارستان‌های عراق» (۶ مارس ۲۰۱۸) می‌گوید تاریخ خواهد نوشت احزاب حکومتی مدعی اسلام سیاسی بیمارستان‌های عراق را در این سیاهی گرفتار کرده‌اند <span class="pg">ص ۱۶</span>:</p><blockquote>«تاریخ خواهد نوشت احزاب حکومتی مدعی اسلام سیاسی، بیمارستان‌های عراق را در این سیاهی گرفتار کرده‌اند»<span class="src">ص ۱۶</span></blockquote><p>«کتاب توهم بی‌خدایی» (۲۵ مارس ۲۰۱۸) لینک‌های فرانسوی کتاب برای خواندن رایگان و نسخهٔ کاغذی را می‌آورد و نسخهٔ فارسی آن نیز معرفی می‌شود <span class="pg">ص ۱۷–۱۸</span>.</p></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش 2</span><h2 class="sec-title">ولادت امام علی و قصیدهٔ زینب و ولادت حسین (ع)</h2><span class="pages">ص ۱۸–۳۳</span></div><p class="lede">مارس و آوریل ۲۰۱۸</p><p>«تبریک ولادت امام علی» سخن او را می‌آورد: از دادن اندک شرم مکن که محرومیت کمتر از آن است؛ و در موسیقی ویدئوی شبکهٔ الحره اشکالی نیست و جزئیات احکام موسیقی در شرایع است <span class="pg">ص ۱۸–۲۰</span>:</p><blockquote>«علي بن أبي طالب لا تستح من إعطاء القليل فإن الحرمان أقل منه»<span class="src">ص ۱۹</span></blockquote><p>«قصیدهٔ زینب» و دعا برای انصار ایران (۳۰ مارس ۲۰۱۸) و پرسش مکروهات و جسد که صرفاً موادی شیمیایی از خاک زمین است و پس از مرگ به اصل خود بازمی‌گردد و حسابرسی قبر برزخی و مربوط به نفس است نه جسد آمده است <span class="pg">ص ۲۱–۲۴</span>:</p><blockquote>«جسد (بدن) صرفا موادی شیمیایی از خاک این زمین است، و پس از مرگ به اصل خود»<span class="src">ص ۲۳</span></blockquote><p>«تبریک میلاد امام حسین (ع)» دعای کشتهٔ اشک‌ها و شفا در تربت او و غلبه در رجعت را می‌آورد و پرسش افطار با دعوت به کیک یا لیوان آب پاسخ داده می‌شود <span class="pg">ص ۲۴–۲۷</span>.</p></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش 3</span><h2 class="sec-title">مرتد و ملحد، رؤیا و جهان در حال گسترش</h2><span class="pages">ص ۲۸–۳۳</span></div><p class="lede">۲۲ آوریل ۲۰۱۸</p><p>در پاسخ‌های آوریل ۲۰۱۸ می‌گوید من به کشتن مرتد یا ملحد یا بی‌دین فتوا نمی‌دهم و موضع‌گیری‌ام از نوشته‌هایم در «توهم بی‌خدایی» روشن است <span class="pg">ص ۲۹</span>:</p><blockquote>«من به کشتن مرتد یا ملحد یا بی‌دین فتوا نمی‌دهم»<span class="src">ص ۲۹</span></blockquote><p>پرسش سخن‌گفتن مستقیم خدا از پشت حجاب و رؤیا و گسترش جهان و خلأ آن پاسخ داده می‌شود و پدیدهٔ جوانان عراق و عرفان و شناخت اولیای خدا بحث می‌شود <span class="pg">ص ۳۰–۳۲</span>. «تبریک ولادت بقیة الله امام محمد بن حسن عسکری (ع)» (۱ مه ۲۰۱۸) آمده است <span class="pg">ص ۳۳</span>.</p></section><section id="t4"><div class="sec-head"><span class="sec-num">بخش 4</span><h2 class="sec-title">نزدیک‌شدن به ماه رمضان و نظارت عالی</h2><span class="pages">ص ۳۳–۵۶</span></div><p class="lede">۵ تا ۱۶ مه ۲۰۱۸</p><p>«نزدیک‌شدن به ماه رمضان» (۵ مه ۲۰۱۸) آیهٔ «لا خیر فی کثیر من نجواهم إلا من أمر بصدقة أو معروف أو إصلاح» و سخن ابلیس که بر راه راست خدا می‌نشیند را می‌آورد و عبادت را مانع حرام‌های خدا و حرمت دیگران می‌داند <span class="pg">ص ۳۴–۳۵</span>. ایدهٔ نظارت عالی و نظام‌های بریتانیا و استرالیا و اروپا و آسیا که نظارت عالی هنگام نیاز دخالت می‌کند بررسی می‌شود و مسئلهٔ نظارت عالی با نظام حکومت الهی و حاکمیت خداوند پیوند می‌خورد <span class="pg">ص ۳۷ و ۴۷</span>.</p><p>نسیان وقتی به خدا نسبت داده می‌شود یعنی خدا انسان را به حال و طبیعت خودش رها می‌کند و او را از نسیان بازنمی‌دارد؛ خاطرهٔ شهید سید ضیاء و امام غایب و زیارت کربلا و بیانیهٔ «یمانی کیست؟» در سال ۲۰۰۶ روایت می‌شود <span class="pg">ص ۳۸–۴۳</span>. پوشش هر واقعهٔ خبری جایز است چه موافق باشی چه مخالف و افطار سنی‌ها بلافاصله بعد از پنهان‌شدن خورشید و قرائت نماز از گوشی موبایل پاسخ داده می‌شود <span class="pg">ص ۴۵–۵۳</span>.</p></section><section id="t5"><div class="sec-head"><span class="sec-num">بخش 5</span><h2 class="sec-title">دعای افتتاح و زندگی علی پس از فاطمه (ع)</h2><span class="pages">ص ۵۷–۸۲</span></div><p class="lede">۱۸ مه ۲۰۱۸</p><p>«دعای افتتاح» (۱۸ مه ۲۰۱۸) و پرسش فروش گوشواره برای خانم بیمار و اموال اختصاص‌یافته به یتیم که وقتی بالغ شد اگر خمس تعلق بگیرد خودش خمسش را می‌دهد و عصیان زن آمده است <span class="pg">ص ۵۷–۶۳</span>. بدن‌های ما ابزارهایی شیمیایی تحت تأثیر واکنش‌ها هستند و هر حالت یا رفتار بیرونی می‌تواند آن را مضطرب و هدف آسانی برای ناخرسندی کند <span class="pg">ص ۶۵</span>:</p><blockquote>«بدن‌های ما ابزار‌هایی شیمیایی هستند که تحتتأثیر واکنش‌ها قرار می‌گیرند»<span class="src">ص ۶۵</span></blockquote><p>در عالم جسمانی غیر از سنگ و معادن و مواد شیمیایی و بدن‌های موجودات زنده چه هست و انسان می‌تواند کلید را بچرخاند تا از نوری به نور عظیم‌تر منتقل شود یا آن را به زمین بیندازد و به حیوانیت بازگردد <span class="pg">ص ۷۱–۷۳</span>. «زندگی علی (ع) پس از فاطمه (ع)» شعر شتابان ربوده‌شدن زهرا و فاصلهٔ میان من و فاطمه را می‌آورد و تعهدات شخصی خانواده و کار برای زندگی بحث می‌شود <span class="pg">ص ۷۶–۸۱</span>.</p></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ol><li>جلد دوم پیام‌های ۰۱/۰۱/۲۰۱۸ تا پایان ۲۰۲۲ است (ص ۱۳).</li><li>احزاب مدعی اسلام سیاسی بیمارستان‌های عراق را در سیاهی گرفتار کردند (ص ۱۶).</li><li>از دادن اندک شرم مکن که محرومیت کمتر از آن است (ص ۱۹).</li><li>جسد موادی شیمیایی از خاک است و حساب قبر برزخی و نفسانی است (ص ۲۳–۲۴).</li><li>به کشتن مرتد یا ملحد یا بی‌دین فتوا نمی‌دهم (ص ۲۹).</li><li>نظارت عالی با حاکمیت خداوند پیوند دارد (ص ۳۷).</li><li>نسیان خدا یعنی رهاکردن انسان به طبیعت خودش (ص ۳۹).</li><li>پوشش هر واقعهٔ خبری جایز است (ص ۴۵).</li><li>بدن‌ها ابزارهای شیمیایی تحت تأثیر واکنش‌ها هستند (ص ۶۵).</li><li>انسان می‌تواند از نوری به نور عظیم‌تر منتقل شود (ص ۷۳).</li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p><div class="quiz" id="quizBox"><div class="q" data-right="0"><p class="qt">1. جلد دوم از کی تا کی است؟</p><div class="opts"><button type="button" class="opt">۲۰۱۸ تا ۲۰۲۲</button><button type="button" class="opt">۲۰۱۲ تا ۲۰۱۷</button><button type="button" class="opt">۲۰۱۸ تا ۲۰۲۰</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">2. بیمارستان‌های عراق را چه گرفتار کرد؟</p><div class="opts"><button type="button" class="opt">احزاب مدعی اسلام سیاسی</button><button type="button" class="opt">جنگ</button><button type="button" class="opt">تحریم</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">3. فتوا به کشتن مرتد و ملحد؟</p><div class="opts"><button type="button" class="opt">نمی‌دهم</button><button type="button" class="opt">می‌دهم</button><button type="button" class="opt">مشروط است</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">4. حسابرسی قبر مربوط به چیست؟</p><div class="opts"><button type="button" class="opt">نفس، نه جسد</button><button type="button" class="opt">جسد</button><button type="button" class="opt">هر دو</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">5. بدن‌ها چه هستند؟</p><div class="opts"><button type="button" class="opt">ابزارهای شیمیایی</button><button type="button" class="opt">روح خالص</button><button type="button" class="opt">سنگ</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۱۳</span><b>پیک صفحه جلد دوم</b><p>پیام‌های ۲۰۱۸ تا ۲۰۲۲.</p></div><div class="term"><span class="p">ص ۱۶</span><b>بیمارستان‌های عراق</b><p>در سیاهی احزاب مدعی اسلام سیاسی.</p></div><div class="term"><span class="p">ص ۲۳</span><b>جسد</b><p>موادی شیمیایی از خاک زمین.</p></div><div class="term"><span class="p">ص ۲۹</span><b>مرتد و ملحد</b><p>فتوا به کشتنشان داده نمی‌شود.</p></div><div class="term"><span class="p">ص ۳۷</span><b>نظارت عالی</b><p>با حاکمیت خداوند پیوند دارد.</p></div><div class="term"><span class="p">ص ۵۷</span><b>دعای افتتاح</b><p>دعای ماه رمضان ۱۸ مه ۲۰۱۸.</p></div><div class="term"><span class="p">ص ۶۵</span><b>بدن</b><p>ابزار شیمیایی تحت تأثیر واکنش‌ها.</p></div><div class="term"><span class="p">ص ۷۶</span><b>علی پس از فاطمه</b><p>زندگی او پس از فاطمه (ع).</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «پیک صفحه» (جلد ۲)، مجموعهٔ پیام‌های منتشرشده در صفحهٔ رسمی فیس‌بوک سید احمدالحسن (ع) در سال‌های ۲۰۱۸ تا ۲۰۲۲، گردآوری و تنظیم انصار امام مهدی (ع)، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، کد کتاب ۲۱۶/۱، انتشار کتاب اصلی ۱۴۴۴ق / ۲۰۲۳م، تاریخ انتشار ۱۴۰۲، نوبت انتشار اول، ۵۸۱ صفحه؛ صفحات این درس: ص ۱ تا ۸۲.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پاورقی‌های مهم کتاب در متن گنجانده شده است.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script><script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>

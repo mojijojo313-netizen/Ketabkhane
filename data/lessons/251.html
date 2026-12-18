@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>فرمان‌روایی از آن کیست — بخش ۳: انتخاب از آن خداست یا مردم؟</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">فرمان‌روایی از آن کیست · شیخ ناظم العقیلی</span><h1>فرمان‌روایی از آن کیست — بخش ۳: انتخاب از آن خداست یا مردم؟</h1><p class="bookline">تدریس کتاب «فرمان‌روایی از آن کیست؟ خدا یا شیطان؟ مهدی یا آمریکا؟» نوشتهٔ شیخ ناظم عقیلی، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، کد کتاب ۱۳، ۳۶ صفحهٔ چاپی.</p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>مردم دو گروه‌اند: گروهی که خدا را مالک مُلک می‌دانند و گروهی که انتخاب مخلوق را برگزیده‌اند؛ بنی‌اسرائیل پادشاه را از پیامبرشان خواستند و خدا طالوت را برگزید، و حکم به غیر ما أنزل الله حتی در دو درهم کفر است.</b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>۱. اصلاح‌گری حسین (ع) و رنج ائمهٔ پس از او، برای بازگرداندن حکمرانی خدا و نپذیرفتن مشروعیت ستمکاران بود (ص ۲۳–۲۴).</p><p>۲. بنی‌اسرائیل برای خود حاکم تعیین نکردند؛ از پیامبر خواستند و خدا طالوت را برگزید و تابوت نشانهٔ او بود (ص ۲۴–۲۶).</p><p>۳. قرآن نیازمند ترجمان است و حکم به غیر ما أنزل الله، حتی در دو درهم، کفر شمرده شده است (ص ۲۶–۲۹).</p></div><div class="meta"><span class="chip">صفحات درس: <b>ص ۲۳ تا ۲۹</b></span><span class="chip">تعداد بخش‌ها: <b>۶</b></span><span class="chip">کتاب: <b>فرمان‌روایی از آن کیست</b></span><span class="chip">نویسنده: <b>شیخ ناظم العقیلی</b></span></div></header><nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">۱) دو گروه</a><a href="#t2">۲) پرسش از فتوادهندگان</a><a href="#t3">۳) طالوت</a><a href="#t4">۴) قرآن و ترجمان</a><a href="#t5">۵) سقیفهٔ تکرارشده</a><a href="#t6">۶) احادیث نفی انتخاب</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش ۱</span><h2 class="sec-title">انتخاب از آن خداست یا مردم؟ دو گروه</h2><span class="pages">ص ۲۳</span></div><p class="lede">گروهی خدا را مالک مُلک می‌دانند و گروهی انتخاب مخلوق را برگزیده‌اند و در دام ابلیس گرفتار شده‌اند.</p><p>فصل «انتخاب از آن خداست یا مردم؟!» از ص ۲۳ آغاز می‌شود. مردم دربارهٔ موضوع حکومت به دو دسته تقسیم شده‌اند: یک گروه خدا را در همه‌چیز به وحدانیت خواندند، به هیمنه و حکمرانی خداوند در همهٔ عوالم اقرار کردند و فرمودهٔ آل‌عمران: ۲۶ را شعار خود قرار دادند که خدا مالک پادشاهی است، به هرکه بخواهد فرمان‌روایی می‌دهد و از هرکه بخواهد فرمان‌روایی را می‌ستاند، هرکه را بخواهد عزت می‌بخشد و هرکه را بخواهد خوار و بی‌مقدار می‌کند، هر خیری به دست اوست و او به هرچیز تواناست. گروه دیگر انتخاب خداوند را رد کردند و انتخاب مخلوق را که ناشی از عقل ناقص بشری است برگزیدند؛ پس خودشان گمراه شدند و دیگران را نیز گمراه کردند و در دام ابلیس ملعون گرفتار شدند و او آنان را به سوی تاریکی‌های جهالت هدایت کرد که بعضی روی بعضی دیگر قرار گرفته‌اند، به‌طوری‌که حتی اگر دست خود را خارج سازد تقریباً آن را نمی‌بیند <span class="pg">ص ۲۳</span>.</p><p>گروه اول انبیا و فرستادگان و اوصیا و صالحان و هر شخص دیگری است که بر راه و روش آنان سیر می‌کند. آنان با قیچی‌ها تکه‌تکه شدند، با اره‌ها به دو نیم شدند، به صلیب کشیده شدند و حرمت‌هایشان هتک شد، و تمامی این‌ها فقط به‌خاطر عمل در راه پیاده کردن حکمرانی خدا بر زمین، مسلط نشدن ظلمت و طاغوتیان بر بندگان خداوند و جلوگیری از فسادگری در زمین انجام شد <span class="pg">ص ۲۳</span>.</p></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش ۲</span><h2 class="sec-title">پرسش از فتوادهندگان: چرا علی و حسن و حسین (ع) کشته شدند؟</h2><span class="pages">ص ۲۳–۲۴</span></div><p class="lede">اصلاح‌گری حسین (ع) جز با حکم به کتاب خدا و سنت پیامبر و برکندن ریشه‌های فساد میسر نیست.</p><p>نویسنده می‌گوید شما را به خدا سوگند از کسانی که به جواز انتخاب مردم برای تعیین کسی که بر آنان حکومت کند فتوا داده‌اند بپرسید چرا امام علی و امام حسن کشته شدند و چرا امام حسین و اصحابش و اهل‌بیتش کشته شدند و زنانش به اسارت گرفته شدند و حتی آن حضرت طفل شیرخوارهٔ خود را نیز تقدیم کرد؟ درحالی‌که اباعبدالله (ع) هنگامی که به سوی کربلا رهسپار شد این پرسش را چنین پاسخ داد که من برای رسیدن به مقام و مال دنیا و فساد و ستم در جامعهٔ اسلامی قیام نکرده‌ام؛ من فقط برای اصلاح‌گری در امت جدّم قیام کردم، می‌خواهم به معروف امر کنم و از منکر باز بدارم و به سیرهٔ جدّم و پدرم علی بن ابی‌طالب رفتار کنم <span class="pg">ص ۲۳–۲۴</span>.</p><p>اصلاح‌گری جز با حکم به کتاب خدا و سنت پیامبرش محمد (ص) و برکندن ریشه‌های فساد، که در شخصیت‌هایی جلوه‌گر است که با طرح‌ها و برنامه‌های منحرف شیطانی بر حکومت چنگ انداخته‌اند، میسر نخواهد شد؛ مثل شورا و انتخابات و دموکراسی. از آنان بپرسید چرا ائمهٔ معصوم از فرزندان حسین به قتل رسیدند و زندگی خود را یا در سلول‌های تنگ و تاریک زندان‌ها سپری کردند یا در تبعید و آوارگی به سر بردند و از شیعیان و دوستداران و اهل‌بیت خود منع شدند؟ تمامی این‌ها به این دلیل بود که آنان نپذیرفتند به مشروعیت حکومت ستمکاران اقرار کنند و به‌صراحت به مردم می‌گفتند «بگویید لا اله الا الله تا رستگار شوید»؛ هیچ خدایی جز خدا نیست، هیچ معبودی جز او نیست و هیچ‌کس جز او اطاعت نمی‌شود، سلطنت و حکمرانی و تدبیر از آن اوست و امور به او بازمی‌گردند. پس اکنون این مردم را چه شده که هم‌صدا با آمریکا و جیره‌خوارانش خواهان انتخابات هستند؟ <span class="pg">ص ۲۴</span>.</p><blockquote>«من فقط برای اصلاح‌گری در امت جدّم قیام کردم»<span class="src">سخن امام حسین (ع)؛ ص ۲۴ کتاب</span></blockquote></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش ۳</span><h2 class="sec-title">بنی‌اسرائیل و طالوت: پادشاهی را از پیامبر خواستند</h2><span class="pages">ص ۲۴–۲۶</span></div><p class="lede">بنی‌اسرائیل برای خود حاکمی تعیین نکردند؛ از پیامبرشان خواستند پادشاهی برایشان بگمارد و خدا طالوت را برگزید.</p><p>نویسنده می‌پرسد آیا آنان نمی‌توانند چون بنی‌اسرائیل عمل کنند، آن هنگام که خواهان خروج برای جنگ با جالوت شدند و به پیامبرشان گفتند پادشاهی برای ما تعیین کن تا در راه خدا کارزار کنیم؟ زیرا برای تعیین حاکم به خودشان تکیه نکردند. آیهٔ بقره: ۲۴۶ می‌گوید سران بنی‌اسرائیل پس از موسی به پیامبر خود گفتند پادشاهی برای ما بگمار تا در راه خدا پیکار کنیم؛ پیامبر گفت اگر جنگیدن بر شما مقرر گردد چه بسا پیکار نکنید؛ گفتند چرا در راه خدا نجنگیم <span class="pg">ص ۲۴–۲۵</span>.</p><p>روایت امام صادق (ع) در شرح این آیه می‌گوید پادشاه در آن زمان کسی بود که سپاهیان را فرماندهی می‌کرد، کسی بود که امرش اطاعت می‌شد و بیان می‌کرد خیر و برکت از جانب خدایش است. هنگامی که آنان به پیامبر خود چنین گفتند، به آنان گفت شما صداقت و وفا ندارید و به جهاد تمایل ندارید؛ گفتند جهاد از واجبات است و هنگامی که از سرزمین‌مان و فرزندان‌مان دور شده‌ایم از جهاد گریزی نیست و ما در جهاد با دشمنان‌مان خدای‌مان را اطاعت می‌کنیم. گفت به‌راستی خداوند طالوت را به‌عنوان پادشاه برای شما مبعوث گردانیده است. بزرگان بنی‌اسرائیل گفتند طالوت که جایگاهی و منزلتی ندارد تا بر ما حکم براند و او از خاندان نبوت و پادشاهی نبوده، درحالی‌که ما دانسته‌ایم نبوت و پادشاهی در آل لاوی و یهودا بوده ولی طالوت نوهٔ بنیامین بن یعقوب است. به آنان فرمود خدا او را بر شما برتری داده و او را در دانش و نیروی بدنی بر شما برتری بخشیده است (بقره: ۲۴۷). سلطنت و پادشاهی در اختیار خداست و آن را هرجا بخواهد قرار می‌دهد و شما نمی‌توانید انتخاب کنید؛ نشانهٔ پادشاهی او این است که تابوت عهد را از طرف خداوند برای شما می‌آورد درحالی‌که ملائکه آن را حمل می‌کنند، همان تابوتی که در آن آرامش خاطری از جانب پروردگارتان و بازمانده‌ای از آنچه خاندان موسی و خاندان هارون بر جای نهاده‌اند هست (بقره: ۲۴۸) و همان چیزی است که شما هرکسی را که با او روبه‌رو می‌شدید به واسطه‌اش تارومار می‌کردید. گفتند اگر تابوت بیاید راضی و تسلیم می‌شویم <span class="pg">ص ۲۵–۲۶</span>.</p><p>نتیجهٔ نویسنده این است که بنی‌اسرائیل با وجود اعتراض به طالوت، به طرح و نقشهٔ الهی اعتقاد داشتند، یعنی به اینکه پادشاهی از آن خداست و آن را به هرکس بخواهد می‌دهد؛ پس آنان برای خود حاکمی تعیین نکردند بلکه از پیامبر خود خواستند برایشان حاکمی تعیین کند تا در جهاد با طاغوت و سپاهیانش آنان را فرماندهی کند. پس ما را چه شده درحالی‌که کتاب خدا در برابر ماست و امام ما زنده است و روزی می‌خورد، با این وجود در قضای ایمان کتاب خداوند را حاکم نمی‌گردانیم و از امام مهدی نمی‌خواهیم ما را به کسی ارشاد کند که ما را به سوی راه مستقیم راهبری نماید یا برای حکومت امام مهدی زمینه‌سازی کنیم و از خداوند با خشوع و خضوع بخواهیم در ظهورش برای امت تعجیل فرماید تا ما را از تمامی این فتنه‌ها و انحرافات نجات دهد <span class="pg">ص ۲۶</span>.</p><blockquote>«سلطنت و پادشاهی در اختیار خداست و آن را هرجا بخواهد قرار می‌دهد، و شما نمی‌توانید انتخاب کنید»<span class="src">ص ۲۵ کتاب</span></blockquote></section><section id="t4"><div class="sec-head"><span class="sec-num">بخش ۴</span><h2 class="sec-title">قرآن نیازمند ترجمان است</h2><span class="pages">ص ۲۶–۲۷</span></div><p class="lede">امیرالمؤمنین (ع) فرمود ما افراد را حَکم قرار ندادیم، بلکه قرآن را به داوری برگزیدیم و قرآن نیازمند ترجمان است.</p><p>از امیرالمؤمنین (ع) روایت شده است: ما افراد را حَکم قرار ندادیم، بلکه فقط قرآن را به‌عنوان داوری برگزیدیم؛ ولی این قرآن فقط خطوطی نوشته‌شده است که در میان دو جلد قرار گرفته و گویا سخن نمی‌گوید، بلکه نیازمند ترجمانی است و فقط انسان‌های آگاه و قرآن‌شناس می‌توانند از طرف قرآن سخن بگویند. به‌راستی برترین مردم در پیشگاه خدا کسی است که عمل به حق در نزد او دوست‌داشتنی‌تر از باطل باشد، هرچند از قدر او بکاهد و به او زیان برساند و باطل به او سود رساند و بر قدر او بیفزاید. سپس حضرت کوفیان را خطاب می‌کند که چرا حیران و سرگردانید و از کجا به اینجا آورده شدید؛ افسوس ای کوفیان، شما دستاویزی نیستید که بشود به آن اعتماد کرد و بد نیروهایی در افروختن آتش جنگ هستید؛ نه آزادمردان راست‌گویی هستید به هنگام فراخواندن و نه برادران مطمئنی برای رازداری <span class="pg">ص ۲۶–۲۷</span>.</p></section><section id="t5"><div class="sec-head"><span class="sec-num">بخش ۵</span><h2 class="sec-title">هشدار: سقیفه در میان شما تکرار شده است</h2><span class="pages">ص ۲۷–۲۸</span></div><p class="lede">اطاعت از مجوزدهندهٔ انتخاب مردم، هم‌سفر شدن با سرگردانان است و حاکمانی چون صدام را بر مردم مسلط می‌کند.</p><p>نویسنده می‌گوید به خداوند احد واحد سوگند، اگر ما از کسی که انتخاب مردم برای تعیین حاکم را جایز دانسته است اطاعت کنیم یا به او اقتدا کنیم، برای هم‌سفر شدن با قومی آماده شده‌ایم که از مسیر حق سرگردان‌اند و هیچ بصیرتی ندارند؛ همان‌گونه که ابوالحسن (ع) فرموده است این‌ها حاکمانی را بر ما مسلط خواهند کرد که نه از خداوند هراسی دارند و نه به کتابش علمی دارند و به‌زودی همچون صدام ملعون خواهند شد و ظلم و ستم بار دیگر باز خواهد گشت و فتوادهندگان به انتخابات آسوده‌خاطر راه تقیه را در پیش می‌گیرند، همان‌گونه که با صدام چنین کردند. محرک اصلی ظلم و ستم‌گری و سرکشی صدام و گروه خبیثش، حکمرانی از روی هوای نفس و عقل ناقص بشری و ترک حکم خداوند و حکم عقل‌های اهل‌بیت کامل‌شده با کمال الهی بوده است.</p><p>پس هرکسی که اندکی از دین در او باقی مانده باشد باید بار دیگر خود را برای زندانی و شکنجه شدن آماده سازد، زیرا حاکمانی که برای حکومت‌داری پیش‌قدم شده‌اند در آینده طبق قانونی حرکت خواهند کرد که با قانون قرآنی الهی مخالفت می‌کند و هرکسی به این قانون اعتراض کند یا آن را تحمل نکند خارج از قانون شمرده می‌شود و باید مجازات گردد، حتی اگر مجازات او اعدام و سلب زندگی از او باشد. نویسنده خواهش می‌کند از خواب غفلت بیدار شوید و هوشیار شوید، پیش از آنکه روزی برسد که دیگر پشیمانی سودی به حال صاحبش نداشته باشد؛ دربارهٔ حال خود فکر کنید، به‌راستی که «سقیفه» در میان شما تکرار شده است و به‌زودی حق خدا و فرستاده‌اش و ائمهٔ اطهار را تباه خواهیم کرد، همان‌گونه که افراد قبل از ما در گذر زمان‌ها آن را تباه کرده‌اند؛ و در نهایت در هراسیم که مبادا هدف تیغ قائم آل محمد (ع) قرار بگیریم که موجب خسران دنیا و آخرت خواهد شد؛ خداوند ما و شما را از آن در امان بدارد و ما را از انصار امام مهدی و پیشی‌گیرندگان در رکابش قرار دهد <span class="pg">ص ۲۸</span>.</p><blockquote>«به‌راستی که «سقیفه» در میان شما تکرار شده است»<span class="src">ص ۲۸ کتاب</span></blockquote></section><section id="t6"><div class="sec-head"><span class="sec-num">بخش ۶</span><h2 class="sec-title">احادیث نفی انتخاب حاکم توسط مردم</h2><span class="pages">ص ۲۸–۲۹</span></div><p class="lede">حکم به غیر ما أنزل الله حتی در دو درهم کفر است و عمل به رأی خود، حتی برای ابوبصیر، جایز نیست.</p><p>در ادامه احادیثی می‌آید که جواز انتخاب حاکم توسط مردم و حکم به غیر قرآن را نفی می‌کند تا هیچ‌کس عذر نیاورد <span class="pg">ص ۲۸</span>. از امام صادق (ع) نقل شده است هرکس حتی در دو درهم به غیر از آنچه خدا نازل کرده است حکم کند و از جمله کسانی باشد که تازیانه یا عصایی در اختیار دارد، او به آنچه خدا بر محمد (ص) نازل کرده کفر ورزیده است. از ابوبصیر نقل شده است شنیدم امام صادق می‌فرمود هرکس دربارهٔ دو درهم به غیر از آنچه خدا نازل کرده است داوری کند به خداوند بزرگ کافر شده است. از معاویه بن وهب نقل شده است شنیدم امام صادق (ع) می‌فرمود هر قاضی که بین دو تن داوری کند و اشتباه کند از دورتر از آسمان به زمین سقوط کرده است <span class="pg">ص ۲۸–۲۹</span>.</p><p>امام صادق (ع) فرموده است داوری بر دو قسم است: حکم خداوند عزوجل و حکم اهل جاهلیت؛ هرکس در حکم خدا خطا کند به حکم اهل جاهلیت حکم کرده است و هرکس در دو درهم به غیر از آنچه خداوند نازل فرموده حکم کند به خدا کافر شده است. از ابوبصیر نقل شده است به امام صادق عرض کردم چیزهایی برای ما پیش می‌آید که حکمش را نه از قرآن می‌فهمیم و نه از سنت پیامبر؛ آیا می‌توانیم درباره‌شان طبق برداشت خودمان عمل کنیم؟ فرمود نه؛ در این صورت اگر درست بگویی پاداشی نداری و اگر اشتباه کنی به خدا دروغ بسته‌ای <span class="pg">ص ۲۹</span>. نویسنده می‌گوید اگر ابوبصیر که ثقهٔ عادل نزدیک به امام صادق است نمی‌تواند بر اساس رأی و نظر خود عمل کند، پس چگونه این کار برای دیگران جایز خواهد بود، با توجه به اینکه بسیاری از کسانی که سیاستگذاری بندگان و سرزمین‌ها و حکمرانی بر آنان را عهده‌دار شده‌اند فاسق‌اند و با افعال زشت و قبیح خود از دین خارج و حتی بیشترشان دست‌نشانده و جیره‌خوار غرب کافر و پیروانش هستند؛ آیا بعد از شناخت حق، چیزی جز گمراهی آشکار است؟ <span class="pg">ص ۲۹</span>. صفحهٔ ۳۰ خالی است و فصل پایانی از ص ۳۱ آغاز می‌شود.</p><blockquote>«داوری بر دو قسم است: حکم خداوند عزوجل، و حکم اهل جاهلیت»<span class="src">روایت امام صادق (ع)؛ ص ۲۹ کتاب</span></blockquote></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ol><li>مردم دو گروه‌اند: اقرارکنندگان به مالکیت خدا بر مُلک و برگزینندگان انتخاب مخلوق از عقل ناقص بشری (ص ۲۳).</li><li>گروه اول انبیا، اوصیا و صالحان‌اند که برای پیاده کردن حکمرانی خدا تکه‌تکه و به صلیب کشیده شدند (ص ۲۳).</li><li>قیام حسین (ع) برای اصلاح‌گری در امت جدش بود و اصلاح‌گری جز با حکم به کتاب خدا و سنت پیامبر میسر نیست (ص ۲۴).</li><li>بنی‌اسرائیل از پیامبرشان خواستند پادشاهی بگمارد و خدا طالوت را برگزید؛ سلطنت در اختیار خداست و مردم نمی‌توانند انتخاب کنند (ص ۲۵–۲۶).</li><li>قرآن خطوطی در میان دو جلد است و نیازمند ترجمان آگاه و قرآن‌شناس است (ص ۲۶).</li><li>حکم به غیر ما أنزل الله حتی در دو درهم کفر است و عمل به رأی خود حتی برای ابوبصیر جایز نیست (ص ۲۸–۲۹).</li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p><div class="quiz" id="quizBox"><div class="q" data-right="1"><p class="qt">۱. دو گروه مردم دربارهٔ حکومت کدام‌اند؟</p><div class="opts"><button type="button" class="opt">ثروتمندان و فقیران</button><button type="button" class="opt">اقرارکنندگان به مالکیت خدا بر مُلک و برگزینندگان انتخاب مخلوق</button><button type="button" class="opt">شهریان و روستاییان</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">۲. هدف قیام امام حسین (ع) در سخن خودش چه بود؟</p><div class="opts"><button type="button" class="opt">رسیدن به مقام و مال دنیا</button><button type="button" class="opt">اصلاح‌گری در امت جدّش و امر به معروف و نهی از منکر</button><button type="button" class="opt">گرفتن حکومت کوفه</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">۳. بنی‌اسرائیل برای پادشاه چه کردند؟</p><div class="opts"><button type="button" class="opt">خودشان رأی‌گیری کردند</button><button type="button" class="opt">از پیامبرشان خواستند پادشاهی برایشان بگمارد</button><button type="button" class="opt">جالوت را برگزیدند</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">۴. نشانهٔ پادشاهی طالوت چه بود؟</p><div class="opts"><button type="button" class="opt">ثروت او</button><button type="button" class="opt">تابوت عهد که ملائکه آن را حمل می‌کردند</button><button type="button" class="opt">سپاه بزرگ او</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">۵. حکم به غیر ما أنزل الله در دو درهم در روایات چه شمرده شده است؟</p><div class="opts"><button type="button" class="opt">خطای کوچک</button><button type="button" class="opt">کفر به خداوند بزرگ</button><button type="button" class="opt">اجتهاد جایز</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۲۳</span><b>مالک‌الملک</b><p>خداوند که فرمان‌روایی را به هرکه بخواهد می‌دهد و از هرکه بخواهد می‌ستاند (آل‌عمران: ۲۶).</p></div><div class="term"><span class="p">ص ۲۴</span><b>اصلاح‌گری</b><p>هدف قیام حسین (ع)؛ بازگرداندن حکم به کتاب خدا و سنت پیامبر و برکندن ریشه‌های فساد.</p></div><div class="term"><span class="p">ص ۲۵</span><b>طالوت</b><p>پادشاهی که خداوند برای بنی‌اسرائیل مبعوث کرد و او را در دانش و نیروی بدنی برتری داد.</p></div><div class="term"><span class="p">ص ۲۶</span><b>تابوت عهد</b><p>نشانهٔ پادشاهی طالوت که ملائکه آن را حمل می‌کردند و در آن آرامش و بازماندهٔ خاندان موسی و هارون بود.</p></div><div class="term"><span class="p">ص ۲۶</span><b>ترجمان قرآن</b><p>انسان آگاه و قرآن‌شناسی که از طرف قرآن سخن می‌گوید، زیرا قرآن به‌تنهایی سخن نمی‌گوید.</p></div><div class="term"><span class="p">ص ۲۸</span><b>سقیفهٔ تکرارشده</b><p>توصیف نویسنده از وضعیت زمان خود که حق خدا و فرستاده‌اش و ائمه تباه می‌شود.</p></div><div class="term"><span class="p">ص ۲۹</span><b>حکم جاهلیت</b><p>قسم دوم داوری در برابر حکم خداوند؛ هرکس در حکم خدا خطا کند به آن حکم کرده است.</p></div><div class="term"><span class="p">ص ۲۹</span><b>ابوبصیر</b><p>ثقهٔ عادل نزدیک به امام صادق (ع) که از عمل به رأی خود نهی شد.</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «فرمان‌روایی از آن کیست» شیخ ناظم العقیلی، ۳۶ صفحهٔ چاپی؛ صفحات این درس: ص ۲۳ تا ۲۹.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script><script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>

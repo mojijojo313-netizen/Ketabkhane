@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>صرخی در بیابانی دوردست — بخش 2: توقف سوم (۱)؛ مباهله و اتهام سحر</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">صرخی در بیابانی دوردست · شیخ ناظم عقیلی</span><h1>صرخی در بیابانی دوردست — بخش 2: توقف سوم (۱)؛ مباهله و اتهام سحر</h1><p class="bookline">تدریس کتاب <b>«صرخی در بیابانی دوردست»</b> نوشتهٔ <b>شیخ ناظم عقیلی</b>، انتشارات انصار امام مهدی (ع)، عدد ۷۵، چاپ اول ۱۴۳۵ هـ. ق – ۲۰۱۴م</p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>مباهلهٔ شرعی صیغه و شروط و حضور دو طرف دارد و مباهلهٔ یک‌طرفه مباهله نیست؛ و هتک حرمت و تهمت بی‌دلیل، نه نداشتنِ کرامتِ طرف مقابل را ثابت می‌کند و نه اسلوب اهل‌بیت (ع) است. <span class="pg">ص ۱۴ و ۲۰؛ ادامه در بخش بعد، ص ۲۳–۲۵</span></b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>1. اتهام سحر و نام «گاطع» و معلمان سحر، همه بی‌دلیل است و دلیل بر عهدهٔ مدعی است <span class="pg">ص ۱۴–۱۶</span></p><p>2. تهمت ساحر یا مجنون، سنت تکذیب‌کنندگان انبیا و اوصیاست <span class="pg">ص ۱۶–۱۹</span></p><p>3. انتقام فوری نگرفتن خدا از هتاکان، دلیل نبود کرامت نزد خدا نیست؛ نمونه‌اش انبیا و اهل‌بیت (ع) هستند <span class="pg">ص ۲۵–۲۷</span></p></div><div class="meta"><span class="chip">صفحات درس: <b>۱۳ تا ۲۰</b></span><span class="chip">تعداد بخش‌ها: <b>4</b></span><span class="chip">کتاب: <b>صرخی در بیابانی دوردست</b></span><span class="chip">نویسنده: <b>شیخ ناظم عقیلی</b></span></div></header><nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">1) ادعای دو هزار مباهله</a><a href="#t2">2) اتهام سحر</a><a href="#t3">3) سنت تهمت سحر</a><a href="#t4">4) مباهلهٔ یک‌طرفه</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش 1</span><h2 class="sec-title">توقف سوم و ادعای دو هزار مباهله</h2><span class="pages">ص ۱۳–۱۴</span></div><p class="lede">شرط و شروط مباهله و قبول شخص مباهله‌گر</p><p>صرخی می‌گوید حتی مباهله و دعوت مکرر آن که بسیار با آن تحدی کردند و همه در مقابلش عاجزانه هراسان و وحشت‌زده ایستادند، نه از برای حقانیتش بلکه به سبب ترس از سحر و جادوی او، همان‌طور که برخی تصریح کرده و به آموزش او به دست بزرگ‌ترین ساحران اشاره کردند. اما انصار پرهیزگار فقط کسانی هستند که در مقابلش ایستادند و با دجال تحدی کردند و حتی در مباهله درخواست او را اجابت کردند و با سحرش تحدی کردند و هرگز تکان نخورده و نهراسیدند؛ و تنها یک مباهله نبوده بلکه دو هزار مباهله بودند و به روزها و هفته‌ها و ماه‌های طولانی انجامید <span class="pg">ص ۱۳</span>.</p><p>صرخی ادامه می‌دهد که مشخص شده برخی انطباقش خیلی خیلی خیلی در هتک دجال مدعی عصمت و هتک همهٔ حرماتش و با هر اسلوب ممکن آشکار شده است؛ که گویای عدم تملک و منزله و کرامتش نزد خداوند بوده است؛ زیرا اگر صاحب ذره‌ای منزلت و کرامت می‌بود، یعنی اگر حالش همانند حال هر انسان عادی بود و اگر فاسق بوده، مظلوم خواهد بود و به صورت فاحش ارادهٔ الهی از برای مظلومیتش ولو به صورت جزئی آشکار می‌شد. اما هیچ چیزی حاصل نشده، بلکه برعکس مباهله‌کنندگان برکت مباهله با دجال را لمس کردند، زیرا برائت و لعنت و مباهلهٔ آن‌ها از خدا و برای خدا بود و سحر او هیچ تأثیر و تسلط بر قلوب پاک و نفوس یاری‌دهندهٔ فداکار نداشته است <span class="pg">ص ۱۳–۱۴</span>.</p><p>پاسخ در چند نکته است. نکتهٔ اول: آری سید احمد الحسن سال‌ها پیش برای مباهله دعوت کردند و شرط و شروطی برای آن قرار دادند و مهم‌ترین آن‌ها صیغه و اخلاق شرعی آن و قبول شخص مباهله‌گر توسط سید احمد الحسن است تا ثمرهٔ مباهله تحقق بخشد و سببی برای هدایت مردم گردد؛ و بیانی در این خصوص صادر شد و تحدی با مراجع بود یا بیست شخص معروف از طالب حوزه حاضر گردند و نام‌های‌شان را ذکر کنند تا مباهله با آنان پذیرفته شود و مباهله بین دو طرف جاری شود، و این امری است که آنان هرگز انجام ندادند <span class="pg">ص ۱۴</span>.</p></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش 2</span><h2 class="sec-title">نکتهٔ دوم: اتهام سحر، نام گاطع و معلمان سحر</h2><span class="pages">ص ۱۴–۱۶</span></div><p class="lede">قُلْ هَاتُوا بُرْهَانَكُمْ إِنْ كُنْتُمْ صَادِقِينَ</p><p>نکتهٔ دوم به اتهام سحر می‌پردازد. در اینجا دین و ورع و اخلاق حکم می‌کند تا ببینیم صرخی فاسق است یا خیر؛ او سید احمد الحسن را به اموری متهم کرده، از جمله ساحر دجال، و احمد الحسن از این اتهام مبراست. دلیلت بر این‌که سید احمد الحسن ساحر است چه بوده؟ یکی از نمونه‌های سحر و جادو را ذکر می‌کنی؟ هرگز دلیلی مبنی بر این‌که سید احمد الحسن به سحر و جادو ممارست می‌کند نداری و عدم داشتن دلیل و مدرک بر دروغ‌گویی و فاسق و ملعون بودنت در دنیا و آخرت دلالت می‌کند <span class="pg">ص ۱۴–۱۵</span>:</p><blockquote>«قُلْ هَاتُوا بُرْهَانَكُمْ إِنْ كُنْتُمْ صَادِقِينَ»<span class="src">ص ۱۵، البقرة: ۱۱۱</span></blockquote><p>بگو اگر راست می‌گویید دلیل خود را بیاورید. لذا اگر برهان و حجت نیاوری، دروغ‌گویی بیش نیستی؛ یا می‌خواهید تهمت‌ها را بدون دلیل تصدیق کنیم؟ تا زمانی که تهمت‌زنی مجانی بوده، قضیه خیلی راحت و آسان است و با این تهمت‌ها می‌توان یک شخص را از منصبش ساقط کرد در حالی‌که مسکین نمی‌تواند از خود دفاع کند و دلیلی را نمی‌طلبد، زیرا مسئله بی‌دلیل بوده است. اگر دلیلی نیاوری، همهٔ تهمت‌هایی که ذکر کردی بر تو غالب شده و ثابت می‌گردند و هر چه جواب ما بدهی دقیقاً جواب تو خواهد بود <span class="pg">ص ۱۵</span>.</p><p>اما برخی از کسانی که تصریح کردند احمد الحسن سحر و جادوگری را از ساحرین بزرگ آموخته، چنین چیزی را از شبکهٔ عراقی یا سومری یا بغدادی شنیده‌ای؟ این همه سفاهت و وقاحت و انحطاط چیست که تو انسان پاکدامنی را فقط به مجرد گفته‌های شبکه‌ها، آن هم بدون دلیل و حجت، این‌چنین در معرض اتهام قرار می‌دهی؟ اما این کار از کینه‌توزی و حسادتی که سینه‌ات را پر کرده نشأت می‌گیرد <span class="pg">ص ۱۵</span>.</p><p>اتهام دوم، نسبت دادن سید احمد الحسن به نام «گاطع» است: دلیل تو مبنی بر این‌که گاطع نام پدر یا جد سید احمد الحسن بوده چیست، یا این اسم تو را متعجب ساخته و به سید احمد الحسن از روی استهزاء نسبت داده‌ای؟ آنچه مشهور بوده نام‌گذاری سید به «احمد الحسن» می‌باشد و شخص سید احمد الحسن نیز آن را اعلام کرد، لذا آوردن این نام از سوی تو مستلزم دلیل و مدرک است؛ و اگر باز هم نمی‌خواهی دلیلی برای گفتهٔ خود بیاوری، مسئله‌ای نیست، من نیز به نوبهٔ خود اسمی برای صرخی انتخاب می‌کنم و آن «محمود بن فاطس» است. مسئله خیلی آسان و راحت است مادامی که به مجرد ذکر اسامی و انواع تهمت‌های بی‌دلیل باشد؛ چرا به این رفتار کودکانه و شرم‌آور خود که در خور شخصی مثل تو با این سن و سال و با این لباس نبوده خاتمه نمی‌دهی؟ <span class="pg">ص ۱۵–۱۶</span></p><p>اتهام سوم، داشتن بزرگان و معلمان سحر و جادوست: دلیلت بر این گفته چیست؟ آیا احمد الحسن چنین امری را اعلام کرده؟ آیا با چشم خود دیدی که از آن اشخاص مذکور علوم سحری می‌آموزد؟ آیا خداوند به آن تو را خبر داده یا امام مهدی (ع) یا یکی از ملائکه؟ آیا از احمد الحسن جادوی بزرگی مشاهده کردی و دریافتی که او از معلمان جادوگر آموزش دیده؟ یا چنین تهمت‌هایی را بر اساس نفس منحرفت ردیف کردی تا بر عقول مردم بخندی و آنان را از دعوت حق با ایجاد این موانع دور سازی؟ <span class="pg">ص ۱۶</span></p></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش 3</span><h2 class="sec-title">تهمت سحر و جنون، سنت تکذیب‌کنندگان انبیا</h2><span class="pages">ص ۱۶–۱۹</span></div><p class="lede">كَذَٰلِكَ مَا أَتَى الَّذِينَ مِنْ قَبْلِهِمْ مِنْ رَسُولٍ إِلَّا قَالُوا سَاحِرٌ أَوْ مَجْنُونٌ</p><p>آری این سنت خداست و در سنت خدا هیچ تبدیل و تغییری نمی‌یابی؛ تهمت‌های سحر و جنون نزدیک است که هرگز از نبی یا وصی جدا نشوند، همان‌طور که خداوند متعال در آیات قرآنی حکایت می‌کند <span class="pg">ص ۱۶</span>:</p><blockquote>«كَذَٰلِكَ مَا أَتَى الَّذِينَ مِنْ قَبْلِهِمْ مِنْ رَسُولٍ إِلَّا قَالُوا سَاحِرٌ أَوْ مَجْنُونٌ»<span class="src">ص ۱۶</span></blockquote><p>بدین سان بر کسانی که پیش از آن‌ها بودند هیچ پیامبری نیامد جز این‌که گفتند ساحر یا دیوانه‌ای است. سپس کتاب آیات پی‌درپی را می‌آورد: کافران گفتند این مرد قطعاً افسونگری آشکار است؛ و از این‌که هشداردهنده‌ای از خودشان برایشان آمده در شگفتند و کافران می‌گویند این ساحری شیاد است؛ فرعون به سرانی که پیرامونش بودند گفت واقعاً این ساحری بسیار داناست؛ فرعونیان گفتند قطعاً این دو تن ساحرند و می‌خواهند شما را با سحر خود از سرزمین‌تان بیرون کنند و آیین والای شما را براندازند؛ فرعون با ارکان دولت خود روی برتافت و گفت این شخص ساحر یا دیوانه‌ای است؛ موسی گفت آیا وقتی حق به سوی شما آمد می‌گویید این سحر است، آیا این سحر است و حال آن‌که جادوگران رستگار نمی‌شوند <span class="pg">ص ۱۷</span>.</p><p>سران قوم فرعون گفتند بی‌شک این مرد ساحری داناست؛ و موسی را با آیات و حجتی آشکار به سوی فرعون و هامان و قارون فرستادیم، اما آنان گفتند افسونگری شیاد است. رسول الله فرمودند که قطعاً از حالی به حالی برخواهید نشست و سنت کسانی را که قبل از شما بودند مو به مو به جا خواهید آورد، مثل تشابه یک قطعه نعل با قطعهٔ دیگر و یک قطعه تیر با قطعهٔ دیگر، حتی اگر افرادی که قبل از شما بودند داخل سوراخ سوسماری شدند هر آینه شما نیز داخل می‌شوید؛ عرض کردند آیا منظور یهود و نصاری است؟ فرمود پس چه منظوری دارم؟ حقا که تمام بندهای اسلام را خواهید گشود یکی یکی، اولین دستاویزی که خرد خواهید نمود امانت است و آخرین دستاویز نماز است <span class="pg">ص ۱۸</span>.</p><p>امام باقر (ع) نیز از رسول الله روایت کردند که سنت کسانی را که قبل از شما بودند مو به مو به جا خواهید آورد و سنت بنی‌اسرائیل در مورد شما خطا نمی‌کند. به راستی که صرخی سیرت دروغ‌گویان و تکذیب‌کنندگان و اهل فحشاء و منکرات را در حد اعلایش انطباق داده و مصیبت بزرگ این است که مدعی دین و اخلاق است؛ و این روند استمرار یافتهٔ دشمنان انبیا و ائمه (ع) بوده است. فرعون با وجود شدت انحراف و فسادش بر زمین، موسی (ع) را مخرب در دین توصیف می‌کند و می‌خواهد فساد را در زمین گسترش دهد و خداوند از حال فرعون حکایت می‌کند: فرعون گفت مرا بگذارید موسی را بکشم تا پروردگارش را بخواند، من می‌ترسم آیین شما را تغییر دهد یا در این سرزمین فساد کند <span class="pg">ص ۱۹</span>.</p></section><section id="t4"><div class="sec-head"><span class="sec-num">بخش 4</span><h2 class="sec-title">نکتهٔ سوم: مباهلهٔ یک‌طرفه مباهله نیست</h2><span class="pages">ص ۱۹–۲۰</span></div><p class="lede">طرف مباهله کیست و آیا درخواست عرضه شد؟</p><p>نکتهٔ سوم به ادعای اجابت مباهله می‌پردازد: نمی‌دانم تو را چه شده ای صرخی، این همه پریشان‌حالی و غلوگویی برای چیست؟ کدام مباهله که ادعایش می‌کنی؟ مدعی علم هستی و نمی‌دانی شروط مباهله و چگونگی و اخلاق آن چیست؟ طرف مباهله با این پستان که جز دشنام و فحشاء چیزی نمی‌دانند کیست؟ آیا از جمله شروط مباهله نبود که صاحب دعوت باید شخص مباهله‌گر را بپذیرد؟ آیا شما درخواست خود را بر سید احمد الحسن عرضه داشتید تا اشخاص‌تان را بپذیرد سپس مباهله بین دو طرف انجام گیرد؟ <span class="pg">ص ۱۹–۲۰</span></p><blockquote>«مباهلهٔ یک‌طرفه و بدون حضور طرف مقابل یا اجابتش، چگونه ممکن است؟؟»<span class="src">ص ۲۰</span></blockquote><p>سید احمد الحسن مباهله را با شروط موثق در یک بیانیهٔ رسمی مطرح کردند، پس اگر طرف مقابل شروط موجود را بپذیرد و به مباهله رغبت داشته باشد پیش بیاید تا وقت و زمان مباهله تعیین گردد و در غیر این صورت مباهله‌ای انجام نگرفته است. آیا فرمودهٔ امام صادق (ع) در مورد مباهله را نخوانده‌ای؟ <span class="pg">ص ۲۰</span></p><blockquote>«به خدا قسم که هیچ خلقی را در استجابت آن نیافتم»<span class="src">ص ۲۰، به نقل از الکافی ـ الشیخ الکلینی: ج ۸ ص ۵۱۳</span></blockquote><p>یعنی مباهله باید با حضور دو طرف انجام گیرد؛ لذا هیچ احدی درخواست ائمه (ع) برای مباهله و قبول آن را استجابت نکرده است. تو و همهٔ پیروانت هرگز با مباهلات مزعوم خود با صیغهٔ مباهلهٔ شرعی جلو نیامده‌اید و این رسوایی از سوی توست که حتی نسبت به امور ساده هم نادانی. رسوایی بزرگ‌تر این است که هنگامی که بیان انصار امام مهدی (ع) در خصوص دعوت شما به مباهله را خواندید و صیغهٔ شرعی مباهلهٔ صادره از اهل‌بیت (ع) را نیز خواندید متوجه جهل‌تان شدید و فقط به ذکر صیغهٔ شرعی بدون اعتراف به خطا بسنده کردید <span class="pg">ص ۲۰</span>.</p><p>آیا نتیجهٔ مباهله فقط با لعن و نفرین یک‌طرفه حاصل می‌گردد، بدون این‌که طرف دیگر مباهله به عنوان صاحب اصلی مباهله لعن و نفرین کند؟ آیا دشمنان خدا بیش از هشتاد سال علی (ع) را بر منبرها دشنام ندادند و لعن و نفرین نکردند؟ آیا آن را مباهله یا هزاران مباهله با این اسلوب و روش معتبر می‌دانی؟ در این صورت و بر اساس فهمت، امیرالمؤمنین (ع) همان دشمن و مخصوم است، زیرا لعن و نفرین‌کنندگان به او هیچ اتفاقی برای‌شان نیفتاد و اهل‌بیت در هر مکانی به قتل می‌رسند و به زندان می‌افتند و شکنجه می‌شوند؛ آیا تو به این نتیجه خوشنود و راضی هستی؟ <span class="pg">ص ۲۰</span></p></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ol><li>سید احمد الحسن مباهله را با صیغه و اخلاق شرعی و قبول شخص مباهله‌گر دعوت کرد؛ تحدی با مراجع یا بیست طالب معروف حوزه بود <span class="pg">ص ۱۴</span></li><li>اتهام سحر و نام گاطع و معلمان سحر، همه بی‌دلیل است؛ قل هاتوا برهانکم إن کنتم صادقین <span class="pg">ص ۱۴–۱۶</span></li><li>تهمت ساحر یا مجنون سنت تکذیب‌کنندگان انبیا و اوصیاست <span class="pg">ص ۱۶–۱۹</span></li><li>مباهلهٔ یک‌طرفه و بدون حضور طرف مقابل، مباهله نیست <span class="pg">ص ۲۰</span></li><li>امام صادق (ع) فرمود به خدا قسم هیچ خلقی را در استجابت مباهله نیافتم <span class="pg">ص ۲۰</span></li><li>لعن یک‌طرفهٔ هشتاد سالهٔ علی (ع) بر منبرها نیز مباهله نبود <span class="pg">ص ۲۰</span></li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p><div class="quiz" id="quizBox"><div class="q" data-right="1"><p class="qt">1. مهم‌ترین شروط مباهلهٔ سید احمد الحسن چه بود؟</p><div class="opts"><button type="button" class="opt">کثرت مباهله‌کنندگان</button><button type="button" class="opt">صیغه و اخلاق شرعی و قبول شخص مباهله‌گر توسط او</button><button type="button" class="opt">مباهلهٔ پنهانی و یک‌طرفه</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">2. پاسخ کتاب به اتهام سحر چیست؟</p><div class="opts"><button type="button" class="opt">سحر او را انکار نمی‌کند</button><button type="button" class="opt">دلیل بیاور؛ قل هاتوا برهانکم إن کنتم صادقین</button><button type="button" class="opt">شبکه‌ها گفته‌اند پس درست است</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">3. تهمت ساحر یا مجنون در قرآن سنت چه کسانی است؟</p><div class="opts"><button type="button" class="opt">پیروان انبیا</button><button type="button" class="opt">تکذیب‌کنندگان انبیا و اوصیا</button><button type="button" class="opt">طالبان حوزه</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">4. چرا مباهلهٔ ادعایی صرخی مباهله نیست؟</p><div class="opts"><button type="button" class="opt">چون دو هزار بار بود</button><button type="button" class="opt">چون یک‌طرفه و بدون حضور و اجابت طرف مقابل و بدون صیغهٔ شرعی بود</button><button type="button" class="opt">چون طولانی شد</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">5. امام صادق (ع) در مورد استجابت مباهله چه فرمود؟</p><div class="opts"><button type="button" class="opt">همه دعوت را اجابت کردند</button><button type="button" class="opt">به خدا قسم هیچ خلقی را در استجابت آن نیافتم</button><button type="button" class="opt">مباهلهٔ یک‌طرفه کافی است</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۱۴ و ۲۰</span><b>مباهله</b><p>دعوت به لعنت خدا بر دروغ‌گویان با صیغه و شروط شرعی و حضور دو طرف</p></div><div class="term"><span class="p">ص ۲۱–۲۲</span><b>صیغهٔ شرعی</b><p>صورت مباهلهٔ روایت‌شده از اهل‌بیت (ع) در روایت ابومسروق از امام صادق (ع)</p></div><div class="term"><span class="p">ص ۱۵</span><b>برهان</b><p>دلیلی که مدعی تهمت باید بیاورد؛ قل هاتوا برهانکم إن کنتم صادقین</p></div><div class="term"><span class="p">ص ۱۵–۱۶</span><b>گاطع</b><p>نامی که صرخی به سید احمد الحسن نسبت داد و کتاب آن را بی‌دلیل می‌داند</p></div><div class="term"><span class="p">ص ۱۶</span><b>سنت خدا</b><p>روند ثابت تکذیب انبیا با تهمت سحر و جنون که در آن تبدیل و تغییری نیست</p></div><div class="term"><span class="p">ص ۲۰</span><b>مخصوم</b><p>دشمن و طرف خصومت؛ در استدلال کتاب، علی (ع) بر مبنای فهم صرخی مخصوم می‌شد</p></div><div class="term"><span class="p">ص ۱۶</span><b>محمود بن فاطس</b><p>اسمی که نویسنده در پاسخ تهمت بی‌دلیل «گاطع» برای صرخی انتخاب می‌کند</p></div><div class="term"><span class="p">ص ۲۰</span><b>مباهلهٔ یک‌طرفه</b><p>لعن و نفرین بدون حضور و اجابت طرف مقابل که کتاب آن را مباهله نمی‌داند</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «صرخی در بیابانی دوردست» نوشتهٔ شیخ ناظم عقیلی، انتشارات انصار امام مهدی (ع)، عدد ۷۵، چاپ اول ۱۴۳۵ هـ. ق – ۲۰۱۴م، نیمهٔ اول سال ۱۳۹۳ هجری شمسی، ۳۸ صفحهٔ چاپی؛ صفحات این درس: ۱۳ تا ۲۰.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه از عبارت کتاب گرفته شده‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script><script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>
