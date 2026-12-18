@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>شورا در میزان — بخش 7: شبههٔ پنجم</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">شورا در میزان · دکتر عبدالعالی المنصوری</span><h1>شورا در میزان — بخش 7: شبههٔ پنجم</h1><p class="bookline">تدریس کتاب <b>«شورا در میزان»</b> نوشتهٔ <b>دکتر عبدالعالی المنصوری</b></p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>زیرا بیعت، تعهد و التزام آنان نسبت به شخص بیعت شونده و نصرت و یاری او محسوب می‌شود و این بیعت دلیل بر انتخاب خلیفه نیست. <span class="pg">ص ۱۲۰</span></b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>1. شبههٔ سوم؛ ادامهٔ بحث — بیعت و خواهم <span class="pg">ص ۱۱۸–۱۱۹</span></p><p>2. شبههٔ سوم؛ ادامهٔ بحث — بیعت و آنان <span class="pg">ص ۱۲۰–۱۲۲</span></p><p>3. شبههٔ سوم؛ ادامهٔ بحث — آنان و حضرت <span class="pg">ص ۱۲۳–۱۲۵</span></p></div><div class="meta"><span class="chip">صفحات درس: <b>۱۱۸ تا ۱۳۷</b></span><span class="chip">تعداد بخش‌ها: <b>8</b></span><span class="chip">کتاب: <b>شورا در میزان</b></span><span class="chip">نویسنده: <b>دکتر عبدالعالی المنصوری</b></span></div></header><nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">1) شبههٔ سوم؛ ادامهٔ بحث — بیعت و خواهم</a><a href="#t2">2) شبههٔ سوم؛ ادامهٔ بحث — بیعت و آنان</a><a href="#t3">3) شبههٔ سوم؛ ادامهٔ بحث — آنان و حضرت</a><a href="#t4">4) شبههٔ سوم؛ ادامهٔ بحث — خلافت و شکیبایی</a><a href="#t5">5) شبههٔ سوم؛ ادامهٔ بحث — نیستم و این‌گونه</a><a href="#t6">6) شبههٔ سوم؛ ادامهٔ بحث — بودند و بیعت</a><a href="#t7">7) شبههٔ پنجم</a><a href="#t8">8) شبههٔ پنجم؛ ادامهٔ بحث — دلیل و خلافت</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش 1</span><h2 class="sec-title">شبههٔ سوم؛ ادامهٔ بحث — بیعت و خواهم</h2><span class="pages">ص ۱۱۸–۱۱۹</span></div><p class="lede">شبههٔ سوم؛ ادامهٔ بحث — بیعت و خواهم</p><p>سپس (عمر) می‌گوید: هر کس با مردی بدون مشورت با مسلمانان بیعت کند نه با او و نه با کسی که با او بیعت کرده است بیعت نمی‌شود و شایسته است هر دو کشته شوند. کسی فریب نخورد و بگوید: به راستی که بیعت ابوبکر کاری سُست و شتابزده بود و پایان پذیرفت. می‌گوید: اگر عمر بمیرد با فلانی بیعت خواهم کرد. <span class="pg">ص ۱۱۸</span></p><p>عمر عصبانی شد و گفت: من انشاء الله امشب به میان مردم خواهم رفت و آنان را از این کسانی که می‌خواهند امور‌شان را غصب کنند برحذر خواهم داشت. همان‌طور که خلافت عمر و عثمان این‌چنین نبوده است. حادثه‌ای که دل‌ها بر آن استوار و عقل‌ها بر آن پایدار نمی‌ماند. <span class="pg">ص ۱۱۹</span></p><p>آفاق حقیقت را ابر سیاه گرفته و راه مستقیم، دگرگون و ناشناخته شده است. بر اساس آنچه خود می‌دانم با شما رفتار خواهم نمود و به گفتار هیچ گوینده و سرزنش هیچ سرزنشکننده‌ای وَقعی نمی‌نهم. <span class="pg">ص ۱۱۹</span></p><blockquote>«کسی فریب نخورد و بگوید: به راستی که بیعت ابوبکر کاری سُست و شتابزده بود و پایان پذیرفت.»<span class="src">ص ۱۱۸</span></blockquote></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش 2</span><h2 class="sec-title">شبههٔ سوم؛ ادامهٔ بحث — بیعت و آنان</h2><span class="pages">ص ۱۲۰–۱۲۲</span></div><p class="lede">شبههٔ سوم؛ ادامهٔ بحث — بیعت و آنان</p><p>زیرا بیعت، تعهد و التزام آنان نسبت به شخص بیعت شونده و نصرت و یاری او محسوب می‌شود و این بیعت دلیل بر انتخاب خلیفه نیست. وجه دوم: آن حضرت (ع) می‌دانست به استقبال خلافتی خواهد رفت که رنگارنگ و فتنه آمیز است و چهره‌های گوناگونی دارد و دل‌ها بر این بیعت ثابت و بر این پیمان استوار نخواهد ماند. آن حضرت (ص) در طول این سال‌ها از آن‌ها خیانت و خذالن دیده بود، پس این‌چنین بیعت متعارفی ـبه همان صورتی که با دیگران بیعت نموده بودندـ را از آنان نمی‌پذیرفت و خواست بیعت آنان بیعتی سخت و استوار باشد تا بر آنان اتمام حجت کرده باشد. <span class="pg">ص ۱۲۰</span></p><p>به همین جهت به بیعت آنان در خانه‌اش بسنده نکرد و خواست این بیعت در مسجد منعقدگردد. ولی با این وجود با آن‌ها مشورت می‌کرد، بر آن‌ها اقامهٔ حجت می‌نمود و از آنان بیعت می‌خواست! کسی که امت اختیارش نموده بیعت کند و در غیر معصیت خدا ـبه جهت حفظ مصلحت والای اسلام او را اطاعت نماید! <span class="pg">ص ۱۲۲</span></p><p>آنچه به طور قطع و یقین ثابت شده این است که علی بن ابیطالب (ع) از روی اکراه، با ابوبکر بیعت نمود(۱) و واضح است که بیعت با وجود اکراه منعقد نخواهد شد. علی بن ابی طالب (ع) برای حفظ جان خود و رعایت مصلحت والای اسلام ـکه در آن زمان نیازمند بقای آن حضرت بودـ از روی اکراه و ناچاری با ابوبکر بیعت نمود. <span class="pg">ص ۱۲۲</span></p></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش 3</span><h2 class="sec-title">شبههٔ سوم؛ ادامهٔ بحث — آنان و حضرت</h2><span class="pages">ص ۱۲۳–۱۲۵</span></div><p class="lede">شبههٔ سوم؛ ادامهٔ بحث — آنان و حضرت</p><p>۷- و این سخن آن حضرت : « (ع) همواره دیگری بر من مقدّم شمرده شد و (۳) از آنچه استحقاقش را دارم و مستوجبش هستم رانده شدم». پیش‌رو‌نده باید به آنان بازگردد و عقب مانده باید به آنان بپیوندد. خصلت‌های حق ولایت از آنِ آنان است، و وصیت و وراثت در آنان است. <span class="pg">ص ۱۲۵</span></p><blockquote>«کسی که امت اختیارش نموده بیعت کند و در غیر معصیت خدا ـبه جهت حفظ مصلحت والای اسلام او را اطاعت نماید!»<span class="src">ص ۱۲۲</span></blockquote></section><section id="t4"><div class="sec-head"><span class="sec-num">بخش 4</span><h2 class="sec-title">شبههٔ سوم؛ ادامهٔ بحث — خلافت و شکیبایی</h2><span class="pages">ص ۱۲۶–۱۲۷</span></div><p class="lede">شبههٔ سوم؛ ادامهٔ بحث — خلافت و شکیبایی</p><p>پس میان خود و خلافت پرده‌ای آویختم و از آن چشم پوشیدم و به دیگر سو گشتم و رخ برتافتم. فضایی که بزرگسالان در آن سالخورده شوند و خردسالان به پیری رسند و مؤمن، همچنان رنج کشد تا به لقای پروردگارش نایل آید. دیدم، شکیبایی در آن حالت خردمندانه‌تر است و من طریق شکیبایی گزیدم، در حالی که همانند کسی بودم که خاشاک به چشمش رفته و استخوان در گلویش مانده باشد. <span class="pg">ص ۱۲۶</span></p><p>کند که این ستمی بر علی بن ابیطالب (ع) و کم بودن دانش و تعصبی است که انسان را از انصاف دور نگه می‌دارد. یعنی همان حق خلافت و جانشینی از سوی رسول خدا. آیا با وجود همهٔ این بیانات، صحیح است یک گفتار متشابه برگرفته و تمامی این متون صریح در دادخواهی آن حضرت (ع) کنار گذاشته شود؟ <span class="pg">ص ۱۲۷</span></p><p>آن هنگام که می‌فرماید: «همواره دیگری بر من مقدّم شمرده شد و از آنچه استحقاقش را دارم و مستوجبش هستم رانده شدم». <span class="pg">ص ۱۲۷</span></p></section><section id="t5"><div class="sec-head"><span class="sec-num">بخش 5</span><h2 class="sec-title">شبههٔ سوم؛ ادامهٔ بحث — نیستم و این‌گونه</h2><span class="pages">ص ۱۲۸–۱۲۹</span></div><p class="lede">شبههٔ سوم؛ ادامهٔ بحث — نیستم و این‌گونه</p><p>بسیاری آن را این‌گونه روایت کردند: «مرا واگذارید که من بهترینِ شما نیستم». برخی نیز این لفظ را به این صورت انکار کرده، و این‌گونه روایت کرده‌اند: «ولیّ امر‌تان شدم، در حالی که بهترینِ شما نیستم». پس آن هنگام که دید دل‌های مردم به سویش آرام گرفته و دل‌ها بر بیعتش خاضع گشته‌اند رهبریاش را استمرار بخشید و همانند خلفا میان رعیتش فرمانروایی نمود و او در این‌که خلافت را به کسی که باصالحیت می‌دید واگذار کرد و کار ناشایستی مرتکب نشد. <span class="pg">ص ۱۲۹</span></p><p>بلکه من از شما نسبت به کسی که برمیگزینید مطیع‌تر و فرمان‌بردارتر می‌باشم. او در ابتدا اکراه داشت سپس هنگام وفاتش خلافت را به حسن (ع) واگذار نمود. در حالی که ابوبکر سخنی به این معنا گفت: من شایستهٔ آن نیستم (من بهتر از شما نیستم) و کسی که صالحیت امامت را از خود نفی می‌کند نمی‌تواند کس دیگری. <span class="pg">ص ۱۲۹</span></p><blockquote>«کند که این ستمی بر علی بن ابیطالب (ع) و کم بودن دانش و تعصبی است که انسان را از انصاف دور نگه می‌دارد.»<span class="src">ص ۱۲۷</span></blockquote></section><section id="t6"><div class="sec-head"><span class="sec-num">بخش 6</span><h2 class="sec-title">شبههٔ سوم؛ ادامهٔ بحث — بودند و بیعت</h2><span class="pages">ص ۱۳۰–۱۳۲</span></div><p class="lede">شبههٔ سوم؛ ادامهٔ بحث — بودند و بیعت</p><p>امامیه آن را بر وجه دیگری حمل می‌کنند و می‌گویند: کسانی که خواهان بیعت با ایشان بودند، همان کسانی بودند که با خلفای پیشین بیعت کرده بودند. زیرا آن دو اموال را برای خود و نزدیکان خود نمی‌خواستند. بنابراین آن‌ها با این شرط با علی (ع) بیعت کردند که او همانند ابوبکر و عمر بیت المال را میان‌شان تقسیم کند. <span class="pg">ص ۱۳۰</span></p><p>حادثه‌ای که دل‌ها بر آن استوار و عقل‌ها بر آن پایدار نمی‌ماند. اخباری که آن حضرت از آن آگاه بود و آن‌ها از آن غافل بودند. یعنی این رویداد‌ها محل شبهه و تأویل خواهد بود. <span class="pg">ص ۱۳۱</span></p><p>پس وقتی خواهان ایشان شدند مانند فرد خشمگینِ سرزنشگر پاسخ شان را داد. یعنی تو خود برای خودت چنین برگزیدی و به آن معتقد بودی. آنچه آنان گفته‌اند ـبر این‌که این سخن به تعبیر‌شان حمل شودـ بعید نخواهد بود. <span class="pg">ص ۱۳۲</span></p><p>اما اگر چنین دلیلی وجود نداشته نباشد برگرداندن لفظ از ظاهرش جایز نخواهد بود. <span class="pg">ص ۱۳۲</span></p></section><section id="t7"><div class="sec-head"><span class="sec-num">بخش 7</span><h2 class="sec-title">شبههٔ پنجم</h2><span class="pages">ص ۱۳۳–۱۳۵</span></div><p class="lede">شبههٔ پنجم</p><p>ما پیش‌تر وضعیت مسلمانان پس از قتل عثمان و چگونگی به وقوع پیوستن این بیعت علوی را بیان نمودیم. حال اگر خلافت حق او بوده و بر او متن و وصیت وارد شده باشد چگونه قسم یاد می‌کند که میل و رغبتی به آن نداشته است؟ پاسخ: اول، در این‌جا میان این‌که ایشان (ع) حقی در خلافت ندارد و این‌که هیچ میل و رغبتی به آن ندارد تفاوت وجود دارد. <span class="pg">ص ۱۳۳</span></p><p>بنابراین، بین رغبت نداشتن و حقانیت نداشتن تفاوت وجود دارد. بسیاری از خلفای الهی ـبه رغم این‌که ویژگی خلافت الهی همچنان برای‌شان برقرار و ثابت بوده استـ بر امت حکمرانی نکردند. عیسی (ع) علیرغم این‌که آن‌ها خواهان به صلیب کشیدن او بودند و خداوند آن حضرت (ع) را مرفوع و شرّ آنان را از او دفع نمود همچنان به عنوان خلیفهٔ خدا که بر او تصریح شده است باقی می‌ماند. <span class="pg">ص ۱۳۴</span></p><p>پس ایشان (ع) بر نداشتن میل و رغبت بر ولایت و حکمرانی ظاهری بر آن‌ها سوگند یاد می‌کند چرا که از عدم اطاعت آن‌ها و گردن نهادن به فرامینش آگاهی دارد نه این‌که ایشان (ع) حقانیت‌داشتن خودش به خلافت را نفی نماید! بلکه آن را خطاب به عامهٔ مردمی می‌گوید که گمان می‌کردند خلافت ایشان همانند خلافت خلفای پیشین خواهد بود و نمی‌فهمیدند آن بزرگوار (ع) از سوی خداوند متعال منصوب شده و خلیفه و جانشین او در زمین است. <span class="pg">ص ۱۳۵</span></p><blockquote>«در حالی که ابوبکر سخنی به این معنا گفت: من شایستهٔ آن نیستم (من بهتر از شما نیستم) و کسی که صالحیت امامت را از خود نفی می‌کند نمی‌تواند کس دیگری»<span class="src">ص ۱۲۹</span></blockquote></section><section id="t8"><div class="sec-head"><span class="sec-num">بخش 8</span><h2 class="sec-title">شبههٔ پنجم؛ ادامهٔ بحث — دلیل و خلافت</h2><span class="pages">ص ۱۳۶–۱۳۷</span></div><p class="lede">شبههٔ پنجم؛ ادامهٔ بحث — دلیل و خلافت</p><p>یعنی هیچ تمایل دنیوی به آن ندارد -در حالی که خلفای پیش از او این‌چنین بوده‌اند- مگر این‌که حقی را اقامه و باطلی را باطل نماید. به همین دلیل خلافت و فرمانروایی او بر خودشان را نیز تاب نیاوردند. به همین دلیل خوارج قاسطین، ناکثین و مارقین خروج کردند و در طول مدت خلافت، فرصتی به ایشان ندادند تا در نهایت، آن حضرت (ع) را در محراب نمازش غرق به خون کردند. <span class="pg">ص ۱۳۶</span></p><p>و بین این دو مورد تفاوت وجود دارد. عبدالعالی المنصوری اول ربیع الاول ۱۴۳۲ هـ ق پانزدهم بهمن ۱۳۸۹ هـ ش. <span class="pg">ص ۱۳۷</span></p></section><blockquote>«آنچه آنان گفته‌اند ـبر این‌که این سخن به تعبیر‌شان حمل شودـ بعید نخواهد بود.»<span class="src">ص ۱۳۲</span></blockquote><section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ol><li>سپس (عمر) می‌گوید: هر کس با مردی بدون مشورت با مسلمانان بیعت کند نه با او و نه با کسی که با او بیعت کرده است بیعت نمی‌شود <span class="pg">ص ۱۱۸</span></li><li>زیرا بیعت، تعهد و التزام آنان نسبت به شخص بیعت شونده و نصرت و یاری او محسوب می‌شود و این بیعت دلیل بر انتخاب خلیفه نیست. <span class="pg">ص ۱۲۰</span></li><li>۷- و این سخن آن حضرت : « (ع) همواره دیگری بر من مقدّم شمرده شد و (۳) از آنچه استحقاقش را دارم و مستوجبش هستم رانده شدم». <span class="pg">ص ۱۲۵</span></li><li>پس میان خود و خلافت پرده‌ای آویختم و از آن چشم پوشیدم و به دیگر سو گشتم و رخ برتافتم. <span class="pg">ص ۱۲۶</span></li><li>بسیاری آن را این‌گونه روایت کردند: «مرا واگذارید که من بهترینِ شما نیستم». <span class="pg">ص ۱۲۸</span></li><li>امامیه آن را بر وجه دیگری حمل می‌کنند و می‌گویند: کسانی که خواهان بیعت با ایشان بودند، همان کسانی بودند که با خلفای پیشین بیعت کرده بودند. <span class="pg">ص ۱۳۰</span></li><li>ما پیش‌تر وضعیت مسلمانان پس از قتل عثمان و چگونگی به وقوع پیوستن این بیعت علوی را بیان نمودیم. <span class="pg">ص ۱۳۳</span></li><li>یعنی هیچ تمایل دنیوی به آن ندارد -در حالی که خلفای پیش از او این‌چنین بوده‌اند- مگر این‌که حقی را اقامه و باطلی را باطل نماید. <span class="pg">ص ۱۳۶</span></li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p><div class="quiz" id="quizBox"><div class="q" data-right="2"><p class="qt">1. در صفحات ۱۱۸ تا ۱۱۹ این بخش، کتاب کدام موضوع را بررسی می‌کند؟</p><div class="opts"><button type="button" class="opt">پیشینهٔ شورا</button><button type="button" class="opt">قهر و غلبه</button><button type="button" class="opt">شبههٔ سوم؛ ادامهٔ بحث — بیعت و خواهم</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">2. در صفحات ۱۲۰ تا ۱۲۲ این بخش، کتاب کدام موضوع را بررسی می‌کند؟</p><div class="opts"><button type="button" class="opt">شبههٔ سوم؛ ادامهٔ بحث — بیعت و آنان</button><button type="button" class="opt">شورا چیست؟</button><button type="button" class="opt">شبههٔ اول</button></div><p class="fb"></p></div><div class="q" data-right="2"><p class="qt">3. در صفحات ۱۲۳ تا ۱۲۵ این بخش، کتاب کدام موضوع را بررسی می‌کند؟</p><div class="opts"><button type="button" class="opt">قهر و غلبه</button><button type="button" class="opt">نظریهٔ شورا</button><button type="button" class="opt">شبههٔ سوم؛ ادامهٔ بحث — آنان و حضرت</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">4. در صفحات ۱۲۶ تا ۱۲۷ این بخش، کتاب کدام موضوع را بررسی می‌کند؟</p><div class="opts"><button type="button" class="opt">شبههٔ سوم؛ ادامهٔ بحث — خلافت و شکیبایی</button><button type="button" class="opt">شبههٔ اول</button><button type="button" class="opt">شبههٔ سوم</button></div><p class="fb"></p></div><div class="q" data-right="2"><p class="qt">5. در صفحات ۱۲۸ تا ۱۲۹ این بخش، کتاب کدام موضوع را بررسی می‌کند؟</p><div class="opts"><button type="button" class="opt">نظریهٔ شورا</button><button type="button" class="opt">شبههٔ اول</button><button type="button" class="opt">شبههٔ سوم؛ ادامهٔ بحث — نیستم و این‌گونه</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۱۱۸</span><b>بیعت</b><p>سپس (عمر) می‌گوید: هر کس با مردی بدون مشورت با مسلمانان بیعت کند نه با او و نه با کسی که با او بیعت کرده است</p></div><div class="term"><span class="p">ص ۱۱۸</span><b>آنان</b><p>عمر عصبانی شد و گفت: من انشاء الله امشب به میان مردم خواهم رفت و آنان را از این کسانی که می‌خواهند امور‌شان را غصب کنند</p></div><div class="term"><span class="p">ص ۱۱۹</span><b>خلافت</b><p>همان‌طور که خلافت عمر و عثمان این‌چنین نبوده است.</p></div><div class="term"><span class="p">ص ۱۲۰</span><b>حضرت</b><p>وجه دوم: آن حضرت (ع) می‌دانست به استقبال خلافتی خواهد رفت که رنگارنگ و فتنه آمیز است و چهره‌های گوناگونی دارد و دل‌ها بر این بیعت</p></div><div class="term"><span class="p">ص ۱۲۹</span><b>این‌که</b><p>پس آن هنگام که دید دل‌های مردم به سویش آرام گرفته و دل‌ها بر بیعتش خاضع گشته‌اند رهبریاش را استمرار بخشید و همانند خلفا میان رعیتش</p></div><div class="term"><span class="p">ص ۱۲۱</span><b>وجود</b><p>ولی با این وجود با آن‌ها مشورت می‌کرد، بر آن‌ها اقامهٔ حجت می‌نمود و از آنان بیعت می‌خواست!</p></div><div class="term"><span class="p">ص ۱۱۸</span><b>ابوبکر</b><p>کسی فریب نخورد و بگوید: به راستی که بیعت ابوبکر کاری سُست و شتابزده بود و پایان پذیرفت.</p></div><div class="term"><span class="p">ص ۱۱۹</span><b>آنچه</b><p>بر اساس آنچه خود می‌دانم با شما رفتار خواهم نمود و به گفتار هیچ گوینده و سرزنش هیچ سرزنشکننده‌ای وَقعی نمی‌نهم.</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «شورا در میزان» نوشتهٔ دکتر عبدالعالی المنصوری، ۱۳۷ صفحه؛ صفحات این درس: ۱۱۸ تا ۱۳۷.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پاورقی‌های مهم کتاب در متن گنجانده شده است.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script></body></html>

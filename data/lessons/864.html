@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>شورا در میزان — بخش 1: قهر و غلبه؛ وصیت خلیفه بر شخص بعد از خود؛ نظریهٔ شورا</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">شورا در میزان · دکتر عبدالعالی المنصوری</span><h1>شورا در میزان — بخش 1: قهر و غلبه؛ وصیت خلیفه بر شخص بعد از خود؛ نظریهٔ شورا</h1><p class="bookline">تدریس کتاب <b>«شورا در میزان»</b> نوشتهٔ <b>دکتر عبدالعالی المنصوری</b></p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>از این رو، اهل سنت می‌گویند: ابوبکر به وسیلهٔ شورا به خلافت برگزیده شد ـیعنی روش اولـ و عمر به وسیلهٔ روش دوم به خلافت رسید ـیعنی تصریح و وصیت خلیفه بر اوـ و معاویه از طریق راه و روش سوم به خلافت دست یافت. <span class="pg">ص ۱۵</span></b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>1. مقدمات و میزان امت <span class="pg">ص ۱۳–۱۴</span></p><p>2. سه روش و خاستگاه آن‌ها <span class="pg">ص ۱۵–۱۷</span></p><p>3. نظریهٔ شورا و مشورت در امور شخصی و اجتماعی <span class="pg">ص ۱۹–۲۰</span></p></div><div class="meta"><span class="chip">صفحات درس: <b>۱ تا ۲۰</b></span><span class="chip">تعداد بخش‌ها: <b>8</b></span><span class="chip">کتاب: <b>شورا در میزان</b></span><span class="chip">نویسنده: <b>دکتر عبدالعالی المنصوری</b></span></div></header><nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">1) مقدمات: پیامبر (ص) و جانشین شرعی او</a><a href="#t2">2) میزان امت: امام منصوص یا شورا</a><a href="#t3">3) سه روش: شورا، وصیت خلیفه و قهر و غلبه</a><a href="#t4">4) دین کامل پیش از این روش‌ها</a><a href="#t5">5) خاستگاه روش‌های سه‌گانه</a><a href="#t6">6) حکم از پیش تعیین‌شده و روش این تحقیق</a><a href="#t7">7) فصل اول: نظریهٔ شورا و شورا در امور شخصی و اجتماعی</a><a href="#t8">8) شرایط کسی که باید مورد مشورت قرار گیرد</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش 1</span><h2 class="sec-title">مقدمات: پیامبر (ص) و جانشین شرعی او</h2><span class="pages">ص ۱۳–۱۴</span></div><p class="lede">مقدمات: پیامبر (ص) و جانشین شرعی او</p><p>پیامبر خدا (ص) هرآنچه را در توان داشت برای ارشاد امت و سوق دادنش به آنچه به صالح دنیا و آخرتش بود، به کار برد؛ اما پس از پیوستنش به رفیق اعلی، کینه‌هایی که در دل‌های مردم نسبت به اهل بیت (ع) و جانشین شرعی آن حضرت، یعنی علی بن ابی‌طالب (ع)، بود سر برآورد و جامهٔ خلافت را در آن قضیهٔ معروف تاریخی بر تن خویش نمودند. کتاب می‌گوید بیشتر مسلمانان پس از وفات پیامبر (ص) مرتد شدند و به اعقاب خویش بازگشتند و تعالیم و وصایای صریح آن حضرت در مورد خلیفه و جانشین بعد از خودش را ترک گفتند. <span class="pg">ص ۱۳–۱۴</span></p><p>در این مجال مختصر، کتاب می‌خواهد زوایای حکومت در اسلام را با طرح و بیان نظریهٔ شورای بدعت‌گذاری‌شده بررسی کند تا برای خوانندهٔ منصف، حق خالص و باطل فریبنده آشکار گردد؛ حتی اگر این باطل لباس حق بر تن کرده باشد. <span class="pg">ص ۱۳–۱۴</span></p><blockquote>«﴿وَ مَا مُحَمَّدٌ إِلَّا رَسُولٌ قَدْ خَلَتْ مِنْ قَبْلِهِ الرُّسُلُ أَفَإِنْ مَاتَ أَوْ قُتِلَ انْقَلَبْتُمْ عَلَى أَعْقَابِکُمْ وَمَنْ یَنْقَلِبْ عَلَى عَقِبَیْهِ فَلَنْ یَضُرَّ اللَّهَ شَیْئاً وَسَیَجْزِی اللَّهُ الشَّاکِرِینَ﴾؛ (جز این نیست که محمد (ص) فرستاده‌ای است که پیش از او فرستادگانی دیگر بوده‌اند. آیا اگر او بمیرد یا کشته شود شما به آیین پیشین خود بازمی‌گردید؟ هر کس که به آیین پیشین خود بازگردد هیچ زیانی به خدا نخواهد رسانید و خداوند سپاسگزاران را پاداش خواهد داد).»<span class="src">ص ۱۳</span></blockquote></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش 2</span><h2 class="sec-title">میزان امت: امام منصوص یا شورا</h2><span class="pages">ص ۱۴</span></div><p class="lede">میزان امت: امام منصوص یا شورا</p><p>پیامبر (ص) از آیندهٔ این امت غافل نبود و میزانی برای امت خود قرار داد تا به آن مراجعه نمایند؛ این میزان همان امامی است که در بسیاری موارد بر او نص و تأکید فرموده بود. اما امت پس از پیامبر (ص) به اختلاف و تفرقه دچار شدند و این اختلافات همچنان ادامه دارد. <span class="pg">ص ۱۴</span></p><p>امروزه اختلاف بزرگی در بیان راه و روش برگزیدن حاکم، خلیفه و امام وجود دارد: شیعیان بر نص و تعیین از سوی پیامبر (ص) تأکید دارند و اهل سنت می‌گویند پیامبر (ص) موضوع خلافت و جانشینی را به مسلمانان سپرده است و آنان هر که را بخواهند به عنوان حاکم و خلیفه و امام برمی‌گزینند و این چیزی است که از نظر آن‌ها «شورا» خوانده می‌شود. <span class="pg">ص ۱۴</span></p><blockquote>«شیعیان بر نصّ و تعیین از سوی پیامبر (ص) تأکید دارند و اهل سنت می‌گویند پیامبر (ص) موضوع خلافت و جانشینی را به مسلمانان سپرده است و آنان هر که را بخواهند به عنوان حاکم و خلیفه و امام برمی‌گزینند و این چیزی است که از نظر آن‌ها «شورا» خوانده می‌شود.»<span class="src">ص ۱۴</span></blockquote></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش 3</span><h2 class="sec-title">سه روش: شورا، وصیت خلیفه و قهر و غلبه</h2><span class="pages">ص ۱۵</span></div><p class="lede">سه روش: شورا، وصیت خلیفه و قهر و غلبه</p><p>کتاب سه روش را کنار هم می‌گذارد: شورا، وصیت خلیفه بر شخص بعد از خود، و قهر و غلبه؛ و دربارهٔ قهر و غلبه می‌گوید این شیوه هیچ اصل و ریشه‌ای در شریعت اسلامی ندارد، بلکه از سر اضطرار تحمیل شده است. از این رو اهل سنت می‌گویند ابوبکر به وسیلهٔ شورا، عمر به وسیلهٔ تصریح و وصیت خلیفه بر او، و معاویه از طریق راه و روش سوم به خلافت دست یافت. <span class="pg">ص ۱۵</span></p><p>هیچ اثری از این روش‌های سه‌گانه در شریعت وجود ندارد، نه در قرآن و نه در سنت، و هیچ‌کدام در هیچ وحی الهی و متن صادره‌شده از سوی هیچ‌یک از پیامبران وارد نشده است؛ با این‌که رسول خدا (ص) پیش از وفات همه چیز را برای مسلمانان تبیین فرموده بودند. <span class="pg">ص ۱۵</span></p><blockquote>«از این رو، اهل سنت می‌گویند: ابوبکر به وسیلهٔ شورا به خلافت برگزیده شد ـیعنی روش اولـ و عمر به وسیلهٔ روش دوم به خلافت رسید ـیعنی تصریح و وصیت خلیفه بر اوـ و معاویه از طریق راه و روش سوم به خلافت دست یافت.»<span class="src">ص ۱۵</span></blockquote></section><section id="t4"><div class="sec-head"><span class="sec-num">بخش 4</span><h2 class="sec-title">دین کامل پیش از این روش‌ها</h2><span class="pages">ص ۱۵</span></div><p class="lede">دین کامل پیش از این روش‌ها</p><p>مسلمانان این سخن حق تعالی را قرائت می‌کردند: ﴿الْیَوْمَ أَکْمَلْتُ لَکُمْ دِینَکُمْ﴾؛ (امروز دین شما را برای شما کامل کردم). پس دین پیش از اختراع این روش‌های سه‌گانه کامل بوده است. <span class="pg">ص ۱۵</span></p><p>از همین‌جا کتاب پرسش اصلی را پیش می‌کشد: این روش‌ها از کجا سر برآورده‌اند؟ پاسخ آن در ادامهٔ مقدمات می‌آید. <span class="pg">ص ۱۵</span></p><blockquote>«پس دین پیش از اختراع این روش‌های سه‌گانه کامل بوده است.»<span class="src">ص ۱۵</span></blockquote></section><section id="t5"><div class="sec-head"><span class="sec-num">بخش 5</span><h2 class="sec-title">خاستگاه روش‌های سه‌گانه</h2><span class="pages">ص ۱۶</span></div><p class="lede">خاستگاه روش‌های سه‌گانه</p><p>در واقع، خاستگاه این روش‌های سه‌گانه تبرئه و توجیه آنچه در میدان تاریخ پس از رحلت رسول خدا (ص) بر مسلمانان گذشته است می‌باشد و هیچ ارتباطی به اسلام ندارند؛ بلکه صاحبان خواست‌ها و هواهای نفسانی و منافع و علمای گمراهی که دعوت شاهان را لبیک گفته و دین خود را فروخته‌اند، آن‌ها را خلق کرده‌اند. اینان همان علمای درباری هستند که دین را تحریف و ارزش‌های آن را به بازی گرفته‌اند و به مستشرقین و دیگران اجازه داده‌اند اتهامات واهی خود را متوجه رسول خدا (ص) نمایند. <span class="pg">ص ۱۶</span></p><p>مستشرق «ویلز» می‌گوید محمد امتش را بدون نظام و دستورالعملی برای تشکیل حکومت استوار ترک نمود و چهارچوبی عملی برای محقق شدن نظام دموکراسی نیز برای آن‌ها قرار نداد؛ «احمد امین» می‌گوید ترک امر خلافت و بازگذاشتن آن برای هر کس باعث شد مسلمانان در مسئلهٔ خلافت به اختلاف دچار شوند؛ و «ابراهیم فوزی» می‌گوید هنگام وفات پیامبر (ص) برای این دولت هیچ قانون و شریعتی جهت بیان ساختار حکومت وضع نشده است. <span class="pg">ص ۱۶</span></p><blockquote>«علمای گمراهی که شیپور پادشاهان شده و آنچه را که شاهان در تمامی دوران‌ها بر آن‌ها فرض می‌نمودند به زبان می‌آورند.»<span class="src">ص ۱۶</span></blockquote></section><section id="t6"><div class="sec-head"><span class="sec-num">بخش 6</span><h2 class="sec-title">حکم از پیش تعیین‌شده و روش این تحقیق</h2><span class="pages">ص ۱۷</span></div><p class="lede">حکم از پیش تعیین‌شده و روش این تحقیق</p><p>آنان در این زمینه بر هیچ دلیل قرآنی و روایی محکمی اعتماد نمی‌نمایند، بلکه بر اموری متناقض استدلال می‌نمایند و تمام این‌ها برای تبرئهٔ خلافتی است که پس از پیامبر (ص) صورت پذیرفت. آن‌ها به دلایل به طور موضوعی و با دیدهٔ انصاف نگاه نکردند؛ بلکه با حکم از پیش تعیین‌شده آمدند و به دنبال وسیله‌ای شرعی برای توجیه و مبرا کردن این حکم بوده‌اند. <span class="pg">ص ۱۷</span></p><p>این حکم از پیش تعیین‌شده شایسته‌تر بودن خلافت ابوبکر پس از پیامبر است، سپس عمر و پس از او عثمان و سپس علی بن ابی‌طالب (ع)، و در ادامه برتر بودن اینان را نیز به همین ترتیب قرار دادند. در این تحقیق، کتاب سخن اهل سنت، که معتقد به شورا می‌باشند، را به صورتی مختصر و خلاصه بیان می‌کند تا حقیقت برای خواننده آشکار گردد و قضاوت و داوری را به خود او می‌سپرد. <span class="pg">ص ۱۷</span></p><blockquote>«بلکه با حکم از پیش تعیین شده آمدند و به دنبال وسیله‌ای شرعی برای توجیه و مبرا کردن این حکم بوده‌اند.»<span class="src">ص ۱۷</span></blockquote></section><section id="t7"><div class="sec-head"><span class="sec-num">بخش 7</span><h2 class="sec-title">فصل اول: نظریهٔ شورا و شورا در امور شخصی و اجتماعی</h2><span class="pages">ص ۱۹</span></div><p class="lede">فصل اول: نظریهٔ شورا و شورا در امور شخصی و اجتماعی</p><p>خلاصهٔ نظریهٔ شورا به زبان امروزی «تعیین جانشین و خلیفه از طریق شورا و انتخابات و دموکراسی» است. برای بیان و توضیح حقیقت در این نظریه، باید دو مورد مهم را بشناسیم و آن‌ها را مد نظر داشته باشیم: اول، شورا در قضایای خاص از قبیل مسائل اجتماعی و شخصی؛ در این باب شرع بر این عمل تأکید و تشویق می‌نماید، زیرا تجربه‌های دیگران ضمیمه و از آن‌ها بهره‌برداری می‌شود. <span class="pg">ص ۱۹</span></p><p>کسی که با دیگران مشورت کند در عقل آن‌ها شریک شده است. رسول خدا (ص) می‌فرماید: «هیچ پشتوانه‌ای مطمئن‌تر از مشورت نیست». امیرالمؤمنین (ع) می‌فرماید: «کسی که مشورت کند هلاک نمی‌شود» و نیز فرمودند: «خودرأی، صاحب نظر نیست» و «کسی که با افراد کارآزموده مشورت کند به ارشاد و درستی هدایت می‌شود». <span class="pg">ص ۱۹</span></p><blockquote>«خلاصهٔ این نظریه به زبان امروزی «تعیین جانشین و خلیفه از طریق شورا و انتخابات و دموکراسی» است.»<span class="src">ص ۱۹</span></blockquote></section><section id="t8"><div class="sec-head"><span class="sec-num">بخش 8</span><h2 class="sec-title">شرایط کسی که باید مورد مشورت قرار گیرد</h2><span class="pages">ص ۲۰</span></div><p class="lede">شرایط کسی که باید مورد مشورت قرار گیرد</p><p>آل محمد (ع) خصوصیات کسی را که باید مورد مشورت قرار گیرد بیان فرموده‌اند؛ چنین شخصی باید متقی، پرهیزکار، دارای ورع، ناصح، عاقل، خبره و دارای دانش باشد. رسول خدا (ص) فرمودند: «با عاقل مشورت کنید و از او سرپیچی نکنید که پشیمان خواهید شد». <span class="pg">ص ۲۰</span></p><p>از امیرالمؤمنین (ع) روایت شده است که فرمود: «بهترین کسانی که باید مورد مشورت قرار گیرند، صاحبان امر و نهی و صاحبان دانش و صاحبان تجربه‌ها و اشخاص دارای پشتکار و بااراده هستند». امام صادق (ع) می‌فرماید در امور خود در آنچه مقتضای دینت است با کسی که دارای پنج خصلت باشد مشورت کن: عقل، علم، تجربه، خیرخواهی و تقوا؛ اگر او را یافتی از هر پنج خصلت بهره جوی و عزم بربند و بر خداوند متعال توکل کن که این تو را به راه صواب می‌برد. <span class="pg">ص ۲۰</span></p><blockquote>«بهترین کسانی که باید مورد مشورت قرار گیرند، صاحبان امر و نهی و صاحبان دانش و صاحبان تجربه‌ها و اشخاص دارای پشتکار و بااراده هستند.»<span class="src">ص ۲۰</span></blockquote></section><section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ol><li>پیامبر (ص) میزانی برای امت قرار داد؛ این میزان همان امامی است که در بسیاری موارد بر او نص و تأکید فرموده بود. <span class="pg">ص ۱۴</span></li><li>سه روش شورا، وصیت خلیفه و قهر و غلبه هیچ اثری در شریعت، نه در قرآن و نه در سنت، ندارند. <span class="pg">ص ۱۵</span></li><li>دین پیش از اختراع این روش‌های سه‌گانه کامل بوده است. <span class="pg">ص ۱۵</span></li><li>خاستگاه روش‌های سه‌گانه تبرئه و توجیه آنچه پس از رحلت رسول خدا (ص) در تاریخ گذشته است. <span class="pg">ص ۱۶</span></li><li>آنان با حکم از پیش تعیین‌شده آمدند و به دنبال وسیله‌ای شرعی برای توجیه و مبرا کردن این حکم بوده‌اند. <span class="pg">ص ۱۷</span></li><li>خلاصهٔ نظریهٔ شورا به زبان امروزی تعیین جانشین و خلیفه از طریق شورا و انتخابات و دموکراسی است. <span class="pg">ص ۱۹</span></li><li>مشورت در امور شخصی و اجتماعی مورد تأکید شرع است و مشورت‌شونده باید عقل، علم، تجربه، خیرخواهی و تقوا داشته باشد. <span class="pg">ص ۱۹–۲۰</span></li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p><div class="quiz" id="quizBox"><div class="q" data-right="0"><p class="qt">1. سه روش برگزیدن خلیفه در بیان کتاب کدام‌اند؟</p><div class="opts"><button type="button" class="opt">شورا، وصیت خلیفه بر شخص بعد از خود و قهر و غلبه</button><button type="button" class="opt">فقط شورا و انتخابات</button><button type="button" class="opt">نص، بیعت و وراثت</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">2. کتاب دربارهٔ ریشهٔ روش‌های سه‌گانه در شریعت چه می‌گوید؟</p><div class="opts"><button type="button" class="opt">هر سه در قرآن و سنت آمده‌اند</button><button type="button" class="opt">هیچ اثری از آن‌ها در شریعت، نه در قرآن و نه در سنت، وجود ندارد</button><button type="button" class="opt">فقط قهر و غلبه در سنت آمده است</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">3. خاستگاه روش‌های سه‌گانه از نظر کتاب چیست؟</p><div class="opts"><button type="button" class="opt">وحی الهی و متن پیامبران</button><button type="button" class="opt">تبرئه و توجیه آنچه پس از رحلت رسول خدا (ص) در تاریخ گذشته است</button><button type="button" class="opt">درخواست مردم مدینه از پیامبر (ص)</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">4. خلاصهٔ نظریهٔ شورا به زبان امروزی در کتاب چیست؟</p><div class="opts"><button type="button" class="opt">تعیین جانشین و خلیفه از طریق شورا و انتخابات و دموکراسی</button><button type="button" class="opt">مشورت در امور شخصی و اجتماعی</button><button type="button" class="opt">وصیت خلیفه بر شخص بعد از خود</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">5. پنج خصلت مشورت‌شونده در سخن امام صادق (ع) کدام است؟</p><div class="opts"><button type="button" class="opt">ثروت، قدرت، شهرت، جوانی و شجاعت</button><button type="button" class="opt">عقل، علم، تجربه، خیرخواهی و تقوا</button><button type="button" class="opt">امر و نهی، دانش، تجربه، پشتکار و اراده</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۱۴</span><b>شورا</b><p>از نظر اهل سنت، سپردن موضوع خلافت و جانشینی به مسلمانان تا هر که را بخواهند به عنوان حاکم و خلیفه و امام برگزینند.</p></div><div class="term"><span class="p">ص ۱۴</span><b>نص</b><p>تعیین حاکم و خلیفه از سوی پیامبر (ص)؛ شیعیان بر نص و تعیین از سوی پیامبر (ص) تأکید دارند.</p></div><div class="term"><span class="p">ص ۱۵</span><b>وصیت خلیفه</b><p>روش دوم در بیان کتاب: تصریح و وصیت خلیفه بر شخص بعد از خود، که عمر به وسیلهٔ آن به خلافت رسید.</p></div><div class="term"><span class="p">ص ۱۵</span><b>قهر و غلبه</b><p>روش سوم؛ شیوه‌ای که هیچ اصل و ریشه‌ای در شریعت اسلامی ندارد و از سر اضطرار تحمیل شده است.</p></div><div class="term"><span class="p">ص ۱۴</span><b>میزان امت</b><p>همان امامی است که پیامبر (ص) در بسیاری موارد بر او نص و تأکید فرموده بود تا امت به او مراجعه نمایند.</p></div><div class="term"><span class="p">ص ۱۶</span><b>علمای درباری</b><p>علمای گمراهی که شیپور پادشاهان شده و دین را تحریف و ارزش‌های آن را به بازی گرفته‌اند.</p></div><div class="term"><span class="p">ص ۱۷</span><b>حکم از پیش تعیین‌شده</b><p>شایسته‌تر بودن خلافت ابوبکر پس از پیامبر، سپس عمر، پس از او عثمان و سپس علی بن ابی‌طالب (ع)، و برتر بودن آنان به همین ترتیب.</p></div><div class="term"><span class="p">ص ۱۹</span><b>مشورت</b><p>در قضایای خاص از قبیل مسائل اجتماعی و شخصی؛ شرع بر آن تأکید و تشویق می‌نماید و تجربه‌های دیگران با آن ضمیمه می‌شود.</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «شورا در میزان» نوشتهٔ دکتر عبدالعالی المنصوری، ۱۳۷ صفحه؛ صفحات این درس: ۱ تا ۲۰.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پاورقی‌های مهم کتاب در متن گنجانده شده است.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script></body></html>

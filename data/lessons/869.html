@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>شورا در میزان — بخش 6: شبههٔ سوم</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">شورا در میزان · دکتر عبدالعالی المنصوری</span><h1>شورا در میزان — بخش 6: شبههٔ سوم</h1><p class="bookline">تدریس کتاب <b>«شورا در میزان»</b> نوشتهٔ <b>دکتر عبدالعالی المنصوری</b></p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>مگر بعد از مشورت با امام یا کسی که امام او را برای مشورت تعیین نموده ـچه این مسئول یک شخص باشد یا جماعتی معینـ و طبیعتاً، نتیجهٔ این مشورت بستگی به موافقت یا عدم موافقت امام خواهد داشت. <span class="pg">ص ۱۰۱</span></b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>1. شبههٔ دوم؛ ادامهٔ بحث — مشورت و جماعت <span class="pg">ص ۹۹–۱۰۰</span></p><p>2. شبههٔ دوم؛ ادامهٔ بحث — مشورت و خداوند <span class="pg">ص ۱۰۱–۱۰۳</span></p><p>3. شبههٔ دوم؛ ادامهٔ بحث — خلیفه و بیعت <span class="pg">ص ۱۰۴–۱۰۵</span></p></div><div class="meta"><span class="chip">صفحات درس: <b>۹۹ تا ۱۱۷</b></span><span class="chip">تعداد بخش‌ها: <b>8</b></span><span class="chip">کتاب: <b>شورا در میزان</b></span><span class="chip">نویسنده: <b>دکتر عبدالعالی المنصوری</b></span></div></header><nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">1) شبههٔ دوم؛ ادامهٔ بحث — مشورت و جماعت</a><a href="#t2">2) شبههٔ دوم؛ ادامهٔ بحث — مشورت و خداوند</a><a href="#t3">3) شبههٔ دوم؛ ادامهٔ بحث — خلیفه و بیعت</a><a href="#t4">4) شبههٔ دوم؛ ادامهٔ بحث — بیعت و مردم</a><a href="#t5">5) شبههٔ دوم؛ ادامهٔ بحث — مردم و انتخاب</a><a href="#t6">6) شبههٔ دوم؛ ادامهٔ بحث — مردم و هرگز</a><a href="#t7">7) شبههٔ سوم</a><a href="#t8">8) شبههٔ سوم؛ ادامهٔ بحث — خلافت و بیعت</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش 1</span><h2 class="sec-title">شبههٔ دوم؛ ادامهٔ بحث — مشورت و جماعت</h2><span class="pages">ص ۹۹–۱۰۰</span></div><p class="lede">شبههٔ دوم؛ ادامهٔ بحث — مشورت و جماعت</p><p>از سلیم بن قیسعامری نقل شده است: ابنالکوا از علی (ع) دربارهٔ سنت، بدعت، فرقه و جماعت سوال کرد. جماعت حقیقی امت محمد (ص) در عقیدهٔ اهل بیت (ع) صاحبان ولایت در هر زمان هستند. غیر از جماعتی که ایمان دارد به این‌که حاکمیت از آنِ خدا است و این‌که امام و خلیفه از سوی خداوند تنصیب می‌شود نه کس دیگر. <span class="pg">ص ۹۹</span></p><p>اگر گفته شود معنی عبارت «بدون مشورت» چیست؟ مطرح است تا امام را مقید به قتل تعدی کننده اگر بدون مشورت باشد...و آیا این کار با مشورت جایز است؟ «-۲ امر امت»: در انتشارات انصار امام مهدی (ع) بیان شد که خلافت، الهی است و امامت به میل مردم نیست و مردم حقی در تشخیص و معین‌نمودن مصادیق آن ندارند. <span class="pg">ص ۱۰۰</span></p><p>بلکه آن مقام را اشغال و با جعل و تقلب به نام خود کرده به این معنی که صاحبان حقیقیاش را دور و آنان را از انجام وظیفه شان منع کرده و خود را به جای آن‌ها جازده است. <span class="pg">ص ۱۰۰</span></p><blockquote>«از سلیم بن قیسعامری نقل شده است: ابنالکوا از علی (ع) دربارهٔ سنت، بدعت، فرقه و جماعت سوال کرد.»<span class="src">ص ۹۹</span></blockquote></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش 2</span><h2 class="sec-title">شبههٔ دوم؛ ادامهٔ بحث — مشورت و خداوند</h2><span class="pages">ص ۱۰۱–۱۰۳</span></div><p class="lede">شبههٔ دوم؛ ادامهٔ بحث — مشورت و خداوند</p><p>امت وظیفه ای جز پیروی و تبلیغ از سوی امام معصوم ندارند. مگر بعد از مشورت با امام یا کسی که امام او را برای مشورت تعیین نموده ـچه این مسئول یک شخص باشد یا جماعتی معینـ و طبیعتاً، نتیجهٔ این مشورت بستگی به موافقت یا عدم موافقت امام خواهد داشت. خواه امور اقتصادی باشد یا سیاسی یا حتی قضاوت و حل و فصل خصومت‌ها و سایر مواردی که فرمانداران منصوب شده از سوی خلیفه و امام شرعی آن‌ها را عهدهدار است. <span class="pg">ص ۱۰۱</span></p><p>اگر گفته شود منظور از «مشورت» مشورت امت در بین خودشان است نه. «-۳ مشورت»: گفته شد که مشورت برای امام و در راستای سخن حق تعالی به فرستادهٔ خود حضرت محمد (ص) است که می‌فرماید: ﴿... (...(۱) و در کار‌ها با ایشان مشورت کن و چون قصد کاری کنی بر خدای توکل کن، که خداوند توکل‌کنندگان را دوست دارد). <span class="pg">ص ۱۰۲</span></p><p>(و چون قصد کاری کنی بر خدای توکل کن، که خداوند توکل‌کنندگان را دوست دارد). بنابراین، قرآن، سنت و عقل حکم می‌کنند که موضوع خلافت و امامت مقامی مخصوص به خداوند متعال باشد و به هیچ وجه مردم مجاز نیستند مصداق آن را مشخص نمایند...و این حکمی است که به وسیلهٔ آن همهٔ متون متشابه ـیا آنچه متشابه خوانده می‌شودـ محکم می‌شود. بلکه با نصّ و تصریح از سوی خداوند و از سوی. <span class="pg">ص ۱۰۳</span></p></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش 3</span><h2 class="sec-title">شبههٔ دوم؛ ادامهٔ بحث — خلیفه و بیعت</h2><span class="pages">ص ۱۰۴–۱۰۵</span></div><p class="lede">شبههٔ دوم؛ ادامهٔ بحث — خلیفه و بیعت</p><p>همان‌طور که بیعت در زمان رسول خدا (ص) این‌چنین بود. پس اگر خلیفهٔ شرعی منصوب شده را برگزینند، هدایت و رستگار می‌شوند و به رستگاری دنیا و آخرت نایل می‌گردند و اگر بیعت خلیفهٔ غیرشرعی را برگزینند گمراه و دچار خسران می‌شوند و تبعات این اختیار بر عهدهٔ خود امت خواهد بود. اگر خلیفهٔ شرعی انصار و یارانی بیابد شایسته است جهت بازگرداندن حق غصب شده‌اش پیکار نماید و اگر کسی را نیافت صبر پیشه می‌کند تا خداوند داوری کند که او بهترین داوران است. <span class="pg">ص ۱۰۴</span></p><p>اگر این انتخاب خیر بوده باشد که خیر است و اگر شر بوده باشد، نتیجهٔ شر خواهد بود. بلکه آن‌ها حقانیت خلافت و امامت‌شان را با استفاده از قرآن و سنت به مردم یادآوری می‌فرمودند. این همان مطلبی است که برای ما از امیرالمؤمنین (ع) و از امام حسین (ع) نقل شده و این مجال گنجایش بیان سخنان آن‌ها و خطبه‌های‌شان برای امت در این زمینه را فراهم نمی‌کند. <span class="pg">ص ۱۰۵</span></p><blockquote>««-۳ مشورت»: گفته شد که مشورت برای امام و در راستای سخن حق تعالی به فرستادهٔ خود حضرت محمد (ص) است که می‌فرماید: ﴿...»<span class="src">ص ۱۰۲</span></blockquote></section><section id="t4"><div class="sec-head"><span class="sec-num">بخش 4</span><h2 class="sec-title">شبههٔ دوم؛ ادامهٔ بحث — بیعت و مردم</h2><span class="pages">ص ۱۰۶–۱۰۸</span></div><p class="lede">شبههٔ دوم؛ ادامهٔ بحث — بیعت و مردم</p><p>ما دیروز در حالی از هم جدا شدیم که من پذیرفتن ولایت را ناخوش می‌داشتم، اما شما این را نپذیرفتید. آگاه باشید که من جز کلیددار شما نیستم و نمی‌توانم حتی یک درهم را به ناروا از بیت المال برگیرم. بنابراین باید بین اختیار مصادیق امامت و خلافت و تنصیب آن‌ها و بیعت مردم و التزام آن‌ها به پیروی از خلیفه تمایز قایل شد. <span class="pg">ص ۱۰۶</span></p><p>مردم با او بیعت کنند یا نکنند و بیعت، حق مردم است و کسی حق ندارد با توسل به زور از مردم بیعت بگیرد. زیرا او به واسطهٔ بیعت یا عدم بیعت مردم به این مقام توصیف نمی‌شود تا با عدم وجود بیعت این صفت از بین برود. اما تمکینِ ندادن خلیفهٔ شرعی از اقدام به وظایف مربوط به خلافت در عمل، به معنی نفی صفت خلافت و امامت از او نخواهد بود. <span class="pg">ص ۱۰۷</span></p><p>در واقع، این منهجی غریب است که عقل‌های مردم را به سستی و فرومایگی می‌کشاند و روشی خطیر برای تبرئهٔ تعدی، ظلم ظالمان و طاغوتیان و دادن وجههٔ شرعی به کردار‌شان و غصب دین خداوند متعال است! چه به طبابت بپردازد و چه به این کار مشغول نباشد. بلکه از آن رو است که این مذاهب منحرف، مانع و پرتگاهی خطرناک در طریق سعادت بشری در دنیا و آخرت باشند و همان‌طور که گفته. <span class="pg">ص ۱۰۸</span></p></section><section id="t5"><div class="sec-head"><span class="sec-num">بخش 5</span><h2 class="sec-title">شبههٔ دوم؛ ادامهٔ بحث — مردم و انتخاب</h2><span class="pages">ص ۱۰۹–۱۱۰</span></div><p class="lede">شبههٔ دوم؛ ادامهٔ بحث — مردم و انتخاب</p><p>می‌شود آخرین دارو، جرّاحی است...و این وظیفه‌ای است که انشاء الله به دستان مقدس منجی اجرا خواهد شد. حتی اگر آن حضرت مردم را بر آنچه آنان را از نظر اخلاقی و دینی و دنیوی مصون و محفوظ بدارد، یکپارچه بسازد. زیرا آن‌ها تفاوت بین بیعت را ـکه ضمن پیمان‌ها و قرارداد‌ها قرار داردـ با منصوب کردن شرعی امام تشخیص نمی‌دهند. <span class="pg">ص ۱۰۹</span></p><p>متن سخن آن حضرت (ع) تقدیم شما: از امام رضا (ع) روایت شده است که فرمود: «هر کس متشابه قرآن را به محکمش بازگرداند، به صراط مستقیم راه یافته است». روایاتی که صراحت دارند بر این‌که خلافت و امامت منصبی الهی است و هرگز نمی‌توان آن را به اختیار و انتخاب مردم موکول کرد. اما تنها برخی از آن‌ها را نقل می‌کنیم: از امام مهدی (ع) در پاسخ به پرسش‌های سعد بن عبد الله قمی آمده است...: عرض کردم: موالی من! <span class="pg">ص ۱۱۰</span></p><p>مرا از علتی که مانع انتخاب امام توسط مردم می‌شود باخبر فرمایید. فرمود: «آیا امکان دارد انتخاب مردم بر شخصی مفسد واقع شود در حالی که هیچ کس از آنچه در ذهن دیگری از فساد یا صالح می‌گذرد، آگاهی ندارد؟» عرض کردم: آری. <span class="pg">ص ۱۱۰</span></p><blockquote>«آگاه باشید که من جز کلیددار شما نیستم و نمی‌توانم حتی یک درهم را به ناروا از بیت المال برگیرم.»<span class="src">ص ۱۰۶</span></blockquote></section><section id="t6"><div class="sec-head"><span class="sec-num">بخش 6</span><h2 class="sec-title">شبههٔ دوم؛ ادامهٔ بحث — مردم و هرگز</h2><span class="pages">ص ۱۱۱–۱۱۲</span></div><p class="lede">شبههٔ دوم؛ ادامهٔ بحث — مردم و هرگز</p><p>اینان از کسانی بودند که شکی در ایمان و اخالص‌شان نداشت، اما اختیار آن حضرت بر منافقان واقع شد. زیرا آنان شما را هرگز به گمراهی وارد نخواهند کرد و شما را هرگز از درِ هدایت بیرون نخواهند برد. (روزی که هر گروه از مردم را با پیشوایان‌شان بخوانیم). <span class="pg">ص ۱۱۲</span></p><p>اما پس از من امامانی از سوی خدا از اهل بیتم بر مردم خواهند بود که میان مردم به پا می‌خیزند اما تکذیب می‌شوند و پیشوایان کفر و گمراهی و پیروان‌شان به آن‌ها ظلم و ستم روا می‌دارند. <span class="pg">ص ۱۱۲</span></p></section><section id="t7"><div class="sec-head"><span class="sec-num">بخش 7</span><h2 class="sec-title">شبههٔ سوم</h2><span class="pages">ص ۱۱۳–۱۱۵</span></div><p class="lede">شبههٔ سوم</p><p>از ابو عبد الل، امام صادق (ع) روایت شد‌ه‌است که فرمود: «آنچه از من می‌شنوی که به قول مردم شباهت دارد، در آن تقیه است و آنچه از من می‌شنوی که در آن شباهتی به قول مردم (اهل سنت) وجود نداشته باشد، در آن تقیه (۲) نیست». پس باید آن را حمل بر تقیه نمود. اگر بگویی چگونه دانستی این روایت موافق ابناء عامه است؟ <span class="pg">ص ۱۱۳</span></p><p>بسنده می‌کنم: از عرفجه که می‌گوید: از رسول خدا (ص) شنیدم که فرمود: «هر گاه کسی نزد شما بیاید و شما را فرمان به اجماع بر یک شخص نماید و به این ترتیب بخواهد عصیان و نافرمانی و جماعت شما را متفرق کند، او را بکُشید»(۱). انت‌های سخن شیخ ناظم عقیلی خداوند توفیقش دهد. حاضر را حقّی نیست که غیر را اختیار کند و غایب را نمی‌رسد که آن را نپذیرد. <span class="pg">ص ۱۱۴</span></p><p>فرمانِ آنان را نپذیرد با او به جهت پیروی از غیر راه اهل ایمان می‌جنگند، و خداوند بر گردن او نهد آن را که خود بر عهده گرفته (یعنی عذاب دوزخ را). زیرا این سخنان از باب «آنان را به آنچه خود را به آن ملزم نموده‌اند، ملزم کنید» آمده است. فرض بر این بود که معاویه به طریقه‌ای که خلفای سه‌گانه با استفاده از آن به خلافت رسیدند، راضی بوده است. <span class="pg">ص ۱۱۵</span></p><blockquote>«حتی اگر آن حضرت مردم را بر آنچه آنان را از نظر اخلاقی و دینی و دنیوی مصون و محفوظ بدارد، یکپارچه بسازد.»<span class="src">ص ۱۰۹</span></blockquote></section><section id="t8"><div class="sec-head"><span class="sec-num">بخش 8</span><h2 class="sec-title">شبههٔ سوم؛ ادامهٔ بحث — خلافت و بیعت</h2><span class="pages">ص ۱۱۶–۱۱۷</span></div><p class="lede">شبههٔ سوم؛ ادامهٔ بحث — خلافت و بیعت</p><p>بنابراین امیرالمؤمنین (ع) بر معاویه احتجاج می‌کند که او از ابوبکر، عمر و عثمان اطاعت و به خلافت آن‌ها اعتراف کرده است و این به علت بیعت انصار و مهاجرین با آنان بوده است و همین سبب در بیعت با امیرالمؤمنین (ع) نیز وجود دارد. توضیح این مطلب: «اِن» (اگر) از ادات شرط و خودِ شرط عبارت «بر مردی در خلافت اجتماع کردند و او را پیشوا نامیدند» و مشروط عبارت «خداوند به آن راضی است» می‌باشد. پاسخ: امت به هیچ وجه نه در خلافت اولی، نه در خلافت دومی و نه در خلافت سومی بر کسی اجتماع ننمودند و بسیاری به مخالفت پرداختند که این مطلب در تاریخ واضح و آشکار است. <span class="pg">ص ۱۱۶</span></p><p>است با رضایت به خلافت یا امامت کسی که (از طرف خدا) منصوب نباشد اقرار نمایند و بدون امام علی (ع) نیز اجماع امت محقق نخواهد شد. ممکن است گفته شود: از آن‌جا که معاویه مخالف بیعت با امام علی (ع) بود پس اجتماع بر بیعت با علی نیز صورت نگرفته و ولایت علی و امامتش شرعی نیست. به همین دلیل امام موضوع خلافت را منحصر به مهاجرین و انصار می‌فرماید: «و شورا تنها برای مهاجرین و انصار است». <span class="pg">ص ۱۱۷</span></p><p>حتی به این ترتیب باطل بودن خلافت خلفای سه‌گانه ثابت می‌شود زیرا لازمهٔ آن مشورت تمامی مهاجرین و انصار است و شکی وجود ندارد که بیعت ابوبکر از طریق شورا و مشورت نبوده و حتی ـبه تعبیر عمرـ بیعتی سست و شتابزده. <span class="pg">ص ۱۱۷</span></p></section><blockquote>«زیرا آنان شما را هرگز به گمراهی وارد نخواهند کرد و شما را هرگز از درِ هدایت بیرون نخواهند برد.»<span class="src">ص ۱۱۲</span></blockquote><section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ol><li>از سلیم بن قیسعامری نقل شده است: ابنالکوا از علی (ع) دربارهٔ سنت، بدعت، فرقه و جماعت سوال کرد. <span class="pg">ص ۹۹</span></li><li>امت وظیفه ای جز پیروی و تبلیغ از سوی امام معصوم ندارند. <span class="pg">ص ۱۰۱</span></li><li>همان‌طور که بیعت در زمان رسول خدا (ص) این‌چنین بود. <span class="pg">ص ۱۰۴</span></li><li>ما دیروز در حالی از هم جدا شدیم که من پذیرفتن ولایت را ناخوش می‌داشتم، اما شما این را نپذیرفتید. <span class="pg">ص ۱۰۶</span></li><li>می‌شود آخرین دارو، جرّاحی است...و این وظیفه‌ای است که انشاء الله به دستان مقدس منجی اجرا خواهد شد. <span class="pg">ص ۱۰۹</span></li><li>اینان از کسانی بودند که شکی در ایمان و اخالص‌شان نداشت، اما اختیار آن حضرت بر منافقان واقع شد. <span class="pg">ص ۱۱۱</span></li><li>از ابو عبد الل، امام صادق (ع) روایت شد‌ه‌است که فرمود: «آنچه از من می‌شنوی که به قول مردم شباهت دارد، در آن تقیه است و آنچه از <span class="pg">ص ۱۱۳</span></li><li>بنابراین امیرالمؤمنین (ع) بر معاویه احتجاج می‌کند که او از ابوبکر، عمر و عثمان اطاعت و به خلافت آن‌ها اعتراف کرده است و این به علت بیعت انصار <span class="pg">ص ۱۱۶</span></li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p><div class="quiz" id="quizBox"><div class="q" data-right="2"><p class="qt">1. در صفحات ۹۹ تا ۱۰۰ این بخش، کتاب کدام موضوع را بررسی می‌کند؟</p><div class="opts"><button type="button" class="opt">خاستگاه دلایل شورا کجاست؟</button><button type="button" class="opt">وصیت خلیفه بر شخص بعد از خود</button><button type="button" class="opt">شبههٔ دوم؛ ادامهٔ بحث — مشورت و جماعت</button></div><p class="fb"></p></div><div class="q" data-right="2"><p class="qt">2. در صفحات ۱۰۱ تا ۱۰۳ این بخش، کتاب کدام موضوع را بررسی می‌کند؟</p><div class="opts"><button type="button" class="opt">دلایل نظریهٔ شورا</button><button type="button" class="opt">پیشینهٔ شورا</button><button type="button" class="opt">شبههٔ دوم؛ ادامهٔ بحث — مشورت و خداوند</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">3. در صفحات ۱۰۴ تا ۱۰۵ این بخش، کتاب کدام موضوع را بررسی می‌کند؟</p><div class="opts"><button type="button" class="opt">شبههٔ دوم؛ ادامهٔ بحث — خلیفه و بیعت</button><button type="button" class="opt">شبههٔ پنجم</button><button type="button" class="opt">خاستگاه دلایل شورا کجاست؟</button></div><p class="fb"></p></div><div class="q" data-right="2"><p class="qt">4. در صفحات ۱۰۶ تا ۱۰۸ این بخش، کتاب کدام موضوع را بررسی می‌کند؟</p><div class="opts"><button type="button" class="opt">شبههٔ پنجم</button><button type="button" class="opt">بیان گذاردن شورا برای کنار زدن علی بن ابی طالب (ع)</button><button type="button" class="opt">شبههٔ دوم؛ ادامهٔ بحث — بیعت و مردم</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">5. در صفحات ۱۰۹ تا ۱۱۰ این بخش، کتاب کدام موضوع را بررسی می‌کند؟</p><div class="opts"><button type="button" class="opt">بیان گذاردن شورا برای کنار زدن علی بن ابی طالب (ع)</button><button type="button" class="opt">شبههٔ دوم؛ ادامهٔ بحث — مردم و انتخاب</button><button type="button" class="opt">شبههٔ پنجم</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۱۰۰</span><b>مردم</b><p>«-۲ امر امت»: در انتشارات انصار امام مهدی (ع) بیان شد که خلافت، الهی است و امامت به میل مردم نیست و مردم حقی در تشخیص</p></div><div class="term"><span class="p">ص ۱۰۰</span><b>خلافت</b><p>«-۲ امر امت»: در انتشارات انصار امام مهدی (ع) بیان شد که خلافت، الهی است و امامت به میل مردم نیست و مردم حقی در تشخیص</p></div><div class="term"><span class="p">ص ۱۰۴</span><b>بیعت</b><p>همان‌طور که بیعت در زمان رسول خدا (ص) این‌چنین بود.</p></div><div class="term"><span class="p">ص ۹۹</span><b>مشورت</b><p>اگر گفته شود معنی عبارت «بدون مشورت» چیست؟</p></div><div class="term"><span class="p">ص ۹۹</span><b>خداوند</b><p>غیر از جماعتی که ایمان دارد به این‌که حاکمیت از آنِ خدا است و این‌که امام و خلیفه از سوی خداوند تنصیب می‌شود نه کس دیگر.</p></div><div class="term"><span class="p">ص ۹۹</span><b>خلیفه</b><p>غیر از جماعتی که ایمان دارد به این‌که حاکمیت از آنِ خدا است و این‌که امام و خلیفه از سوی خداوند تنصیب می‌شود نه کس دیگر.</p></div><div class="term"><span class="p">ص ۱۰۱</span><b>شرعی</b><p>خواه امور اقتصادی باشد یا سیاسی یا حتی قضاوت و حل و فصل خصومت‌ها و سایر مواردی که فرمانداران منصوب شده از سوی خلیفه و امام</p></div><div class="term"><span class="p">ص ۱۰۰</span><b>امامت</b><p>«-۲ امر امت»: در انتشارات انصار امام مهدی (ع) بیان شد که خلافت، الهی است و امامت به میل مردم نیست و مردم حقی در تشخیص</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «شورا در میزان» نوشتهٔ دکتر عبدالعالی المنصوری، ۱۳۷ صفحه؛ صفحات این درس: ۹۹ تا ۱۱۷.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پاورقی‌های مهم کتاب در متن گنجانده شده است.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script></body></html>
