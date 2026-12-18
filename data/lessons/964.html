@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>قرائتی جدید در روایت سمری — بخش 2: مبحث اول و دوم؛ سند روایت و معارضهٔ روایات با آن</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">قرائتی جدید در روایت سمری · استاد ضیاء زیدی</span><h1>قرائتی جدید در روایت سمری — بخش 2: مبحث اول و دوم؛ سند روایت و معارضهٔ روایات با آن</h1><p class="bookline">تدریس کتاب <b>«قرائتی جدید در روایت سمری»</b> نوشتهٔ <b>استاد ضیاء زیدی</b>، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، کد کتاب ۳۷، نوبت انتشار اول ۱۴۰۲، کتاب اصلی «قراءة جديدة في رواية السمري» (۱۴۳۳ق/۲۰۱۲م)، پاسخی به مدعی علم، کاظم حائری</p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>روایت سمری با قواعد خود اصولیان مرسل یا ضعیف و آحاد است و در اعتقادات حجیت ندارد؛ دیدار با امام و نقل از او متواتر است و تفسیر مشاهده به نفی نیابت نیز با قرآن و روایات یمانی معارض است <span class="pg">ص ۱۹–۲۳ و ۲۷–۳۲</span>.</b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>1. سید کاظمی و میرزای نوری روایت را مرسل و سید محمد صدر سندش را ضعیف دانسته‌اند <span class="pg">ص ۱۹–۲۰</span></p><p>2. خبر آحاد صحیح‌السند نیز در اعتقادات به ظن می‌رسد و حجیت ندارد <span class="pg">ص ۲۲</span></p><p>3. دیدار با امام مهدی (ع) و نقل از او متواتر است و یمانی موعود نایب خاص و دعوت‌کننده به‌سوی اوست <span class="pg">ص ۲۳–۳۲</span></p></div><div class="meta"><span class="chip">صفحات درس: <b>۱۹ تا ۳۲</b></span><span class="chip">تعداد بخش‌ها: <b>5</b></span><span class="chip">کتاب: <b>قرائتی جدید در روایت سمری</b></span><span class="chip">نویسنده: <b>استاد ضیاء زیدی</b></span></div></header><nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">1) مبحث اول؛ سند روایت کامل نیست، مرسل یا ضعیف</a><a href="#t2">2) خبر آحاد در اعتقادات حجیت ندارد</a><a href="#t3">3) مبحث دوم؛ مشاهده به معنای رؤیت نیست</a><a href="#t4">4) مشاهده به معنای دیدن و نقل کردن هم نیست</a><a href="#t5">5) یمانی موعود و بندهٔ متولی بیعت</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش 1</span><h2 class="sec-title">مبحث اول؛ سند روایت کامل نیست، مرسل یا ضعیف</h2><span class="pages">ص ۱۹–۲۱</span></div><p class="lede">احمد بن حسن مکتب مجهول‌الحال است</p><p>مبحث اول بررسی سند روایت است و دو مسئله انتخاب شده است؛ نخست این‌که سند این روایت کامل نیست و همان‌طور که از برخی وارد شده سندش مرسل است و به روایت مرسل به‌هیچ‌وجه عمل نمی‌شود؛ از جمله قائلان به ارسال سید کاظمی نگارندهٔ «بشارة الاسلام» و میرزای نوری بوده‌اند و علامه مجلسی نظر او را نقل کرده که این خبر مرسل واحد است <span class="pg">ص ۱۹</span>. عده‌ای گفته‌اند توقیع را نمی‌توان مرسل برشمرد ولی روایتی با سند ضعیف است و از جملهٔ آنان سید محمد صدر در «موسوعة المهدیة» است <span class="pg">ص ۱۹</span>.</p><p>سید محمد صدر گفته است اما این‌که خبر مرسل واحد باشد این نظر درست نیست، ولی با این وجود اشکال ضعف سند باقی است و این خبر برای اثبات حکم شرعی کافی نیست <span class="pg">ص ۲۰</span>. در سند منفرد توقیع «احمد بن حسن مکتب» یا «حسن بن احمد مکتب» آمده که فردی مجهول‌الحال است و در کتاب‌های حدیثی ذکر نشده است؛ شیخ در کتاب غیبت سند را از جماعت از ابوجعفر محمد بن علی بن حسین بن بابویه از ابومحمد احمد بن حسن مکتب نقل کرده که در سال وفات سمری در مدینة السلام بودم <span class="pg">ص ۲۰</span>.</p><p>مجهول‌الحال بودن از نظر آنان مرتبه‌ای ضعیف‌تر از درجهٔ تضعیف است، بنابراین به این روایت و راوی‌اش با توجه به ضعف سندی نمی‌توان تکیه کرد، حال یا به‌دلیل مرسل بودن یا مجهول بودن راویانش، طبق همان قواعدی که خودشان را به آن ملزم کرده‌اند؛ پس چگونه برای مدعیان علم جایز است به این روایت تکیه کنند و هم‌زمان بر علم رجال حدیث تأکید داشته باشند؟ اگر به دانش سندی پایبند باشند این روایت را از درجهٔ استدلال ساقط می‌کنند <span class="pg">ص ۲۱</span>.</p><blockquote>«اما این‌که خبر مرسل واحد باشد، این نظر درست نیست ۱»<span class="src">ص ۲۰</span></blockquote></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش 2</span><h2 class="sec-title">خبر آحاد در اعتقادات حجیت ندارد</h2><span class="pages">ص ۲۱–۲۲</span></div><p class="lede">ظن در برابر یقین</p><p>اگر با آن‌ها همراه شویم و رجال حدیث را کنار بگذاریم و حدیث را صحیح در نظر بگیریم و به فهم آن‌ها از حدیث بپردازیم، بحث دربارهٔ دلالت روایت خواهد بود <span class="pg">ص ۲۱</span>. نهایت آنچه طبق خبر آحاد می‌توان عمل کرد عمل در فقه است، زیرا عملی را اطلاع می‌دهد و علم یعنی یقین را در اختیار نمی‌گذارد، درحالی‌که در اعتقادات باید یقین حاصل شده باشد؛ بنابراین خبر آحاد صحیح‌السند به اتفاق نظر مکتب اصولی به ظن و گمان منتهی می‌شود و می‌توان از آن در فقه استدلال نمود ولی در اعتقادات به آن استدلال و تکیه نمی‌شود <span class="pg">ص ۲۲</span>.</p><p>بنابراین حجیت روایت سمری از درجهٔ استدلال ساقط می‌شود، زیرا از نظر خود آن‌ها با توجه به سند و طبق قوانین عقلی که خودشان برای استدلال وضع کرده‌اند این روایت حجیت ندارد <span class="pg">ص ۲۲</span>. این نتیجهٔ مبحث اول است و مبحث دوم معارضهٔ روایات دیگر با تفسیرهای سه‌گانهٔ مشاهده را بررسی می‌کند <span class="pg">ص ۲۳–۲۷</span>.</p></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش 3</span><h2 class="sec-title">مبحث دوم؛ مشاهده به معنای رؤیت نیست</h2><span class="pages">ص ۲۳–۲۴</span></div><p class="lede">تواتر دیدار با امام مهدی (ع)</p><p>اگر تفسیرکننده کلمهٔ مشاهده را به‌طور مطلق به رؤیت امام مهدی (ع) تفسیر کند، این تعبیر منجر به فاسق شمردن و انکار اکثریت قریب به اتفاق علمای صالح گذشته که تعدادشان از تواتر فراتر می‌رود و تکذیب تعداد بسیار بیشتر از حد تواتر از عامهٔ مردم می‌شود که به دیدار و نقل از امام مهدی (ع) شرفیاب شده‌اند؛ و قضیهٔ کسانی که امام مهدی (ع) را دیده‌اند از نوع تواتر و حتی بسیار فراتر از آن است <span class="pg">ص ۲۳</span>. شیخ مفید تواتر معتبر را نقل جماعتی دانسته که به‌طور معمول امکان تبانی برای جعل خبر را از میان می‌برد <span class="pg">ص ۲۳</span>.</p><p>بر این اساس نمی‌توان این برداشت را پذیرفت، زیرا خبر قطعی دیدن و مشاهدهٔ امام است و نمی‌توان مشاهده را حمل بر نفی رؤیت نمود، زیرا مستلزم انکار همهٔ کسانی خواهد شد که به دیدار امام مشرف شده‌اند، از جمله علمای پرهیزگاری که صدور کذب از آن‌ها امکان‌پذیر نیست و برخی از آن‌ها همین توقیع را تفسیر کرده‌اند <span class="pg">ص ۲۴</span>. به همین دلیل برخی از علما از این احتمال روی‌گردان شدند و منظور از مشاهده را خبر دادن از امام مهدی (ع)، یعنی دیدن امام به‌علاوهٔ نقل اخباری از ایشان، برگزیدند <span class="pg">ص ۲۴</span>.</p><blockquote>«تواتری که در صحت قطعی اخبار معتبر است نقل جماعتی است که به‌طور معمول امکان تبانی برای جعل خبر را از میان می‌برد»<span class="src">ص ۲۳</span></blockquote></section><section id="t4"><div class="sec-head"><span class="sec-num">بخش 4</span><h2 class="sec-title">مشاهده به معنای دیدن و نقل کردن هم نیست</h2><span class="pages">ص ۲۴–۲۷</span></div><p class="lede">سید بن طاووس، جمکران و دو غیبت</p><p>وجه دوم نیز باطل است، زیرا در حدیث هیچ شواهدی وجود ندارد که این نظر را تقویت کند <span class="pg">ص ۲۴</span>. نمونه‌هایی از دیدار و نقل خبر از امام آورده شده است؛ از جمله روایت سید محمد صدر از پدرش دربارهٔ مرد بحرینی که امام مهدی (ع) خود را به او به‌عنوان مهدی منتظر معرفی کرد و به او دستور داد فردا صبح زود به مکانی عمومی برود و تعدادی از دوستدارانش را با خود ببرد و نویسنده می‌پرسد آیا این مرد بحرینی فرستادهٔ امام مهدی نیست و آیا پیام او مردم را شامل نمی‌شود و اگر مردم پاسخ مثبت ندهند نافرمان دستور امام نخواهند بود <span class="pg">ص ۲۵</span>. نمونهٔ دیگر حادثهٔ «انار» و محمد بن عیسی است که امام خود را صاحب‌الامر معرفی کرد و راه خروج شیعیان از تنگنا را به او شرح داد و نویسنده می‌پرسد آیا چنین شخصی فرستادهٔ امام مهدی نیست <span class="pg">ص ۲۵–۲۶</span>. منظور از این کلمات تکذیب فرستاده و وصی امام مهدی (ع) سید احمدالحسن (ع) توسط شیعیان امروزی است، نه شخصیت‌های موجود در این روایت <span class="pg">ص ۲۶</span>.</p><p>اخبار روایت‌شده از سید بن طاووس بسیار و در کتاب‌های حدیث و ادعیه موجودند و واقعهٔ ساختن مسجد جمکران و خبر دادن امام و تعیین محل ساخت و آموزش چگونگی نماز در آن و صلوات‌ها و دعاهایی که بسیاری از علما در عصر غیبت کبرا نقل کرده‌اند، از جمله آنچه شیخ عباس قمی در مفاتیح الجنان ذکر کرده است، از همین نمونه‌هاست <span class="pg">ص ۲۶</span>. حدیث امام صادق (ع) که قائم دو غیبت دارد، یکی کوتاه و دیگری طولانی و در غیبت اول هیچ‌کس از جای آن حضرت خبر ندارد به‌جز شیعیان خاصش و در دیگری هیچ‌کس از جای وی خبر ندارد مگر موالی خاصش، نیز نشان می‌دهد خاصان از جای او خبر دارند <span class="pg">ص ۲۶</span>.</p><p>با توجه به این مطالب باطل بودن تعبیر مشاهده به رؤیت امام مهدی (ع) و نقل از او روشن می‌شود و این‌طور نیست که هر کس امام را دیده و از او نقل کرده دروغگوی افترازننده باشد <span class="pg">ص ۲۷</span>. دستهٔ سوم خواستند حدیث را محدودتر کنند و گفتند منظور از دروغگوی افترازننده کسی است که ادعای مشاهده یعنی ادعای نیابت از طرف معصوم را داشته باشد، اما این نظر نیز باطل است، زیرا هیچ دلیلی برای این گفته وجود ندارد و حدیث نه در معنای نزدیک و نه در معنای دور هیچ دلالتی به این معنا ندارد <span class="pg">ص ۲۷</span>.</p><blockquote>«(ع) قائم دو غیبت دارد: یکی از آن‌ها کوتاه و دیگری طولانی است. در غیبت اول هیچ‌کسی از جای آن حضرت خبر ندارد به‌جز شیعیان (۲) خاصش، و در دیگری، هیچ‌کسی از جای وی خبر ندارد مگر موالی خاصش»<span class="src">ص ۲۶</span></blockquote></section><section id="t5"><div class="sec-head"><span class="sec-num">بخش 5</span><h2 class="sec-title">یمانی موعود و بندهٔ متولی بیعت</h2><span class="pages">ص ۲۸–۳۲</span></div><p class="lede">پرچم هدایت پیش از امام مهدی (ع)</p><p>تفسیر توقیع به تکذیب نایب خاص با قرآن نیز منافات دارد، زیرا قرآن می‌فرماید هر امتی را فرستاده‌ای است و باب ارسال از سوی اهل‌بیت (ع) برای تمام نسل‌ها مستمر است و در تفسیر آیه آمده برای هر نسلی از این امت رسولی از آل‌محمد (ع) هست؛ همچنین محمد نفس زکیه فرستادهٔ امام مهدی (ع) به‌سوی اهل مکه است که مردم او را تکذیب می‌کنند و به قتل می‌رسانند <span class="pg">ص ۲۷–۲۸</span>. این تفسیر با اخبار یمانی موعود نیز منافات دارد؛ آیا کسی می‌تواند یمانی موعود و خروج او را قبل از امام مهدی (ع) به‌عنوان دعوت‌کننده به‌سوی امام انکار کند؟ در روایت امام باقر (ع) آمده است در میان پرچم‌ها پرچمی هدایتگرتر از پرچم یمانی نیست و پرچم هدایت همان است، زیرا به‌سوی صاحبتان دعوت می‌کند؛ پس چون یمانی قیام کند فروش اسلحه را برای مردم و هر مسلمانی حرام می‌کند و وقتی یمانی قیام کرد به‌سوی او برخیز، زیرا پرچم او پرچم هدایت است و برای مسلمان جایز نیست از او روی بگرداند و هرکس چنین کند از اهل آتش است، زیرا او به حق و صراط مستقیم دعوت می‌کند <span class="pg">ص ۲۹</span>.</p><p>پرچم یمانی موعود همان پرچم امام مهدی (ع) است؛ «به‌سوی صاحبتان دعوت می‌کند» یعنی صادقانه و خالصانه به‌سوی امام مهدی (ع) فرامی‌خواند بدون این‌که دعوت شخصی یا شیطانی با آن مخلوط شده باشد و «او به حق و صراط مستقیم دعوت می‌کند» یعنی به‌سوی امام مهدی (ع) دعوت می‌کند، زیرا او حق است و دعوت او کوتاه‌ترین راه به‌سوی خداوند است <span class="pg">ص ۳۰</span>. سرپیچی‌کننده از او از اهل آتش است، پس او صاحب ولایت الهی است و ائمه بیعت با او را بر مردم واجب کرده‌اند و فرموده‌اند به‌سوی او برخیز و حتی سینه‌خیز بر روی برف به‌سوی او بشتاب؛ او صاحب بیعت با امام مهدی (ع) یا طبق تعبیر وصیت رسول خدا (ص) اولین مؤمنان است که سه اسم دارد: عبدالله و احمد و مهدی <span class="pg">ص ۳۰–۳۱</span>.</p><p>نامیدن او به بنده‌ای که متولی بیعت است نیز در روایت آمده است که صاحب این امر غیبتی در میان این دره‌ها دارد تا قبل از خروج وی آن بنده‌ای که همراه او بوده است می‌آید و بعضی از اصحابش را ملاقات می‌کند؛ این شخصیت منحصر به یمانی است، زیرا فقط او صاحب دعوت حق و هدایتگرترین پرچم است و واسطهٔ میان امام مهدی (ع) و پایگاه‌های مردمی و نایب خاص برای آنان خواهد بود، به‌طوری‌که می‌تواند در هر زمان با امام ارتباط برقرار کند؛ بر این اساس این روایت نمی‌تواند در دایرهٔ محاسبات آن‌ها قرار بگیرد <span class="pg">ص ۳۱–۳۲</span>.</p><blockquote>«وقتی وفاتش رسید آن را به پسرش اولین مهدیین تسلیم کند. او سه اسم دارد: اسمی مانند اسم من و اسم پدرم، که عبدالله و (۱) احمد است، و اسم سوم مهدی است؛ و او اولین مؤمنان است»<span class="src">ص ۳۱</span></blockquote></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ol><li>سند روایت سمری مرسل یا ضعیف و راوی‌اش مجهول‌الحال است <span class="pg">ص ۱۹–۲۱</span>.</li><li>خبر آحاد حتی صحیح‌السند در اعتقادات حجیت ندارد و به ظن می‌رسد <span class="pg">ص ۲۲</span>.</li><li>دیدار با امام مهدی (ع) متواتر است، پس مشاهده به معنای مطلق رؤیت نیست <span class="pg">ص ۲۳–۲۴</span>.</li><li>دیدن و نقل کردن با نمونه‌هایی چون سید بن طاووس و جمکران و دو غیبت و نفی نیابت با قرآن و نفس زکیه و یمانی رد می‌شود <span class="pg">ص ۲۶–۳۲</span>.</li><li>یمانی موعود صاحب هدایتگرترین پرچم، اولین مؤمنان و بندهٔ متولی بیعت است <span class="pg">ص ۲۹–۳۲</span>.</li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p><div class="quiz" id="quizBox"><div class="q" data-right="0"><p class="qt">1. راوی مجهول‌الحال سند توقیع کیست؟</p><div class="opts"><button type="button" class="opt">احمد بن حسن مکتب</button><button type="button" class="opt">علی بن محمد سمری</button><button type="button" class="opt">حسین بن روح</button><button type="button" class="opt">محمد بن عثمان</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">2. خبر آحاد صحیح‌السند در اعتقادات چه حکمی دارد؟</p><div class="opts"><button type="button" class="opt">یقین می‌آورد</button><button type="button" class="opt">به ظن می‌رسد و حجیت ندارد</button><button type="button" class="opt">متواتر است</button><button type="button" class="opt">حکم شرعی ثابت می‌کند</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">3. چرا مشاهده به معنای رؤیت نیست؟</p><div class="opts"><button type="button" class="opt">چون سند ضعیف است</button><button type="button" class="opt">چون دیدار با امام متواتر است</button><button type="button" class="opt">چون صیحه واقع شده</button><button type="button" class="opt">چون غیبت تمام شده</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">4. در غیبت طولانی چه کسانی از جای قائم خبر دارند؟</p><div class="opts"><button type="button" class="opt">هیچ‌کس</button><button type="button" class="opt">موالی خاصش</button><button type="button" class="opt">همهٔ شیعیان</button><button type="button" class="opt">علما</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">5. بندهٔ متولی بیعت کیست؟</p><div class="opts"><button type="button" class="opt">سفیانی</button><button type="button" class="opt">یمانی موعود و اولین مؤمنان</button><button type="button" class="opt">سمری</button><button type="button" class="opt">نفس زکیه</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۱۹</span><b>مرسل</b><p>روایتی با سند ناکامل که به آن عمل نمی‌شود.</p></div><div class="term"><span class="p">ص ۲۰–۲۱</span><b>مجهول‌الحال</b><p>راوی ناشناخته در کتاب‌های حدیثی، ضعیف‌تر از تضعیف.</p></div><div class="term"><span class="p">ص ۲۲</span><b>خبر آحاد</b><p>خبری که در فقه عمل می‌آورد نه علم و یقین.</p></div><div class="term"><span class="p">ص ۲۳</span><b>تواتر</b><p>نقل جماعتی که تبانی آنان برای جعل خبر ممکن نباشد.</p></div><div class="term"><span class="p">ص ۲۶</span><b>موالی خاص</b><p>خاصانی که در غیبت طولانی از جای قائم خبر دارند.</p></div><div class="term"><span class="p">ص ۲۹</span><b>یمانی موعود</b><p>صاحب هدایتگرترین پرچم و دعوت‌کننده به‌سوی صاحبش.</p></div><div class="term"><span class="p">ص ۳۱</span><b>اولین مؤمنان</b><p>وصف اولین مهدیون در وصیت رسول خدا (ص).</p></div><div class="term"><span class="p">ص ۳۱–۳۲</span><b>بندهٔ متولی بیعت</b><p>واسطهٔ میان امام مهدی (ع) و پایگاه‌های مردمی.</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «قرائتی جدید در روایت سمری» نوشتهٔ استاد ضیاء زیدی، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، کد کتاب ۳۷، نوبت انتشار اول ۱۴۰۲، کتاب اصلی «قراءة جديدة في رواية السمري» (۱۴۳۳ق/۲۰۱۲م)، پاسخی به مدعی علم، کاظم حائری، ۵۵ صفحه؛ صفحات این درس: ۱۹ تا ۳۲.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پاورقی‌های ارجاعی کتاب جداگانه در این خلاصه نیامده است.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script>
+<script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>

@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>یحیای عصر ما — بخش 1: مقدمه و نکته‌های اول تا سوم؛ میزان مقایسه، ظهور و قیام، ابزار ظهور</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">یحیای عصر ما · استاد ضیاء زیدی</span><h1>یحیای عصر ما — بخش 1: مقدمه و نکته‌های اول تا سوم؛ میزان مقایسه، ظهور و قیام، ابزار ظهور</h1><p class="bookline">تدریس کتاب <b>«یحیای عصر ما»</b> نوشتهٔ <b>استاد ضیاء زیدی</b>، انتشارات انصار امام مهدی (ع)، عدد ۴۳، چاپ اول ۱۴۳۷ق/۲۰۱۶م، اسفند ۱۳۹۴؛ نگرشی نو در قضیهٔ امام مهدی (ع) و نقش سید محمدصادق صدر (ره) در آن</p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>سید محمد صدر (ره) زمینه‌ساز آغاز ظهور مقدس بود، نه مقدمهٔ قیام؛ ظهور با دعوت و زمینه‌سازی است و قیام با شمشیر <span class="pg">ص ۹</span>.</b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>1. مقایسهٔ سید صدر با یحیی (ع) به معنای هم‌سطح بودن نیست؛ معصوم با غیرمعصوم قابل مقایسه نیست <span class="pg">ص ۸</span></p><p>2. ظهور یعنی ظهور امر و دعوت امام مهدی (ع) و قیام یعنی قیام با شمشیر <span class="pg">ص ۹</span></p><p>3. امت پیش از قیام غربال می‌شود و جز اندک و اندک‌تر بر امر نمی‌ماند <span class="pg">ص ۱۸</span></p></div><div class="meta"><span class="chip">صفحات درس: <b>۱ تا ۲۶</b></span><span class="chip">تعداد بخش‌ها: <b>4</b></span><span class="chip">کتاب: <b>یحیای عصر ما</b></span><span class="chip">نویسنده: <b>استاد ضیاء زیدی</b></span></div></header><nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">1) شناسنامه، اهدا و مقدمه</a><a href="#t2">2) نکتهٔ اول؛ میزان و سطح مقایسه</a><a href="#t3">3) نکتهٔ دوم؛ فرق بین ظهور و قیام</a><a href="#t4">4) نکتهٔ سوم؛ ابزار و وسیلهٔ ظهور مقدس</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش 1</span><h2 class="sec-title">شناسنامه، اهدا و مقدمه</h2><span class="pages">ص ۱–۷</span></div><p class="lede">نگرشی نو در قضیهٔ امام مهدی (ع)</p><p>«یحیای عصر ما» نگرشی نو در مورد قضیهٔ امام مهدی (ع) و نقش سید محمدصادق صدر (ره) در آن، به قلم ضیاء زیدی و از انتشارات انصار امام مهدی (ع)، عدد ۴۳ است <span class="pg">ص ۱</span>. چاپ اول آن ۱۴۳۷ق/۲۰۱۶م، اسفندماه ۱۳۹۴ هجری شمسی است <span class="pg">ص ۳</span>. اهدای کتاب به مظلوم غریب، حامل بار و مسئولیت پدرش محمد، فرزند طه و محکمات، فرزند زهرا و پهلوی شکسته‌اش، فرزند حوراء و مظلومیتش، فرزند سیده‌های اسیر گشته، سرور و مولای نویسنده سید احمد الحسن است و نویسنده تحفهٔ اندک خود را با عذر و اعتراف به کوتاهی و تقصیرکاری و افراط و تفریط در حق او تقدیم می‌کند <span class="pg">ص ۵</span>.</p><p>مقدمه با درود بر محمد و آل‌محمد، آن کشتی‌های جاری بر امواج خروشان، آغاز می‌شود که سوارشده بر آن ایمن یافته و ترک‌کنندهٔ آن هلاک و پیشی‌گیرنده از آن مارق و متأخر از آن زاهق و ملازم آن ملحق است؛ مقدمه‌چینی برای موضوع ضروری است تا مبحث در میان توضیح جزئیات اساسی دچار سردرگمی نگردد و برای شناخت نقشی که سید محمد صدر (ره) ایفا کرده باید به جزئیاتی معرفت داشت، از جمله میزان و سطح مقایسه بین پیامبر خدا یحیی (ع) و سید محمد صدر (ره) و صفات و ویژگی‌های شخصیت‌های زمینه‌ساز دولت امام مهدی (ع) <span class="pg">ص ۷</span>. فهرست کتاب: اهدا <span class="pg">ص ۵</span>، مقدمه <span class="pg">ص ۷</span>، نکتهٔ اول میزان و سطح مقایسه <span class="pg">ص ۸</span>، نکتهٔ دوم فرق ظهور و قیام <span class="pg">ص ۹</span>، نکتهٔ سوم ابزار و وسیلهٔ ظهور مقدس <span class="pg">ص ۱۵</span>، خلاصه <span class="pg">ص ۲۰</span>، نکتهٔ چهارم شخصیت‌های زمینه‌ساز <span class="pg">ص ۲۷</span>، مقدمه <span class="pg">ص ۴۴</span> و سپس شش مبحث و دو پیوست <span class="pg">ص ۱۱۴–۱۱۵</span>.</p></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش 2</span><h2 class="sec-title">نکتهٔ اول؛ میزان و سطح مقایسه</h2><span class="pages">ص ۸</span></div><p class="lede">معصوم هرگز با غیرمعصوم قابل مقایسه نیست</p><p>هرگاه نویسنده بین سید محمد صدر (ره) و پیامبری از انبیای الهی مقایسه‌ای و شباهتی ایجاد می‌کند، به معنای هم‌سطح بودن دو شخصیت به‌طور قطعی نیست، بلکه به وجود وجه مشترک بین آن دو در یک مأموریت مهم و معنی در حیات دنیایی اشاره می‌کند، نه این‌که به‌طور مطلق شریک و همسان هم هستند، چرا که هیچ منزلتی به منزلت و مقام انبیا و معصومین (ع) نزدیک نمی‌گردد و معصوم هرگز با شخص غیرمعصوم قابل مقایسه نیست <span class="pg">ص ۸</span>. حتی اگر این شخصیت متوجه و معطوف به خداوند و قربانی راه او گردد، خداوند به اسرار درون آگاه است و درجهٔ تفضیل و برتری از درجات مختص الهی است که اولیائش از انبیا و رسولان و معصومین (ع) بدان نائل می‌گردند <span class="pg">ص ۸</span>.</p><blockquote>«معصوم هرگز با شخص غیر معصوم قابل مقایسه نیست»<span class="src">ص ۸</span></blockquote><p>خود سید محمد صدر (ره) در سخنرانی با ائمه‌ی جمعه بر همین نکته تأکید داشت: حتی سید محمد صدر به‌طور طبیعی معصوم نیست، پس در صورتی که معصوم نبوده دچار غفلت می‌شود و فراموش می‌کند و درشتی می‌کند؛ و در سخنان دیگری گفت تکبر و نخوت نورز که دیگران درست را به تو بگویند، هر که باشد حتی اگر سید محمد صدر باشد <span class="pg">ص ۸</span>.</p></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش 3</span><h2 class="sec-title">نکتهٔ دوم؛ فرق بین ظهور و قیام</h2><span class="pages">ص ۹–۱۴</span></div><p class="lede">سید صدر زمینه‌ساز آغاز ظهور بود</p><p>دولت عدل الهی امام مهدی (ع) در دو مرحلهٔ اساسی سیر می‌یابد: ظهور، یعنی ظهور امر امام مهدی (ع) و دعوت ایشان؛ و قیام، یا طبق توقیع شریف، مقصود مشاهده، یعنی قیام امام مهدی (ع) با شمشیر برای پاک‌گرداندن زمین از هرگونه شرک و الحاد؛ نمی‌توان به مفهوم صحیحی از حرکت و انقلاب امام مهدی (ع) رسید جز از طریق تمایز بین ظهور و قیام؛ سید صدر (ره) زمینه‌ای برای حرکت و آغاز ظهور مقدس بود، نه این‌که حرکت او مقدمهٔ قیام مقدس باشد، بلکه زمینه‌ای برای آغاز حرکت سید احمد الحسن (ع) بوده است <span class="pg">ص ۹</span>. جامعه‌ای که ذکر و نام خدایش را از یاد برده نیاز به ضرباتی دارد تا منهج الهی را به آنان یادآوری کند و به همین سبب قبل از قیام در جوامع مسخ و قذف و خسف و عقوبات دنیوی از جمله زلزله‌های شدید و سیلاب‌ها و بارش شهاب‌سنگ به وقوع می‌پیوندد و قتل و کشتاری که قبل از قیام به راه می‌افتد قتل و کشتار نظامی نیست <span class="pg">ص ۱۰</span>.</p><p>عقوبات ممکن نیست بر جامعه اتفاق افتد مگر بعد از وجود رسالت الهی و قرآن کریم به‌وضوح بدان اشاره می‌کند و دخان از نشانه‌های پیش از قیام امام مهدی (ع) و از شروط ساعت است <span class="pg">ص ۱۰–۱۱</span>. ظهور با بروز حرکت زمینه‌سازی عقاید حقیقی همراه است و قائد و رهبر آن شخصی است که صفاتش از جانب اهل‌بیت (ع) مشخص شده باشد و همّ و غم آن مطالبه به وجود امام مهدی (ع) به‌عنوان رهبر و حاکم آن است و عدهٔ اندکی از مردم در آغاز حرکت زمینه‌ساز به این حرکت مقدس ملحق می‌شوند تا این‌که حضرت (ع) خطبه‌ای بین رکن و مقام ایراد کند و رسالت الهی به‌طور کامل ابلاغ می‌شود و دیگر چیزی جز شمشیر بین امت و ایشان باقی نمی‌ماند؛ قیام امری سامان‌یافته از خلال ظهور است و بدون ظهور قطعاً قیام یا خروجی در کار نخواهد بود <span class="pg">ص ۱۳</span>. امام جواد (ع) فرمود همهٔ ما قائم به امر خداوند و هادی به دین خدا هستیم، ولی قائمی که خداوند به‌وسیلهٔ او زمین را از اهل کفر و انکار پاک می‌کند و آن را پر از عدل و قسط می‌نماید کسی است که ولادتش بر مردم پنهان و شخصش از آنان غایب و نام‌بردنش بر آنان حرام است و او همنام و هم‌کنیهٔ رسول خدا (ص) است و اصحابش به تعداد اهل بدر، سیصد و سیزده مرد از اقصای زمین، نزد او گرد می‌آیند <span class="pg">ص ۱۴</span>.</p><p>دخان نخستین شرط ساعت است و طبق شروط ساعت، وجود زمینه‌ساز و مقدمه‌چین یا رسول مبین، سپس وجود عذاب، سپس نزول عیسی بن مریم (ع) لازم و حتمی است <span class="pg">ص ۱۱–۱۲</span>. شرط ظهور با شرط قیام تفاوت دارد: شرط ظهور اجتماع سیصد و سیزده تن است که اهل‌بیت (ع) از آن به حلقه یا عده یاد کردند، اما شرط قیام تکمیل حلقه یا تکمیل عده یعنی وجود ده هزار نفر است و امام (ع) جز با نیروی قوی خروج نمی‌کند و نیروی قوی بدون ده‌ها هزار نفر میسر نمی‌باشد <span class="pg">ص ۱۳</span>.</p></section><section id="t4"><div class="sec-head"><span class="sec-num">بخش 4</span><h2 class="sec-title">نکتهٔ سوم؛ ابزار و وسیلهٔ ظهور مقدس</h2><span class="pages">ص ۱۵–۲۶</span></div><p class="lede">غربال امتحان و اندک و اندک‌تر</p><p>انسان باید در مورد چگونگی ظهور بپرسد و این‌که آیا امر ظهور به‌طور فراگیر اعلام می‌شود یا پنهانکاری نیز در آن وجود دارد و احادیث اهل‌بیت (ع) را به دور از هرگونه تعصب مطالعه کند؛ خداوند می‌فرماید از فرزندان اسرائیل سخت پیمان گرفتیم و به سویشان پیامبرانی روانه کردیم، هر بار پیامبری چیزی برخلاف هوای نفسشان آورد گروهی را تکذیب و گروهی را می‌کشتند <span class="pg">ص ۱۵</span>. در خصوص قضیهٔ امام مهدی (ع) بحث و تحقیق و عدم انکار هر امری واجب است، زیرا برخلاف انتظار می‌آید؛ امام باقر (ع) فرمود اگر انتظار داشتید این امر از همان جایی بیاید که شما می‌خواستید، اما از سوی دیگر به سراغتان آمد آن را انکار نکنید <span class="pg">ص ۱۶</span>. خداوند این امت را قبل از قیام قائم (ع) مورد امتحان قرار خواهد داد تا بر زمین خدا مؤمنی جز انصار امام مهدی (ع) باقی نماند <span class="pg">ص ۱۶</span>.</p><p>اسلام غریبانه آغاز شد و به همان غربت خود باز خواهد گشت، پس خوشا به حال غریبان و امام قائم (ع) بعد از لبریز شدن زمین از ظلم و ستم قیام خواهد کرد و خداوند همه را در غربال امتحان به گردش درمی‌آورد و مؤمنی جز انصار امام مهدی (ع) باقی نمی‌ماند <span class="pg">ص ۱۷</span>. ائمه (ع) بیان کردند که در نزدیکی وعده مردم فوج‌فوج از خط ولایت الهی خروج خواهند کرد: تا این‌که کسی از شما بر این امر باقی نماند جز اندک و اندک‌تر و امام باقر (ع) فرمود به خدا قسم غربال می‌شوید و خالص و پاک می‌شوید، همان‌طور که زؤان از گندم غربال می‌شود <span class="pg">ص ۱۸</span>. ای شیعهٔ آل‌محمد، آن‌قدر تمحیص و غربال می‌شوید همانند سرمه در چشم؛ صاحب چشم می‌داند چه هنگام سرمه در چشم خود می‌گذارد اما نمی‌داند سرمه چه هنگام خارج می‌شود و مردی صبح بر شریعت امر ما فکر می‌کند و شام از آن خارج می‌شود <span class="pg">ص ۱۹</span>.</p><p>امتحان مردم کفر به امام مفترض‌الطاعه (ع) است و به‌اضافهٔ سه عامل تنگدستی در معیشت و اقبال دنیا و عالمان بی‌عمل، امتحان در مورد امام منصوص از جانب رسول‌الله (ص) صورت می‌گیرد و این فتنه قبل از قیام قائم (ع) محقق می‌شود تا در هنگام قیام جز عدهٔ اندکی از عرب به همراه ایشان قیام نکنند <span class="pg">ص ۱۹ و ۲۲</span>. زمینه‌سازی قبل از قیام امام مهدی (ع) توسط مردی از اهل‌بیت امام مهدی (ع) انجام می‌گیرد که هشت ماه شمشیر بر گردنش حمل می‌کند و بدون امام مهدی (ع) به کارزار برمی‌خیزد <span class="pg">ص ۲۳</span>. امت اسلامی بعد از شهادت رسول‌الله (ص) در پیروی ولایت الهی به دو فرقه تقسیم شدند: اصحاب ولایت خاص که امر را به دست خدا دانستند و تسلیم صاحب وصیت شدند و همان شیعهٔ امامیه‌اند و اصحاب ولایت عامه که منصب ولایت را موکول به امت و شورا و انتخابات دانستند و ولایت علی بن ابی‌طالب (ع) و فرزندانش را منکر شدند <span class="pg">ص ۲۵</span>.</p><blockquote>«اسلام غریبانه آغاز شد و به همان غربت خود باز خواهد گشت پس خوشا به حال غریبان»<span class="src">ص ۱۷</span></blockquote><p>در آخرالزمان سنگینی حق را تحمل نمی‌کند مگر آن‌که در عالم ذر عهد و میثاق بسته و امام صادق (ع) فرمود به خدا قسم غربال می‌شوید و به سمت راست و چپ پراکنده می‌شوید تا کسی باقی نماند جز آن‌که خدا از او عهد گرفته و ایمان را در قلبش نوشته و او را به روحی از جانب خود مؤید کرده است <span class="pg">ص ۱۷</span>. خلاصه‌ی امتحان این است: ابتدا امتحان در تنگدستی، سپس اقبال دنیا به آنان که از خدا دور شده‌اند و مغرور ساختنشان، و عالمان دین حقایق را پنهان می‌کنند و معروف را منکر و منکر را معروف جلوه می‌دهند تا انسان دچار توهم شود که بر خط الهی سیر می‌کند <span class="pg">ص ۲۰–۲۱</span>. در حدیث رسول‌الله (ص) به سلمان فارسی آمده است که در آن زمان رویبضه تکلم می‌کنند؛ یعنی در امور عامه‌ی مردم کسی که سخن نمی‌گفته سخن می‌گوید <span class="pg">ص ۲۴</span>. نویسنده در پایان این نکته کلام امیرالمؤمنین (ع) را یادآوری می‌کند: ای مردم در طریق هدایت از کمی نفرات وحشت نکنید؛ ناقه‌ی ثمود را یک نفر پی کرد اما عذاب آن همه‌ی قوم ثمود را فراگرفت، زیرا همه به عمل او راضی بودند <span class="pg">ص ۲۶–۲۷</span>.</p></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ol><li>مقایسهٔ سید صدر با یحیی (ع) فقط وجه مشترک در مأموریت است و معصوم با غیرمعصوم قابل مقایسه نیست <span class="pg">ص ۸</span>.</li><li>ظهور یعنی ظهور امر و دعوت امام مهدی (ع) و قیام یعنی قیام با شمشیر و سید صدر زمینه‌ساز آغاز ظهور بود <span class="pg">ص ۹</span>.</li><li>بدون ظهور قیامی در کار نیست و قیام از خلال ظهور سامان می‌یابد <span class="pg">ص ۱۳</span>.</li><li>امت پیش از قیام غربال می‌شود و جز اندک و اندک‌تر بر امر نمی‌ماند <span class="pg">ص ۱۸–۱۹</span>.</li><li>زمینه‌سازی توسط مردی از اهل‌بیت امام مهدی (ع) انجام می‌گیرد که هشت ماه شمشیر بر گردن حمل می‌کند <span class="pg">ص ۲۳</span>.</li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p><div class="quiz" id="quizBox"><div class="q" data-right="1"><p class="qt">1. مقایسهٔ سید صدر با یحیی (ع) به چه معناست؟</p><div class="opts"><button type="button" class="opt">هم‌سطح بودن</button><button type="button" class="opt">وجه مشترک در یک مأموریت مهم، نه همسانی مطلق</button><button type="button" class="opt">برتری سید صدر</button><button type="button" class="opt">نبوت سید صدر</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">2. ظهور یعنی چه؟</p><div class="opts"><button type="button" class="opt">قیام با شمشیر</button><button type="button" class="opt">ظهور امر امام مهدی (ع) و دعوت ایشان</button><button type="button" class="opt">غیبت</button><button type="button" class="opt">رجعت</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">3. سید صدر زمینه‌ساز چه بود؟</p><div class="opts"><button type="button" class="opt">قیام مقدس</button><button type="button" class="opt">آغاز ظهور مقدس و حرکت سید احمد الحسن (ع)</button><button type="button" class="opt">حکومت عراق</button><button type="button" class="opt">مرجعیت</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">4. در غربال پیش از قیام چه کسانی می‌مانند؟</p><div class="opts"><button type="button" class="opt">بیشتر مردم</button><button type="button" class="opt">جز اندک و اندک‌تر</button><button type="button" class="opt">فقط عالمان</button><button type="button" class="opt">فقط عرب‌ها</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">5. زمینه‌ساز اصلی کیست؟</p><div class="opts"><button type="button" class="opt">سید صدر</button><button type="button" class="opt">مردی از اهل‌بیت امام مهدی (ع) که هشت ماه شمشیر بر گردن حمل می‌کند</button><button type="button" class="opt">خراسانی</button><button type="button" class="opt">سفیانی</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۹</span><b>ظهور</b><p>ظهور امر امام مهدی (ع) و دعوت ایشان.</p></div><div class="term"><span class="p">ص ۹</span><b>قیام</b><p>قیام امام مهدی (ع) با شمشیر برای پاک‌کردن زمین از شرک و الحاد.</p></div><div class="term"><span class="p">ص ۹</span><b>یحیای عصر ما</b><p>سید محمدصادق صدر (ره) که زمینه‌ساز آغاز ظهور بود.</p></div><div class="term"><span class="p">ص ۱۸</span><b>غربال امتحان</b><p>تمحیص امت پیش از قیام که جز اندک و اندک‌تر نمی‌ماند.</p></div><div class="term"><span class="p">ص ۲۵</span><b>ولایت خاص</b><p>اعتقاد به این‌که امر به دست خداست و تسلیم صاحب وصیت شدن.</p></div><div class="term"><span class="p">ص ۲۵</span><b>ولایت عامه</b><p>اعتقاد به شورا و انتخابات در منصب ولایت.</p></div><div class="term"><span class="p">ص ۱۱</span><b>دخان</b><p>دود؛ از شروط ساعت و نشانه‌های پیش از قیام.</p></div><div class="term"><span class="p">ص ۲۳</span><b>زمینه‌ساز اصلی</b><p>مردی از اهل‌بیت امام مهدی (ع) که هشت ماه شمشیر بر گردن حمل می‌کند.</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «یحیای عصر ما» نوشتهٔ استاد ضیاء زیدی، انتشارات انصار امام مهدی (ع)، عدد ۴۳، چاپ اول ۱۴۳۷ق/۲۰۱۶م، اسفند ۱۳۹۴؛ نگرشی نو در قضیهٔ امام مهدی (ع) و نقش سید محمدصادق صدر (ره) در آن، ۱۱۵ صفحه؛ صفحات این درس: ۱ تا ۲۶.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پاورقی‌های ارجاعی کتاب جداگانه در این خلاصه نیامده است.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script>
+<script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>

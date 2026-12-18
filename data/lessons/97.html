@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>کتاب توحید — بخش ۲: بسملهٔ سورهٔ توحید</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">کتاب توحید · سید احمدالحسن</span><h1>کتاب توحید — بخش ۲: بسملهٔ سورهٔ توحید</h1><p class="bookline">تدریس کتاب <b>«کتاب توحید»</b> (تفسیر سورهٔ توحید) نوشتهٔ <b>سید احمدالحسن</b>، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، کد کتاب ۱۱۷</p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>بسمله باب قرآن و کلید توحید راستین است: اسماء در ذات یا الله فانی و عین ذات‌اند، اما توحید حقیقی فنای الوهیت در حقیقت و کنه «هو» پس از فنای انانیت است. ص ۲۵–۳۵</b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>1. بسمله دری است که باطنش «بسم الله الرحمان الرحیم» و ظاهرش «بسم الله الواحد القهار» می‌باشد <span class="pg">ص ۲۵</span></p><p>2. اولین مرتبهٔ توحید شناختن شامل بودن تمامی اسماء در ذات الهی و عین ذات بودن آن‌ها است <span class="pg">ص ۲۷</span></p><p>3. توحید راستین پس از فنای انانیت و بقای الله از درون آدمی می‌جوشد <span class="pg">ص ۳۵</span></p></div><div class="meta"><span class="chip">صفحات درس: <b>۲۵ تا ۳۶</b></span><span class="chip">تعداد بخش‌ها: <b>8</b></span><span class="chip">کتاب: <b>کتاب توحید</b></span><span class="chip">نویسنده: <b>سید احمدالحسن</b></span></div></header><nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">1) باب قرآن</a><a href="#t2">2) بسملهٔ فاتحه</a><a href="#t3">3) سه نام و مرتبهٔ اول</a><a href="#t4">4) باب ذات و قهر</a><a href="#t5">5) توحید حقیقی</a><a href="#t6">6) الله، الرحمن، الرحیم</a><a href="#t7">7) رحمت و انانیت</a><a href="#t8">8) دو دلیل شرک و غایت</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav><section id="t1"><div class="sec-head"><span class="sec-num">بخش 1</span><h2 class="sec-title">بسمله، باب قرآن: ظاهر و باطن</h2><span class="pages">ص ۲۵</span></div><p class="lede">باطنش رحمت و ظاهرش عذاب</p><blockquote>««بسلمه» باب قرآن است و ظاهری دارد و باطنی»<span class="src">ص ۲۵</span></blockquote><p>«سور» یا درِ آیهٔ ۱۳ سورهٔ حدید، سورهٔ توحید است؛ هر کس از بسمله وارد قرآن شود، باطن بسمله که رحمت (الرحمن الرحیم) است او را در برمی‌گیرد و هر کس بیرون، که جای تاریکی و ظلمت است، بماند، ظاهر بسمله که نقمت و عذاب (الواحد القهار) است با او روبه‌رو می‌شود <span class="pg">ص ۲۵</span>.</p><blockquote>«بسمله دری است که باطنش (درونش) «بسم الله الرحمان الرحیم» و ظاهرش (بیرونش) «بسم الله الواحد القهار» می‌باشد»<span class="src">ص ۲۵</span></blockquote><p>«بسم الله الواحد القهار» در ابتدای سورهٔ توبه نیامده است، زیرا کسی که چیزی را بیان کرده ضدش را نیز بیان نموده است؛ خدای سبحان از درِ رحمت با خلقش رویارو می‌شود، مگر کسانی که ظلم و فساد و بی‌داد را برگزیدند که با آنان از درِ خشم و عذاب وارد می‌شود. «اصل بر رویارو شدن با رحمت است و رویارویی با خشم و عذاب، استثنا می‌باشد» <span class="pg">ص ۲۵</span>.</p></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش 2</span><h2 class="sec-title">بسملهٔ هر سوره و بسملهٔ فاتحه</h2><span class="pages">ص ۲۵–۲۶</span></div><p class="lede">بسملهٔ این سوره، روایتگر توحید است</p><p>بسملهٔ هر سوره هم با محتوای سوره و هم با بسملهٔ فاتحه مرتبط و روایتگر بُعدی از آن است؛ لذا بسملهٔ توحید روایتگر توحید می‌باشد <span class="pg">ص ۲۵–۲۶</span>. در پاورقی آمده بسملهٔ فاتحه اصل و ریشه است و بسملهٔ سایر سوره‌ها صورت جزئی از آن؛ همهٔ قرآن در فاتحه و فاتحه در بسملهٔ آن است و بسمله در فاتحه آیه‌ای از آن و در سایر سوره‌ها جزئی از سوره، نه آیه‌ای مستقل، است <span class="pg">ص ۲۶</span>.</p><p>در همان پاورقی، نام‌های سه‌گانه در لاهوت ارکان اسم اعظم اعظم اعظم (هو) و در خلق محمد (ص) و علی (ع) و فاطمه (ع) دانسته شده‌اند؛ بسملهٔ فاتحه حقیقت و نقطهٔ گردش همهٔ قرآن و رسالت و ولایت و سرآغاز و نهایت است و بسملهٔ سایر سوره‌ها مانند آینه‌هایی جهتی از آن نور را منعکس می‌کنند <span class="pg">ص ۲۶</span>.</p></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش 3</span><h2 class="sec-title">سه نام و نخستین مرتبهٔ توحید</h2><span class="pages">ص ۲۷</span></div><p class="lede">الله اسم ذات و الرحمن الرحیم درِ ذات است</p><p>سه نام وجود دارد: الله، الرحمن و الرحیم. «الله» اسم ذات یا کمالات الهی است و «الرحمن الرحیم» درِ ذات است و از این در، درهای دیگری به تعداد اسامی خدای سبحان و متعال منشعب می‌گردد؛ «الرحمن» دری است که اسامی خداوند از آن انشعاب می‌یابد، چرا که در تعامل با رحمت می‌باشد تا مصیبت‌ها و شداید بر خلقی که از پروردگارش غافل است سخت و شدید نگردد <span class="pg">ص ۲۷</span>.</p><blockquote>«اولین مرتبهٔ توحید: شناختن شامل بودن تمامی این اسما در ذات الهی است»<span class="src">ص ۲۷</span></blockquote><p>یعنی رحمت و قدرت ذات او است؛ اسماء از درِ رحمت منشعب شده‌اند، از ذات منفک نیستند بلکه عین ذات‌اند و وجودشان ناشی از نیاز خلق است، نه تعلق به خداوند <span class="pg">ص ۲۷</span>. خداوند با ذات بر خلق تجلی یافت تا شناخته شود و غایت معرفت به خدا، معرفت به ناتوان بودن در شناختن او در مرتبهٔ کنه یا حقیقت است <span class="pg">ص ۲۷</span>. معرفت ذات تنها از درِ رحمن رحیم حاصل می‌شود؛ قرآن با بسمله افتتاح شده و خلایق با خلقت محمد و علی و فاطمه آغاز گشته و ایشان تجلی «الله الرحمن الرحیم» و درهای معرفت‌اند <span class="pg">ص ۲۷–۲۸</span>.</p></section><section id="t4"><div class="sec-head"><span class="sec-num">بخش 4</span><h2 class="sec-title">باب ذات: الرحمن الرحیم و الواحد القهار</h2><span class="pages">ص ۲۸–۲۹</span></div><p class="lede">باب، همان ذات است؛ محمد (ص) با رحمت و قائم (ع) با قهر فرستاده شد</p><p>بسمله به وحدت اشاره دارد؛ الرحمن الرحیم در معنای عام متحد و یکپارچه و درِ ذات الهی یا الله می‌باشند و باب درون ذات است و از آن، آنچه در ذات است تراوش می‌کند؛ بنابراین باب، همان ذات است: «قُلِ ادْعُوا اللهَ أَوِ ادْعُوا الرَّحْمَنَ أَيًّا مَا تَدْعُوا فَلَهُ الْأَسْمَاءُ الْحُسْنَى» <span class="pg">ص ۲۸</span>. «الواحد القهار» نیز دروازهٔ ذات است که از الرحمن الرحیم تراوش یافته؛ «الواحد» باطن باب و «القهار» بیرون باب است و این دو در عالم واقع یکی و یکپارچه‌اند، زیرا واحد حقیقی بر هر چه ماسوا است غلبه دارد و قاهر حقیقی بر هر چه غیر او است، واحد حقیقی می‌باشد <span class="pg">ص ۲۸–۲۹</span>. در پاورقی کتاب آمده است که بین قهر و رحمت تناقضی وجود ندارد؛ قهر برای محقق شدن عدلی است که از رحمت ناشی می‌شود و قهر او بر ستمگران همان انصاف برای مؤمنین و تحقق عدالت است <span class="pg">ص ۲۸</span>.</p><p>حضرت محمد (ص) با «بسم الله الرحمن الرحیم» فرستاده شد و فرستادن قائم (ع) با «بسم الله الواحد القهار» می‌باشد؛ محمد (ص) و وصیّ او علی (ع) طبق «جفر سفید» عمل کردند و قائم (ع) و وصیّ او بر اساس «جفر سرخ» عمل می‌کنند، یعنی قتل و نپذیرفتن توبه در برخی موارد <span class="pg">ص ۲۹</span>. ذات یا الله پس از فنای تمام اسماء در آن به یگانگی اشاره دارد و مرگ، رحمت است؛ «در هر حالت و بر هر اساس، مرگ برای مؤمن، رحمت است» <span class="pg">ص ۲۹</span>.</p></section><section id="t5"><div class="sec-head"><span class="sec-num">بخش 5</span><h2 class="sec-title">توحید حقیقی: توجه به کنه و اقرار به عجز</h2><span class="pages">ص ۳۰</span></div><p class="lede">هرچه پایین‌تر از آن باشد، درجاتی از شرک است</p><blockquote>«توجه باید به توحید حقیقی باشد که همان توجه به حقیقت و کُنه و خالی شدن از هر نوع شناخت و معرفت است»<span class="src">ص ۳۰</span></blockquote><p>و نیز اقرار به عجز مطلق از هر نوع شناخت و معرفتی به جز اثبات ثابتی که هاء در «هو» به آن اشارت می‌نماید و شناخت عجز و ناتوانی از معرفتی که واوِ «هو» به آن اشاره دارد؛ این توجه، همان توجه به اسم اعظم اعظم اعظم و عبادت حقیقی و توحید حقیقی است و هرچه پایین‌تر و غیر از آن باشد، درجاتی از شرک متناسب با مرتبه‌اش به شمار می‌رود <span class="pg">ص ۳۰</span>. بنابراین کسانی که ذات یا «الله» را می‌پرستند، به نسبت این مرتبه، از جایی که خود آگاه نیستند، مشرک‌اند؛ «وَمَا يُؤْمِنُ أَكْثَرُهُمْ بِاللهِ إِلَّا وَهُمْ مُشْرِكُونَ» (یوسف: ۱۰۶). پس باید ذات یا الله، قبله‌ای برای کنه و حقیقت باشد که مقصود و منظور عبادت است و نه غیر آن <span class="pg">ص ۳۰</span>.</p></section><section id="t6"><div class="sec-head"><span class="sec-num">بخش 6</span><h2 class="sec-title">معنای الله، الرحمن و الرحیم</h2><span class="pages">ص ۳۰–۳۱</span></div><p class="lede">دو چهرهٔ یک حقیقت واحد که همان رحمت است</p><blockquote>«الله: اسم ذات الهی و جامع صفات کمال است»<span class="src">ص ۳۰</span></blockquote><p>در حقیقت الله صفتِ جامعِ صفات است و معنی الله یعنی کسی که در نیازمندی‌ها به او روی آورند، یعنی موجودی که برای برطرف‌سازی نقص، از هر جهت او را قصد می‌کنند <span class="pg">ص ۳۰</span>. «الرحمن» اسم ذات الهی و صفتی از صفات کمال است که در الله پیچیده و فنا شده است؛ در دنیا و آخرت است ولی در امور دنیوی اولویت دارد، به دلیل وسعت و شمول رحمتی که در آن است. «الرحیم» نیز اسم ذات و صفتی از صفات کمال و در ذات الهی یعنی الله فنا و پیچیده است؛ در دنیا و آخرت است ولی در امور اخروی اولی است، به دلیل شدت رحمت در آخرت <span class="pg">ص ۳۰</span>.</p><p>این دو اسم یا دو صفت در حقیقت یک اسم و یک صفت‌اند و بین آن‌ها تفاوت و تمایز واقعی وجود ندارد، بلکه دو چهرهٔ یک حقیقت واحد که همان رحمت است می‌باشند و بابِ ذات هستند: الرحمن بیرون یا ظاهر باب و الرحیم درون یا باطن باب است <span class="pg">ص ۳۰–۳۱</span>. دارندهٔ فطرت سالم برای معرفت خدا نیاز به مشقت و موشکافی ندارد، زیرا خدا همان است که در نیازهایش به سوی او رو می‌کند <span class="pg">ص ۳۱</span>.</p></section><section id="t7"><div class="sec-head"><span class="sec-num">بخش 7</span><h2 class="sec-title">رحمت پیش از غضب: معراج پیامبر (ص) و گناه انانیت</h2><span class="pages">ص ۳۱–۳۳</span></div><p class="lede">برترین خلق نیز در رویارویی با حق به رحمت نیازمند شد</p><p>همهٔ روی‌آورندگان به خدا مقصرند و برترین‌شان کسی است که ولو زیر چشمی به نفس خود نظاره می‌کند؛ محمد (ص) برترین خلق نیز در رویارویی با حق به رحمت نیازمند شد <span class="pg">ص ۳۱</span>. حق تعالی آن رحمت را به او عرضه نمود: «سبوح قدوس انا رب الملائكة و الروح سبقت رحمتي غضبي» و پیامبر عرض کرد: «خداوندا، از ما درگذر و بیامرز» <span class="pg">ص ۳۱</span>. در روایت ابوبصیر، پیامبر (ص) دو بار به معراج رفت و در موقفی بی‌سابقه پروردگار ندا داد رحمتش بر غضبش پیشی گرفته و ولایت علی (ع) شفاهی از آسمان آمد <span class="pg">ص ۳۱–۳۲</span>.</p><p>گناهی که پیامبر (ص) از آن طلب عفو کرد همان انانیت و منیت است که بدون آن چیزی جز خدای یگانهٔ قهار برجای نمی‌ماند و خداوند با فتح مبین آن را آمرزید <span class="pg">ص ۳۲</span>. بدون شائبهٔ ظلمت و عدم، برای انسان انسانیتّی نمی‌ماند و جز خدای واحد قهار چیزی برجای نمی‌ماند؛ محمد (ص) پس از فتح بین فنا و بازگشت به انانیت در نوسان و حجاب و برزخ بین خدا و خلق است <span class="pg">ص ۳۲</span>. اگر صاحب چنین مقامی نیازمند نگاه رحمت باشد، دربارهٔ سایرین چه می‌توان گفت؟ خلق اگر با رحمت با آنان رویارو نشود، به دلیل تقصیرشان ناامید و دست خالی برمی‌گردند؛ بنابراین الله و رحمان برای ما یکی است، بلکه در حقیقت نیز این دو یکی هستند و باب یا رحمان همان شهر کمالات الهی یا الله است <span class="pg">ص ۳۲–۳۳</span>.</p></section><section id="t8"><div class="sec-head"><span class="sec-num">بخش 8</span><h2 class="sec-title">یکپارچگی اسماء، دو دلیل شرک و غایت توحید</h2><span class="pages">ص ۳۳–۳۵</span></div><p class="lede">فنای اسماء در ذات، سپس فنای ذات در حقیقت و فنای انانیت</p><p>یگانگی (احدیت) در ذات الهی یا الله محقق شده و نخستین مرتبهٔ مقصود در توحید، یگانگی جمیع اسماء و صفات در ذات الهی است؛ الله واحدِ احد است و تمام اسماء و صفات عین ذات اویند، نه عرضی که ذات با آن‌ها توصیف می‌شود و نه جوهری که از آن ترکیب یافته باشد <span class="pg">ص ۳۳</span>. اما این مرتبه از توحید خالی از نوعی شرک نیست، به دو دلیل: اول، کثرت اسماء ـ هرچند اعتباری ـ در مرتبه‌ای بالاتر مخلّ توحید می‌شود و امیرالمؤمنین (ع) می‌فرماید کمال اخلاص، نفی صفات از او است، زیرا هر صفتی نشان می‌دهد که غیر از موصوف است <span class="pg">ص ۳۳–۳۴</span>. دوم، روی آوردن ما به ذات برای سدّ و رفع نقص، عبادت را ناخالص و مرتبه‌ای از شرک می‌کند؛ اخلاص حقیقی چشم پوشیدن از هر چه ماسوا است، حتی از انانیت و هویت <span class="pg">ص ۳۴</span>.</p><p>توحید واقعی پس از شناخت فنای تمام اسماء و صفات در ذات الهی، سپس فنای ذات الهی در حقیقت، یعنی فنای الوهیت در حقیقت خدای سبحان، حاصل می‌گردد و این نیز محقق نمی‌شود مگر با فنای انانیت و هویت و شخصیت انسان، تا جایی که جز شاهد غایب سبحان و متعال چیزی باقی نماند؛ اگر لفظی بر او دلالت کند، «هو» یعنی ضمیر غایب است که «هاء» به اثبات ثابت و «واو» به غیبت غایب دلالت دارد <span class="pg">ص ۳۴</span>. چون بسملهٔ توحید کلید توحید راستین و توحید غایت فرزند آدم است، به قرائت این سوره در نمازها و پیش از خواب و پس از بیداری اهتمام شده است <span class="pg">ص ۳۵</span>. غرض از توحید، شناخت خدای سبحان و هدف خدا از آفرینش انسان است: «وَمَا خَلَقْتُ الْجِنَّ وَالْإِنْسَ إِلَّا لِيَعْبُدُونِ» یعنی تا بشناسند؛ و توحید حقیقی از طریق الفاظ و معانی محقق نمی‌شود، بلکه به وسیلهٔ عمل و اخلاص حاصل می‌گردد تا بنده وجه خدای سبحان در زمینش یا الله در خلق بشود <span class="pg">ص ۳۵</span>.</p><blockquote>«توحید راستین و حقیقی، توحید حقیقت و کُنه یا اسم اعظم اعظم اعظم یا اسم مکنون مخزون (پوشیده‌ی نگه‌داشته شده) است که پس از فنای انانیتّ و بقای الله از درون آدمی می‌جوشد»<span class="src">ص ۳۵</span></blockquote></section><section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ol><li>بسمله باب قرآن است؛ باطنش رحمت (الرحمن الرحیم) و ظاهرش نقمت و عذاب (الواحد القهار) و اصل، رویارویی با رحمت است <span class="pg">ص ۲۵</span>.</li><li>بسملهٔ سورهٔ توحید روایتگر توحید است و بسملهٔ فاتحه اصل و ریشهٔ همهٔ بسمله‌ها و نقطهٔ گردش همهٔ قرآن است <span class="pg">ص ۲۵–۲۶</span>.</li><li>الله اسم ذات و الرحمن الرحیم درِ ذات است؛ نخستین مرتبهٔ توحید شناخت فنای اسماء در ذات و عین ذات بودن آن‌ها و ناشی بودن‌شان از نیاز خلق است <span class="pg">ص ۲۷</span>.</li><li>الواحد القهار نیز دروازهٔ ذات است؛ محمد (ص) با بسم الله الرحمن الرحیم و قائم (ع) با بسم الله الواحد القهار فرستاده شد و مرگ برای مؤمن رحمت است <span class="pg">ص ۲۸–۲۹</span>.</li><li>توحید حقیقی توجه به حقیقت و کنه و اقرار به عجز مطلق است و پرستش ذات به نسبت آن مرتبه درجاتی از شرک دارد <span class="pg">ص ۳۰</span>.</li><li>الله جامع صفات کمال و مقصود نیازمندان است و الرحمن و الرحیم دو چهرهٔ یک حقیقت واحد، یعنی رحمت و باب ذات‌اند <span class="pg">ص ۳۰–۳۱</span>.</li><li>رحمت خدا بر غضبش پیشی گرفته و گناه آمرزیده‌شدهٔ پیامبر (ص) انانیت و منیت است؛ مرتبهٔ اسماء به دلیل کثرت و طلب رفع نقص خالی از شرک نیست و توحید واقعی با فنای انانیت حاصل می‌شود <span class="pg">ص ۳۱–۳۵</span>.</li></ol></div></section><section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p><div class="quiz" id="quizBox"><div class="q" data-right="1"><p class="qt">1. باطن و ظاهر بسمله چیست؟</p><div class="opts"><button type="button" class="opt">باطن عذاب و ظاهر رحمت</button><button type="button" class="opt">باطن رحمت (الرحمن الرحیم) و ظاهر عذاب (الواحد القهار)</button><button type="button" class="opt">هر دو قهر</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">2. نخستین مرتبهٔ توحید چیست؟</p><div class="opts"><button type="button" class="opt">شناختن شامل بودن تمامی اسماء در ذات الهی و عین ذات بودن آن‌ها</button><button type="button" class="opt">نفی همهٔ اسماء از ذات</button><button type="button" class="opt">جدا بودن اسماء از ذات</button></div><p class="fb"></p></div><div class="q" data-right="2"><p class="qt">3. قائم (ع) با چه بسمله‌ای فرستاده می‌شود؟</p><div class="opts"><button type="button" class="opt">بسم الله الرحمن الرحیم</button><button type="button" class="opt">بدون بسمله</button><button type="button" class="opt">بسم الله الواحد القهار</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">4. الرحمن و الرحیم چه نسبتی با هم دارند؟</p><div class="opts"><button type="button" class="opt">دو حقیقت جدا</button><button type="button" class="opt">دو چهرهٔ یک حقیقت واحد، یعنی رحمت و باب ذات</button><button type="button" class="opt">الرحمن در آخرت و الرحیم فقط در دنیا</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">5. توحید راستین و حقیقی کی از درون آدمی می‌جوشد؟</p><div class="opts"><button type="button" class="opt">با حفظ کردن الفاظ</button><button type="button" class="opt">پس از فنای انانیت و بقای الله</button><button type="button" class="opt">با طلب رفع نقص</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section><section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۲۵</span><b>بسمله</b><p>باب قرآن با ظاهر و باطن؛ باطنش رحمت و ظاهرش عذاب</p></div><div class="term"><span class="p">ص ۲۵–۲۸</span><b>الواحد القهار</b><p>ظاهر بسمله و دروازهٔ ذات که از الرحمن الرحیم تراوش یافته است</p></div><div class="term"><span class="p">ص ۲۷–۲۸</span><b>باب ذات</b><p>الرحمن الرحیم؛ درِ ذات که اسماء از آن منشعب می‌شوند و باب همان ذات است</p></div><div class="term"><span class="p">ص ۲۹</span><b>جفر سفید و جفر سرخ</b><p>سیرهٔ محمد (ص) و علی (ع) با ملایمت و سیرهٔ قائم (ع) با قتل و نپذیرفتن توبه در برخی موارد</p></div><div class="term"><span class="p">ص ۳۰</span><b>الله</b><p>اسم ذات الهی و جامع صفات کمال؛ مقصود نیازمندان برای رفع نقص</p></div><div class="term"><span class="p">ص ۳۰</span><b>الرحمن</b><p>اسم ذات و صفت کمال فانی در الله؛ در امور دنیوی اولویت دارد</p></div><div class="term"><span class="p">ص ۳۰</span><b>الرحیم</b><p>اسم ذات و صفت کمال فانی در الله؛ در امور اخروی اولی است</p></div><div class="term"><span class="p">ص ۳۲</span><b>انانیت</b><p>منیت انسان؛ گناهی که بدون آن چیزی جز خدای یگانهٔ قهار برجای نمی‌ماند</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section><footer><p><b>منبع:</b> متن کامل کتاب «کتاب توحید» (تفسیر سورهٔ توحید) نوشتهٔ سید احمدالحسن، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، کد کتاب ۱۱۷، چاپ دوم ۱۳۹۴؛ نسخهٔ رسمی PDF.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پاورقی‌های مهم کتاب در متن گنجانده شده است.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script>
+<script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>

@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>سفیانی بر آستانه‌ی دربهاست، پس یمانی کجاست؟ — بخش 2: سفیانی، شرط‌های ساعت و حتمی‌بودن خروج یمانی</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">سفیانی بر آستانه‌ی دربهاست، پس یمانی کجاست؟ · دکتر عادل سعیدی</span><h1>سفیانی بر آستانه‌ی دربهاست، پس یمانی کجاست؟ — بخش 2: سفیانی، شرط‌های ساعت و حتمی‌بودن خروج یمانی</h1><p class="bookline">تدریس کتاب <b>«سفیانی بر آستانه‌ی دربهاست، پس یمانی کجاست؟»</b> نوشتهٔ <b>دکتر عادل سعیدی</b>، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، کد کتاب ۱۹۱، نوبت انتشار اول ۱۴۰۳، کتاب اصلی «السفیانی علی الأبواب؛ فأین الیمانی؟» (۱۴۳۴ق/۲۰۱۳م)</p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>خروج سفیانی و یمانی حتمی است و پرچمی هدایتگرتر از پرچم یمانی نیست؛ مردم با آزمایش و غربال، پاک از پلید جدا می‌شوند <span class="pg">ص ۷۲–۸۷</span>.</b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>1. گروه‌هایی مدعی تشیع به جناح سفیانی ملحق می‌شوند و سفیانی با حکومت عراق پیوند دارد <span class="pg">ص ۴۵–۵۵</span></p><p>2. شرط‌های ساعت و خسف بیداء و انصار ۳۱۳ نفرهٔ امام مهدی (ع) بررسی شده‌اند <span class="pg">ص ۵۶–۷۱</span></p><p>3. حتمی‌بودن خروج یمانی و سفیانی و هدایتگرترین پرچم، پرچم یمانی است <span class="pg">ص ۷۲–۸۱</span></p></div><div class="meta"><span class="chip">صفحات درس: <b>۴۵ تا ۸۷</b></span><span class="chip">تعداد بخش‌ها: <b>4</b></span><span class="chip">کتاب: <b>سفیانی بر آستانه‌ی دربهاست، پس یمانی کجاست؟</b></span><span class="chip">نویسنده: <b>دکتر عادل سعیدی</b></span></div></header><nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">1) پیوستن مدعیان تشیع به سفیانی و حکومت عراق</a><a href="#t2">2) شرط‌های ساعت و خسف بیداء</a><a href="#t3">3) انصار امام مهدی (ع) و حتمی‌بودن خروج</a><a href="#t4">4) پرچم یمانی و آزمایش و غربال مردم</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش 1</span><h2 class="sec-title">پیوستن مدعیان تشیع به سفیانی و حکومت عراق</h2><span class="pages">ص ۴۵–۵۵</span></div><p class="lede">شناسایی سفیانی هنگام ظهور</p><p>فرمود«: مردی از میان شما که با شما هم‌سخن است، و برقع (نقاب) به صورت می‌زند تا ذهن شما را منحرف کند؛ او شما را می‌شناسد ولی شما او را نمی‌شناسید .پس تکتک شما را به دام می‌اندازد .بدانید ۱ او جز زنازاده نخواهد بود». روایاتی که بیان می‌کنند مردم از سفیانی پیروی می‌کنند تقدیم حضور می‌شود: امام صادق (ع) فرموده است«: قائم پیش می‌آید تا به نجف می‌رسد .لشکر سفیانی و ۱ اصحابش درحالی‌که مردم با او هستند به‌سویش خروج می‌کنند». اما مرگ زرقاوی باعث شد شیخ علی کورانی تأملی کند و بگوید روایات به این موضوع اشاره می‌کنند و روشن می‌سازند زرقاوی سفیانی نیست! و نگفت این از درک و فهم نادرست روایات بوده است، یا دست‌کم بگوید ما نمی‌توانیم به درک و فهم روایات اهل‌بیت (ع) در عصر ظهور دست یابیم؛ زیرا اغلب آن‌ها دارای دلالت‌های نمادین هستند؛ بلکه مردم را به جهتی اشتباه هدایت کردند و باعث گمراهی آن‌ها از راه استوار شدند. <span class="pg">ص ۴۵–۴۸</span></p><p>وی بعد‌ها به‌عنوان رهبر گروهی شناخته شد که «پایگاه جهاد در بلاد رافدین» نام گرفت و شاخه‌ای از سازمان القاعده در عراق بود، پس از آن‌که گروه «التوحید و الجهاد» با او بیعت کردند. بور و سرخ و آبی یعنی بوقلمونصفتی است که مدام رنگبهرنگ می‌شود، و او نیرنگ‌باز و حیله‌گر است؛ و بهترین دلیل برای آن، تأکید امام صادق (ع) با این فرمایش است: «خبیث‌ترین مردم» که به مکر و حیله‌گری او دلالت می‌کند. این سازمان مسئولیت چندین حملۀ انتحاری در حلب و دمشق را برعهده گرفته است .منشأ دقیق این سازمان به‌طور دقیق شناخته‌شده نیست، اما گزارش‌های اطلاعاتی آمر یکایی آن را به القاعده در عراق مرتبط دانسته‌اند. <span class="pg">ص ۴۸–۵۲</span></p><p>ًأ .سفیانی با این ویژگی مشخص می‌شود که سردمداران و پیروانش عمدتا از زنازادگان هستند، و هم‌وغمی ندارند جز کشتن شیعیان علی. فرمود«: مردی از میان شما که با شما هم‌سخن است، و برقع (نقاب) به صورت می‌زند تا ذهن شما را منحرف کند؛ پس او شما را می‌شناسد ولی شما او را نمی‌شناسید .او تکتک شما را به دام می‌اندازد .بدانید او جز ۱ زنازاده نخواهد بود». هدایت خروج می‌کنند و با آن سپاه رویارو می‌شوند و همۀ آن‌ها را می‌کشند و حتی یک نفر از آنان نیز باقی نمی‌ماند تا خبری برساند؛ و آن‌ها همۀ اسیران و غنایمی را که در دست‌شان بوده است آزاد می‌کنند .سپاه دوم او به مدینه وارد می‌شوند و سه شبانهروز آن را غارت می‌کنند. <span class="pg">ص ۵۳–۵۵</span></p><blockquote>«آیا گروه‌هایی از افرادی که ادعاى تشیع دارند به جناح سفیانى ملحق خواهند شد؟»<span class="src">ص ۴۵</span></blockquote></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش 2</span><h2 class="sec-title">شرط‌های ساعت و خسف بیداء</h2><span class="pages">ص ۵۶–۶۸</span></div><p class="lede">فرو رفتن زمین در بیداء</p><p>از محمد بن مسلم، از امام صادق (ع) نقل شده است، فرمود«: پیشاپیش قیام قائم نشانه‌هایی است .بلایی از سوی خداوند متعال ».عرض کردم: آن چیست؟ و رو به ما کرد و درحالی‌که همچون قرص خورشید بود فرمود«: آیا شما را از شرط‌های ساعت با خبر کنم؟» گفتیم: بله ای رسول خدا . اگر مردم کلام رسول خدا (ص) و اهل‌بیتش (ع) را پیروی می‌کردند و از آنچه نهی‌شان کرده‌اند دوری می‌گزیدند، و آنچه را برای‌شان واجب کرده بودند به جا می‌آوردند حال و روز‌شان به اینجا نمی‌رسید که اشرار بر آن‌ها مسلط شوند و نیکانشان دعا کنند ولی اجابت نشود! به فکر کسی خطور نمی‌کرد سرزمین جزیرةالعرب و بین‌النهرین ممکن است سرزمینی بشود که لرزش‌های زمین یا زلزله‌ها در آن به وقوع بپیوندند؛ زیرا مردم گام‌های پیامبر امی قریشی (ص) و اهل‌بیتش (ع) را دنبال نمی‌کنند، و اخباری را که آن‌ها دربارۀ وضعیت‌شان در آخرالزمان به آن‌ها خبر داده‌اند دنبال نمی‌کنند، بلکه گام‌های شیطان را دنبال می‌کنند. <span class="pg">ص ۵۶–۶۰</span></p><p>نشانه‌های حتمی از نزدیک شدن وعدۀ حق برای برپایی دولت عدل الهی خبر می‌دهند؛ همان‌طور که از ائمه (ع) روایت شده است .از امام صادق (ع) روایت شده است: «پیش از قیام قائم (ع) پنج علامت حتمی است: یمانی، سفیانی، صیحه (ندای آسمانی)، ۱ قتل نفس زکیه، و فرو رفتن زمین در بیداء». فرمود«: از سر رحم و شفقت بر اشقیا .حق‌تعالی می‌فرماید: ﴿وَلَوْ تَرَى إِذْ فَزِعُوا فَلَا فَوْتَ وَأُخِذُوا مِنْ مَكَانٍ قَرِيبٍ﴾ (و ای کاش می‌دیدی هنگامی را که وحشت‌زده‌اند، [آنجا که راه] گریزی نمانده است و از جایی نزدیک گرفتار آمده‌اند)».(۲) ۱. از امام صادق (ع) نقل شده است، فرمود«: وقتی قائم ما قیام کند با جهلی از سوی مردم مواجه خواهد شد که شدید‌تر از جاهلان جاهلیتی است که رسول خدا (ص) با آن‌ها مواجه شد». <span class="pg">ص ۶۱–۶۴</span></p><p>صادق (ع) به من فرمود«: با انگشت‌هایت بشمار: هلاکت فلانی از بنی‌عباس، خروج سفیانی، کشته شدن نفس، و فرورفتن لشکر در زمین، و صدا ».عرض کردم: صدا چیست؟ از امسلمه نقل شده است، گفت: رسول خدا (ص) فرمود«: عده‌ای به تعداد اهل بدر با مردی بین رکن و مقام بیعت می‌کنند .گروه‌هایی از عراق و ابدال شام به‌سویش می‌آیند. در اینجا اشارۀ واضحی به مکان فرو رفتن لشکر سفیانی وجود دارد .دجله و فرات همان سرزمین بین‌النهرین است، و هیچ ربطی به مکه و مدینه ندارد؛ و عبارت «گنجینه‌های زمین به‌سوی آن سرازیر می‌شود» اشارۀ واضح‌تری به این نکته است. <span class="pg">ص ۶۵–۶۷</span></p><blockquote>«سفیانی و حکومت عراق در بخش‌های قبلی این تحقیق توضیح دادیم چندین مصداق برای سفیانی وجود دارد؛ ۱.»<span class="src">ص ۵۵</span></blockquote></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش 3</span><h2 class="sec-title">انصار امام مهدی (ع) و حتمی‌بودن خروج</h2><span class="pages">ص ۶۹–۷۹</span></div><p class="lede">۳۱۳ نفر و ترس و عذاب از هر سو</p><p>در اینجا اشارۀ واضحی است به این‌که مهدی (ع) از مردم یاری می‌طلبد و از آن‌ها درخواست نصرت می‌کند؛ اما مردم ندای او را لبیک نمی‌گویند و او را اجابت نمی‌کنند و در ابتدای این امر جز « ۳۱۳نفر که پنجاه زن در میانشان هستند و یکی بعد از دیگری به او ۱. این روایت اشاره می‌کند مهدی (ع) و اصحابش مصیبته‌ای بسیاری از بنی‌عباس می‌بینند؛ برخی از آن‌ها کشته می‌شوند، برخی آواره می‌شوند، برخی به زندان می‌افتند؛ و این وضعیتی است که امروز حاصل شده است! از روی زمین منسوخ می‌کند و در نتیجه جز دین خالص باقی نمی‌گذارد .دشمنانش فقهای ۱ اهل اجتهاد هستند، زیرا حکم او را می‌بینند که بر خلاف حکم پیشوایانشان بوده است»... <span class="pg">ص ۶۹–۷۱</span></p><p>انتشارات انصار امام مهدی، (ع) یکی بودن شخصیت یمانی و قائم را اثبات کرده است .لطفا مراجعه کنید. پرچم سفیانی — همان‌طور که توضیح دادیم — پرچم ظلم و ستم و گمراهی است؛ اما دو پرچم دیگر به‌طور کلی پرچم‌های هدایت هستند، با این تفاوت که یکی از آن‌ها پرچم هدایت مبارک مهدوی است، و فقط به پیوستن به یکی از پرچم‌ها دستور داده شده که همان پرچم یمانی است. دیگر که پرچم یمانی است به‌سوی حق و صاحب‌تان امام مهدی (ع) دعوت خواهد کرد، بدون این‌که هیچ‌گونه ناخالصی در این دعوت وارد شده باشد .به همین دلیل اهل‌بیت (ع) به پیروی و یاری آن دعوت کرده، و حتی یاری نکردن آن را حرام دانسته‌اند. <span class="pg">ص ۷۲–۷۴</span></p><p>با تحلیل روایت آغاز خواهیم کرد، و سپس به شخصیت یمانی می‌پردازیم .می‌گوییم: در این روایت نکات متعددی هست که باید به آن‌ها توجه داشته باشیم و به‌دقت تحلیل‌شان کنیم تا بتوانیم به برخی از ویژگی‌ها یا خصوصیات مهم «جنبش یمانی» پی ببریم. و نیز فرموده است«: خروج سفیانی و خراسانی و یمانی در یک روز است؛ و در میان آن‌ها ۲ هدایتگرتر از یمانی نیست؛ زیرا او به‌سوی حق دعوت می‌کند». این فرمایش«: و این‌ها همان ابدالی هستند» یعنی همان ابدال (تغییریافته‌هایی) هستند که خداوند آن‌ها را در کتاب خود ذکر کرده و فرموده است: ﴿وَإِنْ تَتَوَلَّوْا يَسْتَبْدِلْ قَوْمًا غَيْرَكُمْ ثُمَّ لَا يَكُونُوا أَمْثَالَكُمْ﴾(۲)و اگر روی برتابید [خدا] جاى شما را به مردمى غیر از شما خواهد داد که مانند شما نخواهند بود). <span class="pg">ص ۷۵–۷۸</span></p><p>بخاری و مسلم در صحیح خود از ابوهریره نقل کرده‌اند، گفت: ما در محضر رسول خدا (ص) نشسته بودیم که سورۀ جمعه بر ایشان نازل شد: ﴿وَآخَرِينَ مِنْهُمْ لَمَّا يَلْحَقُوا بِهِمْ﴾ (و دیگرانی از ایشان که هنوز به آن‌ها نپیوسته‌اند) .گفت: عرض کردم: آن‌ها چه کسانی هستند ای رسول خدا؟ <span class="pg">ص ۷۹</span></p><blockquote>«اگر امام (ع) به‌صراحت به بنی‌عباس اشاره کرده، پس تقیه از چه کسی بوده است؟»<span class="src">ص ۶۵</span></blockquote></section><section id="t4"><div class="sec-head"><span class="sec-num">بخش 4</span><h2 class="sec-title">پرچم یمانی و آزمایش و غربال مردم</h2><span class="pages">ص ۸۰–۸۷</span></div><p class="lede">سکوت دربارهٔ شخصیت یمانی و چرایی نام او</p><p>این حدیث در بارۀ پرچم‌های مشرقی و فرمانده پرچم‌های مشرقی سخن می‌گوید که همان دارندۀ هدایتگر‌ترین پرچمهاست که در حدیث صحیح امام باقر (ع) ذکر شده‌اند .از امام باقر (ع) روایت شده است، فرمود«: در میان پرچم‌ها پرچمی هدایتگرتر از پرچم یمانی. عبارت «حتی سینهخیز بر روی برف» به حداکثر تلاش و کوشش برای ملحق شدن به رکاب یمانی اشاره می‌کند، هرقدر هم شرایط سخت و دشوار بوده باشد. صاحب آن از دشمنان بسیار در عصر ظهور محافظت شود .اگر شناسایی وی ًبه‌سادگی انجام می‌شد قطعا قبل از کامل شدن ِعده و ُعدۀ او دشمنان علیه‌اش اقدام می‌کردند اما آنان در ابتدای امر به او توجه چندانی نمی‌کنند و او را تکذیب کنند، تا وقتی که قوی شود و بتواند از خودش دفاع کند. <span class="pg">ص ۸۰–۸۲</span></p><p>خود صاحب امر الهی کسی است که با شناساندن خود این روایت به‌وضوح بیان می‌کندِ به مردم برای آن‌ها دلیل می‌آورد و مردم را به‌سوی خودش دعوت می‌کند و احتجاج بر مردم ۱. برخی از روایاتی که به خلیفۀ الهی بودن یمانی دلالت می‌کنند تقدیم حضور می‌شود: در الفتن نعیم بن حماد آمده است«: به‌دست آن خلیفۀ یمانی و ولایت او روم فتح ۱ می‌شود». این روایت به‌صراحت می‌فرماید یمانی، خلیفۀ مهدی (ع) است و حتی او کسی است که در ولایت خود روم را فتح می‌کند؛ و این اشارۀ روشنی است به این‌که او یکی از والیان و خلفای خدا بر زمینش است. در ملاحم والفتن سید بن طاووس حسنی، ص ۲۷آمده است«: امیر غضب نه از این است و نه از آن؛ اما آن‌ها صدایی می‌شنوند که نه انسی آن را گفته است و نه جنی؛ که با فلانی به اسمش بیعت کنید، که نه از این است و نه از آن، ولی او خلیفۀ یمانی است». <span class="pg">ص ۸۲–۸۴</span></p><p>شیخ علی کورانی در کتاب معجم احادیث الامام المهدی (ع) ج ۱ ص ۲۹۹روایت کرده است«: مهدی نیست مگر از قریش؛ و خلافتی نیست مگر در آن‌ها، و این‌که اصل و نسبی در یمن دارد». از ابوعبدالله امام صادق (ع) روایت شده است، فرمود«: اما اگر آن عدۀ توصیف‌شدۀ سیصد و اندی کامل شود آنچه را می‌خواهید خواهد شد؛ اما شیعۀ ما کسی است که صدایش از گوش‌هایش فراتر نمی‌رود »...عرض کردم: با این شیعیان مختلف که اظهار ۲ تشیع می‌کنند چه کنم؟ «شیخ سند» در توصیف خروج یمانی از یمن می‌گوید: «همان‌طور که علامت دیگری نیز هست که روایت به آن اشاره کرده، و آن خروج وی ۱ از سرزمین یمن است؛ و به همین سبب یمانی نامیده شده است». <span class="pg">ص ۸۵–۸۷</span></p><blockquote>«ما از یمانی نه اسمی می‌شناسیم و نه صفتی و نه مکانی برای ظهورش و نه هیچ چیز دیگری، جز این‌که اگر از او روی‌گردان شویم وارد آتش شدهایم؟»<span class="src">ص ۷۴</span></blockquote></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ol><li>برخی مدعیان تشیع به جناح سفیانی می‌پیوندند <span class="pg">ص ۴۵</span>.</li><li>سفیانی بور، سرخ و آبی توصیف شده و شناسایی او هنگام ظهور بحث شده است <span class="pg">ص ۴۸–۵۳</span>.</li><li>شرط‌های ساعت و خسف بیداء از نشانه‌های ظهورند <span class="pg">ص ۵۶–۶۸</span>.</li><li>انصار امام مهدی (ع) ۳۱۳ نفرند و خروج یمانی و سفیانی حتمی است <span class="pg">ص ۶۹–۷۲</span>.</li><li>پرچمی هدایتگرتر از پرچم یمانی نیست و مردم غربال می‌شوند <span class="pg">ص ۸۰–۸۵</span>.</li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p><div class="quiz" id="quizBox"><div class="q" data-right="1"><p class="qt">1. چه گروهی به جناح سفیانی ملحق می‌شوند؟</p><div class="opts"><button type="button" class="opt">همهٔ مردم یمن</button><button type="button" class="opt">گروه‌هایی مدعی تشیع</button><button type="button" class="opt">فقط رومیان</button><button type="button" class="opt">هیچ‌کس</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">2. خسف بیداء چیست؟</p><div class="opts"><button type="button" class="opt">زلزلهٔ شام</button><button type="button" class="opt">فرو رفتن زمین در بیداء</button><button type="button" class="opt">سیل کوفه</button><button type="button" class="opt">آتش‌فشان</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">3. انصار امام مهدی (ع) چند نفرند؟</p><div class="opts"><button type="button" class="opt">۳۱۳ نفر</button><button type="button" class="opt">۷۰ نفر</button><button type="button" class="opt">۱۰۰۰ نفر</button><button type="button" class="opt">۴۰ نفر</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">4. خروج یمانی و سفیانی چگونه است؟</p><div class="opts"><button type="button" class="opt">احتمالی</button><button type="button" class="opt">حتمی</button><button type="button" class="opt">لغوشده</button><button type="button" class="opt">فقط سفیانی حتمی است</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">5. هدایتگرترین پرچم کدام است؟</p><div class="opts"><button type="button" class="opt">پرچم سفیانی</button><button type="button" class="opt">پرچم یمانی</button><button type="button" class="opt">پرچم خراسانی</button><button type="button" class="opt">پرچم سیاه</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۶۲</span><b>خسف بیداء</b><p>فرو رفتن زمین در بیداء از نشانه‌های ظهور.</p></div><div class="term"><span class="p">ص ۵۶</span><b>شرط‌های ساعت</b><p>نشانه‌های نزدیک‌شدن ساعت و ظهور.</p></div><div class="term"><span class="p">ص ۶۹</span><b>انصار ۳۱۳ نفر</b><p>یاران امام مهدی (ع) به تعداد اهل بدر.</p></div><div class="term"><span class="p">ص ۷۲</span><b>حتمی</b><p>خروج یمانی و سفیانی که قطعی دانسته شده است.</p></div><div class="term"><span class="p">ص ۸۵</span><b>غربال</b><p>آزمایش مردم برای جداسازی پلید از پاک.</p></div><div class="term"><span class="p">ص ۸۷</span><b>یمانی</b><p>نامی که چرایی آن در کتاب بررسی شده است.</p></div><div class="term"><span class="p">ص ۵۵</span><b>حکومت عراق</b><p>پیوند سفیانی با حکومت عراق در روایات.</p></div><div class="term"><span class="p">ص ۶۲</span><b>بیداء</b><p>سرزمینی که خسف در آن رخ می‌دهد.</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «سفیانی بر آستانه‌ی دربهاست، پس یمانی کجاست؟» نوشتهٔ دکتر عادل سعیدی، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، کد کتاب ۱۹۱، نوبت انتشار اول ۱۴۰۳، کتاب اصلی «السفیانی علی الأبواب؛ فأین الیمانی؟» (۱۴۳۴ق/۲۰۱۳م)، ۱۳۱ صفحه؛ صفحات این درس: ۴۵ تا ۸۷.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پاورقی‌های مهم کتاب در متن گنجانده شده است.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script>
+<script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>
