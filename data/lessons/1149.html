@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>او را این گونه دیدم — بخش 2: آینهٔ منیت و معلم رسول</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">او را این گونه دیدم · دکتر زکی صبیحاوی</span><h1>او را این گونه دیدم — بخش 2: آینهٔ منیت و معلم رسول</h1><p class="bookline">تدریس کتاب <b>«او را این گونه دیدم»</b> نوشتهٔ <b>دکتر زکی صبیحاوی</b>، داستان ایمان دکتر زکی صبیحاوی به دعوت مبارک مهدوی، برگرفته از مقالات هفته‌نامهٔ زمان ظهور، نشریهٔ شمارهٔ ۱۳۶</p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>دعوت او را رودرروی منیت خودش قرار داد و سید احمدالحسن را معلمی یافت که نخستین درسش کشتن منیت و طلب خداست <span class="pg">ص ۸–۱۳</span>.</b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>1. احمدالحسن آینه‌ای است که غربت انسانیت را نشان داد <span class="pg">ص ۸</span></p><p>2. نخستین درس معلم جنگ با منیت است <span class="pg">ص ۹</span></p><p>3. کوتاه‌ترین راه شناختن او پرسیدن از خداوند است <span class="pg">ص ۱۵</span></p></div><div class="meta"><span class="chip">صفحات درس: <b>۸ تا ۱۵</b></span><span class="chip">تعداد بخش‌ها: <b>4</b></span><span class="chip">کتاب: <b>او را این گونه دیدم</b></span><span class="chip">نویسنده: <b>دکتر زکی صبیحاوی</b></span></div></header><nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">1) رودرروی منیت؛ ورم دنیا</a><a href="#t2">2) هدف دعوت از زبان صاحبش و دیدار پرسشگر</a><a href="#t3">3) اندوه امت و قسم بر قرآن</a><a href="#t4">4) طلب خدا، نه طلب او؛ پایان شهادت</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش 1</span><h2 class="sec-title">رودرروی منیت؛ ورم دنیا</h2><span class="pages">ص ۸–۹</span></div><p class="lede">تو این‌گونه مرا شناختی</p><p>نویسنده آیهٔ اسراء ۶۲ را می‌آورد که ابلیس گفت فرزندان آدم را جز اندکی افسار خواهد کرد و می‌گوید صاحب دعوت هنوز به پیروان دستور می‌دهد با مردم دوست و بسیار مهربان باشند، چون زمان طوفان نزدیک و تنور نزدیک به جوشیدن است و نزدیک است روزی برسد که توبهٔ مردم پذیرفته نمی‌شود <span class="pg">ص ۸</span>. این دعوت او را رودرروی من و منیت قرار داد و برای اولین بار کشف کرد چقدر از فضای انسانیت دور است؛ درستش این بود نامش را بگذارد «تو این‌گونه مرا شناختی»، نه «او را این‌گونه شناختم»، چون احمدالحسن آینهٔ الهی عظیمی است که غربت انسانیت و تباه‌شدن دین را نشان داد <span class="pg">ص ۸</span>. او سفره‌ای از جانب خدا و نامه‌ای برای بیدارکردن بندگان از خواب غفلت است، در زمانی که چاقوی دنیا به گردن‌ها رسیده بود <span class="pg">ص ۸</span>. واکنش خشن مردم را قانون عمل و عکس‌العمل می‌داند، ولی اینجا خود شخص صاحب تصمیم و گزینش میان بهشت و جهنم است <span class="pg">ص ۸</span>.</p><p>درس‌های دعوت پیروان را از شوک عمل و عکس‌العمل بیدار می‌کند و نشان می‌دهد درون آدم‌ها چقدر تهی است؛ درست انگار بیماری که از ورم سرطانی خبیثی به نام دنیا به درماندگی رسیده و با پذیرش دعوت به‌سوی نقاهت حقیقی پیش می‌رود، ولی فرصت بازگشت ورم تا وقتی جسم احساس ضعف دارد باقی است <span class="pg">ص ۹</span>. این احساس جز با جرعه‌جرعه دریافت روایات طاهرین (ص) از بین نمی‌رود و دعوت جراح ماهری است که آن ورم را درمان می‌کند <span class="pg">ص ۹</span>. مرحلهٔ مهم، فهمیدن تواضع و عمل بر اساس آن است، همان‌که سید احمدالحسن یاد داد و فرمودۀ عیسی (ع) را یادآوری کرد که در زمین پست کشتزار درست می‌شود، نه بر قلهٔ کوه <span class="pg">ص ۹</span>. از او بود که عیسی و موسی و همهٔ انبیا و کمی از محمد و علی و فاطمه و طاهرین (ع) را شناخت؛ معلم باید رسول باشد و نویسنده آیه‌های ۲ و ۳ سورهٔ جمعه را بر آن می‌آورد؛ اولین درس معلم این بود که با منیت بجنگید و آن را بکشید، زیرا هرگز به خداوند نمی‌رسید مگر آن منیت را بکشید <span class="pg">ص ۹</span>.</p><blockquote>«احمدالحسن آینۀ الهی عظیمی است که در آن آینه، غربت انسانیت را در ما به ما نشان داد»<span class="src">ص ۸</span></blockquote></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش 2</span><h2 class="sec-title">هدف دعوت از زبان صاحبش و دیدار پرسشگر</h2><span class="pages">ص ۱۰–۱۱</span></div><p class="lede">با کلمهٔ خدا زنده می‌ماند</p><p>سید احمدالحسن در پاسخ بانویی نصرانی دربارهٔ مضامین و اهداف دعوت فرمود عیسی (ع) می‌گوید آدمی‌زاد فقط به خوردوخوراک زنده نمی‌ماند، اما با کلمهٔ الله زنده می‌ماند؛ و من می‌گویم با خوردوخوراک بنی‌آدم می‌میرد و تنها با کلمهٔ خداست که زنده می‌ماند <span class="pg">ص ۱۰</span>. دعوت او مانند دعوت نوح و ابراهیم و موسی و عیسی و محمد (ص) است: انتشار توحید در شش‌گوشهٔ زمین، روشن‌کردن تورات و انجیل و قرآن و اختلاف مردم و انحراف علمای یهود و نصارا و مسلمان و خروج آنان از شریعت الهی و مخالفتشان با اوصیا و انبیا، خواستن همان خواست و مشیت خداوند و نخواستن جز آنچه او خواسته است، پرشدن زمین از عدل و داد، سیرشدن گرسنگان، بی‌سرپناه‌نماندن فقرا، شادشدن یتیمان پس از اندوه طولانی، دریافت حاجات مادی بیوه‌زنان با عزت و کرامت و نشاندن مهم‌ترین رکن شریعت، یعنی عدل و رحمت و راستی <span class="pg">ص ۱۰</span>. این گفته‌ها برگرفته از کتاب وصی و رسول امام مهدی (ع) در تورات، انجیل و قرآن بود <span class="pg">ص ۱۰</span>.</p><p>در دیدارهای حسینیّهٔ انصار امام مهدی (ع) در بصره، شخصی برای آزمایش داعی‌الله، نه دریافت حقیقت، پرسش‌هایی کرد؛ از فروید پرسید و سید از او هم فرو رفت، از اینشتین پرسید و پاسخ شنید که در نظریاتش به وحدت وجود عقیده داشته، و از فرگشت و کامپیوتر و اینترنت و موضع امام مهدی (ع) پرسید <span class="pg">ص ۱۰</span>. سید احمدالحسن از او پرسید آیا همهٔ این فرگشت توانسته زنی را که در مرداب رذیلت افتاده بیرون بکشد و به فضیلت برساند؟ گفت خیر؛ فرمود پس همهٔ آنچه پیشرفت نامیدی ارزشی ندارد <span class="pg">ص ۱۱</span>. پرسشگر از زنگار دلش گفت؛ سید پرسید پیروانی یا منصبی داری؟ گفت خیر؛ فرمود پس فقط خودت را به دوش می‌کشی، و کسانی که پیروانی داشتند وقتی حق را شناختند همه را رها کردند و به حق پیوستند <span class="pg">ص ۱۱</span>. گفت‌وگوی او با آن شخص شاید یک ساعت و نیم طول کشید، نویسنده و بیشتر برادران می‌گریستند ولی دل پرسشگر نرم نشد <span class="pg">ص ۱۱</span>. همان شب حس کرد سید احمدالحسن را دوست دارد؛ هنگام رفتن او را در آغوش گرفت و با گریه گفت مولای من، دعایم کن؛ او هم در آغوشش گرفت و فرمود خدا تو را موفق بدارد <span class="pg">ص ۱۱</span>. هرکس او را می‌دید معنای انسانیت را درک می‌کرد، با آن‌که در گفتار و رفتار و پوشش بسیار ساده بود <span class="pg">ص ۱۱</span>.</p><blockquote>«با خوردوخوراک، بنی‌آدم می‌میرد و تنها با کلمۀ خداست که زنده می‌ماند»<span class="src">ص ۱۰</span></blockquote></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش 3</span><h2 class="sec-title">اندوه امت و قسم بر قرآن</h2><span class="pages">ص ۱۲</span></div><p class="lede">جدی و پیگیر در دعوت</p><p>دیدارهای نویسنده با او کم بود، به‌خصوص در حسینیّه، چون فقهای بد و نوکرانشان حلقه را بر سید احمدالحسن تنگ‌تر کردند و آنان را از دیدار محروم ساختند؛ ولی خدا بر او و چند برادر منت نهاد تا در جاهای دیگر دیدار کنند و اندوه عظیم او را لمس کردند <span class="pg">ص ۱۲</span>. او دل‌مشغول حال امت و دردمند آن بود، ناراحت از بی‌اعتنایی آنان به سرچشمهٔ حیات و غمگین از تلاش فقهای بد که امت را به لبهٔ پرتگاه جهنم می‌بردند، ولی مانند جدش رسول‌الله (ص) جدی و پیگیر در دعوت مردم به هدایت بود، با وجود اذیت و افترا و توهین <span class="pg">ص ۱۲</span>.</p><p>روزی برادر یکی از انصار برای باورکردن سید، خواست او به قرآن قسم یاد کند که وصی و رسول امام مهدی (ع) است؛ سید پیش از قسم حکایت اعرابی را گفت که آیهٔ ذاریات ۲۳ را برایش خواندند و او با تعجب پرسید کاری کرده‌اید که خدا برای شما قسم بخورد؟ <span class="pg">ص ۱۲</span>. پیام حکایت این بود که قسم‌خوردن کاری سنگین و رنجی بزرگ است؛ ولی مرد پا در یک کفش کرده بود، پس سید گفت شیوهٔ قسم را بگو تا قسم بخورم، قرآن را آوردند و او قسم خورد که وصی و رسول امام مهدی (ع) است <span class="pg">ص ۱۲</span>. نویسنده می‌گوید اگر مردم جانب انصاف را رعایت می‌کردند، کلام او را سرلوحهٔ عمل قرار می‌دادند تا به خدای سبحان برسند <span class="pg">ص ۱۲</span>.</p></section><section id="t4"><div class="sec-head"><span class="sec-num">بخش 4</span><h2 class="sec-title">طلب خدا، نه طلب او؛ پایان شهادت</h2><span class="pages">ص ۱۳–۱۵</span></div><p class="lede">ترازوی خدا بر زمین</p><p>از گوهرهایی که برادران انصاری از دهان او به ما نشان دادند، این گفتار حکیمانه است که بیانگر دعوت او با ساده‌ترین عبارت‌هاست <span class="pg">ص ۱۳</span>. او از مردم نخواست خودش مورد طاعت و عبادت قرار گیرد و خواهان آن است که فرمانش را نبرند مگر امر خدای سبحان در آن باشد؛ تکلیف او بسیار عظیم و برخلاف عادت آموخته از فقهای گمراهی، همان علمای غیرعامل، است <span class="pg">ص ۱۳</span>. موضوع او سلطه و رهبری و طلب جاه و مقام نیست، بلکه شناخت خدای سبحان، هدف اساسی خلقت، است و حکمرانی جزو جزئیات این راه است، نه اصل آن؛ حکومت‌داری جزو لوازم ادای تکلیف هدایتگران است، نه هدف مورد مطالبهٔ آنان <span class="pg">ص ۱۳</span>. از امیرالمؤمنین (ع) نقل شده کسی که مورد اطاعت قرار نگیرد، مردم نظرش را نخواهند پذیرفت؛ هدف اطاعت مردم رساندن خواستهٔ خداوند به آنان است، نه رغبت به دنیا که نزد آنان از عطسهٔ یک بز بی‌ارزش‌تر است <span class="pg">ص ۱۳</span>. او معلم است، هم در سکوت و هم در گفتار و در همهٔ حرکاتش نگران است مردم بدانند این راهنما آنان را به کجا می‌برد <span class="pg">ص ۱۳</span>.</p><p>به نقل از او، از بیان دانش‌هایش برای انصار خسته نمی‌شود، آن‌ها را بارها تکرار می‌کند و با عدل و یکسان میانشان منتشر می‌سازد و به هرکس به اندازهٔ درکش علوم را می‌رساند؛ این صفات معلم الهی است <span class="pg">ص ۱۴</span>. اثر این دعوت بر ایمان‌آورندگان و نیاوردندگان واضح است و آیهٔ فصلت ۵۳، نشان‌دادن آیات در آفاق و در دل‌ها، گویای همین حرکت است <span class="pg">ص ۱۴</span>. خدا از میان امت‌ها مردانی برمی‌انگیزد که گفتۀ حق را بشنوند و دعوت‌کنندهٔ حق را پاسخ دهند، او را تصدیق کنند و یاری‌اش دهند و سرپیچی دیگران دلیل این انتخاب است؛ روش قدیمی پیشینیان جنگیدن با دعوت‌های الهیِ توحید و تحقق هدف خلقت بود و قرآن می‌فرماید جن و انس را فقط برای عبادت آفریده‌ایم (ذاریات، ۵۶) <span class="pg">ص ۱۴–۱۵</span>.</p><p>در پایان، شناختی را که به‌اندازهٔ خودش است ثبت می‌کند و به خواهندگان شناخت سید احمدالحسن می‌گوید کوتاه‌ترین راه، پرسیدن از خداوند سبحان است، چنان‌که از معصومین رسیده حق را که بشناسی اهل حق را خواهی شناخت <span class="pg">ص ۱۵</span>. او امروز ترازوی خدا بر روی زمین شده، ترازویی که حال‌وروز مردمان در برابر خدا و خودشان با آن فاش می‌شود و آیات اعراف ۸ و سورهٔ قارعه را می‌آورد <span class="pg">ص ۱۵</span>. آخرین دعا شکر خدایی است که آنان را به سید احمدالحسن رهنمون کرد و اگر خدا نمی‌خواست هرگز هدایت نمی‌شدند <span class="pg">ص ۱۵</span>.</p><blockquote>«هرکه در طلب من باشد، هلاک می‌شود، و هرکه در طلب امام مهدی باشد گمراه خواهد شد؛ اما اگر کسی در طلب خداوند باشد به سرمقصد می‌رسد»<span class="src">ص ۱۳</span></blockquote><blockquote>«کوتاه‌ترین راه برای شناختن ایشان، پرسیدن از خداوند سبحان است»<span class="src">ص ۱۵</span></blockquote></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ol><li>دعوت او را رودرروی منیت قرار داد <span class="pg">ص ۸</span>.</li><li>ورم خبیث دنیا با روایات طاهرین و تواضع درمان می‌شود <span class="pg">ص ۹</span>.</li><li>هدف دعوت توحید، عدل، رحمت و راستی است <span class="pg">ص ۱۰</span>.</li><li>موضوع او سلطه و جاه نیست، شناخت خداست <span class="pg">ص ۱۳</span>.</li><li>کوتاه‌ترین راه شناختن او پرسیدن از خداوند است <span class="pg">ص ۱۵</span>.</li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p><div class="quiz" id="quizBox"><div class="q" data-right="1"><p class="qt">1. نام درست‌تر از نظر نویسنده چه بود؟</p><div class="opts"><button type="button" class="opt">او را شناختم</button><button type="button" class="opt">تو این‌گونه مرا شناختی</button><button type="button" class="opt">من او را دیدم</button><button type="button" class="opt">دعوت و من</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">2. ورم خبیث چه نام دارد؟</p><div class="opts"><button type="button" class="opt">بیماری جسم</button><button type="button" class="opt">دنیا</button><button type="button" class="opt">فقر</button><button type="button" class="opt">جهل</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">3. پاسخ سید به پرسش فرگشت چه بود؟</p><div class="opts"><button type="button" class="opt">پیشرفت کامل است</button><button type="button" class="opt">اگر زنی را به فضیلت نرساند ارزشی ندارد</button><button type="button" class="opt">اینترنت حرام است</button><button type="button" class="opt">علم بی‌فایده است</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">4. موضوع سید احمدالحسن چیست؟</p><div class="opts"><button type="button" class="opt">سلطه و جاه</button><button type="button" class="opt">شناخت خدای سبحان</button><button type="button" class="opt">حکومت به‌تنهایی</button><button type="button" class="opt">ثروت</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">5. کوتاه‌ترین راه شناختن او چیست؟</p><div class="opts"><button type="button" class="opt">پرسیدن از مردم</button><button type="button" class="opt">پرسیدن از خداوند سبحان</button><button type="button" class="opt">خواندن تاریخ</button><button type="button" class="opt">دیدار حضوری</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۹</span><b>منیت</b><p>خودی که باید با آن جنگید و آن را کشت.</p></div><div class="term"><span class="p">ص ۹</span><b>ورم دنیا</b><p>بیماری خبیثی که دعوت درمانش می‌کند.</p></div><div class="term"><span class="p">ص ۹</span><b>تواضع</b><p>زمین پست کشتزار، نه قلهٔ کوه.</p></div><div class="term"><span class="p">ص ۹</span><b>معلم رسول</b><p>معلمی که باید رسول باشد.</p></div><div class="term"><span class="p">ص ۱۱</span><b>زنگار دل</b><p>حجابی که مانع دریافت حقیقت است.</p></div><div class="term"><span class="p">ص ۱۵</span><b>ترازوی خدا</b><p>سید احمدالحسن که حال مردم با او فاش می‌شود.</p></div><div class="term"><span class="p">ص ۱۳</span><b>طلب خدا</b><p>راه رسیدن به سرمقصد، نه طلب شخص.</p></div><div class="term"><span class="p">ص ۱۵</span><b>قارعه</b><p>سوره‌ای که بهترین بیان برای خواهان شنیدن است.</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «او را این گونه دیدم» نوشتهٔ دکتر زکی صبیحاوی، داستان ایمان دکتر زکی صبیحاوی به دعوت مبارک مهدوی، برگرفته از مقالات هفته‌نامهٔ زمان ظهور، نشریهٔ شمارهٔ ۱۳۶، ۱۵ صفحه؛ صفحات این درس: ۸ تا ۱۵.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پاورقی‌های مهم کتاب در متن گنجانده شده است.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script>
+<script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>
