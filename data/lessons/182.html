@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>حاکمیت خدا، نه حاکمیت مردم — بخش ۲: تناقضات دموکراسی؛ دیکتاتوری در دل آن نهفته است</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">حاکمیت خدا، نه حاکمیت مردم · سید احمدالحسن</span><h1>حاکمیت خدا، نه حاکمیت مردم — بخش ۲: تناقضات دموکراسی؛ دیکتاتوری در دل آن نهفته است</h1><p class="bookline">تدریس کتاب <b>«حاکمیت خدا، نه حاکمیت مردم!»</b>، نوشتهٔ <b>سید احمدالحسن (ع)</b>، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، کد کتاب ۱۰۱/۲، چاپ اول ۱۳۹۷، ویرایش ترجمهٔ دوم</p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>دموکراسی در عمل با تناقض‌های خود روبه‌روست: دیکتاتوری در دل آن نهفته است، بزرگ‌ترین کشور دموکراتیک دنیا با دیکتاتوری اداره می‌شود، ثروت و تبلیغات بر آن حاکم است، آزادی در آن به شهوات و فساد اطلاق می‌شود، با دین الهی که فقط برگزیدن از سوی خدا را می‌پذیرد نمی‌سازد، و از گهواره تا گور به دیکتاتوری بازمی‌گردد. <span class="pg">ص ۲۱–۲۷</span></b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>1. مردم پس از به قدرت رسیدن یک حزب نمی‌توانند نظام حاکم را رد کنند <span class="pg">ص ۲۱</span></p><p>2. کسی که پولی برای تبلیغات ندارد، جایگاهی هم در دموکراسی ندارد <span class="pg">ص ۲۳</span></p><p>3. دین الهی به چیزی جز برگزیدن از سوی خدا اعتقاد ندارد <span class="pg">ص ۲۴</span></p></div><div class="meta"><span class="chip">صفحات درس: <b>۲۱ تا ۲۷</b></span><span class="chip">بخش: <b>۲ از ۵</b></span><span class="chip">کتاب: <b>حاکمیت خدا، نه حاکمیت مردم</b></span><span class="chip">نویسنده: <b>سید احمدالحسن (ع)</b></span></div></header><nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">۱) دیکتاتوری در دل دموکراسی</a><a href="#t2">۲) آمریکا و دیکتاتوری</a><a href="#t3">۳) دموکراسی و ثروت</a><a href="#t4">۴) دموکراسی و آزادی</a><a href="#t5">۵) دموکراسی و دین</a><a href="#t6">۶) از گهواره تا گور</a><a href="#t7">۷) سخن افلاطون</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش 1</span><h2 class="sec-title">۱- دیکتاتوری در دل دموکراسی نهفته است</h2><span class="pages">ص ۲۱–۲۲</span></div><p class="lede">هیتلرها، ایتالیا و انگلستان و اشغال عراق</p><p>این ویژگی در میدان عمل کاملاً مشهود است؛ زیرا هر روش فکری وقتی از طریق حزب مشخصی به قدرت می‌رسد، تلاش می‌کند نظریهٔ سیاسی خود را به هر شکلی که ممکن باشد بر آن سرزمین مسلط گرداند. شاید گفته شود این خود مردم هستند که انتخاب کردند و این طرز فکر را به قدرت رساندند؛ پاسخ کتاب این است که مردم این حزب و روش فکری را با توجه به آن‌چه در عرصهٔ سیاسی زمان انتخابات وجود داشته به قدرت رسانیده‌اند، اما این‌که بعد از یک سال وضعیت به چه شکلی خواهد شد مردم نمی‌دانند؛ و اگر وضعیت به زیان منافع دینی یا دنیوی نظام حاکم باشد، مردم نمی‌توانند نظام حاکم را رد کنند و به قول معروف «تبر با سر افتاد»؛ در پاورقی کتاب آمده است ضرب‌المثلی عربی، کنایه از سرگردان و درمانده شدن مردم و محبوس شدن در چنین شرایطی است <span class="pg">ص ۲۱</span>.</p><p>چنین شرایطی منجر به بروز امثال هیتلرها می‌شود؛ کسانی که از طریق انتخابات و دموکراسی مورد ادعا زمین را به فساد و تباهی کشیدند. اگر نتایج آلمان آن روزگار با ناپخته بودن دموکراسی توجیه شود، وضعیت امروزین ایتالیا نمونه آورده می‌شود: گروهی که در ایتالیا به قدرت رسیدند ایتالیا را همراه با آمریکا در جنگی علیه اسلام و مسلمین گرفتار نمودند، در حالی‌که ملت ایتالیا معترض به این حکومت‌اند و خواهان بازگشت نیروهای ایتالیایی هستند، ولی جماعتی که به قدرت رسیده‌اند اصرار بر ماندن نیروهای ایتالیایی در اشغال عراق دارند. حتی در انگلستان دموکراتیک، هم‌پیمان اصلی آمریکا در اشغال عراق، میلیون‌ها تن در خیابان‌ها تظاهرات کردند بی‌آن‌که تأثیری بر تصمیم دولت انگلستان بگذارد <span class="pg">ص ۲۱–۲۲</span>:</p><blockquote>«بنابراین دیکتاتوری در دل دموکراسی نهفته است»<span class="src">ص ۲۲</span></blockquote></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش 2</span><h2 class="sec-title">۲- بزرگ‌ترین کشور دموکراتیک دنیا با دیکتاتوری اداره می‌شود</h2><span class="pages">ص ۲۲</span></div><p class="lede">رفتار آمریکا با مردم دنیا و مسلمانان</p><p>با وجود این‌که نظام حکومتی آمریکا به‌ظاهر دموکراسی است، با مردم دنیا با بدترین روش‌های دیکتاتوری و زورگویی رفتار می‌کند و این تناقضی است واضح. کسی که طرز تفکری استوار و پایدار دارد باید در هر زمان و مکانی و بی‌هیچ استثنایی این طرز فکر خود را بر همگان پیاده نماید؛ در حالی‌که آمریکا به خواری کشیدن مردم زمین و مسلط‌شدن بر آنان را می‌خواهد و به‌طور خاص با مسلمانان با تحقیر و توهین رفتار می‌کند؛ زیرا آنان می‌دانند فرجام آمریکا به دستان امام مهدی (ع) است و او رهبر و پیشوای مسلمانان است. حتی مسلمانان آمریکایی در داخل آمریکا با تبعیض دست‌وپنجه نرم می‌کنند <span class="pg">ص ۲۲</span>:</p><blockquote>«پس این دموکراسی کجاست؟»<span class="src">ص ۲۲</span></blockquote></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش 3</span><h2 class="sec-title">۳- دموکراسی و ثروت</h2><span class="pages">ص ۲۳</span></div><p class="lede">تبلیغات فریبنده و حاکمیت ثروت</p><p>کسی که پولی برای هزینه کردن در تبلیغات، دروغ‌پراکنی، پوشاندن حقایق و اجیر کردن جیره‌خواران و اراذل در اختیار ندارد، جایگاهی هم در دموکراسی ندارد و این‌چنین قدرت ثروت در نظام دموکراسی به شکلی غیرطبیعی آشکار می‌شود. احزاب و سازمان‌ها ابتدا به‌نحوی از اشکال اقدام به چپاول اموال فقرا و نیازمندان می‌کنند و از طبقهٔ کارگر آغاز می‌نمایند. در کتاب گفته می‌شود در آمریکا یهودیان با پول و ثروت بر جریان انتخابات احاطه دارند و پیروزی حداقل هفتاد درصدی را برای انتخاب شدن کسی که می‌خواهند سکان آمریکا را به دست بگیرد رقم می‌زنند تا پشتوانهٔ آمریکایی رژیم صهیونیستی استوار بماند <span class="pg">ص ۲۳</span>:</p><blockquote>«کسی‌که پولی برای هزینه کردن در تبلیغات، دروغ پراکنی، پوشاندن حقایق و اجیر کردن جیره خواران و اراذل در اختیار ندارد، جایگاهی هم در دموکراسی ندارد»<span class="src">ص ۲۳</span></blockquote><p>مسئلهٔ تبلیغات فریبنده و دروغین و حاکمیت ثروت در دموکراسی مسئله‌ای است که همیشه در روزنامه‌های آمریکا مطرح می‌شود. نویسنده به یاد می‌آورد چند سال پیش مقاله‌ای از نویسندهٔ آمریکایی می‌خوانده که تأکید کرده بود دموکراسی در آمریکا جز نیرنگ و نمایشی مضحک نیست و در واقع آن‌چه حاکم است خدعه و نیرنگ و ثروت است نه چیزی دیگر <span class="pg">ص ۲۳</span>.</p></section><section id="t4"><div class="sec-head"><span class="sec-num">بخش 4</span><h2 class="sec-title">۴- دموکراسی و آزادی</h2><span class="pages">ص ۲۳–۲۴</span></div><p class="lede">محدودیت‌های آزادی را مردم وضع می‌کنند</p><p>هیچ نظامی در دنیا پیدا نمی‌شود که ادعای آزادی مطلق داشته باشد؛ حتی نظام دموکراسی محدودیت‌هایی برای آزادی افراد و گروه‌ها وضع می‌کند؛ اما مقدار این قیدوبندهایی که آزادی را محدود می‌کند چقدر باید باشد و تا چه حد می‌توان زمام افراد و گروه‌ها را برای رسیدن به آن‌چه می‌خواهند آزاد بگذاریم؟ در دموکراسی مردم محدودیت‌های آزادی را وضع می‌کنند و قطعاً آنان دچار اشتباه می‌شوند و بیشترشان به‌دنبال شهوات له‌له می‌زنند؛ به همین دلیل قیدوبندهای آزادی در نظام دموکراسی بر دین و اصلاح و امر به معروف و نهی از منکر وضع می‌شود؛ زیرا در دین الهی قانون دیگری وجود دارد که با قانون وضع‌شدهٔ مردم در تضاد است و این قانون «قانون الهی» است <span class="pg">ص ۲۳–۲۴</span>.</p><p>در دموکراسی آزادی به تخلیهٔ شهوانی و فساد کردن و به تباهی کشیدن و غوطه‌ور شدن در محرمات الهی اطلاق می‌شود و در نتیجه تمام جوامعی که دموکراسی در آن‌ها پیاده می‌شود جوامعی سست و از هم پاشیده می‌شوند؛ زیرا قانون وضع‌شده از زنا و فساد و شراب‌خواری و برهنگی زنان و دیگر مظاهر فساد حمایت می‌کند <span class="pg">ص ۲۴</span>.</p></section><section id="t5"><div class="sec-head"><span class="sec-num">بخش 5</span><h2 class="sec-title">۵- دموکراسی و دین</h2><span class="pages">ص ۲۴–۲۵</span></div><p class="lede">دین الهی فقط برگزیدن از سوی خدا را می‌پذیرد</p><p>به‌طور قطع و یقین دین الهی تفکر دیگری غیر از فکر دموکراسی دارد؛ دین الهی به چیزی جز برگزیدن از سوی خدا اعتقاد ندارد: «إِنِّی جَاعِلٌ فِی الْأَرْضِ خَلِیفَةً»؛ من در زمین جانشینی می‌گمارم (بقره: ۳۰، پاورقی کتاب)؛ که این منتخب و برگزیده مهدی (ع) است. دین الهی در زمان ما برای مسلمانان به قانونی جز قانون الهی، یعنی قرآن، اقرار نمی‌کند و برای یهودیان این منتخب و قانون ایلیا (ع) و تورات و برای مسیحیان عیسی مسیح (ع) و انجیل است <span class="pg">ص ۲۴–۲۵</span>.</p><p>حال مسلمان یا مسیحی یا یهودی چطور می‌تواند ادعا کند به خدا ایمان دارد و هم‌چنین به حاکمیت او که متمثل در مهدی (ع) و قرآن، عیسی (ع) و انجیل، یا ایلیا (ع) و تورات است اقرار دارد، و در عین حال به حاکمیت مردم و دموکراسی که اساس و بنیان دین الهی و حاکمیت خدا در زمینش را نقض می‌کند اعتراف نماید؟ <span class="pg">ص ۲۵</span>:</p><blockquote>«بنابراین کسی‌که دموکراسی و انتخابات را می‌پذیرد دیگر هیچ ارتباطی با دین الهی نخواهد داشت و به تمام ادیان و حاکمیت خدا در زمینش کافر خواهد بود»<span class="src">ص ۲۵</span></blockquote></section><section id="t6"><div class="sec-head"><span class="sec-num">بخش 6</span><h2 class="sec-title">۶- دموکراسی از گهواره تا گور</h2><span class="pages">ص ۲۵–۲۶</span></div><p class="lede">تصفیهٔ احزاب تا دو حزب و بازگشت دیکتاتوری</p><p>وقتی دموکراسی در کشوری مسیر حرکت خود را آغاز می‌کند، ابتدا ده‌ها حزب و جریان سیاسی شکل می‌گیرد؛ اما از آنجا که حاکم حقیقی نیرنگ و تزویر و دروغ و تهمت و تبلیغات و پول است، به مرور زمان تمام این احزاب تصفیه می‌شوند و در عرصهٔ سیاسی معمولاً جز دو حزب باقی نمی‌ماند و نتیجهٔ نهایی به ریاست رسیدن یکی از این دو حزب بر کرسی رهبری خواهد شد و به این ترتیب دیکتاتوری به اسم دموکراسی بازمی‌گردد. دو کشور که قدیمی‌ترین کشورهای دموکراتیک هستند روشن‌ترین مثال این موضوع‌اند و در حال گذر از آخرین مراحل دموکراسی‌اند: در انگلستان حزب محافظه‌کار و حزب کارگران و در آمریکا حزب جمهوری‌خواه و حزب دموکرات مسلط شده‌اند و هر یک در حال دست‌وپنجه نرم کردن برای به دست گرفتن سلطنت به‌طور مطلق‌اند <span class="pg">ص ۲۵–۲۶</span>.</p><p>بنابراین دموکراسی مراحل ساقط کردن ضعیفان را پشت سر می‌گذارد و مردم از دموکراسی به دیکتاتوری گذر می‌کنند. اگر توافق فکری و عدم ناسازگاری فکری حقیقی بین دو حزب را در نظر داشته باشیم، ریاست دو حزب و دو تفکر بر کرسی قدرت در واقع همان دیکتاتوری است؛ و اگر پس از به قدرت رسیدن گروهی از مدعیان دموکراسی اقدام به سرکوب و حذف احزاب باقی‌مانده صورت گیرد، تبدیل‌شدن دموکراسی به دیکتاتوری مثل تبدیل‌شدن شب به روز آشکار و بدیهی خواهد بود <span class="pg">ص ۲۶</span>.</p></section><section id="t7"><div class="sec-head"><span class="sec-num">بخش 7</span><h2 class="sec-title">سخن افلاطون و پایان تناقضات</h2><span class="pages">ص ۲۶–۲۷</span></div><p class="lede">از آزادی به سرکشی</p><p>در این مورد فیلسوف یونانی افلاطون می‌گوید بین مدعیان دموکراسی و حامیان مردم، خشن‌ترین و زیرک‌ترین آن‌ها پا به عرصه می‌گذارد؛ ثروتمندان و توانگران را تبعید یا نابود می‌کند، بدهی‌ها را لغو می‌کند، اراضی را تقسیم می‌نماید و برای خودش حفاظی درست می‌کند تا از شر توطئه‌ها در امان بماند؛ مردم به حال او غبطه می‌خورند و او به فرمان‌روایی می‌پردازد و برای این‌که مردم همواره نیازمند او باشند با همسایگانش، در حالی‌که پیش‌تر با آن‌ها پیمان صلح بسته بود، به جنگ می‌پردازد تا امنیت داخلی خودش را تضمین و سر هر منتقدی را از بدنش جدا کند. فاضلان و بزرگان از او دور و جیره‌خواران و شکم‌بارگان به او نزدیک می‌شوند؛ به شعرایی که از شهرمان تبعیدشان کرده بودیم بسیار می‌بخشد تا تنها او را مدح و ثنا کنند؛ ساختمان‌ها را غارت می‌کند و مردم را تحت فشار قرار می‌دهد تا محافظان و اعوان و انصار خودش را سیر نگه دارد و مردم به این نتیجه خواهند رسید که او از آزادی به سرکشی رسیده است و این نهایت حکومت او خواهد بود؛ در پاورقی کتاب منبع «جمهوری: افلاطون» آمده است <span class="pg">ص ۲۶–۲۷</span>.</p><p>کتاب پس از آوردن این سخن، تناقضات را به همین مقدار بسنده می‌کند و می‌گوید وگرنه تناقضات دموکراسی بسیار زیاد است <span class="pg">ص ۲۷</span>.</p><blockquote>«به اختصار، به‌همین مقدار تناقضات بسنده می‌کنم وگرنه تناقضات دموکراسی بسیار زیاد است!»<span class="src">ص ۲۷</span></blockquote></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ol><li>هر حزب پس از رسیدن به قدرت نظریهٔ سیاسی خود را بر سرزمین مسلط می‌گرداند و مردم نمی‌توانند نظام حاکم را رد کنند <span class="pg">ص ۲۱</span></li><li>دیکتاتوری در دل دموکراسی نهفته است <span class="pg">ص ۲۲</span></li><li>آمریکا با مردم دنیا با روش‌های دیکتاتوری و زورگویی رفتار می‌کند <span class="pg">ص ۲۲</span></li><li>کسی که پول تبلیغات ندارد جایگاهی در دموکراسی ندارد و ثروت بر آن حاکم است <span class="pg">ص ۲۳</span></li><li>محدودیت‌های آزادی را مردم وضع می‌کنند و آزادی در دموکراسی به شهوات و فساد اطلاق می‌شود <span class="pg">ص ۲۴</span></li><li>دین الهی به چیزی جز برگزیدن از سوی خدا اعتقاد ندارد <span class="pg">ص ۲۴</span></li><li>احزاب تصفیه می‌شوند تا دو حزب بماند و دیکتاتوری به اسم دموکراسی بازمی‌گردد <span class="pg">ص ۲۵–۲۶</span></li><li>در سخن افلاطون مدعی دموکراسی مردم را از آزادی به سرکشی می‌رساند <span class="pg">ص ۲۶–۲۷</span></li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p><div class="quiz" id="quizBox"><div class="q" data-right="0"><p class="qt">1. تناقض اول دموکراسی در کتاب چیست؟</p><div class="opts"><button type="button" class="opt">دیکتاتوری در دل آن نهفته است</button><button type="button" class="opt">آزادی مطلق دارد</button><button type="button" class="opt">حزب ندارد</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">2. بزرگ‌ترین کشور دموکراتیک دنیا با چه اداره می‌شود؟</p><div class="opts"><button type="button" class="opt">دموکراسی</button><button type="button" class="opt">دیکتاتوری</button><button type="button" class="opt">شورا</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">3. در دموکراسی و ثروت، چه کسی جایگاهی ندارد؟</p><div class="opts"><button type="button" class="opt">کسی که پول تبلیغات ندارد</button><button type="button" class="opt">کسی که حزب دارد</button><button type="button" class="opt">کسی که رأی می‌دهد</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">4. دین الهی به چه اعتقاد دارد؟</p><div class="opts"><button type="button" class="opt">انتخابات مردم</button><button type="button" class="opt">برگزیدن از سوی خدا</button><button type="button" class="opt">قانون مردم</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">5. دموکراسی از گهواره تا گور به چه بازمی‌گردد؟</p><div class="opts"><button type="button" class="opt">سلطنت</button><button type="button" class="opt">دیکتاتوری به اسم دموکراسی</button><button type="button" class="opt">حاکمیت خدا</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۲۱</span><b>تبر با سر افتاد</b><p>ضرب‌المثل عربی؛ کنایه از درماندگی مردم در شرایط حاکم</p></div><div class="term"><span class="p">ص ۲۲</span><b>دیکتاتوری در دل دموکراسی</b><p>تناقض اول؛ مردم نمی‌توانند نظام حاکم را رد کنند</p></div><div class="term"><span class="p">ص ۲۳</span><b>حاکمیت ثروت</b><p>تبلیغات فریبنده و پول بر دموکراسی حاکم است</p></div><div class="term"><span class="p">ص ۲۴</span><b>قانون الهی</b><p>در برابر قانون وضع‌شدهٔ مردم قرار دارد</p></div><div class="term"><span class="p">ص ۲۴</span><b>امر به معروف و نهی از منکر</b><p>قیدوبندهای آزادی در دموکراسی بر آن وضع می‌شود</p></div><div class="term"><span class="p">ص ۲۵</span><b>تصفیهٔ احزاب</b><p>ده‌ها حزب به مرور تا دو حزب باقی می‌ماند</p></div><div class="term"><span class="p">ص ۲۶</span><b>ساقط کردن ضعیفان</b><p>مراحلی که دموکراسی پشت سر می‌گذارد تا به دیکتاتوری گذر کند</p></div><div class="term"><span class="p">ص ۲۷</span><b>جمهوری افلاطون</b><p>منبع سخن افلاطون دربارهٔ مدعی دموکراسی در پاورقی کتاب</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «حاکمیت خدا، نه حاکمیت مردم!» نوشتهٔ سید احمدالحسن (ع)، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، کد کتاب ۱۰۱/۲، چاپ اول ۱۳۹۷، ویرایش ترجمهٔ دوم، ۵۶ صفحه؛ صفحات این درس: ۲۱ تا ۲۷.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پاورقی‌های مهم کتاب در متن گنجانده شده است.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script><script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>

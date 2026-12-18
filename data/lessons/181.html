@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>حاکمیت خدا، نه حاکمیت مردم — بخش ۱: دموکراسی چیست؟ حکومت مردم بر مردم و همتای فکری آن</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">حاکمیت خدا، نه حاکمیت مردم · سید احمدالحسن</span><h1>حاکمیت خدا، نه حاکمیت مردم — بخش ۱: دموکراسی چیست؟ حکومت مردم بر مردم و همتای فکری آن</h1><p class="bookline">تدریس کتاب <b>«حاکمیت خدا، نه حاکمیت مردم!»</b>، نوشتهٔ <b>سید احمدالحسن (ع)</b>، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، کد کتاب ۱۰۱/۲، چاپ اول ۱۳۹۷، ویرایش ترجمهٔ دوم</p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>دموکراسی حکومت مردم بر مردم است و قدرت را در اختیار مردم می‌گذارد؛ و امروز هیچ روش و آیینی با دلیل در برابر ادلهٔ دموکراسی نمی‌ایستد و همتای فکری آن به شمار نمی‌آید، مگر مذهب و روش مصلح منتظر. <span class="pg">ص ۱۳ و ۱۶ و ۱۸–۱۹</span></b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>1. دموکراسی با انتخاب دو قوهٔ مقننه و مجریه محقق می‌شود و قانون اساسی صلاحیت و حقوق و وظایف این دو قوه را تعیین می‌کند <span class="pg">ص ۱۳</span></p><p>2. در نظریهٔ دموکراسی خود مردم حکومت می‌کنند و مردم جایگاه و رتبهٔ اول را دارند و قوای حاکم در مرتبهٔ دوم قرار می‌گیرند <span class="pg">ص ۱۴–۱۵</span></p><p>3. مصلح منتظر در یهود ایلیا، در مسیحیت عیسی (ع) و در اسلام مهدی (ع) است <span class="pg">ص ۱۹</span></p></div><div class="meta"><span class="chip">صفحات درس: <b>۷ تا ۱۹</b></span><span class="chip">بخش: <b>۱ از ۵</b></span><span class="chip">کتاب: <b>حاکمیت خدا، نه حاکمیت مردم</b></span><span class="chip">نویسنده: <b>سید احمدالحسن (ع)</b></span></div></header><nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">۱) آغاز کتاب</a><a href="#t2">۲) تعریف دموکراسی</a><a href="#t3">۳) سخن مارتین دودج</a><a href="#t4">۴) از یونان تا آمریکا</a><a href="#t5">۵) غلبهٔ نظری دموکراسی</a><a href="#t6">۶) تنها همتا: مصلح منتظر</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش 1</span><h2 class="sec-title">آغاز کتاب: تقدیم به امام مهدی (ع) و پیشگفتار</h2><span class="pages">ص ۷–۱۱</span></div><p class="lede">حاکمیت مردم در برابر حاکمیت خدا</p><p>کتاب به جانشین خدا، امام محمد بن الحسن المهدی (ع)، تقدیم شده است؛ به آن مظلومی که حقش پایمال و غصب شد، و نویسنده کلماتش را برای دلداری او و شریک‌شدن در دردهایش می‌داند و با نام «گناه‌کار تقصیرکار، احمدالحسن» و تاریخ جمادی‌الاول ۱۴۲۵ هـ.ق. امضا می‌کند؛ در پاورقی کتاب آمده است تیرماه ۱۳۸۳ هـ.ش. <span class="pg">ص ۷</span>.</p><p>در پیشگفتار، این روزها روزهای پایانی و لحظات سرنوشت‌ساز و امتحان الهی اهل زمین خوانده می‌شود و گفته می‌شود عده‌ای در حال سقوط به دره‌ای عمیق‌اند، عده‌ای شروع به اوج‌گرفتن نموده‌اند و عده‌ای دیگر مست و سرگردان، حزب بادند. نخستین گروهی که در قعر دوزخ سقوط می‌کنند عالمان بی‌عمل معرفی می‌شوند؛ زیرا شروع به مطرح‌کردن مقولهٔ «حاکمیت مردم» نموده‌اند، همان طرز فکری که دشمنان پیامبران و فرستادگان و ائمه (ع) مطرح می‌کرده‌اند، با این تفاوت که این بار با نام «دموکراسی» یا آزادی یا انتخابات آزاد آراسته شده است. علمای بی‌عمل نیزهٔ شیطان بزرگ را در قلب امیرالمؤمنین علی (ع) نشانده و زخم کهنهٔ شورا و سقیفه را تازه کرده‌اند؛ زخمی که خلیفهٔ خدا را از حقش دور و حاکمیت مردم را تثبیت نمود <span class="pg">ص ۹–۱۰</span>.</p><p>نویسنده از این رنج می‌برد که کسی را نمی‌یابد که از حاکمیت خداوند در زمینش دفاع کند و حتی اهل قرآن با وجود خواندن آیهٔ ۲۶ آل عمران، «قُلِ اللَّهُمَّ مَالِکَ الْمُلْکِ تُؤْتِی الْمُلْکَ مَنْ تَشَاءُ»، حاکمیت مردم را پذیرفته‌اند، مگر اندک کسانی که به عهد خدا وفادار مانده‌اند. محور اصلی دین خدا حاکمیت خدا و خلافت و جانشینی ولی خداوند دانسته می‌شود و در برابر آن، آیهٔ ۳۰ بقره آورده می‌شود: «إِنِّی جَاعِلٌ فِی الْأَرْضِ خَلِیفَةً»؛ در حالی‌که اینان می‌گویند حاکم یا جانشین را مردم با انتخابات و قانونی که خود وضع کرده‌اند تعیین می‌کنند. به همین دلیل نویسنده این کلمات را نوشته است تا برای کسی حجتی باقی نماند <span class="pg">ص ۱۰–۱۱</span>.</p></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش 2</span><h2 class="sec-title">دموکراسی چیست؟ حکومت مردم بر مردم</h2><span class="pages">ص ۱۳</span></div><p class="lede">انتخاب دو قوهٔ مقننه و مجریه و قانون اساسی</p><p>فصل «دموکراسی چیست؟» با آیهٔ ۲۲ لقمان گشوده می‌شود؛ کسی که روی خود را تسلیم خدا کند در حالی‌که نیکوکار باشد، به دستگیرهٔ محکمی چنگ زده است و عاقبت همهٔ کارها به‌سوی خداست. سپس دموکراسی تعریف می‌شود: حکومت مردم بر مردم است که با انتخاب دو قوهٔ مقننه و مجریه محقق می‌شود و صلاحیت، حقوق و وظایف این دو قوه را قانون اساسی تعیین می‌کند؛ قانون اساسی هر کشور ممکن است در برخی جزئیات با جای دیگر متفاوت باشد و این تفاوت‌ها از ارزش‌ها و آداب و رسوم اجتماعی نشئت می‌گیرد <span class="pg">ص ۱۳</span>:</p><blockquote>«دموکراسی، حکومت مردم بر مردم [حکومت مردم سالاری] است»<span class="src">ص ۱۳</span></blockquote><p>با این‌که دموکراسی ایدئولوژی قدیمی است و نوشته‌های هزاران سال پیش افلاطون در این زمینه به ما رسیده، در عمل به‌طور کامل یا به شکلی نزدیک به روح ایده‌ای که در نظریهٔ دموکراسی مطرح می‌شود بر روی این زمین پیاده نشده است، مگر در آمریکا بعد از جنگ انقلاب یا استقلال آمریکا؛ جنگی که ملت آمریکا، که بیشترشان انگلیسی‌الاصل بودند، علیه کشور اشغالگر یا همان کشور مادر، انگلستان، وارد آن شدند <span class="pg">ص ۱۳</span>.</p></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش 3</span><h2 class="sec-title">سخن مارتین دودج: مردم پیشوایان خودشان</h2><span class="pages">ص ۱۴–۱۷</span></div><p class="lede">دموکراسی در خاستگاه جدید آن، آمریکا</p><p>نویسنده قلم را در اختیار یکی از مردم خود آمریکا و یکی از دانشمندان دموکراسی آمریکا، مارتین دودج، قرار می‌دهد تا دموکراسی را در خاستگاه جدید آن توصیف نماید. در سخن او دموکراسی پا به عرصه گذاشت زیرا مردم می‌خواستند آزادانه زندگی کنند؛ دموکراسی آمریکایی به‌خودی‌خود سر بر نیاورد، بلکه در نتیجهٔ تلاش‌ها و مبارزات به دست آمد؛ دموکراسی مردم را پیشوایان خودشان قرار می‌دهد و فرصت‌های زیادی به وجود می‌آورد و بر گردهٔ هر انسانی در جامعه مسئولیتی می‌نهد. نظامی که در آمریکا پایه‌گذاری شده برخاسته از مکتب دموکراسی است و نهال آن پس از صدها سال تلاش مستمر کامل گردیده است؛ در پاورقی کتاب منبع این سخن «آیین خودت را بشناس: مارتین دودج» آمده است <span class="pg">ص ۱۴ و ۱۷</span>.</p><blockquote>«نظریهٔ دموکراسی خلاصه می‌شود که خود مردم حکومت می‌کنند بدون این‌که زیر دست، مطیع و بندهٔ کسی باشند»<span class="src">ص ۱۴–۱۵</span></blockquote><p>سخن مارتین دودج با این پرسش‌ها ادامه می‌یابد: ما اعتراف می‌کنیم که بعد از این مرحله نتوانستیم به حکومت کامل و بالغی دست پیدا کنیم؛ با این وجود نظر شما دربارهٔ خوشبختی ما چیست؟ دربارهٔ آزادی ما؟ پیشرفت و سطح رفاه ما؟ نظام سلامت ما؟ و همین‌طور سلامت مادی و معنوی ما؟ که همه را مدیون نظام دموکراسی هستیم. ما همهٔ این‌ها را پیش‌روی خوانندهٔ گرامی قرار می‌دهیم تا با دقت مطالعه کند و بسنجد؛ زیرا روش‌های حکومتداری که ما داریم به راحتی به دست نیامده است، بلکه با سختی و تلاش فراوان به آن رسیده‌ایم. و سخنش را این‌چنین پایان می‌دهد: در هر گامی که برداشتیم دموکراسی راهی به‌سوی رستگاری بی‌پایان برای‌مان مهیا کرد و این با آسان نمودن دسترسی به زندگی ابدی دلپذیر و شاد برای هر یک از پیروانش صورت پذیرفت؛ پاداشی در برابر تلاش‌های فردی هر کدام‌شان <span class="pg">ص ۱۷</span>.</p><p>در سایهٔ نظام دموکراسی جامعه بر خودش حکومت می‌کند و مردم مهم‌ترین مراکز را در دست می‌گیرند؛ اما در مورد قوای حاکم، وقتی آن‌ها را این‌چنین توصیف کنیم خطرناک می‌شوند. وقتی این نظریه را در طول تاریخ انسانی جستجو می‌کنیم اثری از آن نمی‌بینیم؛ زیرا همواره پادشاهان و امپراتوری‌ها و دیکتاتورها بر مردم حکومت می‌کردند و حقوقی اندک و امتیازات فردی بی‌ارزشی برای رعایای خود قائل می‌شدند، بدون این‌که رعایا صدایی یا جایگاهی در حکومت داشته باشند؛ مالیات‌های سنگین بر آنان وضع و به‌زور از آن‌ها گرفته می‌شد و حتی آن‌ها را تنها با اشاره‌ای یا برای اعتراضی اعدام می‌کردند <span class="pg">ص ۱۵</span>.</p></section><section id="t4"><div class="sec-head"><span class="sec-num">بخش 4</span><h2 class="sec-title">از یونان و ماگناکارتا تا انگلستان و آمریکا</h2><span class="pages">ص ۱۵–۱۷</span></div><p class="lede">قدرت باید در اختیار مردم باشد</p><p>اولین جایی که دموکراسی در آن پایه‌ریزی شد یونان بود؛ اما ریشه‌های آن از هفت قرن پیش در انگلستان، وقتی پادشاه «منشور کبیر» (ماگنا کارتا) را در سال ۱۲۱۵ تصویب نمود، شروع به رشد کرد، هرچند پادشاه واقعاً مایل به این کار نبود؛ زیرا آن را نوعی تسلیم‌شدن و اعتراف به وجود قدرتی دیگر در کنار خودش می‌پنداشت. سران دولت‌ها و اعضای هیئت‌های حاکم کوتاه‌آمدن از مقام و قدرتی که به آن چنگ انداخته‌اند را نمی‌پذیرند و دائم در بیم و نگرانی از دست دادن جایگاه خود به سر می‌برند <span class="pg">ص ۱۵–۱۶</span>:</p><blockquote>«اما دموکراسی به‌صراحت بیان می‌دارد که قدرت باید در اختیار مردم باشد»<span class="src">ص ۱۶</span></blockquote><p>از زمانی که ماگناکارتا در انگلستان به تصویب رسید، در حدود چهار قرن مجموعهٔ حوادثی در انگلستان رخ داد و با وجود کندی این فرآیند، در نهایت به برپایی نظام پارلمانی در انگلستان انجامید؛ هنگامی که اوایل قرن هفدهم «سِر ادوار کوک» در مجلس عوام ایستاد و برای اولین بار به قانونی نبودن برخی از مراسم پادشاهی به دلیل در تضاد بودن‌شان با منشور فریاد برآورد. انگلستان مهد دموکراسی شد، با این تفاوت که چنین امتیازاتی را به مستعمرات خود در آمریکا نداد؛ دموکراسی به‌جای پایان‌دادن به محدودیت‌های اعمال‌شده بر مستعمرات، آن‌ها را شعله‌ور ساخت و آتش انقلاب آمریکا شعله‌ور شد؛ آتشی که به برپاشدن ایالات متحدهٔ آمریکا و تقویت پایه‌های آیین دموکراسی هنگام اعلام استقلال و منشور حقوق بشر انجامید <span class="pg">ص ۱۶–۱۷</span>.</p></section><section id="t5"><div class="sec-head"><span class="sec-num">بخش 5</span><h2 class="sec-title">غلبهٔ نظری دموکراسی و ادعای نظام‌های دیکتاتوری</h2><span class="pages">ص ۱۸</span></div><p class="lede">همچون کبوتری که ادای کلاغ را درمی‌آورد</p><p>هر اندیشمند منصفی باید اعتراف کند که روش دموکراسی تمام روش‌های سیاسی دیگر را، پیش از این‌که در عرصهٔ سیاسی شکست دهد، از نظر تئوری و اندیشه شکست داده بود؛ زیرا تمام آن روش‌ها از حقیقتی سرچشمه می‌گیرند: متمرکز شدن قدرت در دست فرد یا گروه خاص، که روشی را دنبال می‌کنند که هم‌چون الهه‌ای قانون و سنت وضع می‌کند و مردم هم باید بی‌چون‌وچرا این قوانین را اجرا کنند. موضوع مضحک و در عین حال گریه‌دار این است که امروزه بیشتر نظام‌های دیکتاتوری و فاشیستی حاکم ادعا می‌کنند دارای نظام دموکراسی هستند و برای ثابت‌کردن آن نظرسنجی‌ها و تجدید میثاق‌ها و انتخابات صوری برگزار می‌کنند؛ و این خود بزرگ‌ترین دلیل بر شکست خوردن نظام‌های حاکم در برابر روش دموکراسی است <span class="pg">ص ۱۸</span>.</p><p>تا جایی که امروز حتی مذاهب فکری دینی در حال ریسیدن روش‌های دموکراتیک هستند و بزرگان این مذاهب ادعای دموکراسی دارند؛ و با تأسف اینان هم‌چون آن کبوتری هستند که ادای کلاغ را درمی‌آورد، زیرا کلاغ بزرگ‌تر است، پس اینان نه کبوتر به‌حساب می‌آیند و نه کلاغ <span class="pg">ص ۱۸</span>.</p></section><section id="t6"><div class="sec-head"><span class="sec-num">بخش 6</span><h2 class="sec-title">تنها همتای فکری دموکراسی: مذهب مصلح منتظر</h2><span class="pages">ص ۱۸–۱۹</span></div><p class="lede">ایلیا، عیسی (ع) و مهدی (ع)</p><p>امروز روش و آیینی دیده نمی‌شود که با دلیل پنجه در پنجهٔ ادلهٔ دموکراسی بیندازد و طرز فکری دقیق و محکم مطرح کند که شایستهٔ پیروی کردن باشد و به‌عنوان نظریه‌ای واقعی همتای دموکراسی به شمار آید؛ مگر مذهب و روش مصلح منتظر، که در دین یهود تمثیل آن ایلیا و در مسیحیت تمثیل آن عیسی (ع) و در دین اسلام تمثیل این مصلح منتظر مهدی (ع) است؛ همان‌طور که این نظریه در ادیان دیگر با مطرح کردن مصلح منتظر بدون این‌که شخصی خاص مشخص شود وجود دارد <span class="pg">ص ۱۸–۱۹</span>:</p><blockquote>«مگر مذهب و روش مصلح منتظر که در دین یهود که تمثیل آن ایلیا و در مسیحیت که تمثیل آن عیسی (ع) و در دین اسلام که تمثیل این مصلح منتظر مهدی (ع) است»<span class="src">ص ۱۹</span></blockquote></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ol><li>کتاب به امام محمد بن الحسن المهدی (ع) تقدیم شده و پیشگفتار حاکمیت مردم را در برابر حاکمیت خدا می‌گذارد <span class="pg">ص ۷ و ۹–۱۱</span></li><li>دموکراسی حکومت مردم بر مردم است و با انتخاب دو قوهٔ مقننه و مجریه محقق می‌شود <span class="pg">ص ۱۳</span></li><li>در نظریهٔ دموکراسی مردم رتبهٔ اول و قوای حاکم مرتبهٔ دوم را دارند <span class="pg">ص ۱۴–۱۵</span></li><li>اولین جای پایه‌ریزی دموکراسی یونان بود و ریشه‌های آن با ماگناکارتای ۱۲۱۵ در انگلستان رشد کرد <span class="pg">ص ۱۵</span></li><li>دموکراسی به‌صراحت می‌گوید قدرت باید در اختیار مردم باشد <span class="pg">ص ۱۶</span></li><li>روش دموکراسی روش‌های سیاسی دیگر را از نظر تئوری و اندیشه شکست داده است <span class="pg">ص ۱۸</span></li><li>نظام‌های دیکتاتوری و فاشیستی نیز ادعای دموکراسی دارند و انتخابات صوری برگزار می‌کنند <span class="pg">ص ۱۸</span></li><li>تنها همتای فکری دموکراسی مذهب مصلح منتظر است: ایلیا، عیسی (ع) و مهدی (ع) <span class="pg">ص ۱۹</span></li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p><div class="quiz" id="quizBox"><div class="q" data-right="0"><p class="qt">1. دموکراسی در تعریف کتاب چیست؟</p><div class="opts"><button type="button" class="opt">حکومت مردم بر مردم</button><button type="button" class="opt">حکومت پادشاه بر مردم</button><button type="button" class="opt">حکومت یک حزب بر مردم</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">2. صلاحیت و حقوق و وظایف دو قوهٔ مقننه و مجریه را چه تعیین می‌کند؟</p><div class="opts"><button type="button" class="opt">قانون اساسی</button><button type="button" class="opt">پادشاه</button><button type="button" class="opt">ارتش</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">3. اولین جایی که دموکراسی در آن پایه‌ریزی شد کجا بود؟</p><div class="opts"><button type="button" class="opt">آمریکا</button><button type="button" class="opt">یونان</button><button type="button" class="opt">انگلستان</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">4. ماگناکارتا در چه سالی تصویب شد؟</p><div class="opts"><button type="button" class="opt">۱۲۱۵</button><button type="button" class="opt">۱۴۹۲</button><button type="button" class="opt">۱۷۷۶</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">5. تنها همتای فکری دموکراسی در کتاب چیست؟</p><div class="opts"><button type="button" class="opt">مذهب مصلح منتظر</button><button type="button" class="opt">دیکتاتوری</button><button type="button" class="opt">سلطنت</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۱۳</span><b>دموکراسی</b><p>حکومت مردم بر مردم با انتخاب دو قوهٔ مقننه و مجریه</p></div><div class="term"><span class="p">ص ۱۳</span><b>قانون اساسی</b><p>صلاحیت و حقوق و وظایف دو قوه را تعیین می‌کند</p></div><div class="term"><span class="p">ص ۱۴</span><b>مارتین دودج</b><p>دانشمند دموکراسی آمریکا که سخنش در کتاب آمده است</p></div><div class="term"><span class="p">ص ۱۵</span><b>ماگنا کارتا</b><p>منشور کبیر؛ تصویب آن در سال ۱۲۱۵ در انگلستان</p></div><div class="term"><span class="p">ص ۱۵</span><b>رعایا</b><p>در حکومت پادشاهان و دیکتاتورها صدا و جایگاهی در حکومت نداشتند</p></div><div class="term"><span class="p">ص ۱۶</span><b>سِر ادوار کوک</b><p>در مجلس عوام به قانونی نبودن برخی مراسم پادشاهی فریاد برآورد</p></div><div class="term"><span class="p">ص ۱۸</span><b>انتخابات صوری</b><p>نظام‌های دیکتاتوری برای ادعای دموکراسی برگزار می‌کنند</p></div><div class="term"><span class="p">ص ۱۹</span><b>مصلح منتظر</b><p>ایلیا در یهود، عیسی (ع) در مسیحیت و مهدی (ع) در اسلام</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «حاکمیت خدا، نه حاکمیت مردم!» نوشتهٔ سید احمدالحسن (ع)، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، کد کتاب ۱۰۱/۲، چاپ اول ۱۳۹۷، ویرایش ترجمهٔ دوم، ۵۶ صفحه؛ صفحات این درس: ۷ تا ۱۹.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پاورقی‌های مهم کتاب در متن گنجانده شده است.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script><script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>

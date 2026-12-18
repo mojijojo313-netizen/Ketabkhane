@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>بیان حقیقت و راستی با اعداد — بخش ۲: اسرار عدد ۳۷ و ۱۹ و ۲۷؛ وصی = الیمانی</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">بیان حقیقت و راستی با اعداد · سید احمدالحسن</span><h1>بیان حقیقت و راستی با اعداد — بخش ۲: اسرار عدد ۳۷ و ۱۹ و ۲۷؛ وصی = الیمانی</h1><p class="bookline">تدریس کتاب <b>«بیان حقیقت و راستی با اعداد (جلد ۱ و ۲)»</b>، نوشتهٔ <b>سید احمدالحسن (ع)</b>، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، کد کتاب ۲/۱۳۴، نوبت انتشار دوم ۱۳۹۸، ویرایش ترجمهٔ دوم</p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>عدد ۳۷ ده‌گانهٔ حج و توحید و ۲۷ حرف علم توحید را در خود دارد، «طسم» با جمع کوچک ۱۹ و برابر حروف بسمله است، وصی پیشگویی نوستراداموس وصی امام مهدی (ع) و مهدی اول است، و با حساب حروف «وصی» = «الیمانی» و «من هو الیمانی» = «هو وصی المهدی» = «هو وصی» = ۲۷ می‌شود. <span class="pg">ص ۲۱–۲۳ و ۲۷ و ۳۰–۳۲</span></b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>1. عدد ۳۷ از ۳ و ۷ تشکیل شده که جمعشان ۱۰، مراتب ده‌گانهٔ توحید، می‌شود و نیز از ۱۰ + ۲۷، ده‌گانهٔ حج و علمی که انتشارش اجازه داده شده است <span class="pg">ص ۲۱–۲۲</span></p><p>2. «طسم» با جمع بزرگ ۱۰۹ و با جمع کوچک ۱۹ می‌شود و تعداد حروف بسمله نیز ۱۹ است <span class="pg">ص ۲۲–۲۳</span></p><p>3. در وصیت رسول خدا (ص) پس از دوازده امام، دوازده مهدی و نخستین آنان احمد است <span class="pg">ص ۲۷–۲۸</span></p></div><div class="meta"><span class="chip">صفحات درس: <b>۲۱ تا ۳۲</b></span><span class="chip">بخش: <b>۲ از ۶</b></span><span class="chip">کتاب: <b>بیان حقیقت و راستی با اعداد</b></span><span class="chip">نویسنده: <b>سید احمدالحسن (ع)</b></span></div></header><nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">۱) ده‌گانهٔ حج و توحید</a><a href="#t2">۲) ۳۷ = ۱۰ + ۲۷</a><a href="#t3">۳) طسم و عدد ۱۹</a><a href="#t4">۴) وصی نوستراداموس</a><a href="#t5">۵) وصیت و مهدی اول</a><a href="#t6">۶) وصی = الیمانی = ۲۷</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش 1</span><h2 class="sec-title">اسرار عدد ۳۷: سه روز و هفت روز، ده روز کامل</h2><span class="pages">ص ۲۱</span></div><p class="lede">ده‌گانهٔ حج و مراتب ده‌گانهٔ توحید</p><p>پس از حساب ۳۷ گفته می‌شود به این ترتیب با همان روشی که ماجد المهدی در کتابش اقرار کرده حجت بر او تمام شد و پاسخ نگفتنش قابل قبول نخواهد بود؛ حال از اسرار عدد ۳۷ چیزهایی روشن می‌شود. خداوند متعال در آیهٔ ۱۹۶ بقره می‌فرماید: ﴿فَصِیَامُ ثَلَاثَةِ أَیَّامٍ فِی الْحَجِّ وَسَبْعَةٍ إِذَا رَجَعْتُمْ تِلْکَ عَشَرَةٌ کَامِلَةٌ ذَٰلِکَ لِمَنْ لَمْ یَکُنْ أَهْلُهُ حَاضِرِی الْمَسْجِدِ الْحَرَامِ﴾؛ سه روز در حج روزه بدارد و هفت روز چون از حج بازگردد، تا ده روز کامل شود و این حکم برای کسی است که از مردم مکه نباشد <span class="pg">ص ۲۱</span>.</p><p>ده، همان آسمان‌های هفت‌گانه (عرش عظیم) + کرسی + عرش اعظم + سرادق عرش اعظم است و این سه، یعنی خانهٔ خدا، شهر کمالات الهی در مخلوقات و شهر علم حضرت محمد (ص). پس هر کس از خاندان محمد (ع) باشد، ده‌گانهٔ ایمان او در حج یعنی بودن در خانهٔ خدا، یعنی بودن در مدینهٔ علم، یعنی بودن در خانهٔ نبوت و معدن رسالت؛ برای کسب اطلاعات بیشتر مراجعه شود به کتاب متشابهات، جلد ۳، سؤال دربارهٔ راز عدد چهل و سؤال دربارهٔ عرش و کرسی. عدد ۳۷ از دو عدد ۳ و ۷ تشکیل شده است که جمعشان ۱۰ می‌شود و همان مراتب ده‌گانهٔ توحید است؛ پس هر کس آن را انجام دهد و به حج خانهٔ خدا برود و شهر علم را زیارت کند و عقلش کامل شود و جزو ۳۱۳ نفر شود، از ما اهل‌بیت به شمار می‌رود. این مضمون از پدرانم (ع) روایت شده است: ایمان ده درجه دارد و سلمان همهٔ این ده درجه را به پایان رسانید؛ درود خدا بر سلمان باد؛ پس سلمان از ما اهل‌بیت است <span class="pg">ص ۲۱</span>:</p><blockquote>«ایمان ده درجه دارد و سلمان همهٔ این ده درجه را به پایان رسانید»<span class="src">ص ۲۱</span></blockquote></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش 2</span><h2 class="sec-title">عدد ۳۷ = ۱۰ + ۲۷؛ حامل ۲۷ حرف توحید</h2><span class="pages">ص ۲۲</span></div><p class="lede">علمی که انتشارش بین مردم اجازه داده شده است</p><p>عدد ۳۷ از ۱۰ + ۲۷ تشکیل شده است؛ ۱۰ همان ده‌گانهٔ حج و ۲۷ علمی است که انتشارش بین مردم اجازه داده شده است، همان‌طور که در روایات اهل‌بیت (ع) آمده است. پس هر کس ده‌گانهٔ حج، درجات ده‌گانهٔ ایمان، را تمام کند می‌تواند حامل ۲۷ حرف توحید باشد که امام مهدی (ع) منتشر می‌سازد. در پاورقی کتاب روایت امام صادق (ع) آمده است: علم ۲۷ حرف دارد و همهٔ آن چیزی که انبیا آورده‌اند دو حرف است؛ مردم تا امروز جز این دو حرف از علم چیزی نمی‌دانند؛ پس اگر قائم ظهور کند ۲۵ حرف دیگر علم را نیز خارج و آن را بین مردم منتشر می‌کند و این دو حرف را نیز به آن می‌پیوندد تا ۲۷ حرف علم بین مردم منتشر شود <span class="pg">ص ۲۲</span>.</p><p>سپس آیهٔ ۵ سورهٔ قصص آورده می‌شود: ﴿وَنُرِیدُ أَنْ نَمُنَّ عَلَی الَّذِینَ اسْتُضْعِفُوا فِی الْأَرْضِ وَنَجْعَلَهُمْ أَئِمَّةً وَنَجْعَلَهُمُ الْوَارِثِینَ﴾؛ و خواستیم بر کسانی‌که در آن سرزمین فرودست شده بودند منت نهیم و آنان را پیشوایان مردم کنیم و ایشان را وارث زمین سازیم. این کسانی‌که خداوند اراده می‌فرماید تا آن‌ها را امام و پیشوا قرار دهد، خاندان محمد (ع)، ائمه و مهدیون (ع)، و نیز ۳۱۳ یار امام مهدی (ع) هستند و این سر و راز آغاز سورهٔ قصص یعنی «طسم» است <span class="pg">ص ۲۲</span>.</p></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش 3</span><h2 class="sec-title">«طسم» و عدد ۱۹؛ بسمله و اصحاب نار</h2><span class="pages">ص ۲۲–۲۵</span></div><p class="lede">آیهٔ توحید و آیهٔ موحدین</p><p>اگر عدد حروف مقطعهٔ «طسم» را با جمع بزرگ حساب کنی: ط + س + م، یعنی ۹ + ۶۰ + ۴۰ = ۱۰۹؛ پس نتیجه ۹ + ۱۰۰ است و اگر آن را به جمع کوچک تبدیل کنی ۹ + ۱ نتیجه ۱۰ می‌شود و این همان ده‌گانهٔ حج مربوط به ائمه (۳۱۳) مذکور در آیه و همان ده‌گانهٔ توحید است. هر کس به حج خانهٔ خدا برود به آن آراسته و عقلش کامل می‌شود و یقین پیدا می‌کند و همه چیز برایش ثابت می‌شود و خداوند سبحان (هو) را به یگانگی می‌پرستد. اگر حروف «هو» را جمع کنی: ه + و، یعنی ۵ + ۶ = ۱۱، که ۱ + ۱۰ است؛ عدد یک همان خداوند سبحان‌ومتعال است؛ پس هر کس به این ده‌گانه آراسته باشد به وحدانیت خداوند یقین پیدا می‌کند. در عدد ۳۷ ده‌گانهٔ حج و توحید و نیز ۲۷ حرف از علم توحید وجود دارد؛ سری که هیچ‌کس تحملش را ندارد مگر پیامبر فرستاده‌شده یا فرشتهٔ مقرب یا مؤمنی که خداوند قلبش را با ایمان آزموده باشد <span class="pg">ص ۲۳</span>.</p><p>برای این‌که بیشتر بدانی، اگر «طسم» را با جمع کوچک حساب کنی: ط + س + م = ۹ + ۶ + ۴ = ۱۹؛ و تعداد حروف «بسمله» ـ بسم الله الرحمن الرحیم ـ ۱۹ و بسمله آیهٔ توحید است. خداوند متعال در آیهٔ ۴۶ اسراء می‌فرماید: ﴿وَجَعَلْنَا عَلَیٰ قُلُوبِهِمْ أَکِنَّةً أَنْ یَفْقَهُوهُ وَفِی آذَانِهِمْ وَقْرًا وَإِذَا ذَکَرْتَ رَبَّکَ فِی الْقُرْآنِ وَحْدَهُ وَلَّوْا عَلَیٰ أَدْبَارِهِمْ نُفُورًا﴾؛ یعنی بگو بسم الله الرحمن الرحیم، همان‌طور که از ائمه (ع) روایت شده است. پس «طسم» اشاره به اهل توحید دارد که آن‌ها ۳۱۳ نفرند و از همین رو عدد حروف آیهٔ توحید با عدد آیهٔ موحدین برابر است و نیز با عدد مشرکین اهل آتش؛ از همین رو خداوند تعدادشان را با عدد آیهٔ موحدین برابر قرار داده است <span class="pg">ص ۲۳–۲۴</span>.</p><p>خداوند متعال در آیه‌های ۳۰ و ۳۱ مدثر می‌فرماید: ﴿عَلَیْهَا تِسْعَةَ عَشَرَ * وَمَا جَعَلْنَا أَصْحَابَ النَّارِ إِلَّا مَلَائِکَةً وَمَا جَعَلْنَا عِدَّتَهُمْ إِلَّا فِتْنَةً لِلَّذِینَ کَفَرُوا لِیَسْتَیْقِنَ الَّذِینَ أُوتُوا الْکِتَابَ وَیَزْدَادَ الَّذِینَ آمَنُوا إِیمَانًا﴾؛ نوزده نگهبان بر آن گماشته‌اند، موکلان دوزخ را جز از ملائکه قرار ندادیم و شمار آن‌ها جز برای امتحان کافران نیست تا اهل کتاب یقین کنند و بر ایمان مؤمنان بیفزاید. موحدین همان اصحاب یمین در سورهٔ مدثر هستند که بدون حساب وارد بهشت می‌شوند و آن‌ها یاران یمانی، وصی و فرستادهٔ امام مهدی (ع)، هستند؛ خداوند سبحان می‌فرماید: ﴿کُلُّ نَفْسٍ بِمَا کَسَبَتْ رَهِینَةٌ * إِلَّا أَصْحَابَ الْیَمِینِ﴾، هر کسی در گرو دستاورد خویش است جز اصحاب یمین، آیه‌های ۳۸ و ۳۹ مدثر. سپس گفته می‌شود با من حساب کن: کلمهٔ «وصی»، «الیمانی»، «من هو الیمانی»، «هو وصی»، «هو وصی المهدی»، «اصحاب الیمین»؛ ولی قبل از شروع حساب، سری به مطالب خود ماجد المهدی در کتابش زده می‌شود <span class="pg">ص ۲۴–۲۵</span>.</p></section><section id="t4"><div class="sec-head"><span class="sec-num">بخش 4</span><h2 class="sec-title">وصی پیشگویی نوستراداموس: ALUS و الوصی</h2><span class="pages">ص ۲۵–۲۷</span></div><p class="lede">وصی امام مهدی (ع)، نه خود امام مهدی (ع)</p><p>ماجد المهدی در فصل دوم کتابش پیشگویی سی‌وسوم قرن ششم نوستراداموس را آورده بود: در آخر دستش را به سمت آلوس خون‌خوار و جنایتکار دراز می‌کند، از حمایت خود در دریا عاجز خواهد ماند و از سپاه بین‌النهرین خواهد ترسید و شخصی سیاه و خشمگین او را از کرده‌اش پشیمان خواهد کرد. او گفته بود این از عجیب‌ترین پیشگویی‌های نوستراداموس است که در آن به‌وضوح امام مهدی (ع) را نام برده؛ مترجمان در معنی نام واردشده در حیرت مانده‌اند و بیشترشان آن را همان‌طور که وارد شده یعنی «الوس» ذکر کرده‌اند؛ برخی از مترجمان از جمله در ترجمهٔ انگلیسی آن را حذف کردند، اما در اصل فرانسوی این اسم موجود است و مترجم کلمهٔ ALUS را به الآلوس ترجمه کرده، یعنی یک «ال» معرفهٔ زبان عربی به آن اضافه کرده است، در حالی‌که معنایش را نمی‌داند و آن را به تاریخ واگذارده است؛ ولی من هدف و قصد نوستراداموس را از این کلمه کشف کرده‌ام. نوستراداموس طبق عادت خود از جناس تصحیفی یا ترخیم استفاده کرده است؛ هنگامی‌که کلمه‌ای مربوط به اسامی یا القاب است او اقدام به حذف حرف I از انتهای آن کلمه می‌کرد؛ حال اگر ما این حرف را به انتهای کلمه اضافه کنیم کلمهٔ ALUSI (الوصی) را خواهیم داشت و معنی بسیار واضح و آشکار خواهد شد؛ چراکه ما می‌دانیم لقب اوصیا به ائمهٔ دوازده‌گانه از اهل‌بیت (ع) اطلاق می‌شود و امام مهدی (ع) نیز یکی از اوصیاست و در نتیجه می‌تواند کلمهٔ «الوصی» بر وی اطلاق شود <span class="pg">ص ۲۵–۲۶</span>.</p><p>سید احمدالحسن (ع) توضیح می‌دهد: وصی یادشده در پیشگویی نوستراداموس امام مهدی (ع) نیست، بلکه وصی امام مهدی (ع) و اولین مهدی از مهدیون دوازده‌گانه از اوصیای امام مهدی است؛ او فرستادهٔ امام مهدی (ع) و جانشین اوست که امرش را بر عهده دارد، همان‌گونه که در روایات آمده است؛ او یمانی آل محمد، همان وعده‌داده‌شده‌ای است که به حق دعوت می‌کند و همان‌طور که در روایات ائمه (ع) وارد شده است، روی‌گردان از او اهل آتش است. در پاورقی کتاب روایت امام باقر (ع) آمده است: در میان پرچم‌ها پرچمی هدایتگرتر از پرچم یمانی نیست؛ این پرچم هدایت است، زیرا به‌سوی صاحب‌تان دعوت می‌کند؛ هنگامی‌که یمانی خروج کرد به‌سوی او به پا خیز، چراکه پرچم او پرچم هدایت است و بر هیچ مسلمانی جایز نیست از او سرپیچی کند؛ هر کس چنین کند اهل آتش است، چراکه او به حق و راه مستقیم فرامی‌خواند <span class="pg">ص ۲۷</span>:</p><blockquote>«وصی یاد‌شده در پیشگویی نوستراداموس امام مهدی (ع) نیست؛ بلکه وصی امام مهدی (ع) و اولین مهدی از مهدیون دوازده‌گانه از اوصیای امام مهدی است»<span class="src">ص ۲۷</span></blockquote></section><section id="t5"><div class="sec-head"><span class="sec-num">بخش 5</span><h2 class="sec-title">وصیت رسول خدا (ص) و مهدی اول: احمد از بصره</h2><span class="pages">ص ۲۷–۳۰</span></div><p class="lede">دوازده امام و پس از آنان دوازده مهدی</p><p>در وصیت رسول خدا (ص) آمده است: پیامبر خدا (ص) در شبی که وفاتش بود به علی (ع) فرمود یا اباالحسن، صحیفه و دواتی حاضر کن؛ پیامبر خدا (ص) وصیتش را املا فرمود تا به این‌جا رسید که فرمود ای علی، پس از من دوازده امام خواهند بود و پس از آن‌ها دوازده مهدی؛ و تو ای علی نخستین دوازده امامی... تا این‌که می‌فرماید حسن (ع) خلافت را به پسرش محمد بسپارد که حافظ دین آل محمد (ع) است؛ اینان دوازده امام‌اند و پس از آنان دوازده مهدی هستند؛ پس وقتی زمان وفات او رسید وصایت و جانشینی مرا به فرزندش، اولین مقربین (اولین مهدیین)، بسپارد که برای او سه نام است: اسمی مانند اسم من و اسم پدرم و آن عبدالله و احمد است و اسم سوم مهدی است و او اولین مؤمنان است. از امام صادق (ع) روایت شده است: از ما بعد از قائم دوازده مهدی از فرزندان حسین (ع) خواهند بود؛ و نیز: از ما بعد از قائم یازده مهدی از فرزندان حسین (ع) خواهند بود؛ در این روایت قائم همان مهدی اول است نه امام مهدی (ع)، چون بعد از امام مهدی (ع) دوازده مهدی خواهند بود <span class="pg">ص ۲۷–۲۸</span>.</p><p>امام باقر (ع) در وصف مهدی اول فرموده است: دارای قرمزی صورت، چشم‌های گود، ابروهای برجسته، فراخی و پهنی میان دو شانه، در سرش شوره و در صورتش اثری است؛ رحمت خدا بر موسی باد. از امیرالمؤمنین (ع) در خبری طولانی روایت شده است: آگاه باش که اولین آن‌ها از بصره و آخرین‌شان از ابدال است. از امام صادق (ع) در خبری طولانی که اصحاب قائم (ع) را نام برده، روایت شده است: و از بصره... احمد... از امام باقر (ع) روایت شده است: دو اسم دارد، یعنی قائم اسمی مخفی و اسمی آشکار؛ اما اسمی که پنهان می‌ماند احمد و اسمی که آشکار می‌شود محمد است؛ و احمد اسم مهدی اول و محمد اسم امام مهدی (ع) است، همان‌طور که در وصیت رسول خدا (ص) آشکار شده است. از امام باقر (ع) روایت شده است: خداوند متعال گنجی در طالقان دارد که نه از طلاست و نه از نقره؛ دوازده هزار در خراسان که شعارشان «احمد احمد» است و رهبری آن‌ها را جوانی از بنی‌هاشم بر عهده دارد که سوار بر قاطری خاکستری است و پیشانی‌بند قرمزرنگ دارد؛ گویی به او می‌نگرم که از فرات می‌گذرد؛ و اگر شنیدید به‌سوی او بشتابید حتی اگر سینه‌خیز بر یخ و برف باشد. احمد اسم مهدی اول و وصی امام مهدی (ع) و اولین ایمان‌آورنده به امام مهدی (ع) در آغاز ظهورش است و او فرستادهٔ امام مهدی (ع) به‌سوی همهٔ مردم است <span class="pg">ص ۲۸–۲۹</span>.</p><p>در دعای روز سوم شعبان، روز ولادت امام حسین (ع)، که از امام مهدی (ع) نقل شده آمده است: «اللهم إنی أسألک بحق المولود فی هذا الیوم... المعوض من قتله أن الأئمة من نسله و الشفاء فی تربته و الفوز معه فی أوبته و الأوصیاء من عترته بعد قائمهم و غیبته»؛ خدایا از تو درخواست می‌کنم به حق مولود در این روز... پاداش شهادتش این‌که امامان از نسل اویند و شفا در تربت اوست و پیروزی با اوست در هنگام بازگشتش و اوصیا از خاندانش پس از قائم‌شان و غیبت او. اگر در این دعا تدبر کنی به یقین می‌رسی که منظور از اوصیا، اوصیا و جانشینان امام مهدی (ع) هستند و از بین ایشان پدرشان اولین مهدیون (ع) است که در روایت ذکر شده است؛ همان کسی‌که پیشگویی نوستراداموس یهودی گفته است وی حجت قطعی بر تمام یهود و مسیحیان و جهان غرب خواهد بود، همان کسانی‌که به این پیشگویی ایمان دارند، چراکه درستی آن را در بسیاری از رخدادها دیده‌اند و دیگر این‌که بر زبان یک یهودی فرانسوی از خودشان جاری شده است <span class="pg">ص ۲۹–۳۰</span>.</p></section><section id="t6"><div class="sec-head"><span class="sec-num">بخش 6</span><h2 class="sec-title">حساب: وصی = الیمانی و من هو الیمانی = ۲۷</h2><span class="pages">ص ۳۰–۳۲</span></div><p class="lede">یمانی، ظرف ۲۷ حرف علم</p><p>حال بعد از این‌که روشن شد وصی ذکرشده در پیشگویی همان وصی مهدی (ع) است، به محاسبه برمی‌گردیم. اول: الیمانی هو الوصی. کلمهٔ «وصی»: و ص ی = ۶ + ۹۰ + ۱۰ = ۱۰۶ با جمع بزرگ و تبدیل آن به جمع کوچک: ۶ + ۱۰۰، بعد از حساب کردن با جمع کوچک ۶ + ۱ = ۷؛ و و ص ی = ۶ + ۹ + ۱ = ۱۶ با جمع کوچک. کلمهٔ «الیمانی»: ا ل ی م ا ن ی = ۱ + ۳۰ + ۱۰ + ۴۰ + ۱ + ۵۰ + ۱۰ = ۱۴۲ با جمع بزرگ و تبدیل آن به جمع کوچک: ۲ + ۴۰ + ۱۰۰، و بعد از حساب کردن با جمع کوچک ۲ + ۴ + ۱ = ۷؛ و ا ل ی م ا ن ی = ۱ + ۳ + ۱ + ۴ + ۱ + ۵ + ۱ = ۱۶ با جمع کوچک. از حساب‌های گذشته روشن شد: وصی = الیمانی = ۷ بعد از حساب کردن با جمع بزرگ و تبدیلشان به جمع کوچک، و وصی = الیمانی = ۱۶ بعد از حساب کردن آن دو با جمع کوچک <span class="pg">ص ۳۰–۳۱</span>.</p><p>دوم: هنگام سؤال کردن از شخصیت یمانی می‌گوییم «من هو الیمانی» ـ یمانی کیست ـ و اگر یمانی وصی امام مهدی (ع)، یعنی مهدی اول که در وصیت رسول خدا (ص) ذکر شده است، باشد، جواب «هو وصی المهدی» ـ او وصی مهدی است ـ یا «هو وصی» ـ او وصی است ـ است. عدد «المهدی»: ا ل م ه د ی = ۱ + ۳۰ + ۴۰ + ۵ + ۴ + ۱۰ = ۹۰ با جمع بزرگ و تبدیل آن به جمع کوچک ۹۰ = ۹. حالا محاسبه کن: «من هو الیمانی» ۴ + ۵ + ۵ + ۶ + (۷) = ۲۷؛ «هو وصی المهدی» ۵ + ۶ + (۷) + (۹) = ۲۷؛ «هو وصی» ۵ + ۶ + (۱۶) = ۲۷. پس روشن شد که از نظر عدد: من هو الیمانی = هو وصی المهدی = هو وصی <span class="pg">ص ۳۱–۳۲</span>:</p><blockquote>«پس برایت روشن شد که از نظر عدد: من هو الیمانی = هو وصی المهدی = هو وصی»<span class="src">ص ۳۲</span></blockquote></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ol><li>عدد ۳۷ از ۳ و ۷ تشکیل شده که جمعشان ۱۰، مراتب ده‌گانهٔ توحید، می‌شود <span class="pg">ص ۲۱</span></li><li>عدد ۳۷ از ۱۰ + ۲۷ تشکیل شده است؛ ده‌گانهٔ حج و ۲۷ حرف علم توحید <span class="pg">ص ۲۲</span></li><li>«طسم» با جمع بزرگ ۱۰۹ و با جمع کوچک ۱۹ می‌شود و حروف بسمله نیز ۱۹ است <span class="pg">ص ۲۳</span></li><li>موحدین اصحاب یمین‌اند که بدون حساب وارد بهشت می‌شوند و یاران یمانی هستند <span class="pg">ص ۲۴–۲۵</span></li><li>وصی پیشگویی نوستراداموس وصی امام مهدی (ع) و اولین مهدی از مهدیون دوازده‌گانه است <span class="pg">ص ۲۷</span></li><li>در وصیت رسول خدا (ص) پس از دوازده امام دوازده مهدی است و اولین آنان احمد، اولین مؤمنان، است <span class="pg">ص ۲۷–۲۸</span></li><li>وصی = الیمانی = ۷ با جمع بزرگِ تبدیل‌شده و = ۱۶ با جمع کوچک <span class="pg">ص ۳۰–۳۱</span></li><li>من هو الیمانی = هو وصی المهدی = هو وصی = ۲۷ <span class="pg">ص ۳۱–۳۲</span></li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p><div class="quiz" id="quizBox"><div class="q" data-right="0"><p class="qt">1. عدد ۳۷ از چه دو عددی تشکیل شده که جمعشان ۱۰ می‌شود؟</p><div class="opts"><button type="button" class="opt">۳ و ۷</button><button type="button" class="opt">۲ و ۸</button><button type="button" class="opt">۴ و ۶</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">2. «طسم» با جمع کوچک چند می‌شود؟</p><div class="opts"><button type="button" class="opt">۱۰</button><button type="button" class="opt">۱۹</button><button type="button" class="opt">۲۷</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">3. تعداد حروف بسمله چند است؟</p><div class="opts"><button type="button" class="opt">۱۷</button><button type="button" class="opt">۱۹</button><button type="button" class="opt">۲۷</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">4. وصی پیشگویی نوستراداموس کیست؟</p><div class="opts"><button type="button" class="opt">خود امام مهدی (ع)</button><button type="button" class="opt">وصی امام مهدی (ع) و مهدی اول</button><button type="button" class="opt">یکی از علما</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">5. «من هو الیمانی» برابر چه و چند شد؟</p><div class="opts"><button type="button" class="opt">هو وصی المهدی = ۲۷</button><button type="button" class="opt">هو رسول المهدی = ۳۷</button><button type="button" class="opt">هو وصی = ۱۶</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۲۱</span><b>ده‌گانهٔ حج</b><p>ده روز کامل؛ سه روز در حج و هفت روز چون از حج بازگردد</p></div><div class="term"><span class="p">ص ۲۱</span><b>مراتب ده‌گانهٔ توحید</b><p>جمع ۳ و ۷ از عدد ۳۷</p></div><div class="term"><span class="p">ص ۲۲</span><b>۲۷ حرف علم</b><p>علمی که انتشارش بین مردم اجازه داده شده است</p></div><div class="term"><span class="p">ص ۲۳</span><b>طسم</b><p>با جمع بزرگ ۱۰۹ و با جمع کوچک ۱۹</p></div><div class="term"><span class="p">ص ۲۴</span><b>اصحاب یمین</b><p>موحدین که بدون حساب وارد بهشت می‌شوند</p></div><div class="term"><span class="p">ص ۲۶</span><b>الوصی</b><p>کلمهٔ ALUS با افزودن حرف I (ALUSI) در پیشگویی نوستراداموس</p></div><div class="term"><span class="p">ص ۲۸</span><b>احمد احمد</b><p>شعار دوازده هزار در خراسان</p></div><div class="term"><span class="p">ص ۳۱</span><b>وصی = الیمانی</b><p>۷ با جمع بزرگِ تبدیل‌شده و ۱۶ با جمع کوچک</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «بیان حقیقت و راستی با اعداد (جلد ۱ و ۲)» نوشتهٔ سید احمدالحسن (ع)، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، کد کتاب ۲/۱۳۴، نوبت انتشار دوم ۱۳۹۸، ویرایش ترجمهٔ دوم؛ صفحات این درس: ۲۱ تا ۳۲.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پاورقی‌های مهم کتاب در متن گنجانده شده است.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script><script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>

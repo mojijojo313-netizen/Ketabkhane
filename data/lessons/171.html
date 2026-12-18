@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>رساله‌ای در فقه خُمس — بخش ۲: محور دوم: آن‌چه خُمسش واجب است</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">رساله‌ای در فقه خُمس · سید احمدالحسن</span><h1>رساله‌ای در فقه خُمس — بخش ۲: محور دوم: آن‌چه خُمسش واجب است</h1><p class="bookline">تدریس کتاب <b>«رساله‌ای در فقه خُمس»</b> به‌انضمام ملحقات آن، نوشتهٔ <b>سید احمدالحسن (ع)</b>، گردآوری و تنظیم <b>شیخ علا سالم</b>، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، کد کتاب ۱۱۲/۱، چاپ اول ۱۳۹۶</p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>آن‌چه خُمسش واجب است هفت مورد است: غنایم، معادن، گنج‌ها، آن‌چه با غوّاصی از دریا خارج می‌شود، زمینی که اهل ذمّه از مسلمان خریده، حلال مخلوط با حرام، و آن‌چه از هزینهٔ سالانه اضافه آید؛ و در شش مورد نخست گذشتن سال شرط نیست. <span class="pg">ص ۲۷–۳۳ و ۳۶</span></b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>1. غنیمت، معدن، گنج و غوّاصی به محض به دست آمدن خُمس دارند، با حکم نصاب و هزینهٔ هر یک <span class="pg">ص ۲۷–۳۲</span></p><p>2. خُمس مازاد هزینهٔ سال، تشریع الهی است و پرداختش تا پایان سال به تأخیر می‌افتد؛ مؤمن رأس سال خُمسی را معیّن می‌کند <span class="pg">ص ۳۴–۳۷</span></p><p>3. خُمس در مقدار افزون بر نیاز است و فقط یک مرتبه پرداخت می‌شود؛ منبع درآمد، تعدد آن، حقوق، پس‌انداز، قرض و اموال کودکان حکم خاص خود را دارد <span class="pg">ص ۳۷–۴۵</span></p></div><div class="meta"><span class="chip">صفحات درس: <b>۲۷ تا ۴۵</b></span><span class="chip">بخش: <b>۲ از ۶</b></span><span class="chip">کتاب: <b>رساله‌ای در فقه خُمس</b></span><span class="chip">نویسنده: <b>سید احمدالحسن (ع)</b></span></div></header><nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">۱) غنایم</a><a href="#t2">۲) معادن</a><a href="#t3">۳) گنج‌ها</a><a href="#t4">۴) غوّاصی</a><a href="#t5">۵) زمین ذمّی و حلال مخلوط</a><a href="#t6">۶) مازاد سال</a><a href="#t7">۷) رأس سال و نیاز</a><a href="#t8">۸) منبع درآمد</a><a href="#t9">۹) حقوق و کودکان</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش 1</span><h2 class="sec-title">اول: غنایم؛ خُمس به محض به دست آوردن، بی‌شرط گذشتن سال</h2><span class="pages">ص ۲۷–۲۸</span></div><p class="lede">منقول و غیرمنقول، اندک یا فراوان؛ با دو شرط بازگشت به مالک</p><p>محور دوم، آن‌چه خُمسش واجب است، هفت مورد است. اول غنایم: خُمس در غنایمی که سپاه مسلمین در دارالحرب، سرزمین‌های در جنگ و عداوت با مسلمانان، به دست آورده، منقول، و آن‌چه به دستش نیفتاده، غیرمنقول مثل زمین، واجب است، اندک باشد یا فراوان؛ به شرط آن‌که از مسلمانی غصب‌شده و در دست کافر افتاده نباشد، که به مالک مسلمانش بازگردانده می‌شود، و ملک معاهد و دیگر محترم‌المال‌ها نباشد، که به او بازگردانده می‌شود. معاهد کسی است که با مسلمانان عهدی ثبت‌شده و مکتوب دارد؛ تا عهد را نقض نکند محترم‌الدم است، خونش ریخته نمی‌شود، و محترم‌المال است، مالش گرفته نمی‌شود <span class="pg">ص ۲۷–۲۸</span>:</p>
+<blockquote>«گذشتن یک سال برای خارج کردن خمس غنیمت در نظر گرفته نمی‌شود و خمس غنیمت به محض به دست آوردن آن واجب می‌گردد»<span class="src">ص ۲۸</span></blockquote></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش 2</span><h2 class="sec-title">دوم: معادن؛ سه نوع، بی‌نصاب، پس از کسر هزینهٔ استخراج</h2><span class="pages">ص ۲۸–۲۹</span></div><p class="lede">نرم، سخت و مایع؛ زیور مورد استفادهٔ زن خُمس ندارد</p><p>دوم معادنِ ملک انسان است، بر سه نوع: الف) نرم و قابل ذوب، مثل طلا، نقره و سرب؛ ب) سخت، مثل یاقوت، زبرجد و سنگ سرمه؛ ج) مایع، مثل قیر، نفت و گوگرد. در همه خُمس واجب است و گذشت سال شرط نیست؛ به محض به دست آوردن، پس از کنار گذاشتن هزینهٔ استخراج و به دست آوردن، خُمس کنار گذاشته می‌شود؛ مثلاً ۵۰ دینار استخراج و ۱۰ دینار هزینه، خُمس ۴۰ دینار یعنی ۸ دینار است <span class="pg">ص ۲۸</span>.</p>
+<p>آیا نصاب معیّنی برای معدن هست؟ پاسخ <span class="pg">ص ۲۸–۲۹</span>:</p>
+<blockquote>«نصاب و مقدار معینی وجود ندارد، خمس هر آن‌چه که از هزینهٔ به دست آوردن محصول معدن اضافه‌تر باشد کنار گذاشته می‌شود حتی اگر اندک باشد»<span class="src">ص ۲۸–۲۹</span></blockquote>
+<p>آیا زیور زن، مثل طلا و نقره و عقیق، خُمس دارد؟ پاسخ <span class="pg">ص ۲۹</span>:</p>
+<blockquote>«آن‌چه زن برای زینت استفاده می‌کند خمس ندارد، اما خمس آن‌چه استفاده نمی‌شود، واجب است»<span class="src">ص ۲۹</span></blockquote></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش 3</span><h2 class="sec-title">سوم: گنج‌ها؛ نصاب بیست دینار و نشان اسلام</h2><span class="pages">ص ۲۹–۳۱</span></div><p class="lede">مال اندوخته زیر خاک؛ حکم فروشنده، زمین موات، اجاره، حیوان و ماهی</p><p>سوم گنج‌هاست؛ خُمس گنج واجب است و گنج هر مال اندوخته زیر خاک است، با سه توجه: اول به بیست دینار، بیست مثقال طلای ۱۸ عیار، و بیش‌تر برسد، وگرنه خُمس ندارد؛ دوم پس از هزینه‌های استخراج، مثل حفاری و ابزار، مانند معادن؛ سوم اثر و نشان اسلام بر آن نباشد، که آن‌گاه خُمسش واجب است، در سرزمین اسلام پیدا شود یا سرزمین جنگ؛ نشان اسلام مثل سکهٔ دارای آیه یا اسم رمز و نماد اسلامی است <span class="pg">ص ۲۹–۳۰</span>.</p>
+<p>گنج بی‌نشان اسلام در ملک خریداری‌شده، مثل ملک زید، به فروشنده معرفی می‌شود؛ اگر شناخت سزاوارتر است و اگر نشناخت از آنِ مشتری است و خُمسش را کنار می‌گذارد. گنج با نشان اسلام: الف) در زمین موات سرزمین‌الاسلام، زمین مردهٔ بی‌خانه و مزرعه و آبادی، ملک امام (ع) است؛ هزینهٔ استخراج و اجرت به استخراج‌کننده پرداخت می‌شود و گنج به امام (ع) تحویل می‌شود. ب) در ملک خریداری‌شده، به فروشنده معرفی می‌شود؛ اگر شناخت سزاوارتر است و اگر نشناخت از آنِ امام (ع) است <span class="pg">ص ۳۰</span>.</p>
+<p>اختلاف مالک و مستأجر: در ملکیّت سخن مؤجر با قسمش، در مقدار سخن مستأجر پذیرفته است. شیء قیمتی داخل حیوان خریداری‌شده نیز به فروشنده معرفی می‌شود، وگرنه از آنِ مشتری با خُمس؛ اما داخل ماهی خریداری‌شده خُمسش خارج، باقی از آنِ خریدار و بی‌معرفی به فروشنده است <span class="pg">ص ۳۰–۳۱</span>.</p>
+<p>خُمس گنج باید خارج شود، یابنده آزاد باشد یا بنده، بالغ یا کودک؛ کودک را ولیّ‌اش خُمسش را خارج می‌کند وگرنه خود او هنگام بلوغ می‌پردازد و خُمس گنج بنده بر مالکش است. صبر یک سال لازم نیست؛ مانند معادن و غنایم به محض دست یافتن، با توجه به آن‌چه گفته شد، کنار گذاشته می‌شود <span class="pg">ص ۳۱</span>.</p></section><section id="t4"><div class="sec-head"><span class="sec-num">بخش 4</span><h2 class="sec-title">چهارم: هر آن‌چه از دریا با غوّاصی خارج می‌شود؛ نصاب یک دینار</h2><span class="pages">ص ۳۲</span></div><p class="lede">جواهر و مروارید و عنبر؛ استخراج با ماشین و عنبر ساحل و سطح آب</p><p>چهارم آن‌چه با غوّاصی از دریا خارج می‌شود، مانند جواهر و مروارید؛ وجوب خُمس مشروط به رسیدن ارزش به یک دینار، یک مثقال طلای ۱۸ عیار، و بیش‌تر است و کم‌تر از آن خُمس ندارد. مروارید و جواهر به‌دست‌آمده بدون غوّاصی، مثلاً با ماشین، نیز خُمس دارد <span class="pg">ص ۳۲</span>.</p>
+<p>عنبر، مادهٔ خوشبو از شکم نوعی ماهی، اگر با غوّاصی استخراج شود و به یک دینار یا بیش‌تر برسد خُمس دارد وگرنه نه؛ اگر از سطح آب یا ساحل گرفته شود حکم معادن جاری است: پس از هزینهٔ استخراج و به دست آوردن خُمس واجب است، حتّی اگر کم باشد. این‌جا نیز خُمس بی‌درنظرگرفتن یک سال واجب است <span class="pg">ص ۳۲</span>.</p></section><section id="t5"><div class="sec-head"><span class="sec-num">بخش 5</span><h2 class="sec-title">پنجم و ششم: زمین ذمّی و حلال مخلوط‌شده با حرام</h2><span class="pages">ص ۳۳</span></div><p class="lede">خُمس زمین بر ذمّی خریدار؛ و بازگشت حرام شناخته‌شده به صاحبش</p><p>پنجم زمینی است که اهل ذمّه از مسلمان خریده؛ ذمّی غیرمسلمانی است که با پرداخت جزیه جان و مالش در پناه اسلام است. ذمّی، یهودی یا مسیحی، زمینی از مسلمان بخرد خُمسش بر او واجب است؛ خواه زمین خُمس‌دار باشد، مثل فتح‌شده با قهر و سلاح، خواه بی‌خُمس، مثل زمینی که اهلش با تسلیم‌شدن بر آن اسلام آورده‌اند <span class="pg">ص ۳۳</span>.</p>
+<p>ششم حلال مخلوط با حرام: اگر تشخیص داده نشود خُمسش واجب است؛ اگر حرام شناسایی و مستحقّش شناخته شود، باید به صاحبش بازگردانده شود و حلال باقی‌مانده خُمس ندارد، مگر مقدار افزون بر هزینهٔ سالانه، چنان‌که در مورد هفتم می‌آید <span class="pg">ص ۳۳</span>.</p></section><section id="t6"><div class="sec-head"><span class="sec-num">بخش 6</span><h2 class="sec-title">هفتم: آن‌چه از هزینهٔ سالانه اضافه آید؛ تشریع آن در زمان رسول خدا (ص)</h2><span class="pages">ص ۳۳–۳۶</span></div><p class="lede">بیش‌ترین مورد مبتلا به خُمس؛ نامهٔ امام جواد (ع) به علی بن مهزیار</p><p>هفتم آن‌چه از هزینهٔ سالانه اضافه آید و آن‌چه به آن ضمیمه می‌شود: خُمس سود تجارت‌ها، صنعت‌ها و زراعت‌های افزون بر هزینه و خرجی سالانهٔ شخص و خانواده، و چیزهای مازاد بر نیاز ضمیمه‌شده به آن، مثل خانه یا ماشین و اثاث و لباس. چه‌بسا بیش‌ترین مورد مبتلا به خُمس مؤمن همین باشد؛ محورهایش برای سهولت جدا شده‌اند <span class="pg">ص ۳۳–۳۴</span>.</p>
+<p>آیا خُمس مازاد خرجی سال در زمان رسول خدا (ص) بود؟ به عنوان تشریع الهی آری، اما در تطبیق و اجرا بر مسلمانان نبود، به‌دلیل عدم تحمل مردم؛ رسول خدا (ص) و ائمه (ع) تخفیف دادند، زیرا خُمس از آنِ امام (ع) است و می‌تواند از عهدهٔ مردم ساقطش کند <span class="pg">ص ۳۴</span>.</p>
+<p>نامهٔ امام جواد (ع) به علی بن مهزیار: دوستانم یا برخی از آن‌ها در پرداخت واجب کوتاهی کرده‌اند؛ با خُمس این سال پاک و تزکیه‌شان می‌کنم، به آیهٔ ۱۰۳ توبه. تنها این سال خُمس طلا و نقرهٔ سال‌گذشته را واجب می‌کنم و بر کالاها، ظرف‌ها، چهارپایان، خدمتگزاران، سود تجارت، خانه و زمین واجب نکردم؛ تخفیف و منّت من است، چون سلطان اموالشان را به زور می‌گیرد و مصایب وارد می‌شود. اما غنایم و فواید هر سال خُمس دارد، به آیهٔ ۴۱ انفال؛ و آن بهره و سودی است که به انسان می‌رسد، جایزهٔ ارزشمند، میراث نه از پدر یا فرزند و رسیده از راهی که گمان نمی‌کرده، مال دشمن ریشه‌کن‌شده، و مال بی‌صاحب مشخص. پاورقی: استبصار طوسی، ج۲، ص۶۰، ح۱۲ <span class="pg">ص ۳۵–۳۶</span>.</p></section><section id="t7"><div class="sec-head"><span class="sec-num">بخش 7</span><h2 class="sec-title">مشخص کردن رأس سال خُمسی و خُمس مقدار افزون بر نیاز</h2><span class="pages">ص ۳۶–۳۹</span></div><p class="lede">پرداخت تا پایان سال به تأخیر می‌افتد؛ استفادهٔ واقعی و چهار پرسش آن</p><p>پرداخت خُمس سود تجارت‌ها تا انتهای سال به تأخیر می‌افتد: سود در یک سال خرج و تمام شود، نه در آن خُمس است نه سرمایهٔ تجاری؛ از هزینه‌ها بیش‌تر شود، خُمس سود و سرمایه به همان نسبت داده می‌شود. مؤمن ابتدای سال خُمسی را معیّن می‌کند. سید احمدالحسن (ع): خُمس روزانه است و مؤمن هر روز خود را محاسبه می‌کند، اما چون مشقّت‌آور است و مردم سالانه حسابرسی می‌کنند گفتیم سالیانه باشد؛ حداکثر یک سال و بیش از آن جایز نیست؛ خُمس از آنِ امام است و می‌تواند ساقط یا واجبش کند و مدّت محاسبه را تعیین کند <span class="pg">ص ۳۶–۳۷</span>.</p>
+<p><span class="pg">ص ۳۷</span></p>
+<blockquote>«خمسِ هر مالی که انسان مالکش است و اضافه و افزون بر نیازش باشد واجب خواهد بود و آن مقداری که نیازش را برطرف می‌کند خمسی ندارد»<span class="src">ص ۳۷</span></blockquote>
+<p>یک خانه و اثاث استفاده‌شده‌اش، مثل فرش و وسایل خانگی و تجهیزات الکترونیکی، لباس استفاده‌شده، وسیلهٔ نقلیهٔ مورد نیاز رفت‌وآمد و منبع درآمدِ فقط برطرف‌کنندهٔ نیاز خُمس ندارد؛ خانه یا زمین یا ماشین یا اثاث دیگرِ بی‌نیاز خُمس دارد <span class="pg">ص ۳۷–۳۸</span>:</p>
+<blockquote>«فقط یک مرتبه خمسِ مالِ افزون بر نیاز، پرداخت می‌شود»<span class="src">ص ۳۸</span></blockquote>
+<p>و باقی‌مانده برای سال دیگر خُمس ندارد. مال خُمس‌پرداخته‌شده‌ای که به دیگری داده شود، دریافت‌کننده اگر یک سال استفاده نکند خُمسش را می‌پردازد، چه مالک پیشین پرداخته باشد چه نه؛ مال خُمس‌پرداخته بار دیگر خُمس ندارد ولی با تغییر مالک مورد جدید است و به گذشته ارتباطی ندارد <span class="pg">ص ۳۸</span>.</p>
+<p>چهار پرسش: ۱) یک بار استفادهٔ واقعی، نه برای فرار از خُمس، شیء را مستثنی می‌کند. ۲) روانداز و فرش استفاده‌نشده برای میهمان، خُمسش واجب است. ۳) با استفاده از قسمتی از مواد غذایی و عطر و مجموعهٔ چندجزئی، تمام آن استفاده‌شده است. ۴) اشیاء داده‌شدهٔ غیرنو خُمس ندارد <span class="pg">ص ۳۸–۳۹</span>.</p></section><section id="t8"><div class="sec-head"><span class="sec-num">بخش 8</span><h2 class="sec-title">پرداخت خُمس منبع درآمد و تعدد منبع درآمد</h2><span class="pages">ص ۳۹–۴۱</span></div><p class="lede">از اصل مال به نسبت مقدار اضافه؛ یک منبع مستثنی و بقیه خُمس دارند</p><p>خُمس منبع درآمد، مغازه و شرکت و تجارتخانه و کارخانه و مزرعه یا وسیلهٔ نقلیه، اگر تولید یا سودش از نیاز و خرجی سالانه افزون باشد از اصل مال به نسبت مقدار اضافه پرداخت می‌شود: دخل کارگاه یا مغازه فقط کفایت خرجی سال کند خُمس ندارد؛ اضافه آید از اصل سرمایه به نسبت اضافه خُمس می‌دهد، مثلاً خرجی سال ۲ و دخل ۴ واحد، خُمس نصف اصل کارگاه؛ و خُمس سود افزون بر نیاز تا آخر سال نیز پرداخت می‌شود <span class="pg">ص ۳۹–۴۰</span>.</p>
+<p>تعدد منبع، مثل مغازه و حقوق: بار اول یک منبع مستثنی انتخاب می‌شود؛ به اندازهٔ نیاز بی‌خُمس، بیش از نیاز از اصل به نسبت اضافی خُمس دارد و بهرهٔ افزون در حلول سال جدا می‌شود. سایر منابع خُمس دارند و هیچ منبعی دیگری را مستثنی نمی‌کند <span class="pg">ص ۴۰–۴۱</span>.</p>
+<p>تعدد منابع غالباً روشن و جداشدنی است، ولی گاه مشتبه می‌شود: زمین زراعی با نخل‌ها و موتور آبیاری و پرورش دام مثل گاو، یک منبع است یا چند؟ زمین و نخلستان و موتور آبیاری یک منبع و گاوها منبع دیگرند. در موارد نامشخص چیزی بر عهدهٔ مؤمن نیست مگر این‌که از امام (ع) بپرسد تا مشخص کند <span class="pg">ص ۴۱</span>.</p></section><section id="t9"><div class="sec-head"><span class="sec-num">بخش 9</span><h2 class="sec-title">حقوق کارمندان، پس‌انداز، آن‌چه در اختیار نباشد، قرض و اموال کودکان</h2><span class="pages">ص ۴۱–۴۵</span></div><p class="lede">پاداش و هدیه، ازدواج و حج و مسکن، تنگنای مالی و ولیّ کودک</p><p>حقوق کارمند کفایت‌کننده: افزون‌آمده از خرجی سال هنگام حلول سال خُمسی خُمس دارد وگرنه نه. پاداش سالیانهٔ شرکت، خُمس آن یا باقی‌مانده‌اش هنگام حلول سال، نه هنگام دریافت، پرداخت می‌شود؛ هدیهٔ غیرنقدیِ استفاده‌نشده در رأس سال نیز. حقوق گرفته‌شده یک روز پیش از رأس سال، یا باقی‌مانده‌اش، خُمس دارد؛ حقوق رسیدهٔ گرفته‌شده به دست دیگری و رسانده‌شده پس از رأس سال نیز خُمس دارد <span class="pg">ص ۴۱–۴۲</span>.</p>
+<p>پس‌انداز مسکن، ازدواج یا حج: رأس سال برسد و خرید یا ازدواج یا حج انجام نشده باشد، خُمس مبلغ جمع‌شده ـاگر قبلاً خُمسش پرداخت نشده باشدـ واجب است. اما ودیعهٔ بانکی ثبت‌نام حج، شرط سازمان حج، با اعزام پس از دو یا سه سال و شاید بیش‌تر و گذشتن سال بر مبلغ استفاده‌نشده، خُمس ندارد <span class="pg">ص ۴۲–۴۳</span>.</p>
+<p>مال در اختیار نبوده، قرض‌داده یا ودیعهٔ بی‌حق برداشت، تا تحویل شخص یا وکیلش خُمس ندارد. دین بر ذمّه، مال را جز افزون بر دین بی‌خُمس می‌کند؛ قرض ۱۰۰ و دارایی ۱۵۰، فقط خُمس ۵۰ واحد است. تنگنای مالی با فقط مواد غذایی اضافی، خُمس همان مواد جدا می‌شود <span class="pg">ص ۴۳–۴۴</span>.</p>
+<p><blockquote>«خمس، عبادتی است مثل روزه و نماز و وسیله‌ای است برای طهارت و پاکیزگی روح»<span class="src">ص ۴۴</span></blockquote></p>
+<p>به آیهٔ ۱۰۳ توبه؛ اندک یا بسیار بودن اضافی مهم نیست و پرداخت خُمس و زکات عامل افزایش روزی است <span class="pg">ص ۴۴–۴۵</span>.</p>
+<p>اموال کودکان: کودک در خُمس و دیگر تکالیف مکلّف نیست ولی حقّ مالکیّت دارد <span class="pg">ص ۴۵</span>:</p>
+<blockquote>«خمس بر کودک واجب نیست ولی به مالش تعلّق می‌گیرد»<span class="src">ص ۴۵</span></blockquote>
+<p>ولیّ واجب است خُمس را از مال کودک نابالغ جدا کند وگرنه کودک هنگام بلوغ می‌پردازد؛ حکم حساب پس‌انداز بانکی کودک نیز همین است <span class="pg">ص ۴۵</span>.</p></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ol><li>هفت مورد خُمس دارد: غنایم، معادن، گنج‌ها، غوّاصی، زمین ذمّی، حلال مخلوط با حرام و مازاد هزینهٔ سال <span class="pg">ص ۲۷–۳۳</span></li><li>غنیمت، معدن، گنج و غوّاصی به محض به دست آمدن خُمس دارند و گذشتن سال شرط نیست <span class="pg">ص ۲۸ و ۳۱–۳۲</span></li><li>معدن نصاب ندارد و پس از هزینهٔ استخراج خُمس دارد؛ گنج نصابش بیست دینار و غوّاصی یک دینار است <span class="pg">ص ۲۸–۲۹ و ۳۲</span></li><li>زمین خریداری‌شدهٔ ذمّی از مسلمان خُمس دارد و حلال مخلوط با حرامِ تشخیص‌ناپذیر نیز خُمس دارد <span class="pg">ص ۳۳</span></li><li>خُمس مازاد سال تشریع الهی است؛ پرداخت تا پایان سال به تأخیر می‌افتد و رأس سال خُمسی معیّن می‌شود <span class="pg">ص ۳۴–۳۷</span></li><li>خُمس در مقدار افزون بر نیاز است و فقط یک مرتبه پرداخت می‌شود؛ با تغییر مالک، مورد جدید است <span class="pg">ص ۳۷–۳۸</span></li><li>منبع درآمد به نسبت مقدار اضافه از اصل خُمس دارد و هیچ منبعی منبع دیگر را مستثنی نمی‌کند <span class="pg">ص ۳۹–۴۱</span></li><li>حقوق و پاداش و پس‌انداز ازدواج و حج و مسکن در رأس سال سنجیده می‌شود؛ مال در اختیار نبوده خُمس ندارد و دین از مال کسر می‌شود؛ خُمس به مال کودک تعلّق می‌گیرد و ولیّ آن را جدا می‌کند <span class="pg">ص ۴۱–۴۵</span></li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p><div class="quiz" id="quizBox"><div class="q" data-right="1"><p class="qt">1. نصاب خُمس گنج و غوّاصی چقدر است؟</p><div class="opts"><button type="button" class="opt">هر دو بیست دینار</button><button type="button" class="opt">گنج بیست دینار و غوّاصی یک دینار</button><button type="button" class="opt">هر دو یک دینار</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">2. معدن چه نصابی دارد؟</p><div class="opts"><button type="button" class="opt">نصاب و مقدار معینی وجود ندارد، حتی اگر اندک باشد</button><button type="button" class="opt">بیست دینار</button><button type="button" class="opt">یک دینار</button></div><p class="fb"></p></div><div class="q" data-right="2"><p class="qt">3. خُمس مال افزون بر نیاز چند مرتبه پرداخت می‌شود؟</p><div class="opts"><button type="button" class="opt">هر سال</button><button type="button" class="opt">دو مرتبه</button><button type="button" class="opt">فقط یک مرتبه</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">4. اگر چند منبع درآمد داشته باشد، حکم خُمس چیست؟</p><div class="opts"><button type="button" class="opt">همه مستثنی‌اند</button><button type="button" class="opt">یک منبع را می‌تواند مستثنی کند و خُمس سایر منابع واجب است</button><button type="button" class="opt">فقط حقوق خُمس دارد</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">5. حکم خُمس مال کودک چیست؟</p><div class="opts"><button type="button" class="opt">بر کودک واجب نیست ولی به مالش تعلّق می‌گیرد و ولیّ آن را جدا می‌کند</button><button type="button" class="opt">نه بر کودک واجب است و نه به مالش تعلّق می‌گیرد</button><button type="button" class="opt">فقط پس از بلوغ و بدون گذشته</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۲۷</span><b>دارالحرب</b><p>سرزمین‌هایی که با مسلمانان جنگ و عداوت داشته باشند</p></div><div class="term"><span class="p">ص ۲۷–۲۸</span><b>معاهد</b><p>کسی که بین وی و مسلمانان عهدی ثبت‌شده و مکتوب وجود دارد؛ محترم‌الدم و محترم‌المال</p></div><div class="term"><span class="p">ص ۲۸–۲۹ و ۳۲</span><b>نصاب</b><p>مقدار معیّن؛ معدن نصاب ندارد، گنج بیست دینار و غوّاصی یک دینار</p></div><div class="term"><span class="p">ص ۳۰</span><b>زمین موات</b><p>زمین بی‌جان و مرده، مثل صحرا که خانه یا مزرعه یا عمران در آن نباشد</p></div><div class="term"><span class="p">ص ۳۳</span><b>ذمّی</b><p>غیرمسلمانی که به‌علت پرداخت جزیه، جان و مالش در پناه اسلام است</p></div><div class="term"><span class="p">ص ۳۶–۳۷</span><b>رأس سال خُمسی</b><p>ابتدای سال خُمسی که مؤمن معیّن می‌کند تا مازاد خرجی سال را بداند</p></div><div class="term"><span class="p">ص ۳۹–۴۰</span><b>منبع درآمد</b><p>مغازه، شرکت، تجارتخانه، کارخانه، مزرعه یا وسیلهٔ نقلیه</p></div><div class="term"><span class="p">ص ۴۵</span><b>ولیّ کودک</b><p>سرپرستی که واجب است خُمس را از مال کودک نابالغ جدا کند</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «رساله‌ای در فقه خُمس» نوشتهٔ سید احمدالحسن (ع)، گردآوری و تنظیم شیخ علا سالم، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، کد کتاب ۱۱۲/۱، چاپ اول ۱۳۹۶، ۸۱ صفحه؛ صفحات این درس: ۲۷ تا ۴۵.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پاورقی‌های مهم کتاب در متن گنجانده شده است.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script><script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>

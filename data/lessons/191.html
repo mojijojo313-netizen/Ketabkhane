@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>بیان حقیقت و راستی با اعداد — بخش ۶: پیوست: محاسبات برگزیده از «کهف و رقیم»؛ از ۳۶ تا ۲۱۳</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">بیان حقیقت و راستی با اعداد · سید احمدالحسن</span><h1>بیان حقیقت و راستی با اعداد — بخش ۶: پیوست: محاسبات برگزیده از «کهف و رقیم»؛ از ۳۶ تا ۲۱۳</h1><p class="bookline">تدریس کتاب <b>«بیان حقیقت و راستی با اعداد (جلد ۱ و ۲)»</b>، نوشتهٔ <b>سید احمدالحسن (ع)</b>، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، کد کتاب ۲/۱۳۴، نوبت انتشار دوم ۱۳۹۸، ویرایش ترجمهٔ دوم</p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>در پیوست، محاسبات برگزیدهٔ کتاب «کهف و رقیم، جلد اول، کتاب ابرار» نوشتهٔ صباح زیادی بر اساس جمع کوچک آورده شده است؛ پرسش «... کیست؟» و پاسخ «او... است» مجموع عددی یکسان دارد، از «من هو الیمانی» = «هو داعی الله» = ۳۶ تا «من هو ولی الله» = «هو احمدالحسن» = ۲۱۳ با جمع بزرگ. <span class="pg">ص ۶۹ و ۷۵</span></b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>1. نویسنده به جهت ایجاز به پرسش و پاسخ بسنده کرده و از جزئیات صرف‌نظر شده است <span class="pg">ص ۶۹</span></p><p>2. هر کس خواهان جزئیات است می‌تواند به کتاب مذکور نوشتهٔ صباح زیادی مراجعه کند <span class="pg">ص ۶۹</span></p><p>3. محاسبهٔ پایانی بر اساس جمع بزرگ برگزیده شده است <span class="pg">ص ۷۵</span></p></div><div class="meta"><span class="chip">صفحات درس: <b>۶۹ تا ۷۵</b></span><span class="chip">بخش: <b>۶ از ۶</b></span><span class="chip">کتاب: <b>بیان حقیقت و راستی با اعداد</b></span><span class="chip">نویسنده: <b>سید احمدالحسن (ع)</b></span></div></header><nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">۱) ۳۶ تا ۴۰</a><a href="#t2">۲) ۴۵ تا ۴۹</a><a href="#t3">۳) ۵۱ تا ۵۴</a><a href="#t4">۴) ۵۵ تا ۶۱</a><a href="#t5">۵) ۶۴ تا ۷۰</a><a href="#t6">۶) ۹۲ و ۲۱۳</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش 1</span><h2 class="sec-title">آغاز پیوست و محاسبات ۳۶، ۳۸ و ۴۰</h2><span class="pages">ص ۶۹</span></div><p class="lede">پرسش و پاسخ با مجموع عددی یکسان</p><p>برخی محاسبات برگزیده از کتاب «کهف و رقیم، جلد اول، کتاب ابرار» نوشتهٔ صباح زیادی. مجموعه‌ای از محاسبات مبتنی بر جمع کوچک که نویسنده به جهت ایجاز به پرسش «... کیست؟» و پاسخ «او... است» بسنده کرده است، به گونه‌ای که مجموع عددی پرسش و پاسخ یکسان می‌شود؛ به جهت اختصار از جزئیات صرف‌نظر می‌کنیم؛ هر کس خواهان جزئیات است می‌تواند به کتاب مذکور نوشتهٔ صباح زیادی مراجعه کند <span class="pg">ص ۶۹</span>.</p><p>عدد ۳۶ ـ پرسش: من هو الیمانی (یمانی کیست؟) = ۳۶؛ من هو الریاح (ریاح کیست؟) = ۳۶؛ من هو السبیل (سبیل کیست؟) = ۳۶؛ من هو الدابة (جنبنده کیست؟) = ۳۶. پاسخ: هو داعی الله (او دعوت‌کننده به‌سوی خداست) = ۳۶؛ هو المندوب (او همان نمایندهٔ فرستاده‌شده است) = ۳۶ <span class="pg">ص ۶۹</span>.</p><p>عدد ۳۸ ـ پرسش: من هو المهدی (مهدی کیست؟) = ۳۸؛ من هو المنتظر (منتظر کیست؟) = ۳۸. پاسخ: هو دابة الارض (او جنبندهٔ زمین است) = ۳۸؛ هو الخلیفة (او خلیفه است) = ۳۸؛ هو نائب المهدی (او نایب مهدی است) = ۳۸. عدد ۴۰ ـ پرسش: من هو بقیة الله = ۴۰؛ من هو الحارث = ۴۰؛ من هو الحجة = ۴۰؛ من هو محمد = ۴۰. پاسخ: هو الرکن الشدید = ۴۰؛ هو رسول مبین = ۴۰؛ هو الذی یلی امره = ۴۰؛ هو الکساء الیمانی = ۴۰ <span class="pg">ص ۶۹</span>.</p></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش 2</span><h2 class="sec-title">محاسبات ۴۵، ۴۶، ۴۸ و ۴۹</h2><span class="pages">ص ۷۰</span></div><p class="lede">هو اول المهدیین و هو رسول المهدی</p><p>عدد ۴۵ ـ پرسش: من هو داعی الله = ۴۵؛ من هو المندوب = ۴۵. پاسخ: هو اول المهدیین = ۴۵؛ هو معز الاولیاء = ۴۵؛ هو وزیر المهدی = ۴۵؛ هو طالع المشرق = ۴۵؛ هو الذی شبه لهم (شبیه عیسی) = ۴۵؛ هو خاملا اصله (با نسب ناشناس) = ۴۵؛ هو المکنی بعمه (هم‌کنیهٔ عمویش) = ۴۵ <span class="pg">ص ۷۰</span>.</p><p>عدد ۴۶ ـ پرسش: من هو وکیل الامام = ۴۶؛ من هو داعی الحق = ۴۶. پاسخ: هو رسول المهدی = ۴۶؛ هو المیت الحی = ۴۶؛ هو نائب المهدی = ۴۶. عدد ۴۸ ـ پرسش: من هو درع داود = ۴۸؛ من هو المصلح = ۴۸؛ من هو حجة الله = ۴۸. پاسخ: هو الموتور ابیه (خون‌خواه پدرش) = ۴۸. عدد ۴۹ ـ پرسش: من هو الرکن الشدید = ۴۹؛ من هو رسول مبین = ۴۹؛ من هو الذی یلی امره = ۴۹؛ من هو الکساء الیمانی = ۴۹. پاسخ: هو رجل منا اهل البیت = ۴۹؛ هو ذبح عظیم = ۴۹ <span class="pg">ص ۷۰</span>.</p></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش 3</span><h2 class="sec-title">محاسبات ۵۱، ۵۲، ۵۳ و ۵۴</h2><span class="pages">ص ۷۱–۷۲</span></div><p class="lede">هو احمدالحسن و هو نجمة الصباح</p><p>عدد ۵۱ ـ پرسش: من هو قائم آل محمد = ۵۱؛ من هو رسول الامام = ۵۱؛ من هو الموعود = ۵۱؛ من هو مذل الاعداء = ۵۱. پاسخ: هو احمدالحسن = ۵۱؛ هو نائب الامام المهدی = ۵۱؛ هو نجمة الصباح = ۵۱؛ هو ابن الامام المهدی = ۵۱؛ هو بن یس و الذاریات = ۵۱؛ هو حبل الله المتین = ۵۱. عدد ۵۲ ـ پرسش: من هو بقیة آل محمد = ۵۲؛ من هو المهدی الاول = ۵۲؛ من هو المنصور = ۵۲؛ من هو خامل الاصله = ۵۲. پاسخ: هو صراط مستقیم = ۵۲؛ هو نجمة الصباح = ۵۲؛ هو فلان بن فلان = ۵۲؛ هو خلیفة المهدی = ۵۲؛ هو الذی یهدی الی الحق = ۵۲؛ هو ابن یس و الذاریات = ۵۲ <span class="pg">ص ۷۱</span>.</p><p>عدد ۵۳ ـ پرسش: من هو خلیفة القائم = ۵۳؛ من هو ناقة صالح = ۵۳. پاسخ: هو مندوب المنقذ = ۵۳؛ هو العبد الصالح = ۵۳؛ هو الذبح العظیم = ۵۳؛ هو المؤید بجبرائیل = ۵۳. عدد ۵۴ ـ پرسش: من هو معز الاولیاء = ۵۴؛ من هو وزیر المهدی = ۵۴؛ من هو طالع المشرق = ۵۴؛ من هو الذی شبه لهم = ۵۴؛ من هو خاملا اصله = ۵۴؛ من هو المکنی بعمه = ۵۴؛ من هو اول المهدیین = ۵۴. پاسخ: هو المستحفظ = ۵۴؛ هو منقطع النسب = ۵۴ <span class="pg">ص ۷۱–۷۲</span>.</p></section><section id="t4"><div class="sec-head"><span class="sec-num">بخش 4</span><h2 class="sec-title">محاسبات ۵۵، ۵۷، ۵۹، ۶۰ و ۶۱</h2><span class="pages">ص ۷۲–۷۳</span></div><p class="lede">هو وصی الامام المهدی و هو رسول الامام المهدی</p><p>عدد ۵۵ ـ پرسش: من هو المیت الحی = ۵۵. پاسخ: هو حرز فاطمه = ۵۵؛ هو مقطوع النسب = ۵۵؛ هو وکیل الامام المهدی = ۵۵. عدد ۵۷ ـ پرسش: من هو الموتور بأبیه = ۵۷. پاسخ: هو من ولد الحسین = ۵۷. عدد ۵۹ ـ پرسش: من هو اول المؤمنین = ۵۹. پاسخ: هو وصی الامام المهدی = ۵۹؛ هو وزیر الامام المهدی = ۵۹ <span class="pg">ص ۷۲</span>.</p><p>عدد ۶۰ ـ پرسش: من هو احمدالحسن = ۶۰؛ من هو ابن الامام المهدی = ۶۰؛ من هو نائب الامام المهدی = ۶۰. پاسخ: هو رسول الامام المهدی = ۶۰؛ هو الصراط المستقیم = ۶۰؛ هو نجمة الصبح = ۶۰؛ هو بن یس و الذاریات = ۶۰؛ هو حبل الله المتین = ۶۰. عدد ۶۱ ـ پرسش: من هو خلیفة المهدی = ۶۱؛ من هو ابن یس و الذاریات = ۶۱؛ من هو نجمة الصباح = ۶۱؛ من هو فلان بن فلان = ۶۱؛ من هو صراط مستقیم = ۶۱. پاسخ: هو القدیم الجدید = ۶۱؛ هو المقتول المصلوب = ۶۱؛ هو الحجة بن الحسن = ۶۱؛ هو الذی یهدی الی الحق = ۶۱ <span class="pg">ص ۷۳</span>.</p></section><section id="t5"><div class="sec-head"><span class="sec-num">بخش 5</span><h2 class="sec-title">محاسبات ۶۴، ۶۶، ۶۷، ۸۴، ۵۸، ۶۸ و ۷۰</h2><span class="pages">ص ۷۳–۷۴</span></div><p class="lede">هو احمدالحسن الیمانی و هو الیمانی الموعود</p><p>عدد ۶۴ ـ پرسش: من هو وکیل الامام المهدی = ۶۴؛ من هو مقطوع النسب = ۶۴؛ من هو حرز فاطمة = ۶۴. پاسخ: هو المولی الذی کان معه = ۶۴؛ هو الذی یکون له الحمل = ۶۴؛ هو مندوب الامام المهدی = ۶۴. عدد ۶۶ ـ پرسش: من هو اول انصار المهدی = ۶۶؛ من هو ولد الحسین = ۶۶؛ من هو الذی یلی أمره = ۶۶. پاسخ: هو خلیفة الامام المهدی = ۶۶؛ هو باب الله الذی منه یؤتی = ۶۶؛ هو الکساء الیمانی = ۶۶ <span class="pg">ص ۷۳</span>.</p><p>عدد ۶۷ ـ پرسش: من هو الذی یلی أمره = ۶۷. پاسخ: هو احمدالحسن الیمانی = ۶۷. عدد ۸۴ ـ پرسش: من هو احمد الیمانی الموعود = ۸۴. پاسخ: هو صدر الخلائق ذو البر و التقوی = ۸۴. عدد ۵۸ ـ پرسش: من هو رجل منا أهل البیت = ۵۸. پاسخ: هو الیمانی الموعود = ۵۸؛ هو الذی یلی أمره = ۵۸. عدد ۶۸ ـ پرسش: من هو وصی الامام المهدی = ۶۸؛ من هو وزیر الامام المهدی = ۶۸. پاسخ: هو نذیر من النذر الأولی = ۶۸. عدد ۷۰ ـ پرسش: من هو القدیم الجدید = ۷۰؛ من هو المقتول المصلوب = ۷۰؛ من هو الحجة بن الحسن = ۷۰؛ من هو الذی یلوی له الحنک = ۷۰. پاسخ: هو المولی الذی ولی البیعة = ۷۰ <span class="pg">ص ۷۴</span>.</p></section><section id="t6"><div class="sec-head"><span class="sec-num">بخش 6</span><h2 class="sec-title">محاسبات ۹۲ و ۲۱۳ و پایان کتاب</h2><span class="pages">ص ۷۴–۷۵</span></div><p class="lede">من هو ولی الله = هو احمدالحسن</p><p>عدد ۹۲ ـ پرسش: من هو المستحفظ من آل محمد = ۹۲. پاسخ: هو المندوب احمدالحسن الیمانی = ۹۲؛ هو وزیر الامام المهدی الأیمن = ۹۲؛ هو قاطع حبائل الکذب و الافتراء = ۹۲ <span class="pg">ص ۷۴</span>.</p><p>و از کتاب کهف و رقیم، جلد اول (کتاب ابرار) نوشتهٔ صباح زیادی، محاسبهٔ زیر را بر اساس جمع بزرگ برگزیدیم: پرسش: من هو ولی الله = ۲۱۳؛ پاسخ: هو احمدالحسن = ۲۱۳. انتهای محاسباتی که از کتاب «الکهف و رقیم» نوشتهٔ صباح زیادی انتخاب کردیم؛ و سپاس و ستایش تنها از آن خداوند است. امضا: انصار امام مهدی (ع)، خدا او را در زمین تمکین دهد، ۷ محرم‌الحرام ۱۴۲۷ هـ.ق.، و در پاورقی کتاب آمده است ۱۷ بهمن ۱۳۸۴ش <span class="pg">ص ۷۵</span>:</p><blockquote>«سپاس و ستایش تنها از آن خداوند است»<span class="src">ص ۷۵</span></blockquote></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ol><li>پیوست محاسبات برگزیدهٔ «کهف و رقیم» صباح زیادی بر اساس جمع کوچک است <span class="pg">ص ۶۹</span></li><li>من هو الیمانی و هو داعی الله هر دو ۳۶ می‌شود <span class="pg">ص ۶۹</span></li><li>من هو داعی الله و هو اول المهدیین هر دو ۴۵ می‌شود <span class="pg">ص ۷۰</span></li><li>من هو قائم آل محمد و هو احمدالحسن هر دو ۵۱ می‌شود <span class="pg">ص ۷۱</span></li><li>من هو اول المؤمنین و هو وصی الامام المهدی هر دو ۵۹ می‌شود <span class="pg">ص ۷۲</span></li><li>من هو احمدالحسن و هو رسول الامام المهدی هر دو ۶۰ می‌شود <span class="pg">ص ۷۳</span></li><li>من هو الذی یلی أمره و هو احمدالحسن الیمانی هر دو ۶۷ می‌شود <span class="pg">ص ۷۴</span></li><li>من هو ولی الله و هو احمدالحسن با جمع بزرگ هر دو ۲۱۳ می‌شود <span class="pg">ص ۷۵</span></li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p><div class="quiz" id="quizBox"><div class="q" data-right="0"><p class="qt">1. محاسبات پیوست از کدام کتاب برگزیده شده است؟</p><div class="opts"><button type="button" class="opt">کهف و رقیم صباح زیادی</button><button type="button" class="opt">نور المبین</button><button type="button" class="opt">بلاغ المبین</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">2. من هو الیمانی و هو داعی الله چند می‌شود؟</p><div class="opts"><button type="button" class="opt">۳۸</button><button type="button" class="opt">۳۶</button><button type="button" class="opt">۴۰</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">3. من هو قائم آل محمد برابر چه شد؟</p><div class="opts"><button type="button" class="opt">هو احمدالحسن = ۵۱</button><button type="button" class="opt">هو رسول المهدی = ۴۶</button><button type="button" class="opt">هو وصی المهدی = ۵۹</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">4. من هو احمدالحسن در پیوست چند و برابر چه شد؟</p><div class="opts"><button type="button" class="opt">۶۰ برابر هو رسول الامام المهدی</button><button type="button" class="opt">۵۱ برابر هو نجمة الصباح</button><button type="button" class="opt">۶۷ برابر هو الیمانی الموعود</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">5. محاسبهٔ پایانی با جمع بزرگ چه بود؟</p><div class="opts"><button type="button" class="opt">من هو ولی الله = هو احمدالحسن = ۲۱۳</button><button type="button" class="opt">من هو الیمانی = ۳۶</button><button type="button" class="opt">من هو المهدی = ۳۸</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۶۹</span><b>کهف و رقیم</b><p>کتاب صباح زیادی، جلد اول، کتاب ابرار</p></div><div class="term"><span class="p">ص ۶۹</span><b>هو داعی الله = ۳۶</b><p>پاسخ من هو الیمانی</p></div><div class="term"><span class="p">ص ۷۰</span><b>هو اول المهدیین = ۴۵</b><p>پاسخ من هو داعی الله</p></div><div class="term"><span class="p">ص ۷۱</span><b>هو احمدالحسن = ۵۱</b><p>پاسخ من هو قائم آل محمد</p></div><div class="term"><span class="p">ص ۷۲</span><b>هو وصی الامام المهدی = ۵۹</b><p>پاسخ من هو اول المؤمنین</p></div><div class="term"><span class="p">ص ۷۳</span><b>هو رسول الامام المهدی = ۶۰</b><p>پاسخ من هو احمدالحسن</p></div><div class="term"><span class="p">ص ۷۴</span><b>هو احمدالحسن الیمانی = ۶۷</b><p>پاسخ من هو الذی یلی أمره</p></div><div class="term"><span class="p">ص ۷۵</span><b>هو احمدالحسن = ۲۱۳</b><p>پاسخ من هو ولی الله با جمع بزرگ</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «بیان حقیقت و راستی با اعداد (جلد ۱ و ۲)» نوشتهٔ سید احمدالحسن (ع)، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، کد کتاب ۲/۱۳۴، نوبت انتشار دوم ۱۳۹۸، ویرایش ترجمهٔ دوم؛ صفحات این درس: ۶۹ تا ۷۵.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پاورقی‌های مهم کتاب در متن گنجانده شده است.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script><script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>

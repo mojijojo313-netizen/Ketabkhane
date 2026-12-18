@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>توهم بی‌خدایی — پیوست ۱: تعریف‌ها</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <span class="kicker">کتاب «توهم بی‌خدایی» · احمد الحسن</span>
+  <h1>پیوست ۱: تعریف‌ها</h1>
+  <p class="bookline">تدریس پیوست اول کتاب <b>«توهّم بی‌خدایی، نشانه‌های پروردگار در هستی» (وَهم الإلحاد)</b>، ترجمهٔ گروه مترجمین انصار امام مهدی (ع) — چاپ فارسی، نوبت دوم، ۱۳۹۷</p>
+
+  <div class="thesis">
+    <h2>حرف اصلی پیوست در یک جمله</h2>
+    <p><b>پیوست اول، واژه‌نامهٔ کوتاهی در پایان فصل ششم است که نه واژهٔ کلیدیِ فیزیک و فلسفهٔ فصل — هادرون، لپتون، فوتون، الکترون، پوزیترون، نوترون، پروتون، علیت و هوشمندی — را با همان عبارت‌های خود کتاب تعریف می‌کند، تا خواننده پیش از داوری دربارهٔ «جهان از هیچ» بداند هر واژه دقیقاً چه می‌گوید؛ و در میان آن‌ها، تعریف «علیت» همان دلیل دوم کتاب را در یک بند فشرده بازمی‌گوید: علیت قانونی حتمی است، چون نقض آن یعنی مولّد بودن عدم مطلق، و این محال است.</b></p>
+    <p>پیوست روی <b>دو دسته</b> ساخته شده است:</p>
+    <p>۱. <b>هفت ذره:</b> هادرون، لپتون، فوتون، الکترون، پوزیترون، نوترون و پروتون — ذره‌هایی که فصل ششم با آن‌ها سر و کار داشت: از ساختن ماده در آغاز جهان تا پادماده و تابش سیاهچاله <span class="pg">ص ۵۴۱–۵۴۲</span>.</p>
+    <p>۲. <b>دو مفهوم:</b> علیت و هوشمندی — دو واژه‌ای که دو دلیل کتاب روی آن‌ها می‌ایستد: علیت، ستون دلیل دوم («عدم، نامولّد است») است و هوشمندی، قلب دلیل اول («صفت اثر بر صفت مؤثر دلالت می‌کند») <span class="pg">ص ۵۴۲</span>.</p>
+    <p>دقت: این پیوست <b>فصل تازه‌ای نیست</b> و استدلال تازه‌ای نمی‌آورد؛ فقط واژه‌ها را — با همان عبارت‌های کتاب — ثبت می‌کند تا معنای هر واژه در فصل ششم، همان باشد که نویسنده قصد کرده است.</p>
+  </div>
+
+  <div class="meta">
+    <span class="chip">صفحات پیوست: <b>۵۴۱ تا ۵۴۲</b></span>
+    <span class="chip">تعداد تعریف‌ها: <b>۹</b></span>
+    <span class="chip">پایان فصل ششم: صفحهٔ ۵۳۸</span>
+    <span class="chip">کل کتاب در نمایشگر رسمی: ۵۷۰ صفحه</span>
+  </div>
+</header>
+
+<nav class="toc" aria-label="فهرست درس">
+  <div class="row">
+    <a href="#map">نقشه</a>
+    <a href="#hadron">۱) هادرون</a>
+    <a href="#lepton">۲) لپتون</a>
+    <a href="#photon">۳) فوتون</a>
+    <a href="#electron">۴) الکترون</a>
+    <a href="#positron">۵) پوزیترون</a>
+    <a href="#neutron">۶) نوترون</a>
+    <a href="#proton">۷) پروتون</a>
+    <a href="#causality">۸) علیت</a>
+    <a href="#intelligence">۹) هوشمندی</a>
+    <a href="#summary">جمع‌بندی</a>
+    <a href="#quiz">آزمون کوتاه</a>
+    <a href="#glossary">واژه‌نامه</a>
+  </div>
+</nav>
+
+<section id="hadron">
+  <div class="sec-head"><span class="sec-num">بخش ۱</span><h2 class="sec-title">هادرون</h2><span class="pages">ص ۵۴۱</span></div>
+  <blockquote>هادرون: ذره‌ای است که از گرد هم جمع شدن ذرات بنیادی نظیر کوارک‌ها و چسبیدن آنها به یکدیگر بر اثر نیروی قوی هسته‌ای به وجود می‌آید. پروتون و نوترون از جملهٔ معروف‌ترین هادرون‌ها به شمار می‌روند.<span class="src">— پیوست ۱، تعریف‌ها، ص ۵۴۱</span></blockquote>
+  <p>پس هادرون ذره‌ای بنیادی نیست؛ ذره‌ای مرکب است — از ذرات بنیادی نظیر کوارک‌ها ساخته می‌شود و نیروی قوی هسته‌ای آن‌ها را به یکدیگر می‌چسباند؛ و پروتون و نوترون، معروف‌ترین نمونه‌های آن‌اند.</p>
+</section>
+
+<section id="lepton">
+  <div class="sec-head"><span class="sec-num">بخش ۲</span><h2 class="sec-title">لپتون</h2><span class="pages">ص ۵۴۱</span></div>
+  <blockquote>لپتون: ذره‌ای بنیادی است، مانند الکترون و کوارک.<span class="src">— پیوست ۱، تعریف‌ها، ص ۵۴۱</span></blockquote>
+  <p>برخلاف هادرون که مرکب است، لپتون خود ذره‌ای بنیادی است؛ کتاب الکترون و کوارک را نمونهٔ آن می‌آورد.</p>
+</section>
+
+<section id="photon">
+  <div class="sec-head"><span class="sec-num">بخش ۳</span><h2 class="sec-title">فوتون</h2><span class="pages">ص ۵۴۱</span></div>
+  <blockquote>فوتون: ذره‌ای بنیادی از خانواده بوزون‌ها است که انرژی دارد ولی فاقد جرم می‌باشد. اگر فوتون از انرژی کافی برای تبدیل شدن به جرم برخوردار باشد، طبق معادلهٔ اینشتین (E=mc²) می‌تواند ذرات بنیادی تولید کند که اشعه گاما چنین وضعیتی دارد.<span class="src">— پیوست ۱، تعریف‌ها، ص ۵۴۱</span></blockquote>
+  <p>پس فوتون انرژی دارد اما جرم ندارد؛ و اگر انرژی‌اش برای تبدیل‌شدن به جرم کافی باشد، می‌تواند ذرات بنیادی بسازد — اشعهٔ گاما نمونهٔ چنین وضعیتی است.</p>
+</section>
+
+<section id="electron">
+  <div class="sec-head"><span class="sec-num">بخش ۴</span><h2 class="sec-title">الکترون</h2><span class="pages">ص ۵۴۱</span></div>
+  <blockquote>الکترون: یک ذرهٔ بنیادی از گروه لپتون‌ها است که بار الکتریکی منفی و جرم دارد.<span class="src">— پیوست ۱، تعریف‌ها، ص ۵۴۱</span></blockquote>
+  <p>پس الکترون از گروه لپتون‌هاست؛ بار الکتریکی منفی دارد و جرم هم دارد.</p>
+</section>
+
+<section id="positron">
+  <div class="sec-head"><span class="sec-num">بخش ۵</span><h2 class="sec-title">پوزیترون</h2><span class="pages">ص ۵۴۱</span></div>
+  <blockquote>پوزیترون: ذره‌ای ضد مادی که ضد الکترون می‌باشد و در صورتی که این دو با هم برخورد کنند، نابود می‌شوند و انرژی تولید می‌کنند.<span class="src">— پیوست ۱، تعریف‌ها، ص ۵۴۱</span></blockquote>
+  <p>پس پوزیترون ضد الکترون است — ذره‌ای ضد مادی؛ و برخورد الکترون و پوزیترون به نابودی هر دو و تولید انرژی می‌انجامد.</p>
+</section>
+
+<section id="neutron">
+  <div class="sec-head"><span class="sec-num">بخش ۶</span><h2 class="sec-title">نوترون</h2><span class="pages">ص ۵۴۱</span></div>
+  <blockquote>نوترون: ذره‌ای از خانوادهٔ هادرون‌ها است که از گرد هم جمع شدن گروهی از کوارک‌ها پدید می‌آید و بار الکتریکی ندارد.<span class="src">— پیوست ۱، تعریف‌ها، ص ۵۴۱</span></blockquote>
+  <p>پس نوترون از خانوادهٔ هادرون‌هاست — از گرد هم جمع شدن گروهی از کوارک‌ها پدید می‌آید — و بار الکتریکی ندارد.</p>
+</section>
+
+<section id="proton">
+  <div class="sec-head"><span class="sec-num">بخش ۷</span><h2 class="sec-title">پروتون</h2><span class="pages">ص ۵۴۲</span></div>
+  <blockquote>پروتون: ذره‌ای از خانوادهٔ هادرون‌ها است که از جمع شدن مجموعه‌ای از کوارک‌ها پدید می‌آید و بار الکتریکی مثبت دارد.<span class="src">— پیوست ۱، تعریف‌ها، ص ۵۴۲</span></blockquote>
+  <p>پس پروتون نیز هادرون است — از جمع شدن مجموعه‌ای از کوارک‌ها پدید می‌آید — و بار الکتریکی مثبت دارد؛ درست در برابر نوترون که بار ندارد.</p>
+  <h3>جدول مرور: هفت ذره در یک نگاه <span class="pg">ص ۵۴۱–۵۴۲</span></h3>
+  <table>
+    <thead><tr><th>ذره</th><th>خانواده</th><th>بار الکتریکی</th><th>نکتهٔ تعریف</th></tr></thead>
+    <tbody>
+      <tr><td>هادرون</td><td>—</td><td>در تعریف نیامده</td><td>مرکب است: از ذرات بنیادی نظیر کوارک‌ها، با نیروی قوی هسته‌ای؛ پروتون و نوترون معروف‌ترین هادرون‌ها هستند.</td></tr>
+      <tr><td>لپتون</td><td>—</td><td>در تعریف نیامده</td><td>خود ذره‌ای بنیادی است؛ مانند الکترون و کوارک.</td></tr>
+      <tr><td>فوتون</td><td>بوزون‌ها</td><td>در تعریف نیامده</td><td>انرژی دارد ولی فاقد جرم است؛ با انرژی کافی می‌تواند ذرات بنیادی تولید کند؛ اشعهٔ گاما چنین وضعیتی دارد.</td></tr>
+      <tr><td>الکترون</td><td>لپتون‌ها</td><td>منفی</td><td>ذره‌ای بنیادی است و جرم دارد.</td></tr>
+      <tr><td>پوزیترون</td><td>ضد ماده</td><td>در تعریف نیامده</td><td>ضد الکترون است؛ برخورد این دو، نابودی هر دو و تولید انرژی است.</td></tr>
+      <tr><td>نوترون</td><td>هادرون‌ها</td><td>ندارد</td><td>از گرد هم جمع شدن گروهی از کوارک‌ها پدید می‌آید.</td></tr>
+      <tr><td>پروتون</td><td>هادرون‌ها</td><td>مثبت</td><td>از جمع شدن مجموعه‌ای از کوارک‌ها پدید می‌آید.</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section id="causality">
+  <div class="sec-head"><span class="sec-num">بخش ۸</span><h2 class="sec-title">علیت</h2><span class="pages">ص ۵۴۲</span></div>
+  <p class="lede">طولانی‌ترین تعریف پیوست — و مهم‌ترین آن: این‌جا همان دلیل دوم کتاب («عدم، نامولّد است») در قالب یک تعریف بازمی‌گردد.</p>
+  <blockquote>علیت: یعنی هر حادثه و تغییری، سبب و علتی دارد که باعث حادث شدن یا رخ دادن آن تغییر می‌شود. علیت قانونی حتمی است؛ زیرا نقض آن مستلزم آن است که عدم مطلق مولد باشد، در حالی که چنین چیزی محال است. اینکه عدم مطلق نامولّد است، از بدیهیات می‌باشد و به نظریه‌پردازی و اثبات نیاز ندارد. عقل به روشنی حکم می‌کند که عدم مطلق به خودی خود نمی‌تواند تولیدکننده باشد؛ زیرا عدم مطلق به طور کامل فاقد موجودیت است و بنابراین نمی‌توان تصور نمود که از آن چیزی صادر گردد.<span class="src">— پیوست ۱، تعریف‌ها، ص ۵۴۲</span></blockquote>
+  <p>تعریف دو بخش دارد: نخست خود علیت و این‌که چرا قانونی حتمی است — چون نقض آن، مولّد بودن عدم مطلق را می‌طلبد و عقل حکم می‌کند عدم مطلق، که به طور کامل فاقد موجودیت است، به خودی خود نمی‌تواند تولیدکننده باشد. بخش دوم، پاسخ به راهبرد الغای اصل علیت در مکانیک کوانتوم است:</p>
+  <blockquote>مولد بودن عدم مطلق، نتیجه‌ای است که از راهبرد الغای اصل علیت در مکانیک کوانتوم به دست می‌آید. این در حالی است که رویداد کوانتومی در مکانیک کوانتوم از محیطی سرشار از موجودیت استخراج می‌شود. فضا عبارت است از وجود ابعاد کیهانی، و ما نمی‌توانیم چشمان خود را از محیطی که رویدادها در آن واقع می‌شوند، ببندیم و بگوییم: رویدادهای کوانتومی — از قبیل ناپایداری‌های کوانتومی در خلأ — از عدم مطلق سرچشمه گرفته است، صرفاً به این دلیل که ما نمی‌توانیم یا نتوانسته‌ایم دلیل پیدایش آنها را شناسایی کنیم.<span class="src">— پیوست ۱، تعریف‌ها، ص ۵۴۲</span></blockquote>
+  <p>پس به گفتهٔ کتاب: رویداد کوانتومی از محیطی سرشار از موجودیت برمی‌خیزد — فضا، یعنی وجود ابعاد کیهانی — و این‌که ما دلیل پیدایش ناپایداری‌های کوانتومی در خلأ را شناسایی نکرده‌ایم، دلیل نمی‌شود که آن‌ها را از عدم مطلق دانسته باشیم.</p>
+</section>
+
+<section id="intelligence">
+  <div class="sec-head"><span class="sec-num">بخش ۹</span><h2 class="sec-title">هوشمندی</h2><span class="pages">ص ۵۴۲</span></div>
+  <blockquote>هوشمندی: به طور کلی نشان‌دهندهٔ توانایی در سازماندهی کنش‌ها و واکنش‌ها براساس داده‌های فضا و محیط می‌باشد که معمولاً برای جلب منفعت و دفع ضرر صورت می‌گیرد. وجود ابزار هوشمندی (مانند مغز یا سیستم عصبی) در یک جاندار، باعث می‌شود که وی بتواند سایر توانایی‌های بیولوژیکی و اعضایش را مانند یک اسلحهٔ بیولوژیکی جهت کسب منفعت بیشتر و چند برابر نمودن آن‌ توانایی‌ها سازماندهی کند.<span class="src">— پیوست ۱، تعریف‌ها، ص ۵۴۲</span></blockquote>
+  <p>تعریف دو بخش دارد: خود هوشمندی — توانایی سازماندهی کنش‌ها و واکنش‌ها براساس داده‌های فضا و محیط، معمولاً برای جلب منفعت و دفع ضرر — و نقش ابزار هوشمندی: وجود ابزاری مانند مغز یا سیستم عصبی در یک جاندار، باعث می‌شود او بتواند سایر توانایی‌های بیولوژیکی و اعضایش را مانند یک اسلحهٔ بیولوژیکی، برای کسب منفعت بیشتر و چند برابر نمودن آن توانایی‌ها، سازماندهی کند.</p>
+</section>
+
+<section id="summary">
+  <div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی پیوست برای مرور سریع</h2></div>
+  <div class="conclusion">
+    <h3>نه چیزی که از پیوست ۱ باید بماند</h3>
+    <ol>
+      <li><b>هادرون:</b> ذره‌ای مرکب است — از گرد هم جمع شدن ذرات بنیادی نظیر کوارک‌ها و چسبیدن آن‌ها به یکدیگر بر اثر نیروی قوی هسته‌ای پدید می‌آید؛ پروتون و نوترون معروف‌ترین هادرون‌ها هستند.</li>
+      <li><b>لپتون:</b> خود ذره‌ای بنیادی است؛ مانند الکترون و کوارک.</li>
+      <li><b>فوتون:</b> ذره‌ای بنیادی از خانوادهٔ بوزون‌ها، دارای انرژی و فاقد جرم؛ اگر انرژی کافی برای تبدیل‌شدن به جرم داشته باشد، طبق معادلهٔ اینشتین می‌تواند ذرات بنیادی تولید کند — اشعهٔ گاما چنین وضعیتی دارد.</li>
+      <li><b>الکترون:</b> ذره‌ای بنیادی از گروه لپتون‌ها، با بار الکتریکی منفی و جرم.</li>
+      <li><b>پوزیترون:</b> ذره‌ای ضد مادی و ضد الکترون؛ برخورد این دو، نابودی هر دو و تولید انرژی است.</li>
+      <li><b>نوترون:</b> هادرونی از گرد هم جمع شدن گروهی از کوارک‌ها، بدون بار الکتریکی.</li>
+      <li><b>پروتون:</b> هادرونی از جمع شدن مجموعه‌ای از کوارک‌ها، با بار الکتریکی مثبت.</li>
+      <li><b>علیت:</b> هر حادثه و تغییری، سبب و علتی دارد؛ علیت قانونی حتمی است، چون نقض آن یعنی مولّد بودن عدم مطلق، و این محال است — نامولّد بودن عدم مطلق از بدیهیات است و عقل به روشنی حکم می‌کند عدم مطلق، که به طور کامل فاقد موجودیت است، نمی‌تواند تولیدکننده باشد. رویداد کوانتومی هم از محیطی سرشار از موجودیت برمی‌خیزد، نه از عدم مطلق؛ نشناختن دلیل پیدایش ناپایداری‌های کوانتومی در خلأ، دلیل بی‌علت بودن آن‌ها نیست.</li>
+      <li><b>هوشمندی:</b> توانایی سازماندهی کنش‌ها و واکنش‌ها براساس داده‌های فضا و محیط، معمولاً برای جلب منفعت و دفع ضرر؛ و ابزار هوشمندی (مانند مغز یا سیستم عصبی) به جاندار می‌دهد که سایر توانایی‌های بیولوژیکی و اعضایش را مانند یک اسلحهٔ بیولوژیکی سازماندهی کند تا منفعت بیشتر و چند برابر شود.</li>
+    </ol>
+  </div>
+  <p class="final-quote">«علیت قانونی حتمی است؛ زیرا نقض آن مستلزم آن است که عدم مطلق مولد باشد، در حالی که چنین چیزی محال است.»<br><span style="color:var(--muted);font-size:.9rem;font-weight:500">— پیوست ۱، تعریف «علیت» (ص ۵۴۲)؛ با این پیوست، واژه‌های کلیدی فصل ششم — و با آن، کتاب «توهم بی‌خدایی» — به پایان می‌رسد؛ پس از آن فقط پیوست ۲ (پاسخ به برخی آرا) و منابع کتاب باقی می‌ماند.</span></p>
+</section>
+
+<section id="quiz">
+  <div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">خودت را بسنج: شش پرسش از پیوست ۱</h2></div>
+  <p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p>
+  <div class="quiz" id="quizBox">
+    <div class="q" data-right="1">
+      <p class="qt">۱. هادرون چیست؟</p>
+      <div class="opts">
+        <button type="button" class="opt">ذره‌ای بنیادی از خانوادهٔ بوزون‌ها که انرژی دارد ولی فاقد جرم است</button>
+        <button type="button" class="opt">ذره‌ای است که از گرد هم جمع شدن ذرات بنیادی نظیر کوارک‌ها و چسبیدن آنها به یکدیگر بر اثر نیروی قوی هسته‌ای به وجود می‌آید؛ پروتون و نوترون از معروف‌ترین هادرون‌ها هستند</button>
+        <button type="button" class="opt">ذره‌ای ضد مادی که ضد الکترون است</button>
+      </div>
+      <p class="fb"></p>
+    </div>
+    <div class="q" data-right="0">
+      <p class="qt">۲. فوتون چه ویژگی‌ای دارد؟</p>
+      <div class="opts">
+        <button type="button" class="opt">ذره‌ای بنیادی از خانوادهٔ بوزون‌ها است که انرژی دارد ولی فاقد جرم می‌باشد؛ اگر از انرژی کافی برای تبدیل شدن به جرم برخوردار باشد، طبق معادلهٔ اینشتین می‌تواند ذرات بنیادی تولید کند و اشعهٔ گاما چنین وضعیتی دارد</button>
+        <button type="button" class="opt">ذره‌ای از خانوادهٔ هادرون‌ها است که بار الکتریکی مثبت دارد</button>
+        <button type="button" class="opt">ذره‌ای بنیادی از گروه لپتون‌ها است که بار الکتریکی منفی و جرم دارد</button>
+      </div>
+      <p class="fb"></p>
+    </div>
+    <div class="q" data-right="2">
+      <p class="qt">۳. اگر الکترون و پوزیترون با هم برخورد کنند، چه می‌شود؟</p>
+      <div class="opts">
+        <button type="button" class="opt">به یکدیگر می‌چسبند و یک هادرون می‌سازند</button>
+        <button type="button" class="opt">پوزیترون به الکترون تبدیل می‌شود</button>
+        <button type="button" class="opt">نابود می‌شوند و انرژی تولید می‌کنند — چون پوزیترون ذره‌ای ضد مادی و ضد الکترون است</button>
+      </div>
+      <p class="fb"></p>
+    </div>
+    <div class="q" data-right="1">
+      <p class="qt">۴. نوترون و پروتون چه تفاوتی با هم دارند؟</p>
+      <div class="opts">
+        <button type="button" class="opt">نوترون از خانوادهٔ لپتون‌هاست و پروتون از خانوادهٔ بوزون‌ها</button>
+        <button type="button" class="opt">هر دو از خانوادهٔ هادرون‌ها و از جمع شدن کوارک‌ها پدید می‌آیند، اما نوترون بار الکتریکی ندارد و پروتون بار الکتریکی مثبت دارد</button>
+        <button type="button" class="opt">نوترون بار مثبت دارد و پروتون بار ندارد</button>
+      </div>
+      <p class="fb"></p>
+    </div>
+    <div class="q" data-right="0">
+      <p class="qt">۵. علیت در کتاب چگونه تعریف شده و چرا «قانونی حتمی» است؟</p>
+      <div class="opts">
+        <button type="button" class="opt">هر حادثه و تغییری، سبب و علتی دارد که باعث حادث شدن یا رخ دادن آن تغییر می‌شود؛ و علیت قانونی حتمی است، زیرا نقض آن مستلزم آن است که عدم مطلق مولد باشد، در حالی که چنین چیزی محال است — نامولّد بودن عدم مطلق از بدیهیات است</button>
+        <button type="button" class="opt">علیت فقط یک عادت ذهنی است و در مکانیک کوانتوم به طور کامل الغا شده است</button>
+        <button type="button" class="opt">علیت یعنی هر حادثه‌ای علت دارد، اما رویدادهای کوانتومی در خلأ از عدم مطلق سرچشمه می‌گیرند</button>
+      </div>
+      <p class="fb"></p>
+    </div>
+    <div class="q" data-right="2">
+      <p class="qt">۶. هوشمندی در کتاب چیست و ابزار هوشمندی چه می‌کند؟</p>
+      <div class="opts">
+        <button type="button" class="opt">هوشمندی یعنی داشتن مغز بزرگ؛ ابزار هوشمندی فقط برای دفع ضرر به کار می‌رود</button>
+        <button type="button" class="opt">هوشمندی یعنی واکنش سریع به خطر؛ مغز فقط حافظه را نگه می‌دارد</button>
+        <button type="button" class="opt">هوشمندی توانایی در سازماندهی کنش‌ها و واکنش‌ها براساس داده‌های فضا و محیط است، معمولاً برای جلب منفعت و دفع ضرر؛ و وجود ابزار هوشمندی (مانند مغز یا سیستم عصبی) در یک جاندار، باعث می‌شود او بتواند سایر توانایی‌های بیولوژیکی و اعضایش را مانند یک اسلحهٔ بیولوژیکی جهت کسب منفعت بیشتر و چند برابر نمودن آن توانایی‌ها سازماندهی کند</button>
+      </div>
+      <p class="fb"></p>
+    </div>
+    <p class="score" id="quizScore" aria-live="polite"></p>
+  </div>
+</section>
+
+<section id="glossary">
+  <div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ پیوست ۱: نه تعریف، با همان عبارت‌های کتاب</h2></div>
+  <input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه… مثلاً «هادرون» یا «علیت»" aria-label="جست‌وجو در واژه‌نامه">
+  <div class="gloss" id="glossList">
+    <div class="term"><span class="p">ص ۵۴۱</span><b>هادرون</b><p>ذره‌ای است که از گرد هم جمع شدن ذرات بنیادی نظیر کوارک‌ها و چسبیدن آنها به یکدیگر بر اثر نیروی قوی هسته‌ای به وجود می‌آید. پروتون و نوترون از جملهٔ معروف‌ترین هادرون‌ها به شمار می‌روند.</p></div>
+    <div class="term"><span class="p">ص ۵۴۱</span><b>لپتون</b><p>ذره‌ای بنیادی است، مانند الکترون و کوارک.</p></div>
+    <div class="term"><span class="p">ص ۵۴۱</span><b>فوتون</b><p>ذره‌ای بنیادی از خانواده بوزون‌ها است که انرژی دارد ولی فاقد جرم می‌باشد. اگر فوتون از انرژی کافی برای تبدیل شدن به جرم برخوردار باشد، طبق معادلهٔ اینشتین (E=mc²) می‌تواند ذرات بنیادی تولید کند که اشعه گاما چنین وضعیتی دارد.</p></div>
+    <div class="term"><span class="p">ص ۵۴۱</span><b>الکترون</b><p>یک ذرهٔ بنیادی از گروه لپتون‌ها است که بار الکتریکی منفی و جرم دارد.</p></div>
+    <div class="term"><span class="p">ص ۵۴۱</span><b>پوزیترون</b><p>ذره‌ای ضد مادی که ضد الکترون می‌باشد و در صورتی که این دو با هم برخورد کنند، نابود می‌شوند و انرژی تولید می‌کنند.</p></div>
+    <div class="term"><span class="p">ص ۵۴۱</span><b>نوترون</b><p>ذره‌ای از خانوادهٔ هادرون‌ها است که از گرد هم جمع شدن گروهی از کوارک‌ها پدید می‌آید و بار الکتریکی ندارد.</p></div>
+    <div class="term"><span class="p">ص ۵۴۲</span><b>پروتون</b><p>ذره‌ای از خانوادهٔ هادرون‌ها است که از جمع شدن مجموعه‌ای از کوارک‌ها پدید می‌آید و بار الکتریکی مثبت دارد.</p></div>
+    <div class="term"><span class="p">ص ۵۴۲</span><b>علیت</b><p>یعنی هر حادثه و تغییری، سبب و علتی دارد که باعث حادث شدن یا رخ دادن آن تغییر می‌شود. علیت قانونی حتمی است؛ زیرا نقض آن مستلزم آن است که عدم مطلق مولد باشد، در حالی که چنین چیزی محال است. اینکه عدم مطلق نامولّد است، از بدیهیات می‌باشد و به نظریه‌پردازی و اثبات نیاز ندارد. عقل به روشنی حکم می‌کند که عدم مطلق به خودی خود نمی‌تواند تولیدکننده باشد؛ زیرا عدم مطلق به طور کامل فاقد موجودیت است و بنابراین نمی‌توان تصور نمود که از آن چیزی صادر گردد. مولد بودن عدم مطلق، نتیجه‌ای است که از راهبرد الغای اصل علیت در مکانیک کوانتوم به دست می‌آید. این در حالی است که رویداد کوانتومی در مکانیک کوانتوم از محیطی سرشار از موجودیت استخراج می‌شود. فضا عبارت است از وجود ابعاد کیهانی، و ما نمی‌توانیم چشمان خود را از محیطی که رویدادها در آن واقع می‌شوند، ببندیم و بگوییم: رویدادهای کوانتومی — از قبیل ناپایداری‌های کوانتومی در خلأ — از عدم مطلق سرچشمه گرفته است، صرفاً به این دلیل که ما نمی‌توانیم یا نتوانسته‌ایم دلیل پیدایش آنها را شناسایی کنیم.</p></div>
+    <div class="term"><span class="p">ص ۵۴۲</span><b>هوشمندی</b><p>به طور کلی نشان‌دهندهٔ توانایی در سازماندهی کنش‌ها و واکنش‌ها براساس داده‌های فضا و محیط می‌باشد که معمولاً برای جلب منفعت و دفع ضرر صورت می‌گیرد. وجود ابزار هوشمندی (مانند مغز یا سیستم عصبی) در یک جاندار، باعث می‌شود که وی بتواند سایر توانایی‌های بیولوژیکی و اعضایش را مانند یک اسلحهٔ بیولوژیکی جهت کسب منفعت بیشتر و چند برابر نمودن آن‌ توانایی‌ها سازماندهی کند.</p></div>
+  </div>
+  <p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p>
+</section>
+
+<footer>
+  <p><b>منبع:</b> متن کامل پیوست ۱ (ص ۵۴۱–۵۴۲) از خوانش‌گر رسمی کتابخانهٔ هوشمند دعوت یمانی خوانده شده است: <a href="https://books.ahmadalhassan.com/readbookshow/63" target="_blank" rel="noopener">books.ahmadalhassan.com/readbookshow/63</a> — دسترسی و تأیید زنده: ۵ دسامبر ۲۰۲۶. مشخصات چاپ فارسی از صفحهٔ ۲ و فهرست از صفحات ۱۰–۱۱ همان کتاب است.</p>
+  <p><b>دقت و محدودیت:</b> این صفحه تعریف‌های پیوست ۱ را با همان عبارت‌های کتاب می‌آورد، نه داوری مستقل دربارهٔ درستی علمی یا فلسفی آن‌ها. در تعریف فوتون، معادلهٔ اینشتین در متن خوانش‌گر به‌صورت تصویر آمده و استخراج متن آن را خالی نشان می‌دهد؛ در این صفحه با نماد E=mc² نوشته شده است.</p>
+  <p>با این پیوست، شش فصل کتاب «توهم بی‌خدایی» و واژه‌های کلیدی آن کامل شد؛ پس از آن فقط پیوست ۲ (پاسخ به برخی آرا، از صفحهٔ ۵۴۳) و منابع کتاب باقی می‌ماند.</p>
+</footer>
+
+</div>
+
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن پیوست بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — پیوست را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script>
+<script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body>
+</html>

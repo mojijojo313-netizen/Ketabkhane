@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>رساله‌ای در فقه خُمس — بخش ۱: اندرز و پیشگفتار؛ محور اول: واجب‌بودن خُمس</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+  --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+  --line:#2c5a48; --danger:#e08a7a; --radius:18px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e3d2f; --surface:#134736; --surface2:#1a5240; --ink:#f4ecd8; --muted:#b9cdbd;
+    --accent:#d4a94e; --accent-soft:#1e4636; --amber:#f2d98c; --amber-soft:#3a2c14;
+    --line:#2c5a48; --danger:#e08a7a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='44'%3E%3Cpath d='M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z' fill='none' stroke='%23d4a94e' stroke-opacity='0.16' stroke-width='1.2'/%3E%3C/svg%3E");background-size:38px 44px;color:var(--ink);font-family:"Vazirmatn",system-ui,sans-serif;line-height:1.95;font-size:17px}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 64px}
+button,[role="button"],summary,select,input{min-height:2.5rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.hero{padding:44px 0 8px}
+.kicker{display:inline-block;background:var(--accent);color:#0e3d2f;padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.kicker{color:#0e3d2f}}
+h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.35;margin:16px 0 6px}
+.bookline{color:var(--muted);font-size:1.02rem;margin:0}
+.bookline b{color:var(--ink)}
+.thesis{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:22px 0 6px}
+.thesis h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+.thesis p{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:500}
+.chip b{color:var(--accent)}
+nav.toc{background:transparent;padding:8px 0 6px;margin-top:10px}
+nav.toc .row{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.toc .row::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;min-height:30px;padding:2px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:44px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-num{background:var(--amber);color:#0e3d2f;border-radius:10px;padding:0 12px;font-weight:900;font-size:.95rem;line-height:2}
+@media (prefers-color-scheme: dark){.sec-num{color:#0e3d2f}}
+h2.sec-title{font-size:clamp(1.35rem,4vw,1.7rem);font-weight:900;margin:0;line-height:1.5}
+.pages{color:var(--muted);font-size:.88rem;font-weight:700}
+.lede{color:var(--muted);margin:4px 0 16px}
+h3{font-size:1.12rem;font-weight:800;margin:26px 0 6px}
+p{margin:8px 0}
+.pg{color:var(--amber);font-weight:800;font-size:.85em;white-space:nowrap}
+blockquote{margin:16px 0;padding:14px 20px;background:var(--accent-soft);border-radius:14px;font-weight:700}
+blockquote .src{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:6px}
+ul,ol{padding-right:22px;margin:8px 0}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card h3,.card h4{margin-top:0}
+.card h4{font-size:1.02rem;margin-bottom:4px}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:800}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:8px 0}
+  td{border-bottom:none;padding:4px 14px}
+  td:first-child{font-weight:800;color:var(--accent)}
+}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.q{margin:0 0 22px}
+.q:last-of-type{margin-bottom:6px}
+.q p.qt{font-weight:800;margin:0 0 8px}
+.q .opts{display:grid;gap:8px}
+.q .opt{background:var(--surface2);border:2px solid var(--line);border-radius:12px;padding:8px 16px;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:right;min-height:44px;line-height:1.7}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.right{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.q .opt.wrong{border-color:var(--danger);color:var(--danger)}
+.q .fb{margin-top:8px;font-size:.93rem;color:var(--muted);min-height:1.6em}
+.q .fb b{color:var(--accent)}
+.quiz .score{font-weight:900;color:var(--amber);font-size:1.05rem;min-height:1.8em;margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900}
+details[open ] summary::after{content:"－"}
+details .body{padding:2px 18px 16px}
+.search{width:100%;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:14px}
+.gloss{display:grid;gap:10px}
+@media(min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.term b{color:var(--accent)}
+.term p{margin:2px 0 0;font-size:.93rem;color:var(--muted)}
+.term .p{float:left;color:var(--amber);font-weight:800;font-size:.8rem}
+.conclusion{background:var(--accent);color:#0e3d2f;border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+@media (prefers-color-scheme: dark){.conclusion{color:#0e3d2f}}
+.conclusion h3{color:inherit;margin-top:0}
+.conclusion li{margin:9px 0}
+.final-quote{font-size:1.12rem;font-weight:800;text-align:center;padding:22px 10px 4px;line-height:2.1}
+.note{background:var(--amber-soft);border-radius:14px;padding:14px 18px;font-size:.93rem;margin:14px 0}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+footer p{margin:5px 0}
+.hidden{display:none!important}
+
+body,p,li,td,blockquote,.term,.q .opt{overflow-wrap:anywhere}
+</style></head>
+<body><div class="wrap"><header class="hero" id="map"><span class="kicker">رساله‌ای در فقه خُمس · سید احمدالحسن</span><h1>رساله‌ای در فقه خُمس — بخش ۱: اندرز و پیشگفتار؛ محور اول: واجب‌بودن خُمس</h1><p class="bookline">تدریس کتاب <b>«رساله‌ای در فقه خُمس»</b> به‌انضمام ملحقات آن، نوشتهٔ <b>سید احمدالحسن (ع)</b>، گردآوری و تنظیم <b>شیخ علا سالم</b>، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، کد کتاب ۱۱۲/۱، چاپ اول ۱۳۹۶</p><div class="thesis"><h2>حرف اصلی درس در یک جمله</h2><p><b>خُمس واجبی الهی مانند نماز و روزه و حج است؛ غنیمت در آیهٔ خُمس هر بهره و سودی را که انسان به دست آورد شامل می‌شود، و خُمس به امام معصوم (ع) و اوصیای او اختصاص دارد تا آن را هر جا بخواهند قرار دهند. <span class="pg">ص ۲۱–۲۳</span></b></p><p>این درس روی <b>سه پایه</b> ساخته شده است:</p><p>1. آیهٔ ۴۱ انفال فقط مربوط به غنایم جنگ نیست؛ غنایم و فواید، بهره و سودی است که به انسان می‌رسد <span class="pg">ص ۲۱–۲۲</span></p><p>2. آیهٔ ۱۰۳ توبه نیز دربارهٔ خُمس است و پرداخت آن مایهٔ تطهیر و تزکیهٔ خود مؤمن است <span class="pg">ص ۲۲–۲۳ و ۲۵</span></p><p>3. معصوم (ع) خُمس را هر گونه بخواهد مصرف می‌کند و می‌تواند آن را برای هر کس بخواهد حلال کند؛ خوردن مال خُمس بدون حق، چپاول اموال آل محمد (ع) است <span class="pg">ص ۲۴–۲۶</span></p></div><div class="meta"><span class="chip">صفحات درس: <b>۹ تا ۲۶</b></span><span class="chip">بخش: <b>۱ از ۶</b></span><span class="chip">کتاب: <b>رساله‌ای در فقه خُمس</b></span><span class="chip">نویسنده: <b>سید احمدالحسن (ع)</b></span></div></header><nav class="toc" aria-label="فهرست درس"><div class="row"><a href="#map">نقشه</a><a href="#t1">۱) اندرز رساله</a><a href="#t2">۲) خُمس روزانه</a><a href="#t3">۳) حکمت و مالیات</a><a href="#t4">۴) اقتصاد اسلامی</a><a href="#t5">۵) منابع رساله</a><a href="#t6">۶) آیهٔ انفال</a><a href="#t7">۷) غنایم و فواید</a><a href="#t8">۸) اختصاص به امام</a><a href="#t9">۹) سود مؤمن</a><a href="#summary">جمع‌بندی</a><a href="#quiz">آزمون</a><a href="#glossary">واژه‌نامه</a></div></nav>
+<section id="t1"><div class="sec-head"><span class="sec-num">بخش 1</span><h2 class="sec-title">اندرز این رساله: گردآوری مسائل خُمس و نامهٔ امام رضا (ع)</h2><span class="pages">ص ۹–۱۰</span></div><p class="lede">فرمان سید احمدالحسن (ع) به گردآورنده و کلید روزی بودن خُمس</p><p>رساله با اندرز سید احمدالحسن (ع) آغاز می‌شود: مسائلی دربارهٔ خُمس در «پاسخ‌های روشنگر» و دیگر کتاب‌ها، مثل «شرایع»، وجود دارد؛ آن‌ها را گردآوری کن و کتابی بنویس که توضیح و جزئیات خُمس در آن مفصّل باشد تا برادران و خواهران به مقتضای آن عمل کنند، و اگر موارد مبهمی بود می‌توانی سؤال کنی <span class="pg">ص ۹</span>.</p>
+<p>سپس نامهٔ امام رضا (ع) به بازرگانی از فارس، از پیروان ایشان، که دربارهٔ خُمس اجازه خواسته بود نقل می‌شود: خداوند وسعت‌دهنده و کریم است؛ در عمل ضامن ثواب و در تنگنا ضامن غم و اندوه. هیچ مالی حلال نیست جز از راهی که خدا حلال کرده و خُمس کمک به ما است بر دین ما و عیالات و پیروان ما و آن‌چه می‌بخشیم و آبرویی که از ترس قهر و زور می‌خریم؛ آن را از ما دریغ ندارید و خود را از دعای ما محروم نسازید <span class="pg">ص ۹</span>:</p>
+<blockquote>«به‌راستی که دادن خمس کلیدِ روزیِ شما و مایهٔ پاک‌شدن گناهان شما»<span class="src">ص ۹</span></blockquote>
+<p>و چیزی است که برای روز تنگدستی و بینوایی خود آماده می‌کنید. مسلمان کسی است که به عهد خدا وفا کند، نه آن‌که زبان بپذیرد و با دل مخالفت کند. پاورقی: کافی، ج۱، ص۵۴۷، ح۲۵ <span class="pg">ص ۹–۱۰</span>.</p></section><section id="t2"><div class="sec-head"><span class="sec-num">بخش 2</span><h2 class="sec-title">پیشگفتار: خُمس روزانه است و محاسبهٔ آن حداکثر سالانه</h2><span class="pages">ص ۱۱–۱۲</span></div><p class="lede">آیهٔ ۱۰۳ توبه و پاسخ سید احمدالحسن (ع) دربارهٔ سرآغاز سال خُمسی</p><p>پیشگفتار با آیهٔ ۱۰۳ توبه آغاز می‌شود: «از اموال آن‌ها صدقه‌ای بستان تا آن‌ها را با آن پاک و منزّه سازی، و برای آن‌ها دعا کن زیرا دعای تو مایهٔ آرامشی برای آن‌ها است»؛ گردآورنده می‌گوید این آیه به روایات آل محمد (ع) اشاره به وجوب خُمس دارد <span class="pg">ص ۱۱</span>.</p>
+<p>پرسش او: آیا مقرّر کردن سرآغاز سال خُمسی به‌طور کلی واجب است، چه مکلّف بداند از مخارج سالش چیزی اضافه می‌آید و چه نداند؟ پاسخ <span class="pg">ص ۱۱–۱۲</span>:</p>
+<blockquote>«خمس، روزانه است. مؤمن خود را هر روز مورد محاسبه قرار می‌دهد»<span class="src">ص ۱۱</span></blockquote>
+<p>اما چون برای مردم مشقّت‌آور است و عادت کرده‌اند حساب‌های شخصی، مؤسسات و شرکت‌ها را سالانه بررسی کنند، ما گفتیم سالیانه باشد؛ مؤمن باید حداکثر در یک سال خود را محاسبه کند و جایز نیست مدّت را بیش از این قرار دهد. خُمس برای امام است؛ می‌تواند آن را زمانی ساقط و زمانی واجب گرداند و مدّت محاسبه را ماهانه، فصلی، سالانه، چنان‌که اکنون است، یا به‌شکل دیگری قرار دهد <span class="pg">ص ۱۲</span>.</p></section><section id="t3"><div class="sec-head"><span class="sec-num">بخش 3</span><h2 class="sec-title">حکمت خُمس: ادارهٔ امور مردم، مساوات و دفع فقر؛ و مقایسه با مالیات</h2><span class="pages">ص ۱۲–۱۴</span></div><p class="lede">خُمس در دست امام عدالت را محقق می‌کند؛ مالیات با اکراه و بی‌ثواب است</p><p>از حکمت‌های خُمس: اگر خدا بخواهد امام حکومت کند، با آن امور عامّهٔ مردم و احتیاجاتشان، خصوصاً فقیران، را اداره می‌کند؛ با خُمس بین مردم مساوات برقرار، فقر از فقرا دفع و عدالت محقق می‌شود. آیهٔ ۷ حشر: آن‌چه خدا از مردم قریه‌ها نصیب فرستاده‌اش کرده از آنِ خدا و پیامبر و خویشاوندان و یتیمان و مسکینان و درراه‌ماندگان است، تا میان توانگران دست به دست نشود؛ هر چه فرستاده داد بستانید و از هر چه منع کرد اجتناب کنید <span class="pg">ص ۱۲–۱۳</span>.</p>
+<p>در بیشتر کشورها مالیاتی تقریباً به اندازهٔ خُمس مقرّر می‌کنند، اما در مالیات اجر و ثوابی نیست. کافران به خلیفهٔ خدا و مؤمنان به حاکمیّت مردم آن را با اکراه می‌پردازند، چون دولت‌ها وادارشان می‌کنند خُمس را تحت عنوان مالیات بدهند؛ آیهٔ ۳۶ انفال حسرت و مغلوبیت آنان را می‌گوید <span class="pg">ص ۱۳</span>.</p>
+<p>خداوند از رحمتش خُمس را بر مؤمنان واجب کرده و برای پرداختش ثواب می‌دهد و پاکشان می‌گرداند، به آیهٔ ۱۰۳ توبه؛ زندگی در طاعت یا معصیت، تفاوتش پیروی از خلیفهٔ خدا یا سرپیچی از اوست <span class="pg">ص ۱۳–۱۴</span>.</p></section><section id="t4"><div class="sec-head"><span class="sec-num">بخش 4</span><h2 class="sec-title">جایگاه خُمس در اقتصاد اسلامی عادلانه</h2><span class="pages">ص ۱۴–۱۶</span></div><p class="lede">نه سرمایه‌داری و نه سوسیالیستی؛ اقتصاد در دست زاهدِ عادلِ حکیم</p><p>خُمس در برپایی اقتصاد اسلامی عادلانه بسیار مهم است. اسلام به سرمایه‌داری یا سوسیالیستی اعتقاد ندارد؛ خُمس اقتصاد را در دست شخصی مطمئناً زاهد، عادل و حکیم در اجرا قرار می‌دهد و مواسات میان مؤمنان و سرزمین‌های مؤمنان تضمین می‌شود: سرزمینی در پرخوری و رفاه و سرزمینی دیگر در فقر نخواهد بود، امور فقرا و ایتام و بیوه‌ها اصلاح می‌شود و گرسنه و برهنه و بی‌سرپناه نمی‌ماند <span class="pg">ص ۱۴</span>.</p>
+<p>پرخوری و فقر اثر اجتماعی منفی دارند: کرم و همدردی و ایثار کم و فساد جنسی و بخل بروز می‌کند. انفاق خلیفهٔ خدا با زهدش اسوه‌ای می‌شود که پرخور را به احساس قصور می‌رساند؛ برخلاف دولت طاغوت <span class="pg">ص ۱۴–۱۵</span>.</p>
+<p>خلیفهٔ خدا پیشوای دینی، اخلاقی، اجتماعی و اقتصادی اصلاح‌کنندهٔ اوضاع مردم است. آیهٔ ۹۶ اعراف، برکات آسمان و زمین برای ایمان و پرهیزگاری شهرها، فقط امداد غیبی نیست؛ سبب طبیعی مادّی، تصرّف عادلانهٔ خلیفه در خُمس و اعطای آن، را هم شامل می‌شود؛ محوری اساسی اقتصاد اسلامی <span class="pg">ص ۱۵–۱۶</span>:</p>
+<blockquote>«اقتصاد اسلامی متمرکز بر خلیفهٔ خدا است»<span class="src">ص ۱۶</span></blockquote>
+<p>و بدون او اقتصاد اسلامی یا الهیِ محقّق‌کنندهٔ عدالت وجود ندارد <span class="pg">ص ۱۶</span>.</p></section><section id="t5"><div class="sec-head"><span class="sec-num">بخش 5</span><h2 class="sec-title">منابع رساله و شناخت امام با حلال و حرام؛ پنج محور سخن</h2><span class="pages">ص ۱۶–۱۹</span></div><p class="lede">شرایع الاسلام و پاسخ‌های روشنگر؛ صلهٔ امام و انفال نیز ضمیمه شد</p><p>امام با حلال و حرام شناخته می‌شود؛ حارث بن مغیره از ابوعبدالله (ع) پرسید صاحب این امر با چه شناخته می‌شود؟ با سکینه و وقار، و با حلال و حرام، و نیاز مردم به او و بی‌نیازی او از احدی، و سلاح رسول خدا (ص) نزد او؛ و وصیِّ فرزند وصی است. پاورقی: غیبت نعمانی، ص۱۲۹ <span class="pg">ص ۱۶–۱۷</span>.</p>
+<p>بر اساس این روش، رساله شامل پاسخ‌های مهم سید احمدالحسن به مسائل مبتلابه خُمس است و محتوایش همه از اوست، از دو منبع: ۱- فصل خُمس «شرایع الاسلام»؛ ۲- مسائل ارسالی انصار و پاسخ‌های ایشان که برخی در «پاسخ‌های روشنگر» مدوّن شده. چون ملکیّت صلهٔ امام و انفال نیز به امام (ع) برمی‌گردد، آن‌ها هم ضمیمه شده‌اند. <span class="pg">ص ۱۷</span>.</p>
+<p>سخن در فریضهٔ خُمس و ضمیمه‌هایش در پنج محور است: اول واجب‌بودن خُمس؛ دوم آن‌چه خُمسش واجب است؛ سوم تقسیم خُمس؛ چهارم انفال؛ پنجم صلهٔ امام <span class="pg">ص ۱۹</span>.</p></section><section id="t6"><div class="sec-head"><span class="sec-num">بخش 6</span><h2 class="sec-title">محور اول: در واجب‌بودن خُمس و آیهٔ ۴۱ انفال</h2><span class="pages">ص ۲۱–۲۲</span></div><p class="lede">واجبی الهی مانند نماز و روزه و حج؛ آیه فقط غنایم جنگ نیست</p><p>در واجب بودن خُمس اشکالی نیست؛ واجبی الهی است مانند نماز، روزه، حج و سایر موارد. حق‌تعالی در آیهٔ ۴۱ انفال می‌فرماید <span class="pg">ص ۲۱</span>:</p>
+<blockquote>«وَاعْلَمُوا أَنَّمَا غَنِمْتُمْ مِنْ شَيْءٍ فَأَنَّ لِلَّهِ خُمُسَهُ وَلِلرَّسُولِ وَلِذِي الْقُرْبَىٰ وَالْيَتَامَىٰ وَالْمَسَاكِينِ وَابْنِ السَّبِيلِ إِنْ كُنْتُمْ آمَنْتُمْ بِاللَّهِ...»<span class="src">ص ۲۱</span></blockquote>
+<p>یعنی بدانید هرگاه چیزی به غنیمت گرفتید خُمس آن از آنِ خدا و پیامبر و خویشاوندان و یتیمان و مسکینان و درراه‌ماندگان است، اگر به خدا ایمان آورده‌اید. هیچ‌کس نمی‌تواند آیه را فقط مربوط به غنایم جنگ بداند، در حالی که فصل‌الخطاب آن نزد همتای قرآن و بازگوکنندهٔ آن است و ایشان فرموده‌اند غنیمت هر آن‌چه انسان به دست آورد و هر سودی را شامل می‌شود <span class="pg">ص ۲۱–۲۲</span>.</p>
+<p>پاورقی: اهل سنت کوشیده‌اند آیه را جنگی بدانند ولی از رسول خدا (ص) در صحیح روایت می‌کنند خُمس در هر غنیمتی واجب است؛ ابن‌کثیر حدیث عبدالقیس در صحیحین را می‌آورد که پیامبر (ص) آنان را به ایمان، نماز، زکات و پرداخت خُمس غنیمت امر کرد و بخاری بابی «ادای خُمس از ایمان است» قرار داد؛ تفسیر ابن‌کثیر، ج۲، ص۳۲۵. <span class="pg">ص ۲۱–۲۲</span>.</p></section><section id="t7"><div class="sec-head"><span class="sec-num">بخش 7</span><h2 class="sec-title">غنایم و فواید: هر بهره و سودی؛ و آیهٔ ۱۰۳ توبه دربارهٔ خُمس</h2><span class="pages">ص ۲۲–۲۳</span></div><p class="lede">صحیحهٔ علی بن مهزیار از امام جواد (ع) و فقه رضوی</p><p>در صحیحهٔ علی بن مهزیار از امام جواد (ع): در غنائم و فواید بر مردم لازم است هر سال خُمس آن را بدهند؛ «واعلموا أَنَّما غنمتم»؛ غنایم و فواید بهره‌ای است که انسان به چنگ می‌آورد و سودی که به او می‌رسد. پاورقی: استبصار طوسی، ج۲، ص۶۰، ح۱۲ <span class="pg">ص ۲۲</span>:</p>
+<blockquote>«غنیمت هر آن‌چه را که انسان به دست آورد و هر سودی را که به دست آورد شامل می‌شود»<span class="src">ص ۲۲</span></blockquote>
+<p>در فقه رضوی: هر چه مردم به دست آورند غنیمت است، خواه گنج یا معادن یا غوّاصی دریا یا اموال گرفته‌شده بدون جنگ از کفّار، که اختلافی در آن نیست، و هر آن‌چه ادّعا کرده‌اند خُمس ندارد، مثل سود بازرگانی، محصولات کشتزارها و باغ‌ها و درآمدهای بازرگانی و صنعتی و ارث، زیرا همه غنیمت و سود و بهره است. پاورقی: فقه الرضا، ص۲۹۳؛ مستند الشیعهٔ نراقی، ج۱۰، ص۱۰ <span class="pg">ص ۲۲</span>.</p>
+<p>آیهٔ ۱۰۳ توبه: «از اموال آن‌ها صدقه‌ای بستان تا آن‌ها را پاک و منزّه سازی و برای آن‌ها دعا کن» نیز دربارهٔ خُمس است و «الصلاة علیهم» یعنی دعا برای آنان. امام جواد (ع) به علی بن مهزیار نوشت دوستانم یا برخی‌شان در پرداخت واجب کوتاهی کرده‌اند و من بر آن شدم با کاری که در خصوص خُمس در این سال اجرا کردم پاک و تزکیه‌شان نمایم، و به همین آیه استناد کرد <span class="pg">ص ۲۲–۲۳</span>.</p></section><section id="t8"><div class="sec-head"><span class="sec-num">بخش 8</span><h2 class="sec-title">اختصاص خُمس به امام معصوم (ع) و حلال کردن آن برای شیعیان</h2><span class="pages">ص ۲۳–۲۵</span></div><p class="lede">سهم خاص آنان است و صدقه بر آنان حرام شده؛ توقیع امام مهدی (ع)</p><p><blockquote>«بنابراین خمس به امام معصوم (ع) و حجّت بر خلق در هر زمان ـکه اوصیای وی هستندـ اختصاص دارد»<span class="src">ص ۲۳</span></blockquote></p>
+<p>و آنان حق دارند آن را هر جا بخواهند قرار دهند و هر گونه بخواهند مصرف کنند. عبدالله بن سنان از امام صادق (ع): هر که غنیمت یا درآمدی به دست آورد خُمسش را به فاطمه (ع) و ولیّ امر و حجّت خدا از فرزندانش پس از او بپردازد؛ این سهم خاص آنان است، در هرجا بخواهند قرار می‌دهند و صدقه بر آنان حرام شده؛ حتّی خیاطی که پیراهنی به پنج درهم بدوزد یک درهمش برای ماست مگر آن را بر شیعیان حلال سازیم تا فرزندانشان پاک به دنیا آیند. پاورقی: وسائل الشیعه، ج۶، ص۳۵۱، ح۸ <span class="pg">ص ۲۳–۲۴</span>.</p>
+<p>معصوم (ع) خُمس را هر شکل بخواهد مصرف می‌کند و با آن‌که حقّ واجب او از سوی خدا بر بندگان است، می‌تواند برای هر کس بخواهد حلالش کند. توقیع امام مهدی (ع) به اسحاق بن یعقوب از طریق سفیر دوم، محمد بن عثمان عمری: آنان که اموال ما را با اموال خود درمی‌آمیزند، هر کس از آن چیزی را حلال نماید و بخورد آتش خورده است؛ و اما خُمس بر شیعیان ما مباح و تا ظهور امر ما حلال شد تا ولادتشان پاکیزه و نه خبیث و آلوده باشد. پاورقی: کمال‌الدین، ص۴۸۵ <span class="pg">ص ۲۴</span>.</p>
+<p>پس جرم چپاول و حلال کردن اموال آل محمد (ع) به دست فقهای گمراه روشن است؛ و ستیز آنان با امام مغیّب و دعوتش، آغازشده با وصی و یمانی‌اش احمدالحسن (ع)، به وسیلهٔ اموال امام. صاحب خُمس روز قیامت موقفی دارد که حقّ خود را مطالبه می‌کند و روز سختی بر انکارکنندگان و منع‌کنندگان حقّ الهی است، چه رسد به خورندهٔ آن به عداوت. محمد بن مسلم از امام باقر یا صادق (ع): سخت‌ترین شرایط مردم روز قیامت برخاستن صاحب خُمس و گفتن «پروردگارا خُمس من؟» است؛ ما خُمس را برای شیعیان مباح ساختیم تا ولادتشان پاک گردد. پاورقی: کافی، ج۱، ص۵۴۷، ح۲۰ <span class="pg">ص ۲۴–۲۵</span>.</p></section><section id="t9"><div class="sec-head"><span class="sec-num">بخش 9</span><h2 class="sec-title">سود پرداخت خُمس به خود مؤمن برمی‌گردد؛ خوردن مال خُمس بدون حق</h2><span class="pages">ص ۲۵–۲۶</span></div><p class="lede">امام به آن‌چه در دست مردم است محتاج نیست؛ مردم نیازمند پذیرش اویند</p><p>مؤمن توجه داشته باشد <span class="pg">ص ۲۵</span>:</p>
+<blockquote>«پرداختن خمس به اهل معیّن شده‌اش سودی است که به خود مؤمن برمی‌گردد نه به کس دیگر»<span class="src">ص ۲۵</span></blockquote>
+<p>کدام مؤمن از تطهیر و تزکیهٔ حاصل از دریافت خُمس توسط امام بی‌نیاز است؟ امام صادق (ع): پندارندهٔ احتیاج امام به دست مردم کافر است؛ مردم نیاز دارند امام بپذیرد. پاورقی: کافی، ج۱، ص۵۳۷، ح۱ <span class="pg">ص ۲۵–۲۶</span>.</p>
+<p>عمل قبیح وکلای مرجعیّت فقهای آخرالزمان شایستهٔ تأمّل است؛ یکی از دلایل فساد اخلاقی دفاتر مرجعیّت و وکلای آن‌ها خوردن مال خُمس بی هیچ صورت حقّی است. ضریس کناسی از امام صادق (ع) پرسید زنا چگونه بر مردم وارد شده؟ فرمود: از راه خُمس ما اهل‌بیت که نمی‌پردازند، مگر شیعیان پاک ما که خُمس برای هنگام تولدشان حلال است. پاورقی: کافی، ج۱، ص۵۴۶، ح۱۶. محور با سپاس خدا برای نعمت هدایت و ولایت پایان می‌یابد <span class="pg">ص ۲۶</span>.</p></section>
+<section id="summary"><div class="sec-head"><span class="sec-num">پایان</span><h2 class="sec-title">جمع‌بندی درس برای مرور سریع</h2></div><div class="conclusion"><h3>خلاصهٔ این بخش؛ چیزهایی که باید بماند</h3><ol><li>خُمس واجبی الهی است، مانند نماز، روزه و حج <span class="pg">ص ۲۱</span></li><li>آیهٔ ۴۱ انفال فقط غنایم جنگ نیست؛ غنیمت هر بهره و سودی است که انسان به دست آورد <span class="pg">ص ۲۱–۲۲</span></li><li>گنج، معادن، غوّاصی، سود بازرگانی، محصولات کشتزار و باغ، درآمد صنعتی و ارث، همه غنیمت و سود محسوب می‌شود <span class="pg">ص ۲۲</span></li><li>آیهٔ ۱۰۳ توبه نیز دربارهٔ خُمس است و «الصلاة علیهم» یعنی دعا برای آنان <span class="pg">ص ۲۳</span></li><li>خُمس به امام معصوم (ع) و اوصیای او اختصاص دارد و آنان آن را هر جا بخواهند قرار می‌دهند <span class="pg">ص ۲۳</span></li><li>معصوم (ع) می‌تواند خُمس را برای هر کس بخواهد حلال کند؛ تا ظهور امر، بر شیعیان حلال شد تا ولادتشان پاکیزه باشد <span class="pg">ص ۲۴</span></li><li>سود پرداخت خُمس به خود مؤمن برمی‌گردد؛ امام محتاج مردم نیست، مردم نیازمند پذیرش اویند <span class="pg">ص ۲۵–۲۶</span></li><li>خوردن مال خُمس بی هیچ صورت حقّی، چپاول اموال آل محمد (ع) و خوردن آتش است <span class="pg">ص ۲۴ و ۲۶</span></li></ol></div></section>
+<section id="quiz"><div class="sec-head"><span class="sec-num">آزمون</span><h2 class="sec-title">آزمون — ۵ پرسش</h2></div><p class="lede">روی پاسخ درست بزن؛ همان لحظه نتیجه و توضیحش را می‌بینی.</p><div class="quiz" id="quizBox"><div class="q" data-right="1"><p class="qt">1. خُمس از دید محور اول چه حکمی دارد؟</p><div class="opts"><button type="button" class="opt">مستحب مؤکد است</button><button type="button" class="opt">واجبی الهی است، مانند نماز، روزه و حج</button><button type="button" class="opt">فقط در زمان حکومت امام واجب است</button></div><p class="fb"></p></div><div class="q" data-right="2"><p class="qt">2. غنیمت در آیهٔ ۴۱ انفال شامل چه می‌شود؟</p><div class="opts"><button type="button" class="opt">فقط غنایم جنگ</button><button type="button" class="opt">فقط گنج و معدن</button><button type="button" class="opt">هر آن‌چه انسان به دست آورد و هر سودی که به دست آورد</button></div><p class="fb"></p></div><div class="q" data-right="0"><p class="qt">3. آیهٔ ۱۰۳ توبه در این رساله دربارهٔ چیست؟</p><div class="opts"><button type="button" class="opt">خُمس؛ و «الصلاة علیهم» یعنی دعا برای آنان</button><button type="button" class="opt">زکات فطره</button><button type="button" class="opt">صدقهٔ مستحبی</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">4. خُمس به چه کسی اختصاص دارد؟</p><div class="opts"><button type="button" class="opt">فقهای آخرالزمان</button><button type="button" class="opt">امام معصوم (ع) و اوصیای او</button><button type="button" class="opt">حاکم وقت</button></div><p class="fb"></p></div><div class="q" data-right="1"><p class="qt">5. سود پرداخت خُمس به اهل معیّن‌شده‌اش به چه کسی برمی‌گردد؟</p><div class="opts"><button type="button" class="opt">به امام، چون به مال مردم محتاج است</button><button type="button" class="opt">به خود مؤمن، با تطهیر و تزکیهٔ او</button><button type="button" class="opt">به گردآورندهٔ خُمس</button></div><p class="fb"></p></div><p class="score" id="quizScore" aria-live="polite"></p></div></section>
+<section id="glossary"><div class="sec-head"><span class="sec-num">واژه</span><h2 class="sec-title">واژه‌نامهٔ این بخش</h2></div><input class="search" id="glossSearch" type="search" placeholder="جست‌وجو در واژه‌نامه…" aria-label="جست‌وجو در واژه‌نامه"><div class="gloss" id="glossList"><div class="term"><span class="p">ص ۲۱</span><b>خُمس</b><p>یک‌پنجم؛ واجبی الهی مانند نماز، روزه و حج</p></div><div class="term"><span class="p">ص ۲۲</span><b>غنیمت و فایده</b><p>بهره‌ای که انسان به چنگ می‌آورد و سودی که به او می‌رسد</p></div><div class="term"><span class="p">ص ۱۱–۱۲</span><b>سال خُمسی</b><p>مدّت محاسبهٔ مؤمن؛ حداکثر یک سال، و خُمس در اصل روزانه است</p></div><div class="term"><span class="p">ص ۲۴</span><b>توقیع شریف</b><p>نامهٔ امام مهدی (ع) به اسحاق بن یعقوب از طریق سفیر دوم</p></div><div class="term"><span class="p">ص ۲۴</span><b>حلال کردن خُمس</b><p>معصوم (ع) می‌تواند خُمس را برای هر کس بخواهد حلال کند</p></div><div class="term"><span class="p">ص ۲۵</span><b>تطهیر و تزکیه</b><p>پاک و منزّه شدن مؤمن با دریافت خُمس توسط امام، طبق آیهٔ ۱۰۳ توبه</p></div><div class="term"><span class="p">ص ۱۴ و ۱۶</span><b>اقتصاد اسلامی</b><p>متمرکز بر خلیفهٔ خدا؛ نه سرمایه‌داری و نه سوسیالیستی</p></div><div class="term"><span class="p">ص ۱۷</span><b>صلهٔ امام و انفال</b><p>ملکیّتشان نیز به امام (ع) برمی‌گردد و به خُمس ضمیمه شده‌اند</p></div></div><p id="glossEmpty" class="hidden" style="color:var(--muted)">واژه‌ای با این جست‌وجو پیدا نشد.</p></section>
+<footer><p><b>منبع:</b> متن کامل کتاب «رساله‌ای در فقه خُمس» نوشتهٔ سید احمدالحسن (ع)، گردآوری و تنظیم شیخ علا سالم، ترجمهٔ گروه مترجمان انتشارات انصار امام مهدی (ع)، کد کتاب ۱۱۲/۱، چاپ اول ۱۳۹۶، ۸۱ صفحه؛ صفحات این درس: ۹ تا ۲۶.</p><p><b>دقت و محدودیت:</b> این صفحه خلاصهٔ آموزشی کتاب است و فقط آنچه را در کتاب آمده می‌آورد؛ نقل‌قول‌های مشخص‌شده با شمارهٔ صفحه، عین عبارت کتاب‌اند؛ نه داوری مستقل و نه نتیجه‌گیری شخصی. پاورقی‌های مهم کتاب در متن گنجانده شده است.</p></footer></div>
+<script>
+// Quiz: instant feedback + score
+(function(){
+  var qs = document.querySelectorAll("#quizBox .q");
+  var scoreEl = document.getElementById("quizScore");
+  var answered = 0, correct = 0;
+  qs.forEach(function(q){
+    var right = parseInt(q.getAttribute("data-right"),10);
+    var opts = q.querySelectorAll(".opt");
+    var fb = q.querySelector(".fb");
+    var done = false;
+    opts.forEach(function(opt, idx){
+      opt.addEventListener("click", function(){
+        if(done) return;
+        done = true; answered++;
+        opts.forEach(function(o){ o.disabled = true; });
+        if(idx === right){
+          correct++;
+          opt.classList.add("right");
+          fb.innerHTML = "<b>درست است.</b> آفرین — همین نکته از متن درس بود.";
+        } else {
+          opt.classList.add("wrong");
+          opts[right].classList.add("right");
+          fb.innerHTML = "<b>درست نبود.</b> پاسخ درست با رنگ سبز مشخص شد؛ توضیحش در بخش مربوط به همین موضوع آمده است.";
+        }
+        if(answered === qs.length){
+          scoreEl.textContent = "نمرهٔ تو: " + correct + " از " + qs.length + (correct === qs.length ? " — درس را کامل گرفته‌ای!" : " — بخش‌هایی را که غلط زدی، یک بار دیگر از روی درس مرور کن.");
+        }
+      });
+    });
+  });
+})();
+
+// Glossary live search
+(function(){
+  var input = document.getElementById("glossSearch");
+  var terms = document.querySelectorAll("#glossList .term");
+  var empty = document.getElementById("glossEmpty");
+  input.addEventListener("input", function(){
+    var q = input.value.trim();
+    var visible = 0;
+    terms.forEach(function(t){
+      var hit = !q || t.textContent.indexOf(q) !== -1;
+      t.classList.toggle("hidden", !hit);
+      if(hit) visible++;
+    });
+    empty.classList.toggle("hidden", visible !== 0);
+  });
+})();
+</script><script>/*kb-pill-nav*/(function(){document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var id=a.getAttribute("href").slice(1);if(!id)return;if(id==="map"){window.scrollTo({top:0,behavior:"smooth"});return;}var t=document.getElementById(id);if(t){t.scrollIntoView({behavior:"smooth",block:"start"});}});});})();</script>
+</body></html>
