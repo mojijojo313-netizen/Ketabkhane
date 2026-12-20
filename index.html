@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#0e3d2f">
+<meta name="theme-color" content="#0b2e23">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
 <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="کتابخانه">
 <title>کتابخانه</title>
 <style>
@@ -125,7 +125,7 @@ button{font-family:inherit;cursor:pointer}
 .jump input{width:56px;padding:7px 6px;font-family:inherit;font-size:15px;text-align:center;border:1px solid #ddd2ba;border-radius:99px;background:#fff;outline:none}
 .jump button,.fbtn{background:#fff;border:1px solid #ddd2ba;color:#5d5240;border-radius:99px;padding:6px 13px;font-size:14px;font-weight:700}
 .page-outer{max-width:760px;margin:6px auto 92px;padding:0 12px}
-.page{background:#fffdf4;border:2px solid #c9a227;outline:1px solid #c9a227;outline-offset:4px;border-radius:4px;padding:28px 22px 20px;min-height:calc(100dvh - 170px);box-shadow:0 4px 14px rgba(60,45,10,.14);font-family:'Amiri',serif}
+.page{background:#fffdf4;color:#2b2620;border:2px solid #c9a227;outline:1px solid #c9a227;outline-offset:4px;border-radius:4px;padding:28px 22px 20px;min-height:calc(100dvh - 170px);box-shadow:0 4px 14px rgba(60,45,10,.14);font-family:'Amiri',serif}
 .page p{margin:0 0 12px;text-align:justify;font-size:var(--fs,18px);line-height:2;overflow-wrap:anywhere}
 .page p.center{text-align:center}
 .page p.head{font-weight:700;text-align:right;font-size:calc(var(--fs,18px) + 2px);margin:16px 0 10px}
@@ -139,6 +139,84 @@ button{font-family:inherit;cursor:pointer}
 .reader-nav button:disabled{opacity:.35}
 .reader-nav .of{color:#6f6350;font-size:14px;white-space:nowrap}
 .lesson-frame{position:fixed;inset:64px 0 0 0;width:100%;height:calc(100% - 64px);border:0;background:#0e3d2f}
+
+/* ---- sync 2026-12-21: emerald/gold dark theme, model-10 shelves ---- */
+body{background:#0b2e23;color:#f4ecd8}
+.chrome{background:#0b2e23}.chrome .ct{color:#f4ecd8}
+.circle-btn{background:#0e3d2f;color:#f4ecd8;box-shadow:0 2px 8px rgba(0,0,0,.35)}
+.hero-card{background:radial-gradient(circle at 85% 0%,#14503c 0,#0e3d2f 55%,#0a2f24 100%);color:#f4ecd8;padding:14px 16px}
+.hero-kicker{color:#d9a441;font-size:12px}
+.hero-card h1{font-size:24px;margin:0}
+.hero-flag{position:absolute;top:10px;right:12px;width:64px;height:auto;border-radius:6px;box-shadow:0 3px 8px rgba(0,0,0,.4)}
+.hero-head{padding-right:74px;min-height:52px}
+.saved-pill{position:absolute;top:12px;left:12px;display:inline-flex;align-items:center;gap:5px;background:rgba(255,255,255,.1);border:1px solid rgba(217,164,65,.55);color:#f4ecd8;border-radius:99px;padding:3px 11px;font-size:11.5px;font-weight:700;z-index:2}
+.saved-pill .cnt{background:#d9a441;color:#241a02;border-radius:99px;padding:0 7px;font-size:11px}
+.ai-note{color:#ffd94d;font-size:13.5px;line-height:1.95;text-align:right;width:100%;margin:8px 0 12px;font-weight:600}
+.stat{background:rgba(255,255,255,.08);border-color:rgba(217,164,65,.35)}
+.stat b{font-size:16px}.stat span{font-size:10.5px;color:#cfe0d5}
+.search input{background:#0e3d2f;border-color:rgba(217,164,65,.45);color:#f4ecd8}
+.search input::placeholder{color:#b9cdbd}
+.search .mag svg circle,.search .mag svg path{stroke:#d9a441}
+.hint{color:#b9cdbd;font-size:12.5px}
+.sec-head h2{color:#f4ecd8}.sec-head .chip{background:rgba(217,164,65,.18);color:#f2d98c}.sec-head .line{background:rgba(217,164,65,.35)}
+.shelves{grid-template-columns:repeat(4,1fr);gap:22px 6px}
+.shelf-hero{margin-top:16px}
+.shelf-hero .shelf-item{width:25%}
+.shelf-ava,.shelf-hero .shelf-ava{width:54px;height:54px;background:#0a0a0a;box-shadow:0 6px 14px rgba(0,0,0,.45),inset 0 0 0 2px #d9a441}
+.shelf-ava svg{width:82%;height:82%}
+.shelf-badge{bottom:-4px;left:50%;transform:translateX(-50%);background:#d9a441;color:#241a02;min-width:18px;height:18px;font-size:10.5px;border-color:#0b2e23;padding:0 5px}
+.shelf-name,.shelf-hero .shelf-name{font-size:13.5px;color:#f4ecd8;margin-top:7px}
+.shelf-meta{color:#b9cdbd;font-size:10.5px}
+.shelf-prog{color:#d9a441;font-size:11px}.shelf-prog .pbar{width:48px}
+.pbar.light{background:rgba(255,255,255,.16)}.pbar.light i{background:#d9a441}
+.banner{background:linear-gradient(180deg,#0e3d2f,#0a2f24)!important;border:1px solid rgba(217,164,65,.4)}
+.banner .ring{width:84px;height:84px;border-color:#d9a441;background:#0a0a0a}
+.book-card .bt{color:#f4ecd8;font-size:12.5px}.book-card .by{color:#b9cdbd;font-size:11px}.book-card .brow{color:#cfe0d5;font-size:11.5px}
+.result,.chapter,.note{background:#0e3d2f;border-color:rgba(217,164,65,.35);color:#f4ecd8}
+.result .rs,.chapter .cs{color:#cfe0d5}.chapter .cp{color:#b9cdbd}
+.ch-num{background:rgba(217,164,65,.18);color:#f2d98c}.chapter.read .ch-num{background:#d9a441;color:#241a02}
+.book-top .author{color:#cfe0d5}
+.book-pills .pill{background:rgba(255,255,255,.08);border-color:rgba(217,164,65,.4);color:#f4ecd8}
+.book-pills .pill.gold{background:rgba(217,164,65,.22);border-color:#d9a441;color:#ffe9a8}
+.btn{background:#d9a441;color:#241a02;box-shadow:0 8px 18px rgba(0,0,0,.35)}
+.empty,.errbox{color:#cfe0d5}.errbox .big{color:#f2d98c}.retry{background:#d9a441;color:#241a02}
+.spin{border-color:rgba(217,164,65,.3);border-top-color:#d9a441}
+.reader-top,.reader-nav{background:#0b2e23;border-color:rgba(217,164,65,.35)}
+.reader-top .ttl{color:#f4ecd8}
+.jump input{background:#0e3d2f;border-color:rgba(217,164,65,.45);color:#f4ecd8}
+.jump button,.fbtn{background:#0e3d2f;border-color:rgba(217,164,65,.45);color:#f4ecd8}
+.reader-nav button{background:#d9a441;color:#241a02}.reader-nav .of{color:#cfe0d5}
+mark.hl{background:#2e9e5b;color:#fff;border-radius:3px;padding:0 1px}
+mark.mk{background:#ffe066;color:#241a02;border-radius:3px;padding:0 1px}
+.defcard{background:#0e3d2f;border:1px solid #d9a441;border-radius:16px;padding:13px 16px;margin:10px 16px;line-height:2}
+.defcard b{color:#f2d98c}
+.audio-sec{margin-top:18px}
+.audio-item{background:#0e3d2f;border:1px solid rgba(217,164,65,.35);border-radius:16px;padding:12px 14px;margin:10px 0}
+.audio-item .at{font-weight:700;margin-bottom:8px}
+.audio-item audio{width:100%}
+.audio-dl{display:inline-block;margin-top:8px;background:#d9a441;color:#241a02;border:0;border-radius:99px;padding:7px 20px;font-weight:800;font-size:14px}
+.mark-fab{position:fixed;z-index:60;background:#d9a441;color:#241a02;border:0;border-radius:99px;padding:9px 18px;font-weight:800;box-shadow:0 6px 16px rgba(0,0,0,.45);font-family:inherit}
+.dialog-bg{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:70;display:flex;align-items:center;justify-content:center;padding:18px}
+.dialog{background:#0e3d2f;color:#f4ecd8;border:1px solid #d9a441;border-radius:18px;padding:18px;width:100%;max-width:420px;max-height:88dvh;overflow:auto}
+.dialog h3{margin:0 0 10px;color:#f2d98c}
+.dialog .sel{background:rgba(255,224,102,.16);border-radius:10px;padding:9px 12px;line-height:1.9;font-size:14px;max-height:110px;overflow:auto}
+.dialog input[type=text],.dialog textarea{width:100%;margin-top:10px;padding:10px 12px;border-radius:12px;border:1px solid rgba(217,164,65,.5);background:#0b2e23;color:#f4ecd8;font-family:inherit;font-size:15px}
+.dialog .row{display:flex;gap:9px;margin-top:14px}
+.dialog .row button{flex:1;border:0;border-radius:99px;padding:11px;font-weight:800;font-family:inherit}
+.dialog .ok{background:#d9a441;color:#241a02}.dialog .no{background:rgba(255,255,255,.12);color:#f4ecd8}
+.label-chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:10px}
+.label-chip{border:1px solid rgba(217,164,65,.6);color:#f2d98c;background:transparent;border-radius:99px;padding:4px 13px;font-family:inherit;font-size:13.5px;font-weight:700}
+.label-chip.on{background:#d9a441;color:#241a02}
+.mark-card{background:#0e3d2f;border:1px solid rgba(217,164,65,.35);border-radius:16px;padding:13px 15px;margin:10px 0;line-height:1.95}
+.mark-card .mt{background:rgba(255,224,102,.16);border-radius:9px;padding:7px 11px}
+.mark-card .ms{color:#b9cdbd;font-size:13px;margin-top:7px}
+.mark-card .acts{display:flex;gap:8px;margin-top:9px}
+.mark-card .acts button,.small-btn{background:rgba(255,255,255,.1);color:#f4ecd8;border:1px solid rgba(217,164,65,.5);border-radius:99px;padding:5px 15px;font-family:inherit;font-weight:700;font-size:13.5px}
+.lesson-bar{position:fixed;bottom:0;right:0;left:0;z-index:25;background:#0b2e23;border-top:1px solid rgba(217,164,65,.4);display:flex;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom))}
+.lesson-bar button{flex:1;background:#d9a441;color:#241a02;border:0;border-radius:99px;padding:11px;font-weight:800;font-family:inherit;font-size:15px}
+.lesson-bar .ghost{background:#0e3d2f;color:#f4ecd8;border:1px solid rgba(217,164,65,.5)}
+.continue-bar{position:fixed;top:70px;right:14px;left:14px;z-index:26;background:#d9a441;color:#241a02;border-radius:14px;padding:10px 14px;font-weight:700;display:flex;justify-content:space-between;align-items:center;box-shadow:0 8px 20px rgba(0,0,0,.4)}
+.continue-bar button{background:transparent;border:0;font-weight:800;font-family:inherit;color:#241a02}
 </style>
 </head>
 <body>
@@ -151,7 +229,8 @@ var BASE=qs.get('data')||window.KETAB_DATA_BASE||'https://mojijojo313-netizen.gi
 var MIRRORS=[BASE,'https://raw.githubusercontent.com/mojijojo313-netizen/Ketabkhane/main/data/'];
 if(BASE.slice(-1)!=='/')BASE+='/';
 var app=document.getElementById('app');
-var catalog=null,booksById={},shelvesById={},textCache={},imageMap={};
+var catalog=null,booksById={},shelvesById={},textCache={},imageMap={},audioData=null,searchTerm='';
+var FLAG_IMG='data:image/webp;base64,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';
 var FA='۰۱۲۳۴۵۶۷۸۹';
 function fa(n){return String(n).replace(/[0-9]/g,function(d){return FA[d]})}
 function en(s){return String(s).replace(/[۰-۹]/g,function(d){return FA.indexOf(d)}).replace(/[٠-٩]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'.indexOf(d)})}
@@ -200,6 +279,7 @@ function setCatalog(c){
 function loadCatalog(){
   /* image-map must not block the home screen; load it lazily. */
   cachedFetch(url('image-map.json')).then(function(r){return r.json()}).then(function(m){imageMap=m||{}}).catch(function(){imageMap={}});
+  if(!audioData)cachedFetch(url('audio.json')).then(function(r){return r.json()}).then(function(m){var first=!audioData;audioData=m||null;if(first&&audioData&&location.hash.indexOf('#/book/')===0)route(true)}).catch(function(){audioData=null});
   /* Catalog loads online from the fast Pages mirror (12s timeout per
      mirror, retry screen on failure) so the APK stays light. */
   return cachedFetch(url('catalog.json')).then(function(r){return r.json()}).then(setCatalog);
@@ -214,11 +294,15 @@ function pct(done,total){return total?Math.round(done*100/total):0}
 var PALETTE=['#4a2c1a','#3b2a5d','#0e3d2f','#1f3a5f','#274156','#3d2a4d','#5d3a1a','#173f35','#2c3e63','#4d2a3a'];
 function shelfColor(sh){return PALETTE[(sh._idx||0)%PALETTE.length]}
 function booksSVG(){
-  var cols=['#2e7d5b','#e3b94e','#b84a39','#3a6ea5','#7a4a9e','#c97b2d'];
-  var x=8,s='';
-  [34,42,30,46,36,40].forEach(function(h,i){s+='<rect x="'+x+'" y="'+(58-h)+'" width="9" height="'+h+'" rx="2" fill="'+cols[i]+'"/>';x+=11});
-  return '<svg viewBox="0 0 84 66" aria-hidden="true">'+s+'<rect x="4" y="58" width="76" height="5" rx="2.5" fill="#8a5a33"/></svg>';
+  /* model 10: black luxury medallion, gold-line arch and books, light point above */
+  return '<svg viewBox="0 0 84 84" aria-hidden="true" fill="none" stroke="#d9a441" stroke-width="2.2" stroke-linecap="round">'+
+  '<circle cx="42" cy="13" r="2.6" fill="#f2d98c" stroke="none"/>'+
+  '<path d="M22 70 V40 a20 20 0 0 1 40 0 V70"/>'+
+  '<path d="M29 70 V42 a13 13 0 0 1 26 0 V70" stroke-width="1.4" opacity=".65"/>'+
+  '<path d="M34 66 V48 M42 66 V44 M50 66 V48"/>'+
+  '<path d="M30 66 h24 M18 72 h48"/></svg>';
 }
+function bookmarkSVG(){return '<svg width="13" height="13" viewBox="0 0 24 24" fill="#d9a441" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg>'}
 function errView(msg,retryHash){
   app.innerHTML='<div class="errbox"><div class="big">اتصال به اینترنت برقرار نشد</div><p>'+esc(msg||'دادهٔ کتابخانه بارگذاری نشد. اتصال اینترنت را بررسی کنید.')+'</p><button class="retry" id="retry">تلاش دوباره</button></div>';
   document.getElementById('retry').onclick=function(){if(retryHash&&location.hash!==retryHash)location.hash=retryHash;else route(true)};
@@ -242,19 +326,22 @@ function homeView(){
   var totalCh=shelves.reduce(function(a,s){return a+shelfChapters(s)},0);
   var totalRead=shelves.reduce(function(a,s){return a+shelfRead(s)},0);
   var h=chrome(null);
-  h+='<div class="hero-card"><div class="hero-book">📗</div><div class="hero-kicker">◆ مجموعهٔ شخصی مطالعه</div><h1>کتابخانه</h1>'+
-     '<p class="hero-sub">قفسه‌ها را باز کن، کتابی را بردار و از همان‌جا که ماندی ادامه بده.</p>'+
+  var marksCount=getMarks().length;
+  h+='<div class="hero-card"><img class="hero-flag" alt="البيعة للّه" src="'+FLAG_IMG+'">'+
+     '<a class="saved-pill" href="#/saved">'+bookmarkSVG()+'ذخیره‌شده‌ها'+(marksCount?' <span class="cnt">'+fa(marksCount)+'</span>':'')+'</a>'+
+     '<div class="hero-head"><div class="hero-kicker">◆ مجموعهٔ شخصی مطالعه</div><h1>کتابخانه</h1></div>'+
+     '<p class="ai-note">این مجموعه با کمک هوش مصنوعی گردآوری و آماده شده است؛ با وجود بازبینی، احتمال خطا در آن وجود دارد و متن اصلی کتاب‌ها مرجع نهایی است.</p>'+
      '<div class="stats"><div class="stat"><b>'+fa(shelves.length)+'</b><span>قفسه</span></div>'+
      '<div class="stat"><b>'+fa(totalBooks)+'</b><span>کتاب</span></div>'+
      '<div class="stat"><b>'+fa(totalCh)+'</b><span>فصل</span></div></div>'+
      '<div class="prog-row"><b>پیشرفت مطالعه</b><span>'+fa(totalRead)+' از '+fa(totalCh)+' فصل · '+fa(pct(totalRead,totalCh))+'٪</span></div>'+
      '<div class="pbar"><i style="width:'+pct(totalRead,totalCh)+'%"></i></div></div>';
-  h+='<div class="search"><span class="mag"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="10.5" cy="10.5" r="6.5" stroke="#8a7f6d" stroke-width="2.2"/><path d="m15.5 15.5 5 5" stroke="#8a7f6d" stroke-width="2.2" stroke-linecap="round"/></svg></span><input id="q" type="search" placeholder="نام کتاب، نویسنده یا موضوع را جستجو کن..." autocomplete="off"></div><div id="results"></div>';
+  h+='<div class="search"><span class="mag"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="10.5" cy="10.5" r="6.5" stroke="#8a7f6d" stroke-width="2.2"/><path d="m15.5 15.5 5 5" stroke="#8a7f6d" stroke-width="2.2" stroke-linecap="round"/></svg></span><input id="q" type="search" placeholder="نام کتاب، نویسنده یا موضوع را جستجو کن…" autocomplete="off" enterkeyhint="search"></div><p class="hint">نام کتاب، نویسنده یا موضوع را بنویس و دکمهٔ جستجوی کیبورد را بزن.</p><div id="results"></div>';
   h+='<div class="wrap"><div class="sec-head"><h2>قفسه‌ها</h2><span class="chip">'+fa(shelves.length)+' قفسه</span><span class="line"></span></div>';
   function shelfItem(sh){
     var ch=shelfChapters(sh),rd=shelfRead(sh);
     return '<a class="shelf-item" href="#/shelf/'+encodeURIComponent(sh.id)+'">'+
-      '<div class="shelf-ava" style="background:'+shelfColor(sh)+'">'+booksSVG()+'<span class="shelf-badge">'+fa((sh.books||[]).length)+'</span></div>'+
+      '<div class="shelf-ava">'+booksSVG()+'<span class="shelf-badge">'+fa((sh.books||[]).length)+'</span></div>'+
       '<div class="shelf-name">'+esc(sh.name)+'</div>'+
       '<div class="shelf-meta">'+fa((sh.books||[]).length)+' کتاب · '+fa(ch)+' فصل</div>'+
       '<div class="shelf-prog"><span>'+fa(pct(rd,ch))+'٪</span><span class="pbar light"><i style="width:'+pct(rd,ch)+'%"></i></span></div></a>';
@@ -262,8 +349,10 @@ function homeView(){
   if(hero)h+='<div class="shelf-hero">'+shelfItem(hero)+'</div>';
   h+='<div class="shelves">'+rest.map(shelfItem).join('')+'</div></div>';
   app.innerHTML=h;window.scrollTo(0,0);
-  var q=document.getElementById('q'),res=document.getElementById('results'),timer=null;
-  q.addEventListener('input',function(){clearTimeout(timer);timer=setTimeout(function(){search(q.value,res)},180)});
+  var q=document.getElementById('q'),res=document.getElementById('results');
+  var doSearch=function(){searchTerm=q.value.trim();search(q.value,res);q.blur()};
+  q.addEventListener('keydown',function(e){if(e.key==='Enter')doSearch()});
+  q.addEventListener('search',doSearch);
   if(qs.get('q')){q.value=qs.get('q');search(q.value,res)}
 }
 function search(query,res){
@@ -280,7 +369,12 @@ function search(query,res){
       }
     });
   })});
-  res.innerHTML='<div class="wrap" style="padding-bottom:0"><div class="sec-head"><h2>نتیجهٔ جست‌وجو</h2><span class="chip">'+fa(count)+'</span><span class="line"></span></div></div>'+
+  var def='';
+  (catalog.shelves||[]).forEach(function(sh){(sh.books||[]).forEach(function(b){(b.chapters||[]).forEach(function(ch){
+    if(!def&&ch.thesis&&(norm(ch.title)===nq||norm(ch.thesis).indexOf(nq)===0||norm(ch.thesis).indexOf('«'+nq+'»')>-1))
+      def='<div class="defcard"><b>تعریف «'+esc(query.trim())+'»</b><br>'+esc(String(ch.thesis).slice(0,600))+'<br><span style="color:#b9cdbd;font-size:13px">از حرف اصلی فصل «'+esc(ch.title)+'» — کتاب «'+esc(b.title)+'»</span></div>';
+  })})});
+  res.innerHTML='<div class="wrap" style="padding-bottom:0"><div class="sec-head"><h2>نتیجهٔ جست‌وجو</h2><span class="chip">'+fa(count)+'</span><span class="line"></span></div></div>'+def+
     (count?out.slice(0,80).join(''):'<div class="empty">چیزی پیدا نشد.</div>');
 }
 
@@ -289,8 +383,9 @@ function shelfView(id){
   var sh=shelvesById[id];if(!sh)return errView('این قفسه پیدا نشد.','#/');
   var ch=shelfChapters(sh),rd=shelfRead(sh);
   var h=chrome('#/');
-  h+='<div class="banner" style="background:linear-gradient(180deg,'+shelfColor(sh)+','+shelfColor(sh)+'e6)"><div class="ring">'+booksSVG()+'</div><h1>'+esc(sh.name)+'</h1>'+
+  h+='<div class="banner"><div class="ring">'+booksSVG()+'</div><h1>'+esc(sh.name)+'</h1>'+
      '<div class="pills"><span class="pill">'+fa((sh.books||[]).length)+' کتاب</span><span class="pill">'+fa(ch)+' فصل</span><span class="pill gold">'+fa(rd)+' فصل خوانده شده</span></div></div>';
+  h+='<div class="search"><span class="mag"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="10.5" cy="10.5" r="6.5" stroke="#d9a441" stroke-width="2.2"/><path d="m15.5 15.5 5 5" stroke="#d9a441" stroke-width="2.2" stroke-linecap="round"/></svg></span><input id="sq" type="search" placeholder="جست‌وجو در همین قفسه…" autocomplete="off" enterkeyhint="search"></div><p class="hint">نام کتاب، نویسنده یا موضوع را بنویس و دکمهٔ جستجوی کیبورد را بزن.</p><div id="sresults"></div>';
   h+='<div class="wrap"><div class="sec-head"><h2>کتاب‌های این قفسه</h2><span class="line"></span></div><div class="grid">';
   (sh.books||[]).forEach(function(b){
     var bc=(b.chapters||[]).length,br=bookRead(b),vols=(b.volumes||[]).length;
@@ -302,6 +397,19 @@ function shelfView(id){
   });
   h+='</div>'+((sh.books||[]).length?'':'<div class="empty">این قفسه خالی است.</div>')+'</div>';
   app.innerHTML=h;window.scrollTo(0,0);
+  var sq=document.getElementById('sq'),sres=document.getElementById('sresults');
+  var doS=function(){
+    var nq=norm(sq.value);searchTerm=sq.value.trim();sq.blur();
+    if(nq.length<2){sres.innerHTML='';return}
+    var out=[],count=0;
+    (sh.books||[]).forEach(function(b){
+      if(norm(b.title).indexOf(nq)>-1||norm(b.author).indexOf(nq)>-1){out.push('<a class="result" href="#/book/'+encodeURIComponent(b.id)+'">'+coverHTML(b,b.cover)+'<div><div class="rt">'+esc(b.title)+'</div><div class="rs">'+esc(b.author||'')+'</div></div></a>');count++}
+      (b.chapters||[]).forEach(function(ch){if(norm(ch.title).indexOf(nq)>-1||norm(ch.thesis).indexOf(nq)>-1){out.push('<a class="result" href="#/lesson/'+encodeURIComponent(b.id)+'/'+encodeURIComponent(ch.id)+'">'+coverHTML(b,b.cover)+'<div><div class="rt">'+esc(ch.title)+'</div><div class="rs">از «'+esc(b.title)+'»</div></div></a>');count++}});
+    });
+    sres.innerHTML='<div class="wrap" style="padding-bottom:0"><div class="sec-head"><h2>نتیجهٔ جست‌وجو در این قفسه</h2><span class="chip">'+fa(count)+'</span><span class="line"></span></div></div>'+(count?out.slice(0,80).join(''):'<div class="empty">در این قفسه چیزی پیدا نشد.</div>');
+  };
+  sq.addEventListener('keydown',function(e){if(e.key==='Enter')doS()});
+  sq.addEventListener('search',doS);
 }
 
 /* ---------- book / volume ---------- */
@@ -372,10 +480,51 @@ function bookView(id,volIdx){
     var label=(vol?'متن کامل این جلد':'متن کامل کتاب')+(t.pages?' ('+fa(t.pages)+' صفحه)':'');
     h+='<a class="btn" href="#/read/'+encodeURIComponent(b.id)+'/'+encodeURIComponent(t.volumeIndex)+'">'+label+'</a>';
   });
+  h+=audioHTML(b,vol?vol.index:null);
   if(vchs.length)h+=chapterListHTML(b,vchs,read);
   if(!vtexts.length&&!vchs.length)h+='<div class="empty">متن این '+(vol?'جلد':'کتاب')+' هنوز آماده نشده است.</div>';
   h+='</div>';
   app.innerHTML=h;window.scrollTo(0,0);
+  bindAudioDownloads();
+}
+function audioItems(b,volIdx){
+  if(!audioData)return[];
+  var groups=Array.isArray(audioData.books)?audioData.books:(audioData[String(b.id)]||audioData[b.id]||[]);
+  var out=[];
+  groups.forEach(function(g){
+    if(String(g.bookId)!==String(b.id))return;
+    if(volIdx==null?(g.volumeIndex!=null):String(g.volumeIndex)!==String(volIdx))return;
+    (g.parts||[]).forEach(function(a){out.push(a)});
+  });
+  return out;
+}
+function audioHTML(b,volIdx){
+  var items=audioItems(b,volIdx);
+  if(!items.length)return'';
+  var h='<div class="audio-sec"><div class="sec-head"><h2>نسخهٔ صوتی</h2><span class="chip">'+fa(items.length)+' بخش</span><span class="line"></span></div>';
+  items.forEach(function(a,i){
+    h+='<div class="audio-item"><div class="at">'+esc(a.title||('بخش '+fa(i+1)))+'</div>'+
+       '<audio controls preload="none" src="'+esc(a.url)+'"></audio>'+
+       '<button class="audio-dl" data-url="'+esc(a.url)+'" data-name="'+esc(a.filename||(b.title+' - بخش '+(i+1)+'.mp3'))+'">دانلود</button></div>';
+  });
+  return h+'</div>';
+}
+function bindAudioDownloads(){
+  app.querySelectorAll('.audio-dl').forEach(function(btn){
+    btn.onclick=function(){
+      var u=btn.dataset.url,name=btn.dataset.name,old=btn.textContent;
+      btn.textContent='در حال دانلود…';btn.disabled=true;
+      fetch(u).then(function(r){if(!r.ok)throw 0;return r.blob()}).then(function(blob){
+        var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;
+        document.body.appendChild(a);a.click();a.remove();
+        setTimeout(function(){URL.revokeObjectURL(a.href)},4000);
+        btn.textContent='دانلود شد';
+      }).catch(function(){
+        var a=document.createElement('a');a.href=u;a.download=name;a.target='_blank';document.body.appendChild(a);a.click();a.remove();
+        btn.textContent=old;
+      }).then(function(){btn.disabled=false});
+    };
+  });
 }
 
 /* ---------- reader ---------- */
@@ -388,6 +537,16 @@ function parsePages(txt){
   if(last)last.body=txt.slice(last.end);
   if(!pages.length)pages=[{num:1,body:txt}];
   return pages;
+}
+function hlText(html){
+  if(searchTerm&&searchTerm.trim().length>=2){
+    var t=esc(searchTerm.trim());
+    html=html.split(t).join('<mark class="hl">'+t+'</mark>');
+  }
+  getMarks().forEach(function(m){
+    if(m.text&&m.text.length>=3){var t2=esc(m.text);if(html.indexOf(t2)>-1)html=html.split(t2).join('<mark class="mk">'+t2+'</mark>')}
+  });
+  return html;
 }
 function renderBody(body){
   return body.split(/\n\s*\n/).map(function(block){
@@ -415,7 +574,7 @@ function renderBody(body){
     var plain=block.replace(/\s+/g,' ').trim();
     if(/^بسم الله الرحمن الرحیم$/.test(plain))return '<p class="basmala">'+html+'</p>';
     if(plain.length<=60&&!/[.،؛:؟!]$/.test(plain)&&lines.length===1)return '<p class="center head">'+html+'</p>';
-    return '<p>'+html+'</p>';
+    return '<p>'+hlText(html)+'</p>';
   }).join('');
 }
 function readerView(bookId,volIdx,pageParam){
@@ -455,6 +614,7 @@ function readerView(bookId,volIdx,pageParam){
       document.getElementById('jpb').onclick=jump;
       document.getElementById('jp').addEventListener('keydown',function(e){if(e.key==='Enter')jump()});
       var sx=null,sy=null,pg=document.getElementById('pg');
+      bindMarkSelection(pg,{bookId:b.id,bookTitle:b.title,vol:t.volumeIndex,page:p.num,chapterId:null});
       pg.addEventListener('touchstart',function(e){sx=e.touches[0].clientX;sy=e.touches[0].clientY},{passive:true});
       pg.addEventListener('touchend',function(e){
         if(sx==null)return;
@@ -479,8 +639,15 @@ function lessonView(bookId,chapterId){
   var lback=(lb&&(lb.volumes||[]).length>1&&lch&&lch.volumeIndex!=null)
     ?'#/book/'+encodeURIComponent(bookId)+'/vol/'+encodeURIComponent(lch.volumeIndex)
     :'#/book/'+encodeURIComponent(bookId);
+  var startPage=null;
+  if(lch&&lch.pages){var pm=String(lch.pages).match(/[۰-۹0-9]+/);if(pm)startPage=parseInt(en(pm[0]),10)}
+  var volForRead=lch&&lch.volumeIndex!=null?lch.volumeIndex:((lb&&lb.texts&&lb.texts[0])?lb.texts[0].volumeIndex:0);
   app.innerHTML=chrome(lback)+
-    '<iframe class="lesson-frame" title="تدریس"></iframe>';
+    '<iframe class="lesson-frame" title="تدریس"></iframe>'+
+    '<div class="lesson-bar"><button id="origBtn">خواندن اصل این بخش در کتاب</button></div>';
+  document.getElementById('origBtn').onclick=function(){
+    location.hash='#/read/'+encodeURIComponent(bookId)+'/'+encodeURIComponent(volForRead)+(startPage?'/'+startPage:'');
+  };
   window.scrollTo(0,0);
   var frame=app.querySelector('.lesson-frame');
   /* raw.githubusercontent serves .html as text/plain+nosniff, so an iframe src
@@ -490,7 +657,40 @@ function lessonView(bookId,chapterId){
     var theme='<style>:root{color-scheme:dark!important;--bg:#0e3d2f!important;--surface:#134736!important;--surface2:#1a5240!important;--ink:#f4ecd8!important;--muted:#b9cdbd!important;--accent:#d4a94e!important;--accent-soft:#1e4636!important;--amber:#f2d98c!important;--amber-soft:#3a2c14!important;--line:#2c5a48!important;--danger:#e08a7a!important;--shadow:0 10px 30px rgba(0,0,0,.35)!important}html,body{background-color:#0e3d2f!important;color-scheme:dark!important;background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2238%22 height=%2244%22%3E%3Cpath d=%22M19 0 L25.4 11 L38.1 11 L31.7 22 L38.1 33 L25.4 33 L19 44 L12.6 33 L-0.1 33 L6.3 22 L-0.1 11 L12.6 11 Z%22 fill=%22none%22 stroke=%22%23d4a94e%22 stroke-opacity=%220.16%22 stroke-width=%221.2%22/%3E%3C/svg%3E")!important;background-size:38px 44px!important}.kicker,.sec-num,.conclusion{color:#0e3d2f!important}nav.toc{background:transparent!important}</style>';
     html=html.replace(/<meta name="color-scheme"[^>]*>/i,'<meta name="color-scheme" content="dark">');
     html=html.indexOf('</body>')>=0?html.replace('</body>',theme+'</body>'):(html.indexOf('</head>')>=0?html.replace('</head>',theme+'</head>'):theme+html);
-    if(frame&&frame.isConnected)frame.srcdoc=html;
+    if(frame&&frame.isConnected){
+      frame.srcdoc=html;
+      frame.onload=function(){
+        try{
+          var doc=frame.contentDocument,win=frame.contentWindow;
+          if(searchTerm&&searchTerm.trim().length>=2&&doc.body){
+            var walker=doc.createTreeWalker(doc.body,NodeFilter.SHOW_TEXT),nodes=[];
+            while(walker.nextNode()){if(walker.currentNode.nodeValue.indexOf(searchTerm.trim())>-1)nodes.push(walker.currentNode)}
+            nodes.slice(0,60).forEach(function(n){
+              var parts=n.nodeValue.split(searchTerm.trim()),frag=doc.createDocumentFragment();
+              parts.forEach(function(part,i){
+                frag.appendChild(doc.createTextNode(part));
+                if(i<parts.length-1){var mk=doc.createElement('mark');mk.textContent=searchTerm.trim();mk.style.cssText='background:#2e9e5b;color:#fff;border-radius:3px';frag.appendChild(mk)}
+              });
+              n.parentNode.replaceChild(frag,n);
+            });
+          }
+          var posKey='ketab-lesson-pos-'+chapterId;
+          var savedPos=parseInt(localStorage.getItem(posKey)||'0',10);
+          if(savedPos>80){
+            var bar=document.createElement('div');bar.className='continue-bar';
+            bar.innerHTML='<span>ادامه از جایی که بودی</span><span><button id="contGo">برو</button> <button id="contX">✕</button></span>';
+            app.appendChild(bar);
+            bar.querySelector('#contGo').onclick=function(){win.scrollTo(0,savedPos);bar.remove()};
+            bar.querySelector('#contX').onclick=function(){bar.remove()};
+          }
+          var markerShown=false;
+          win.addEventListener('scroll',function(){
+            localStorage.setItem(posKey,String(win.scrollY||doc.documentElement.scrollTop||0));
+          },{passive:true});
+          bindMarkSelection(doc.body,{bookId:bookId,bookTitle:lb?lb.title:'',vol:volForRead,page:startPage,chapterId:chapterId},win);
+        }catch(e){}
+      };
+    }
   }).catch(function(){
     if(frame&&frame.isConnected){
       frame.remove();
@@ -502,6 +702,98 @@ function lessonView(bookId,chapterId){
   });
 }
 
+
+/* ---------- marks & labels (home only) ---------- */
+function getMarks(){try{return JSON.parse(localStorage.getItem('ketab-marks')||'[]')}catch(e){return[]}}
+function setMarks(m){try{localStorage.setItem('ketab-marks',JSON.stringify(m))}catch(e){}}
+function getLabels(){try{return JSON.parse(localStorage.getItem('ketab-labels')||'[]')}catch(e){return[]}}
+function setLabels(l){try{localStorage.setItem('ketab-labels',JSON.stringify(l))}catch(e){}}
+function bindMarkSelection(root,ctx,win){
+  if(!root||root.dataset.markBound)return;root.dataset.markBound='1';
+  var doc=root.ownerDocument||document;
+  var fab=null;
+  function clearFab(){if(fab){fab.remove();fab=null}}
+  doc.addEventListener('selectionchange',function(){
+    var sel=(win||window).getSelection(),txt=sel?String(sel).trim():'';
+    clearFab();
+    if(!txt||txt.length<2)return;
+    fab=document.createElement('button');fab.className='mark-fab';fab.textContent='علامت بزن';
+    fab.style.bottom='96px';fab.style.left='50%';fab.style.transform='translateX(-50%)';
+    fab.onclick=function(){clearFab();openMarkDialog(txt,ctx)};
+    document.body.appendChild(fab);
+    setTimeout(clearFab,6000);
+  });
+}
+function openMarkDialog(txt,ctx){
+  var labels=getLabels(),chosen={};
+  var bg=document.createElement('div');bg.className='dialog-bg';
+  bg.innerHTML='<div class="dialog"><h3>علامت بزن</h3><div class="sel">'+esc(txt.slice(0,400))+'</div>'+
+    '<input type="text" id="mkName" placeholder="نام این علامت (اختیاری)">'+
+    '<textarea id="mkNote" rows="2" placeholder="یادداشت (اختیاری)"></textarea>'+
+    '<div style="margin-top:12px;color:#f2d98c;font-weight:700">برچسب‌ها</div><div class="label-chips" id="mkLabels"></div>'+
+    '<input type="text" id="mkNewLabel" placeholder="برچسب تازه بساز و Enter بزن">'+
+    '<div class="row"><button class="ok" id="mkSave">ذخیره</button><button class="no" id="mkCancel">انصراف</button></div></div>';
+  document.body.appendChild(bg);
+  function drawLabels(){
+    var box=bg.querySelector('#mkLabels');
+    box.innerHTML=labels.length?labels.map(function(l){return '<button class="label-chip'+(chosen[l]?' on':'')+'" data-l="'+esc(l)+'">'+esc(l)+'</button>'}).join(''):'<span style="color:#b9cdbd;font-size:13.5px">هنوز برچسبی نساخته‌ای.</span>';
+    box.querySelectorAll('.label-chip').forEach(function(c){c.onclick=function(){chosen[c.dataset.l]=!chosen[c.dataset.l];drawLabels()}});
+  }
+  drawLabels();
+  bg.querySelector('#mkNewLabel').addEventListener('keydown',function(e){
+    if(e.key!=='Enter')return;e.preventDefault();
+    var v=this.value.trim();if(!v)return;
+    if(labels.indexOf(v)<0){labels.push(v);setLabels(labels)}
+    chosen[v]=true;this.value='';drawLabels();
+  });
+  bg.querySelector('#mkCancel').onclick=function(){bg.remove()};
+  bg.addEventListener('click',function(e){if(e.target===bg)bg.remove()});
+  bg.querySelector('#mkSave').onclick=function(){
+    var marks=getMarks();
+    marks.unshift({id:Date.now(),text:txt,name:bg.querySelector('#mkName').value.trim(),
+      note:bg.querySelector('#mkNote').value.trim(),
+      labels:Object.keys(chosen).filter(function(l){return chosen[l]}),
+      bookId:ctx.bookId,bookTitle:ctx.bookTitle,vol:ctx.vol,page:ctx.page,chapterId:ctx.chapterId,ts:Date.now()});
+    setMarks(marks);bg.remove();
+  };
+}
+function savedView(label){
+  var marks=getMarks(),labels=getLabels();
+  var shown=label?marks.filter(function(m){return (m.labels||[]).indexOf(label)>-1}):marks;
+  var h=chrome('#/')+'<div class="wrap"><div class="sec-head"><h2>علامت زده‌شده‌ها</h2><span class="chip">'+fa(shown.length)+'</span><span class="line"></span></div>';
+  h+='<div class="label-chips"><a class="label-chip'+(!label?' on':'')+'" href="#/saved">همه</a>'+
+     labels.map(function(l){return '<a class="label-chip'+(label===l?' on':'')+'" href="#/saved/'+encodeURIComponent(l)+'">'+esc(l)+'</a>'}).join('')+'</div>';
+  h+='<div style="display:flex;gap:8px;margin-top:14px"><input type="text" id="newLabel" placeholder="برچسب تازه" style="flex:1;padding:10px 13px;border-radius:99px;border:1px solid rgba(217,164,65,.5);background:#0e3d2f;color:#f4ecd8;font-family:inherit"><button class="small-btn" id="addLabel">بساز</button></div>';
+  if(label)h+='<div style="margin-top:12px"><button class="small-btn" id="delLabel">حذف برچسب «'+esc(label)+'»</button></div>';
+  if(!shown.length)h+='<div class="empty">هنوز چیزی علامت نزده‌ای. در کتاب یا تدریس، متنی را انتخاب کن و «علامت بزن» را بزن.</div>';
+  shown.forEach(function(m){
+    var href=m.chapterId?'#/lesson/'+encodeURIComponent(m.bookId)+'/'+encodeURIComponent(m.chapterId)
+      :'#/read/'+encodeURIComponent(m.bookId)+'/'+encodeURIComponent(m.vol==null?0:m.vol)+(m.page?'/'+m.page:'');
+    h+='<div class="mark-card">'+(m.name?'<div style="font-weight:800;color:#f2d98c">'+esc(m.name)+'</div>':'')+
+       '<div class="mt">'+esc(m.text)+'</div>'+
+       (m.note?'<div style="margin-top:7px">'+esc(m.note)+'</div>':'')+
+       '<div class="ms">«'+esc(m.bookTitle||'')+'»'+(m.page?' · صفحهٔ '+fa(m.page):'')+
+       ((m.labels&&m.labels.length)?' · '+m.labels.map(function(l){return '<a href="#/saved/'+encodeURIComponent(l)+'" style="color:#f2d98c">#'+esc(l)+'</a>'}).join(' '):'')+'</div>'+
+       '<div class="acts"><a class="small-btn" href="'+href+'">رفتن به همان‌جا</a><button data-del="'+m.id+'">حذف علامت</button></div></div>';
+  });
+  h+='</div>';
+  app.innerHTML=h;window.scrollTo(0,0);
+  document.getElementById('addLabel').onclick=function(){
+    var v=document.getElementById('newLabel').value.trim();if(!v)return;
+    if(labels.indexOf(v)<0){labels.push(v);setLabels(labels)}
+    route(true);
+  };
+  var dl=document.getElementById('delLabel');
+  if(dl)dl.onclick=function(){
+    setLabels(labels.filter(function(l){return l!==label}));
+    setMarks(marks.map(function(m){m.labels=(m.labels||[]).filter(function(l){return l!==label});return m}));
+    location.hash='#/saved';
+  };
+  app.querySelectorAll('[data-del]').forEach(function(btn){
+    btn.onclick=function(){setMarks(getMarks().filter(function(m){return String(m.id)!==btn.dataset.del}));route(true)};
+  });
+}
+
 /* ---------- router ---------- */
 function route(force){
   var parts=location.hash.replace(/^#\/?/,'').split('/').map(decodeURIComponent);
@@ -510,6 +802,7 @@ function route(force){
     else if(parts[0]==='book')bookView(parts[1],parts[2]==='vol'?parts[3]:null);
     else if(parts[0]==='read')readerView(parts[1],parts[2],parts[3]);
     else if(parts[0]==='lesson')lessonView(parts[1],parts[2]);
+    else if(parts[0]==='saved')savedView(parts[1]||null);
     else homeView();
   };
   if(catalog&&!force)return go();
@@ -528,5 +821,4 @@ if('serviceWorker' in navigator && (location.protocol==='https:'||location.hostn
 }
 </script>
 </body>
-
 </html>

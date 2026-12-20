@@ -1,5 +1,5 @@
 /* Ketabkhaneh shell cache only. Book data always loads online. */
-var CACHE = 'ketabkhaneh-shell-v1';
+var CACHE = 'ketabkhaneh-shell-v2';
 var SHELL = [
   './',
   './index.html',
