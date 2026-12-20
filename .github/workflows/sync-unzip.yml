@@ -1,0 +1,19 @@
+name: sync-unzip
+on:
+  push:
+    paths: ['sync-*.zip']
+permissions:
+  contents: write
+jobs:
+  unzip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          for z in sync-*.zip; do unzip -o "$z"; rm "$z"; done
+          rm -f .github/workflows/sync-unzip.yml
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add -A
+          git commit -m "Sync latest library version" || exit 0
+          git push
