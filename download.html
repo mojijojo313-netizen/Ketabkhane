@@ -17,14 +17,6 @@ h2{color:#f2d98c;margin:4px 0 8px}ol{text-align:right;margin:8px auto;max-width:
 <p>آیکن «کتابخانه» روی صفحهٔ اصلی گوشی می‌آید و مثل یک برنامه تمام‌صفحه باز می‌شود.</p></section>
 <section><h2>اندروید</h2>
 <p>نسخهٔ سبک اندروید — فقط ۳۲۱ کیلوبایت</p>
-<p><a class="btn" href="#" id="dl">دانلود برنامهٔ کتابخانه</a></p><p id="st"></p>
+<p><a class="btn" href="https://github.com/mojijojo313-netizen/Ketabkhane/releases/download/ketabkhaneh-app/ketabkhaneh-light.apk" id="dl">دانلود برنامهٔ کتابخانه</a></p>
 <p>بعد از دانلود، فایل را باز کنید و نصب را تأیید کنید. اگر گوشی اجازهٔ نصب از مرورگر خواست، همان‌جا اجازه بدهید.</p></section>
-<script>
-document.getElementById('dl').onclick=function(e){e.preventDefault();var st=document.getElementById('st');st.textContent='در حال آماده‌سازی…';
-fetch('download/ketabkhaneh-light.apk.b64').then(function(r){return r.text()}).then(function(t){
-var bin=atob(t.replace(/\s+/g,'')),bytes=new Uint8Array(bin.length);
-for(var i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
-var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([bytes],{type:'application/vnd.android.package-archive'}));
-a.download='ketabkhaneh-light.apk';document.body.appendChild(a);a.click();a.remove();st.textContent='دانلود شروع شد.';
-}).catch(function(){st.textContent='خطا؛ اینترنت را بررسی کنید و دوباره بزنید.'});};
-</script></body></html>
+</body></html>
