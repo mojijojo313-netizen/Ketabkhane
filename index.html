@@ -326,9 +326,67 @@ function booksSVG(){
   '<path d="M30 66 h24 M18 72 h48"/></svg>';
 }
 function bookmarkSVG(){return '<svg width="13" height="13" viewBox="0 0 24 24" fill="#d9a441" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg>'}
+
+/* ---------- hierarchical navigation (never history) ----------
+   Every internal move replaces the current history entry, so the phone /
+   browser back button can never wander through everywhere the user has
+   been. Back always goes one logical level up: book/volume/lesson/reader
+   -> its parent, shelf/saved -> home, home -> exit (handled natively). */
+function nav(hash){
+  if(location.hash!==hash){
+    try{history.replaceState(null,'',hash)}catch(e){location.replace(hash)}
+  }
+  route();
+}
+function parentHash(){
+  var parts=location.hash.replace(/^#\/?/,'').split('/').map(decodeURIComponent);
+  var kind=parts[0]||'';
+  if(kind==='shelf'||kind==='saved')return '#/';
+  if(kind==='book'){
+    if(parts[2]==='vol')return '#/book/'+encodeURIComponent(parts[1]);
+    var b=booksById[parts[1]];
+    return b&&b._shelfId!=null?'#/shelf/'+encodeURIComponent(b._shelfId):'#/';
+  }
+  if(kind==='read'){
+    var rb=booksById[parts[1]];
+    if(rb&&(rb.volumes||[]).length>1&&parts[2]!=null)
+      return '#/book/'+encodeURIComponent(parts[1])+'/vol/'+encodeURIComponent(parts[2]);
+    return '#/book/'+encodeURIComponent(parts[1]);
+  }
+  if(kind==='lesson'){
+    var lb=booksById[parts[1]];
+    var ch=lb?(lb.chapters||[]).find(function(c){return String(c.id)===String(parts[2])}):null;
+    if(lb&&(lb.volumes||[]).length>1&&ch&&ch.volumeIndex!=null)
+      return '#/book/'+encodeURIComponent(parts[1])+'/vol/'+encodeURIComponent(ch.volumeIndex);
+    return '#/book/'+encodeURIComponent(parts[1]);
+  }
+  return null; /* home: back means exit */
+}
+window.__ketabBack=function(){
+  var dlg=document.querySelector('.dialog-bg');
+  if(dlg){dlg.remove();return true}
+  /* search results clear in place: home search -> home, shelf search -> shelf */
+  var res=document.getElementById('results')||document.getElementById('sresults');
+  if(res&&res.innerHTML.trim()){
+    res.innerHTML='';searchTerm='';
+    var inp=document.getElementById('q')||document.getElementById('sq');
+    if(inp)inp.value='';
+    return true;
+  }
+  var parent=parentHash();
+  if(parent==null)return false;
+  nav(parent);
+  return true;
+};
+document.addEventListener('click',function(e){
+  var a=e.target&&e.target.closest?e.target.closest('a[href^="#/"]'):null;
+  if(!a)return;
+  e.preventDefault();
+  nav(a.getAttribute('href'));
+});
 function errView(msg,retryHash){
   app.innerHTML='<div class="errbox"><div class="big">اتصال به اینترنت برقرار نشد</div><p>'+esc(msg||'دادهٔ کتابخانه بارگذاری نشد. اتصال اینترنت را بررسی کنید.')+'</p><button class="retry" id="retry">تلاش دوباره</button></div>';
-  document.getElementById('retry').onclick=function(){if(retryHash&&location.hash!==retryHash)location.hash=retryHash;else route(true)};
+  document.getElementById('retry').onclick=function(){if(retryHash&&location.hash!==retryHash)nav(retryHash);else route(true)};
 }
 function loading(){app.innerHTML='<div class="spin"></div><p class="hint">در حال بارگذاری…</p>'}
 function coverHTML(b,src,vols){
@@ -336,7 +394,7 @@ function coverHTML(b,src,vols){
 }
 function chrome(backHash){
   return '<div class="chrome"><span class="sp"></span><div class="ct">کتابخانه</div>'+
-    (backHash?'<button class="circle-btn" aria-label="برگشت" onclick="location.hash=\''+backHash+'\'"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M14.5 5.5 8 12l6.5 6.5" stroke="#2b2620" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>':'<span class="sp"></span>')+'</div>';
+    (backHash?'<button class="circle-btn" aria-label="برگشت" onclick="__ketabBack()"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M14.5 5.5 8 12l6.5 6.5" stroke="#2b2620" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>':'<span class="sp"></span>')+'</div>';
 }
 
 /* ---------- home ---------- */
@@ -688,7 +746,7 @@ function readerView(bookId,volIdx,pageParam){
       '<div class="reader-top"><button class="fbtn" id="fsm">الف-</button><button class="fbtn" id="fsp">الف+</button>'+
       '<div class="ttl">'+esc(b.title)+'</div>'+
       '<span class="jump"><input id="jp" inputmode="numeric" placeholder="صفحه"><button id="jpb">برو</button></span>'+
-      '<button class="circle-btn" aria-label="برگشت" onclick="location.hash=\''+backHash+'\'"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M14.5 5.5 8 12l6.5 6.5" stroke="#2b2620" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>'+
+      '<button class="circle-btn" aria-label="برگشت" onclick="__ketabBack()"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M14.5 5.5 8 12l6.5 6.5" stroke="#2b2620" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>'+
       '<div class="page-outer"><div class="page" id="pg" style="--fs:'+fs+'px">'+renderBody(p.body)+
       '<div class="pageno">— '+fa(p.num)+' —</div></div></div>'+
       '<div class="reader-nav"><button id="next" '+(idx===pages.length-1?'disabled':'')+'>بعدی</button>'+
@@ -740,7 +798,7 @@ function lessonView(bookId,chapterId){
     '<iframe class="lesson-frame" title="تدریس"></iframe>'+
     '<div class="lesson-bar"><button id="origBtn">خواندن اصل این بخش در کتاب</button></div>';
   document.getElementById('origBtn').onclick=function(){
-    location.hash='#/read/'+encodeURIComponent(bookId)+'/'+encodeURIComponent(volForRead)+(startPage?'/'+startPage:'');
+    nav('#/read/'+encodeURIComponent(bookId)+'/'+encodeURIComponent(volForRead)+(startPage?'/'+startPage:''));
   };
   window.scrollTo(0,0);
   var frame=app.querySelector('.lesson-frame');
@@ -881,7 +939,7 @@ function savedView(label){
   if(dl)dl.onclick=function(){
     setLabels(labels.filter(function(l){return l!==label}));
     setMarks(marks.map(function(m){m.labels=(m.labels||[]).filter(function(l){return l!==label});return m}));
-    location.hash='#/saved';
+    nav('#/saved');
   };
   app.querySelectorAll('[data-del]').forEach(function(btn){
     btn.onclick=function(){setMarks(getMarks().filter(function(m){return String(m.id)!==btn.dataset.del}));route(true)};
