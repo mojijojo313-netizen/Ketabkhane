@@ -194,7 +194,11 @@ mark.mk{background:#ffe066;color:#241a02;border-radius:3px;padding:0 1px}
 .audio-item{background:#0e3d2f;border:1px solid rgba(217,164,65,.35);border-radius:16px;padding:12px 14px;margin:10px 0}
 .audio-item .at{font-weight:700;margin-bottom:8px}
 .audio-item audio{width:100%}
-.audio-dl{display:inline-block;margin-top:8px;background:#d9a441;color:#241a02;border:0;border-radius:99px;padding:7px 20px;font-weight:800;font-size:14px}
+.audio-dl{display:inline-block;margin-top:8px;background:#d9a441;color:#241a02;border:0;border-radius:99px;padding:7px 20px;font-weight:800;font-size:14px;font-family:inherit;cursor:pointer}
+.audio-dl:disabled{opacity:.65}
+.audio-state{display:block;margin-top:6px;font-size:13px;color:#b9cdbd}
+.defcard .def-src{display:block;color:#b9cdbd;font-size:13px;margin-top:2px}
+.defcard .def-item{margin-top:8px}
 .mark-fab{position:fixed;z-index:60;background:#d9a441;color:#241a02;border:0;border-radius:99px;padding:9px 18px;font-weight:800;box-shadow:0 6px 16px rgba(0,0,0,.45);font-family:inherit}
 .dialog-bg{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:70;display:flex;align-items:center;justify-content:center;padding:18px}
 .dialog{background:#0e3d2f;color:#f4ecd8;border:1px solid #d9a441;border-radius:18px;padding:18px;width:100%;max-width:420px;max-height:88dvh;overflow:auto}
@@ -229,13 +233,32 @@ var BASE=qs.get('data')||window.KETAB_DATA_BASE||'https://mojijojo313-netizen.gi
 var MIRRORS=[BASE,'https://raw.githubusercontent.com/mojijojo313-netizen/Ketabkhane/main/data/'];
 if(BASE.slice(-1)!=='/')BASE+='/';
 var app=document.getElementById('app');
-var catalog=null,booksById={},shelvesById={},textCache={},imageMap={},audioData=null,searchTerm='';
+var catalog=null,booksById={},shelvesById={},textCache={},imageMap={},audioData=null,searchTerm='',definitionsData=null,definitionsPromise=null;
 var FLAG_IMG='data:image/webp;base64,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';
 var FA='۰۱۲۳۴۵۶۷۸۹';
 function fa(n){return String(n).replace(/[0-9]/g,function(d){return FA[d]})}
 function en(s){return String(s).replace(/[۰-۹]/g,function(d){return FA.indexOf(d)}).replace(/[٠-٩]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'.indexOf(d)})}
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 function norm(s){return String(s||'').replace(/[ً-ٰٟ]/g,'').replace(/[يى]/g,'ی').replace(/ك/g,'ک').replace(/ة/g,'ه').replace(/ؤ/g,'و').replace(/إ|أ|آ/g,'ا').replace(/‌/g,' ').replace(/\s+/g,' ').trim().toLowerCase()}
+function realLetterCount(q){return String(q||'').replace(/[ً-ٰٟ\s‌]/g,'').length}
+function loadDefinitions(){
+  if(definitionsData)return Promise.resolve(definitionsData);
+  if(!definitionsPromise)definitionsPromise=cachedFetch(url('definitions.json')).then(function(r){return r.json()}).then(function(m){definitionsData=m||{};return definitionsData}).catch(function(){definitionsPromise=null;definitionsData={};return definitionsData});
+  return definitionsPromise;
+}
+function definitionHTML(query,shelfId){
+  if(!definitionsData)return'';
+  var entries=definitionsData[norm(query)]||[];
+  if(shelfId!=null){
+    entries=entries.filter(function(e){var b=booksById[e[3]];return b&&String(b._shelfId)===String(shelfId)});
+  }
+  if(!entries.length)return'';
+  var h='<div class="defcard"><b>تعریف «'+esc(query.trim())+'»</b>';
+  entries.slice(0,3).forEach(function(e){
+    h+='<div class="def-item">'+esc(e[0])+'<a class="def-src" href="#/lesson/'+encodeURIComponent(e[3])+'/'+encodeURIComponent(e[4])+'">از واژه‌نامهٔ فصل «'+esc(e[2])+'» — کتاب «'+esc(e[1])+'»</a></div>';
+  });
+  return h+'</div>';
+}
 function url(p){return BASE+String(p).replace(/^\//,'')}
 var B64BASE=/data\/$/.test(BASE)?BASE.replace(/data\/$/,'data-b64/'):BASE+'../data-b64/';
 window.__imgFb=function(el){
@@ -350,14 +373,18 @@ function homeView(){
   h+='<div class="shelves">'+rest.map(shelfItem).join('')+'</div></div>';
   app.innerHTML=h;window.scrollTo(0,0);
   var q=document.getElementById('q'),res=document.getElementById('results');
-  var doSearch=function(){searchTerm=q.value.trim();search(q.value,res);q.blur()};
+  var doSearch=function(){
+    if(realLetterCount(q.value)<3){searchTerm='';res.innerHTML='<div class="empty">حداقل سه حرف بنویس.</div>';q.blur();return}
+    searchTerm=q.value.trim();search(q.value,res);q.blur();
+    loadDefinitions().then(function(){if(document.getElementById('results')===res&&realLetterCount(q.value)>=3)search(q.value,res)});
+  };
   q.addEventListener('keydown',function(e){if(e.key==='Enter')doSearch()});
   q.addEventListener('search',doSearch);
-  if(qs.get('q')){q.value=qs.get('q');search(q.value,res)}
+  if(qs.get('q')){q.value=qs.get('q');doSearch()}
 }
 function search(query,res){
   var nq=norm(query);
-  if(nq.length<2){res.innerHTML='';return}
+  if(realLetterCount(query)<3){res.innerHTML='<div class="empty">حداقل سه حرف بنویس.</div>';return}
   var out=[],count=0;
   (catalog.shelves||[]).forEach(function(sh){(sh.books||[]).forEach(function(b){
     if(norm(b.title).indexOf(nq)>-1||norm(b.author).indexOf(nq)>-1){
@@ -369,11 +396,7 @@ function search(query,res){
       }
     });
   })});
-  var def='';
-  (catalog.shelves||[]).forEach(function(sh){(sh.books||[]).forEach(function(b){(b.chapters||[]).forEach(function(ch){
-    if(!def&&ch.thesis&&(norm(ch.title)===nq||norm(ch.thesis).indexOf(nq)===0||norm(ch.thesis).indexOf('«'+nq+'»')>-1))
-      def='<div class="defcard"><b>تعریف «'+esc(query.trim())+'»</b><br>'+esc(String(ch.thesis).slice(0,600))+'<br><span style="color:#b9cdbd;font-size:13px">از حرف اصلی فصل «'+esc(ch.title)+'» — کتاب «'+esc(b.title)+'»</span></div>';
-  })})});
+  var def=definitionHTML(query,null);
   res.innerHTML='<div class="wrap" style="padding-bottom:0"><div class="sec-head"><h2>نتیجهٔ جست‌وجو</h2><span class="chip">'+fa(count)+'</span><span class="line"></span></div></div>'+def+
     (count?out.slice(0,80).join(''):'<div class="empty">چیزی پیدا نشد.</div>');
 }
@@ -399,14 +422,16 @@ function shelfView(id){
   app.innerHTML=h;window.scrollTo(0,0);
   var sq=document.getElementById('sq'),sres=document.getElementById('sresults');
   var doS=function(){
-    var nq=norm(sq.value);searchTerm=sq.value.trim();sq.blur();
-    if(nq.length<2){sres.innerHTML='';return}
+    var nq=norm(sq.value);sq.blur();
+    if(realLetterCount(sq.value)<3){searchTerm='';sres.innerHTML='<div class="empty">حداقل سه حرف بنویس.</div>';return}
+    searchTerm=sq.value.trim();
+    if(!definitionsData)loadDefinitions().then(function(){if(document.getElementById('sresults')===sres&&realLetterCount(sq.value)>=3)doS()});
     var out=[],count=0;
     (sh.books||[]).forEach(function(b){
       if(norm(b.title).indexOf(nq)>-1||norm(b.author).indexOf(nq)>-1){out.push('<a class="result" href="#/book/'+encodeURIComponent(b.id)+'">'+coverHTML(b,b.cover)+'<div><div class="rt">'+esc(b.title)+'</div><div class="rs">'+esc(b.author||'')+'</div></div></a>');count++}
       (b.chapters||[]).forEach(function(ch){if(norm(ch.title).indexOf(nq)>-1||norm(ch.thesis).indexOf(nq)>-1){out.push('<a class="result" href="#/lesson/'+encodeURIComponent(b.id)+'/'+encodeURIComponent(ch.id)+'">'+coverHTML(b,b.cover)+'<div><div class="rt">'+esc(ch.title)+'</div><div class="rs">از «'+esc(b.title)+'»</div></div></a>');count++}});
     });
-    sres.innerHTML='<div class="wrap" style="padding-bottom:0"><div class="sec-head"><h2>نتیجهٔ جست‌وجو در این قفسه</h2><span class="chip">'+fa(count)+'</span><span class="line"></span></div></div>'+(count?out.slice(0,80).join(''):'<div class="empty">در این قفسه چیزی پیدا نشد.</div>');
+    sres.innerHTML='<div class="wrap" style="padding-bottom:0"><div class="sec-head"><h2>نتیجهٔ جست‌وجو در این قفسه</h2><span class="chip">'+fa(count)+'</span><span class="line"></span></div></div>'+definitionHTML(sq.value,sh.id)+(count?out.slice(0,80).join(''):'<div class="empty">در این قفسه چیزی پیدا نشد.</div>');
   };
   sq.addEventListener('keydown',function(e){if(e.key==='Enter')doS()});
   sq.addEventListener('search',doS);
@@ -504,25 +529,94 @@ function audioHTML(b,volIdx){
   var h='<div class="audio-sec"><div class="sec-head"><h2>نسخهٔ صوتی</h2><span class="chip">'+fa(items.length)+' بخش</span><span class="line"></span></div>';
   items.forEach(function(a,i){
     h+='<div class="audio-item"><div class="at">'+esc(a.title||('بخش '+fa(i+1)))+'</div>'+
-       '<audio controls preload="none" src="'+esc(a.url)+'"></audio>'+
-       '<button class="audio-dl" data-url="'+esc(a.url)+'" data-name="'+esc(a.filename||(b.title+' - بخش '+(i+1)+'.mp3'))+'">دانلود</button></div>';
+       '<audio controls preload="none" playsinline src="'+esc(a.url)+'"></audio>'+
+       '<button class="audio-dl" data-url="'+esc(a.url)+'" data-name="'+esc(a.filename||(b.title+' - بخش '+(i+1)+'.mp3'))+'">دانلود و پخش داخل برنامه</button>'+
+       '<span class="audio-state"></span></div>';
   });
   return h+'</div>';
 }
+/* Downloaded audio stays playable inside the app: Android keeps the file in
+   the app's own folder via the native bridge; web/iPhone keeps the blob in
+   IndexedDB. Playback always uses the in-app <audio> player, never the
+   phone's external player. */
+function audioDB(){
+  return new Promise(function(resolve,reject){
+    if(!window.indexedDB){reject(new Error('no idb'));return}
+    var req=indexedDB.open('ketab-audio',1);
+    req.onupgradeneeded=function(){req.result.createObjectStore('files')};
+    req.onsuccess=function(){resolve(req.result)};
+    req.onerror=function(){reject(req.error)};
+  });
+}
+function audioStore(mode,fn){
+  return audioDB().then(function(db){
+    return new Promise(function(resolve,reject){
+      var tx=db.transaction('files',mode),store=tx.objectStore('files'),req=fn(store);
+      req.onsuccess=function(){resolve(req.result)};
+      req.onerror=function(){reject(req.error)};
+      tx.oncomplete=function(){db.close()};
+    });
+  });
+}
+function setDownloadedAudio(item,src,label){
+  var audio=item.querySelector('audio'),btn=item.querySelector('.audio-dl'),state=item.querySelector('.audio-state');
+  if(audio&&src&&audio.getAttribute('src')!==src){var wasPlaying=!audio.paused;audio.src=src;audio.load();if(wasPlaying)audio.play().catch(function(){})}
+  if(btn){btn.textContent='دانلود شده';btn.disabled=false}
+  if(state)state.textContent=label||'نسخهٔ دانلودشده داخل برنامه پخش می‌شود.';
+  item.dataset.downloaded='1';
+}
+window.__audioDownloaded=function(name,fileUrl){
+  app.querySelectorAll('.audio-item').forEach(function(item){
+    var btn=item.querySelector('.audio-dl');
+    if(btn&&btn.dataset.name===name)setDownloadedAudio(item,fileUrl);
+  });
+};
+window.__audioDownloadFailed=function(name){
+  app.querySelectorAll('.audio-item').forEach(function(item){
+    var btn=item.querySelector('.audio-dl'),state=item.querySelector('.audio-state');
+    if(btn&&btn.dataset.name===name){btn.disabled=false;btn.textContent='دانلود و پخش داخل برنامه';if(state)state.textContent='دانلود نشد؛ اینترنت را بررسی کن و دوباره بزن.'}
+  });
+};
 function bindAudioDownloads(){
-  app.querySelectorAll('.audio-dl').forEach(function(btn){
+  var audios=app.querySelectorAll('.audio-item audio');
+  audios.forEach(function(audio){
+    audio.addEventListener('play',function(){
+      audios.forEach(function(other){if(other!==audio&&!other.paused)other.pause()});
+    });
+  });
+  app.querySelectorAll('.audio-item').forEach(function(item){
+    var btn=item.querySelector('.audio-dl'),state=item.querySelector('.audio-state');
+    if(!btn)return;
+    var u=btn.dataset.url,name=btn.dataset.name;
+    /* already downloaded? play the local copy inside the app */
+    if(window.KetabAndroid&&KetabAndroid.localAudioUrl){
+      try{
+        var local=KetabAndroid.localAudioUrl(name);
+        if(local)setDownloadedAudio(item,local);
+      }catch(e){}
+    }else{
+      audioStore('readonly',function(store){return store.get(u)}).then(function(blob){
+        if(blob)setDownloadedAudio(item,URL.createObjectURL(blob));
+      }).catch(function(){});
+    }
     btn.onclick=function(){
-      var u=btn.dataset.url,name=btn.dataset.name,old=btn.textContent;
+      if(item.dataset.downloaded){var a=item.querySelector('audio');if(a)a.play().catch(function(){});return}
       btn.textContent='در حال دانلود…';btn.disabled=true;
-      fetch(u).then(function(r){if(!r.ok)throw 0;return r.blob()}).then(function(blob){
-        var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;
-        document.body.appendChild(a);a.click();a.remove();
-        setTimeout(function(){URL.revokeObjectURL(a.href)},4000);
-        btn.textContent='دانلود شد';
+      if(state)state.textContent='';
+      if(window.KetabAndroid&&KetabAndroid.downloadAudio){
+        try{KetabAndroid.downloadAudio(u,name);return}catch(e){}
+      }
+      fetch(u).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.blob()}).then(function(blob){
+        var obj=URL.createObjectURL(blob);
+        return audioStore('readwrite',function(store){return store.put(blob,u)}).catch(function(){}).then(function(){
+          setDownloadedAudio(item,obj);
+          var a=document.createElement('a');a.href=obj;a.download=name;
+          document.body.appendChild(a);a.click();a.remove();
+        });
       }).catch(function(){
-        var a=document.createElement('a');a.href=u;a.download=name;a.target='_blank';document.body.appendChild(a);a.click();a.remove();
-        btn.textContent=old;
-      }).then(function(){btn.disabled=false});
+        btn.disabled=false;btn.textContent='دانلود و پخش داخل برنامه';
+        if(state)state.textContent='دانلود نشد؛ اینترنت را بررسی کن و دوباره بزن.';
+      });
     };
   });
 }
@@ -539,7 +633,7 @@ function parsePages(txt){
   return pages;
 }
 function hlText(html){
-  if(searchTerm&&searchTerm.trim().length>=2){
+  if(searchTerm&&realLetterCount(searchTerm)>=3){
     var t=esc(searchTerm.trim());
     html=html.split(t).join('<mark class="hl">'+t+'</mark>');
   }
@@ -662,7 +756,7 @@ function lessonView(bookId,chapterId){
       frame.onload=function(){
         try{
           var doc=frame.contentDocument,win=frame.contentWindow;
-          if(searchTerm&&searchTerm.trim().length>=2&&doc.body){
+          if(searchTerm&&realLetterCount(searchTerm)>=3&&doc.body){
             var walker=doc.createTreeWalker(doc.body,NodeFilter.SHOW_TEXT),nodes=[];
             while(walker.nextNode()){if(walker.currentNode.nodeValue.indexOf(searchTerm.trim())>-1)nodes.push(walker.currentNode)}
             nodes.slice(0,60).forEach(function(n){
